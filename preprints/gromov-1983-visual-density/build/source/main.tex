@@ -1,0 +1,172 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\usepackage{longtable,booktabs,array,calc}
+\usepackage{graphicx,fvextra}
+\usepackage{xurl}
+\newsavebox{\ArchiveBox}
+\newcommand{\ArchiveFit}[1]{%
+  \sbox{\ArchiveBox}{$\displaystyle #1$}%
+  \ifdim\wd\ArchiveBox>\linewidth
+    \resizebox{0.98\linewidth}{!}{\usebox{\ArchiveBox}}%
+  \else\usebox{\ArchiveBox}\fi}
+\providecommand{\passthrough}[1]{#1}
+\makeatletter
+\providecommand*\pandocbounded[1]{#1}
+\makeatother
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\hypersetup{unicode=true,
+  pdftitle={Local density can exceed visual length in hyperbolic three-space},
+  pdfauthor={Najam Tariq},
+  pdfsubject={Local density can exceed the normalized visual length.},
+  pdfkeywords={Geometry, mathematics, Lean 4}}
+\title{Local density can exceed visual length in hyperbolic three-space}
+\author{Najam Tariq}
+\date{December 4, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We construct a stationary minimal surface with three disjoint circles at
+infinity and a point of local density two. Two reflected catenoids meet
+transversely, while one ideal circle is shared. Computing the visual lengths
+from the crossing gives a normalized total strictly below two. This contradicts
+the proposed local density bound under Gromov's homological definition of
+spanning.
+\end{abstract}
+
+\paragraph{Question.}
+Does the visual length of the ideal boundary bound the local density at every point of a spanning minimal variety?
+
+\section{The printed assertion}
+
+\href{https://www.ihes.fr/~gromov/wp-content/uploads/2018/08/fillingRiemannianManifolds.pdf#page=109}{Gromov, \S8.3, p.~109}
+predicts that every complete closed minimal variety \(W\) spanning a
+smooth ideal boundary \(V\) satisfies
+\(\operatorname{Dens}_w(W)\le \operatorname{Vis}(V,w)\), the local
+inequality (8.1). Spanning means that the fundamental class of \(V\)
+vanishes in the spectral homology of the closure of the projective
+image of \(W\). The local density is the limit of the area of
+\(W\cap B_w(R)\) divided by \(2\pi(\cosh R-1)\) as \(R\downarrow0\)
+in the two-dimensional case. The visual length is measured in the
+unit tangent sphere, divided by \(2\pi\).
+
+\section{The surfaces and their ideal boundary}
+
+Use the hyperboloid with Lorentz form of signature \((-+++)\).
+Its cylindrical coordinate map and metric are
+\[
+X(r,z,\theta)=(\cosh r\cosh z,\sinh r\cos\theta,\sinh r\sin\theta,
+                  \cosh r\sinh z),
+\qquad dr^2+\cosh^2r\,dz^2+\sinh^2r\,d\theta^2.
+\]
+The geodesic plane \(P_s\), given by \(z=s\), has
+spacelike unit normal \(N_s=(\sinh s,0,0,\cosh s)\).
+Set \(b=1\), \(Q(t)=\sinh t\cosh t\), and
+\[
+p(t)=\frac{Q(b)}{\cosh t\sqrt{Q(t)^2-Q(b)^2}},\qquad
+h(r)=\int_r^\infty p(t)\,dt,\qquad a=h(b)>0,\qquad d=2a.
+\]
+The upper and lower graphs \(z=-h(r)\) and \(z=-d+h(r)\),
+for \(r\ge b\), form a properly embedded spherical catenoid \(C\).
+The integrand has an integrable square-root singularity at the waist.
+The rotational area integrand is
+\(\sinh r\sqrt{1+\cosh^2r\,(z')^2}\); its derivative with respect
+to \(z'\) is constant \(\pm Q(b)\) on the two sheets. The two
+profiles join smoothly at the waist by using \(\sqrt{r-b}\) as
+coordinate. This is the classical catenoid construction
+(\href{https://archive.intlpress.com/site/pub/files/_fulltext/journals/ajm/2019/0023/0002/AJM-2019-0023-0002-a004.pdf#page=8}{Wang, \S3}).
+
+For \(t\ge r>b\), \(Q(t)\ge e^{2(t-r)}Q(r)\), by writing
+\(4Q(r)=e^{2r}-e^{-2r}\). The square-root factor in the denominator
+grows at least as fast as \(e^{2(t-r)}\), and \(\cosh t\) is
+nondecreasing. Hence \(p(t)\le e^{-2(t-r)}p(r)\) and \(h(r)\le p(r)/2\).
+The same square-root bound gives \(\cosh r\,p(r)=O(e^{-2r})\).
+By the metric formula, matching points of fixed \(r,\theta\) on
+the ends and planes gives distance at most \(\cosh r\,h(r)\to0\)
+in both directions. The two ideal circles are those of \(P_0,P_{-d}\).
+
+Choose \(L>0\) with \(\tanh L>\operatorname{sech}d\), and let
+\(J\) be the reflection \(Jx=x-2\langle x,E\rangle E\) with
+\(E=(\sinh L,\cosh L,0,0)\). It preserves \(P_0\).
+At every future null representative \(x\) of the circle of
+\(P_{-d}\), one has \(|x_1|/x_0\le\operatorname{sech}d\).
+Thus \(\langle x,E\rangle<0\), while its reflected circle lies
+strictly on the other side. This gives three disjoint circles
+\(V_0,V_1,V_2\), those of \(P_0,P_{-d},JP_{-d}\), respectively.
+Set \(W=C\cup JC\cup P_0\) and \(V=V_0\sqcup V_1\sqcup V_2\).
+The finite union is closed and stationary, since first variations
+of the proper minimal sheets add, and its ideal boundary is \(V\).
+
+The closure of \(P_0\) supplies a disk, so the class of \(V_0\)
+vanishes there. The compactified catenoids supply annuli joining
+\(V_1,V_2\) to \(V_0\). Thus all three classes vanish in the
+projective closure of \(W\), for either choice of orientation of each
+circle. This uses only homotopy invariance and naturality, so it
+applies to the spectral spanning condition.
+
+A cone ray \(y(t)=x\cosh t+U\sinh t\) to a circle with normal
+\(N\) satisfies \(\langle y(t),N\rangle=e^{-t}\langle x,N\rangle\).
+Its orthogonal projection runs along the plane ray from the projected
+vertex to the same endpoint (project the span of \(x,x+U\) before
+normalizing). These projected rays cover the plane. Thus the cone and
+the plane approach each other at infinity, and the end estimates give
+the required cone asymptotics for \(W\).
+
+\clearpage
+\section{The local density and visual length}
+
+For large \(r\), let \(z=-h(r)\) and choose \(0<\theta<\pi\) by
+\(\cos\theta=\tanh L\,\cosh z/\tanh r\). The right-hand side tends
+to \(\tanh L<1\). The point \(w=X(r,z,\theta)\) lies in \(C\cap JC\)
+because \(\langle w,E\rangle=0\). It is outside \(P_0\), since \(z<0\).
+Write \(X_r,X_z,X_\theta\) for the coordinate derivatives and
+\(m=X_r+p(r)X_z\) for the meridional tangent. Its fourth coordinate is
+\[
+ m_3=\sinh r\sinh z+p(r)\cosh r\cosh z>0.
+\]
+Indeed \(-\sinh z\le(-z)\cosh z\) and
+\(-z=h(r)\le p(r)/2\). The fourth coordinates of \(E\) and \(X_\theta\)
+are zero, whereas \(E_0=\sinh L>0\) and \((X_\theta)_0=0\).
+Therefore \(E\) is not in the span of \(m,X_\theta\).
+Also \(\langle X_\theta,E\rangle=-\sinh r\sin\theta\cosh L\ne0\).
+If \(JX_\theta\) belonged to the same tangent plane, its difference
+from \(X_\theta\) would put \(E\) in that plane. So the two sheets
+cross transversely in \(H^3\). Each contributes density one; their
+local intersection is a curve with zero area, and a small ball
+misses \(P_0\). Hence \(\operatorname{Dens}_w(W)=2\).
+
+The normalized visual length of a plane's circle is
+\((1+\langle w,N\rangle^2)^{-1/2}\). Indeed after sending \(w\) to
+the time axis, the plane normal has time component of magnitude
+\(|\langle w,N\rangle|\) and spatial norm
+\(\sqrt{1+\langle w,N\rangle^2}\), so the ideal directions form a
+latitude whose radius is the reciprocal of that norm. For \(P_0\) the contribution is at most one.
+For \(P_{-d}\) we have
+\(\langle w,N_{-d}\rangle=\cosh r\,\sinh(z+d)\to+\infty\).
+The reflected contribution is equal because \(Jw=w\).
+For large \(r\) each of these last two contributions is less than
+one half, and the three projected circles are disjoint. Thus
+\(\operatorname{Vis}(V,w)<2=\operatorname{Dens}_w(W)\).
+
+The Euclidean Theorem 8.2.A and the hyperbolic theorem on p.~110,
+which assumes asymptotic minimization, are unaffected.
+
+\paragraph{Formal scope.}
+The Lean proof is conditional. It assumes the stated geometric area formulas
+and a homotopy-invariant functor vanishing on a point.
+
+\paragraph{Source.} \href{https://doi.org/10.4310/jdg/1214509283}{Mikhail Gromov (1983), Section 8.3}.
+\href{../../reasoning_traces/visual-density.pdf}{One-page proof summary.}
+
+\end{document}

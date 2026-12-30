@@ -1,0 +1,14 @@
+{
+  "challenge_module": "ComparatorChallenges.EqualityExamples",
+  "solution_module": "NT.GraphTheory.EqualityExamples",
+  "theorem_names": [
+    "BasteMatchingEquality.conjecture1_equality_false"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

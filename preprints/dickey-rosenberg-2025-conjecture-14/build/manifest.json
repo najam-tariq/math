@@ -1,0 +1,68 @@
+{
+  "number": "063",
+  "title": "Binary trees maximizing histories with simultaneous branching",
+  "source": "source/main.tex",
+  "pdf": "../paper.pdf",
+  "source_sha256": "c18a98170ffb367324e02568af2e931ff526fc18671b107391abf77740c66b66",
+  "pdf_sha256": "9b776f802e554e93bf849d31c6d5fdd2849b5c4ee9940f50c9e015b202306092",
+  "compiler": "Tectonic 0.17.0",
+  "source_reference": "https://arxiv.org/html/2511.16799v1",
+  "locator": "§3.2.3, Conjecture 14(i)–(ii); §2 and Theorem 7",
+  "evidence": [
+    {
+      "file": "REVIEW.md",
+      "sha256": "168add7b10fdd6829b5399eb1f21071590257fc0de4d639edfa98d023e193ae6"
+    },
+    {
+      "file": "record-f048.json",
+      "sha256": "96a3ddaf081e1af50709f12a1da28c46427a6675c4b874f3f81fa3efe7bd6986",
+      "description": "Original subtree comparison",
+      "archive_digest": "59306e8e7f36a921d81f036c5b9730402d37757d53f392810056073fb4a7ea75"
+    },
+    {
+      "file": "record-f052.json",
+      "sha256": "25408b51378e1ab4c932b4cd1f309009a44ea908df69589d1a9620badc68286b",
+      "description": "Separate review of the slot argument",
+      "archive_digest": "61607af510ae8821075b5fa4495cb79678af951406112de75a105509f00a225c"
+    }
+  ],
+  "pages": 3,
+  "archive_source_sha256": "69571fdeb86fb16dcf216ee1bdaccc7133719a33780fdd235cb21eb6187f386c",
+  "archive_pdf_sha256": "ffffe53e6633c4f4812290e1a5a32a31c932cd774dfc2a30fddf952b11f858d1",
+  "proof_summary": {
+    "source": "../../../reasoning_traces/branching-histories.tex",
+    "source_sha256": "7c1e97c033934a74faf0ebc8de12aed1cff44b7d8f9419164303dd89ffb69445",
+    "pdf": "../../../reasoning_traces/branching-histories.pdf",
+    "pdf_sha256": "c04a9fc69c0d0be0fe890019a3054d2a8d65d9c955c2ed0512c0e81fe7d560d4",
+    "research_record": "../evidence/REVIEW.md",
+    "declaration": "DickeyRosenberg.conjecture14"
+  },
+  "proof_sources": {
+    "file": "proof-sources.json",
+    "sha256": "4a0b36b5a21f0081749621414310d089d81ff1a4afa447d15af390f8e881bb2a",
+    "count": 15
+  },
+  "authors": [
+    "Najam Tariq"
+  ],
+  "subject": "Combinatorics",
+  "abstract": "We prove both parts of Dickey and Rosenberg’s conjecture on histories with simultaneous branching. For each number of occupied event slots, the specified binary tree shape maximizes the number of surjective histories. A comparison of two subtrees preserves the occupied slots as it moves internal vertices to their union and intersection. Strictness in the case without ties gives uniqueness for the total count over all slot numbers.",
+  "question": "Which rooted binary tree shapes maximize the number of histories when incomparable branching events may be simultaneous?",
+  "outcome": "One tree shape maximizes every slot count and uniquely maximizes the total.",
+  "result_type": "Theorem",
+  "source_name": "Dickey and Rosenberg (2025), Conjecture 14",
+  "citations": {
+    "citation.bib": "91b1689a59b182424791889183009351b6dc1dfd0c9aa23c3c4a45c7474a36ba",
+    "citation.ris": "7ba013cd0320534ab791ec71c586e6638e21b43c70a029878071306d655aef83"
+  },
+  "proof_date": "2026-12-03",
+  "date_record": {
+    "date": "2026-12-03",
+    "basis": "dated mathematical record",
+    "source": "../evidence/record-f048.json",
+    "note": "The subtree comparison and the two history counts.",
+    "record_timestamp": "2026-12-03T17:18:45Z",
+    "scope": "Historical record of the argument, not a publication date or an independent timestamp certification."
+  },
+  "coverage": "full-result"
+}

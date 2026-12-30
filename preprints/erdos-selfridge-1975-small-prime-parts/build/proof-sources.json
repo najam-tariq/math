@@ -1,0 +1,26 @@
+{
+  "number": "059",
+  "declaration": "ErdosSelfridge.erdos_selfridge_proposed_threshold_false",
+  "toolchain": "leanprover/lean4:v4.29.1",
+  "archive_build_sha256": "50bf83ec1536f60d4e201eb47e64d3015d992a29d1cba9c12276552022ee678c",
+  "archive_statement_note_sha256": "a35aebe419a5dc07fe56fa4f3971044f0f607e180fda5e60d73a387eb684b3b3",
+  "archive_exit_code": 0,
+  "archive_markers": {
+    "sorry": 0,
+    "admit": 0,
+    "Admitted": 0,
+    "axiom_declarations": 0
+  },
+  "source_root": "../../../lean",
+  "current_receipt": "build-receipt.json",
+  "sources": {
+    "Witness/Statement.lean": {
+      "archive_sha256": "de2116d6d0c042cdb48783a3f287c031e6e730a8e790ff9b21c45798a5f6dd99",
+      "file": "NT/NumberTheory/SmallPrimeParts/Statement.lean"
+    },
+    "Witness.lean": {
+      "archive_sha256": "8d498c75c07b33aa7f5974d2929f1e199e556128f1c308317dbe6290bd24d159",
+      "file": "NT/NumberTheory/SmallPrimeParts.lean"
+    }
+  }
+}

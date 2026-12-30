@@ -1,0 +1,9 @@
+TY  - UNPB
+AU  - Tariq, Najam
+TI  - A Gaussian obstruction to the KdV identity in Kontsevich’s potential times
+PY  - 2026
+DA  - 2026/12/05
+AB  - We test the first bilinear KdV equation for the matrix Airy series in the potential variables. The scalar Gaussian integral satisfies the constant term of the identity but fails at the next even coefficient. In arbitrary positive dimension the residual coefficient is six times the trace of the inverse cube of the precision matrix. It is nonzero for every positive diagonal precision.
+KW  - Mathematical physics
+N1  - Manuscript 019 in najam-tariq/math
+ER  -

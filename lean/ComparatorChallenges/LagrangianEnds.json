@@ -1,0 +1,14 @@
+{
+  "challenge_module": "ComparatorChallenges.LagrangianEnds",
+  "solution_module": "NT.GeometryAndTopology.LagrangianEnds.Singular",
+  "theorem_names": [
+    "FGEnds.not_embedded_end_image"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

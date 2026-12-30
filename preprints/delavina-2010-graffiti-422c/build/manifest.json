@@ -1,0 +1,64 @@
+{
+  "number": "056",
+  "title": "Independent domination above half degree: Graffiti.pc 422c",
+  "source": "source/main.tex",
+  "pdf": "../paper.pdf",
+  "source_sha256": "721cdf92cd2a418cdfbc00ac262dacfaf4225e95785c8f21937e3270d4f6336b",
+  "pdf_sha256": "cec4ba30a2ed43100e1a2ef2cf06b0fac9e87ecf5b633f9963cc44420fd6d63f",
+  "compiler": "Tectonic 0.17.0",
+  "source_reference": "https://www.uhd.edu/documents/academics/sciences/dpw-cn2011.pdf",
+  "locator": "Graffiti.pc 422c; paper Conjecture 2.7",
+  "evidence": [
+    {
+      "file": "PROOF.md",
+      "sha256": "8f97c5406f51430c77931e63f3b6398084f9662311501e927ac47b3adafbc1fb"
+    },
+    {
+      "file": "f181-f182-audits.json",
+      "sha256": "1c5e9f7592b3e52ef55aea6872b036055c09bd5d514ac82452d50a023562366e"
+    },
+    {
+      "file": "source.json",
+      "sha256": "481117ebdb54db1e97f6706f00c5ca0480d729b667b97a425c5d8e9b14e71ff4"
+    }
+  ],
+  "pages": 1,
+  "archive_source_sha256": "0287c25e34f77cbcbebb4ae330acd632c8c1b7ebe9aecc624727197fd93a4d26",
+  "archive_pdf_sha256": "ed382dccd8b5b01d198a207c8cff2dcccfc3f735d3ddb8b54f9b3efe2a469892",
+  "proof_summary": {
+    "source": "../../../reasoning_traces/high-degree-cliques.tex",
+    "source_sha256": "2dff73f3a9399e4431a850631505c6f618f38bbeab52ff9bf54f42126e80aa89",
+    "pdf": "../../../reasoning_traces/high-degree-cliques.pdf",
+    "pdf_sha256": "343665b5c30e2ec20161bd2559e9c4cc9028313ebedc377e627251cdf4e5ccc0",
+    "research_record": "../evidence/PROOF.md",
+    "declaration": "W422.C.conjecture422c_false"
+  },
+  "proof_sources": {
+    "file": "proof-sources.json",
+    "sha256": "3b33c008d55c86db144a01bfee0fb5a4d8bd190660dfb76f7e11d203c76aefd1",
+    "count": 4
+  },
+  "authors": [
+    "Najam Tariq"
+  ],
+  "subject": "Graph theory",
+  "abstract": "We construct a connected graph on 49 vertices in which the six vertices of degree greater than half the order form an independent set. Removing them leaves two disjoint cliques. The vertices of the two cliques have degree 24, just below the threshold. A count of compatible class labels gives independent domination number three rather than the predicted upper bound two.",
+  "question": "Does the proposed independent domination bound hold when the vertices of degree greater than half the order span no edges?",
+  "outcome": "Three vertices are needed where the bound predicts two.",
+  "result_type": "Counterexample",
+  "source_name": "DeLaViña (2010), Graffiti.pc 422c",
+  "citations": {
+    "citation.bib": "b7e163e015e5f00b5353cbc52966af162b982603c8a43a9e305ed2e2c8f10c66",
+    "citation.ris": "da7fe2bdac11e10cc9df38819eec5440d71413cf2d88db39e24695ac39cf2620"
+  },
+  "proof_date": "2026-12-03",
+  "date_record": {
+    "date": "2026-12-03",
+    "basis": "dated mathematical record",
+    "source": "../evidence/PROOF.md",
+    "note": "The 49-vertex high-degree example.",
+    "record_timestamp": "2026-12-04T02:27Z",
+    "scope": "Historical record of the argument, not a publication date or an independent timestamp certification."
+  },
+  "coverage": "full-result"
+}

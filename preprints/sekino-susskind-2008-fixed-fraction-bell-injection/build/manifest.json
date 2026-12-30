@@ -1,0 +1,56 @@
+{
+  "number": "051",
+  "title": "Fixed-fraction cut estimates do not control the largest cut below half",
+  "source": "source/main.tex",
+  "pdf": "../paper.pdf",
+  "source_sha256": "848e22d3d58e288340a290152ea618ac099f75ed7d5ad44aec2cc46192cc5142",
+  "pdf_sha256": "fabb1b73e3590ac015b6bfe17c9a682eafac6b70613e6655491b1c9aeec5b957",
+  "compiler": "Tectonic 0.17.0",
+  "source_reference": "https://doi.org/10.1088/1126-6708/2008/10/065",
+  "locator": "Obstruction to the indicated inference",
+  "evidence": [
+    {
+      "file": "scope-record.json",
+      "sha256": "829be997bb7a60a39f11de6184a9d25c2ec2ef97d057b401c34637fa7e5268f8",
+      "description": "Original scope qualification",
+      "archive_digest": "9405b11f8e33b3f464d69d40b90814673ae0c968e58b84f2e09a2ac44376799e"
+    }
+  ],
+  "pages": 1,
+  "proof_summary": {
+    "source": "../../../reasoning_traces/sub-half-cuts.tex",
+    "source_sha256": "a54ca26f67aeb59a4c267702570a7da60ff5bd4564e2a48392fd828970be7d36",
+    "pdf": "../../../reasoning_traces/sub-half-cuts.pdf",
+    "pdf_sha256": "c55f6fa3adf373525b982a2d2d43348cd880cab007df68004c789c18b100b3d9",
+    "research_record": "../evidence/scope-record.json",
+    "declaration": "FixedFractionBell.fixed_fraction_does_not_control_subhalf"
+  },
+  "proof_sources": {
+    "file": "proof-sources.json",
+    "sha256": "3986cfef7b28735476de5fe3cf6ef20321244d6676c609b4f548ae65b0f818b5",
+    "count": 6
+  },
+  "authors": [
+    "Najam Tariq"
+  ],
+  "subject": "Quantum information",
+  "abstract": "For every fixed fraction strictly below one half, a monotone error profile can eventually vanish on all smaller cuts and still equal one on the largest permitted cut at every size. A threshold at one site below half gives an explicit example. This separates two quantifier orders used in scrambling estimates. The construction concerns error profiles and does not by itself assert a physical scrambling law.",
+  "question": "Does control at every fixed fraction below half imply control on every strictly sub-half cut?",
+  "outcome": "Fixed fractions miss the largest cut below half.",
+  "result_type": "Obstruction",
+  "source_name": "Sekino and Susskind (2008), subsystem size in the scrambling criterion",
+  "citations": {
+    "citation.bib": "433fad5ec0f5034aee16cbf6f9319a4428a1ca5a92d8228ce796370013f38a00",
+    "citation.ris": "5b77f1eb23d7de792d4124a8d24b28cbe48a83777f9afc6c1bfb87d1dd53211b"
+  },
+  "proof_date": "2026-12-09",
+  "date_record": {
+    "date": "2026-12-09",
+    "basis": "first explicit counterexample",
+    "source": "../../../lean/NT/QuantumInformation/BellFraction/CutScope.lean",
+    "note": "The explicit monotone threshold example, rather than the observation of the gap. The time is from the original local file metadata. The linked file provides the argument or numerical evidence.",
+    "record_timestamp": "2026-12-09T03:38:48-08:00",
+    "scope": "Historical record of the argument, not a publication date or an independent timestamp certification."
+  },
+  "coverage": "full-result"
+}

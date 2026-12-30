@@ -1,0 +1,80 @@
+{
+  "number": "008",
+  "title": "Nonreal roots after composition in Fisk’s Conjecture 10.100",
+  "source": "source/main.tex",
+  "pdf": "../paper.pdf",
+  "source_sha256": "665a4a41e3631526c91579b302496ea075dae42b6d18fc10adbde9c4df104bd1",
+  "pdf_sha256": "e75ac33bd6519793808f8ef6da7c137fab9e5d5341468aace48f9e6c6befe101",
+  "compiler": "Tectonic 0.17.0",
+  "source_reference": "https://arxiv.org/pdf/math/0612833v2#page=365",
+  "locator": "arXiv v2, Conjecture 10.100(1), printed p. 352",
+  "evidence": [
+    {
+      "file": "counterexample.md",
+      "sha256": "815cfc2cda92f1be1daf7429684b264fc140fd4d9d0cda269762bd10f4939cb0"
+    },
+    {
+      "file": "source-and-prior-art.md",
+      "sha256": "8e8ad780fb2868cea26407753c5eaae9582c3e95fbeb5f63ccea7bb5d58db4c4",
+      "archive_digest": "7b2731694a7345145099c374959e5dac1d16cb51333c208f7035af99f53c6d1c"
+    },
+    {
+      "file": "lean-verification.json",
+      "sha256": "da70e4274e7840b9f95b2845fc1f48dd8c394e5a84c2299e76b1ea0a4e6a2e25",
+      "archive_digest": "eb8bb7170cf282816b9c8fa721438f4303200d5d71084ee0964adf78cf9ef612"
+    },
+    {
+      "file": "citation-receipt.json",
+      "sha256": "f4ae087ebbc2cba7db792d628cd0d31b264ae7867348f54c2251e71fab0ea360"
+    },
+    {
+      "file": "FiskComposition.lean",
+      "sha256": "b7ed108eb17f4707d75c55b5040428a38fbb5478ec609b95914c9acd514fbe0d",
+      "description": "Original coefficient check"
+    },
+    {
+      "file": "source-edition.json",
+      "sha256": "f1892aaebdf8cf22e3265016d246e05c5706a49b58f93d0e074606312c32d6dd",
+      "description": "Edition and page of the original work"
+    }
+  ],
+  "pages": 1,
+  "archive_source_sha256": "9992fb73381d50a1a48a10bdf2779dc4f3863117b410154eaef648dddad2f6b1",
+  "archive_pdf_sha256": "7861e96dd6a0e83ac05e277e3dd025abf677bb89cb63382e5b760787dc6481f3",
+  "proof_summary": {
+    "source": "../../../reasoning_traces/polynomial-composition.tex",
+    "source_sha256": "905955735ba289699a52525c9c91d8706ad31fd40c9c93336ca9b0c0a2146ed4",
+    "pdf": "../../../reasoning_traces/polynomial-composition.pdf",
+    "pdf_sha256": "3ca2b78722590761d47d97bca4b982f80dba1f0b9f73917e597220689089a377",
+    "research_record": "../evidence/counterexample.md",
+    "declaration": "FiskComposition.fisk_conjecture_10_100_one_part_one_false"
+  },
+  "proof_sources": {
+    "file": "proof-sources.json",
+    "sha256": "a512dfbcfae539d8d88871da9e3c66f3cd74e8c9b290d121be139de303e16842",
+    "count": 4
+  },
+  "authors": [
+    "Najam Tariq"
+  ],
+  "subject": "Polynomial theory",
+  "abstract": "We test real-rootedness after substituting three positive polynomials into a product of affine forms. Each real coordinate slice of the input has only real roots. Yet the quadratic coefficient in the substitution variable has negative discriminant as a polynomial of the remaining variable. This gives a one-variable counterexample to the first part of Fisk’s composition conjecture.",
+  "question": "Does each coefficient after the specified positive substitutions remain in the closure of the real-rooted polynomial class?",
+  "outcome": "The second coefficient can have nonreal roots.",
+  "result_type": "Counterexample",
+  "source_name": "Steve Fisk (2008), Conjecture 10.100(1)",
+  "citations": {
+    "citation.bib": "7c3c7dacb7b02a6e5bc3f47efe688df8aff977fe4bfa778390ee70121489721a",
+    "citation.ris": "31b847dec3b2f66c620c5a1efcc3dcfc20c61d892b4333379898c1c06a25fb03"
+  },
+  "proof_date": "2026-12-04",
+  "date_record": {
+    "date": "2026-12-04",
+    "basis": "recorded proof edit",
+    "source": "../evidence/counterexample.md",
+    "note": "Dated proof manuscript.",
+    "record_timestamp": "2026-12-04T13:59:35-08:00",
+    "scope": "Historical record of the argument, not a publication date or an independent timestamp certification."
+  },
+  "coverage": "full-result"
+}

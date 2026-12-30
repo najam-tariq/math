@@ -1,0 +1,179 @@
+{
+  "number": "046",
+  "declaration": "LastLasso.lars_lastTwo_source_result",
+  "toolchain": "leanprover/lean4:v4.29.1",
+  "archive_build_sha256": "27018f8c82941de58f8d317c038d96dd47df3b2345a05a4d649954da2adb414e",
+  "archive_statement_note_sha256": "f4e1febd617539d6bb04f8e603ba98ead53d25ee183ac07fc1f017736abfaddf",
+  "archive_exit_code": 0,
+  "archive_markers": {
+    "sorry": 0,
+    "admit": 0,
+    "Admitted": 0,
+    "axiom_declarations": 0
+  },
+  "source_root": "../../../lean",
+  "current_receipt": "build-receipt.json",
+  "sources": {
+    "Witness/AffineGaussian.lean": {
+      "archive_sha256": "56298bf89ff2dd6d0a39931b94552a16ae7ccf9a730c7f22976f21d36529b11c",
+      "file": "NT/StatisticsAndLearning/LeastAngleRegression/AffineGaussian.lean"
+    },
+    "Witness/Branch.lean": {
+      "archive_sha256": "dbc0ba7072b2d81d4ba514ff5e828df95f4aeef548c05b4c603bef21401f58fd",
+      "file": "NT/StatisticsAndLearning/LeastAngleRegression/Branch.lean"
+    },
+    "Witness/Design.lean": {
+      "archive_sha256": "2076359d939d29643ecb1c8eab884711c8c0cc53e53697187743071666ba063a",
+      "file": "NT/StatisticsAndLearning/LeastAngleRegression/Design.lean",
+      "note_lines": [
+        7
+      ]
+    },
+    "Witness/ExactPath.lean": {
+      "archive_sha256": "8bbcd48d347860d24a4f3510399e3ab0044863b006ee625156e5b16069e4e64f",
+      "file": "NT/StatisticsAndLearning/LeastAngleRegression/ExactPath.lean"
+    },
+    "Witness/ExitSchur.lean": {
+      "archive_sha256": "503aedeab6ecd7c82f1033a8c4c90284d2b7e000b2994495a4fe433672faa7df",
+      "file": "NT/StatisticsAndLearning/LeastAngleRegression/ExitSchur.lean",
+      "note_lines": [
+        25
+      ]
+    },
+    "Witness/FamilyBranch.lean": {
+      "archive_sha256": "d55a627f1e59949dc4392c2fcc7bf05a8be0d3a0591fecdf03489ab567956467",
+      "file": "NT/StatisticsAndLearning/LeastAngleRegression/FamilyBranch.lean",
+      "note_lines": [
+        25
+      ]
+    },
+    "Witness/FamilyExact.lean": {
+      "archive_sha256": "06879f1e5dfca876154859389b177719915f390298bb83b70eb3a052e2973f91",
+      "file": "NT/StatisticsAndLearning/LeastAngleRegression/FamilyExact.lean"
+    },
+    "Witness/FamilyMoment.lean": {
+      "archive_sha256": "6edc5974abf99247388bf1bf1e44e3de1e01f91228b8996b0c97be96d1bbe30d",
+      "file": "NT/StatisticsAndLearning/LeastAngleRegression/FamilyMoment.lean",
+      "note_lines": [
+        33
+      ]
+    },
+    "Witness/FamilySelect.lean": {
+      "archive_sha256": "bac1ead2b4c8496d65e3ccfa4fe7db5d2c86790a9fdc86edc3d2a4fe6713d965",
+      "file": "NT/StatisticsAndLearning/LeastAngleRegression/FamilySelect.lean",
+      "note_lines": [
+        25
+      ]
+    },
+    "Witness/FiniteBound.lean": {
+      "archive_sha256": "3e87102bb4d933346ca6fe8f55198df5aa737d2025a3e43423ecd4f7af54745d",
+      "file": "NT/StatisticsAndLearning/LeastAngleRegression/FiniteBound.lean",
+      "note_lines": [
+        21
+      ]
+    },
+    "Witness/GaussianCovariance.lean": {
+      "archive_sha256": "72f064e07eef438e4deca38199fe30f6f01969e3d46f955372d16a8d815de60f",
+      "file": "NT/StatisticsAndLearning/LeastAngleRegression/GaussianCovariance.lean"
+    },
+    "Witness/GaussianSwitch.lean": {
+      "archive_sha256": "25ccd9c3cbac108ce7a365178dad786b14b2df2ec2ad85ea99964cf17d88b040",
+      "file": "NT/StatisticsAndLearning/LeastAngleRegression/GaussianSwitch.lean",
+      "note_lines": [
+        7
+      ]
+    },
+    "Witness/GaussianTailMoment.lean": {
+      "archive_sha256": "294da7d3b92dc780493305ba90a7e4edc49bb12bdf26b9981151d7cf1d67051a",
+      "file": "NT/StatisticsAndLearning/LeastAngleRegression/GaussianTailMoment.lean"
+    },
+    "Witness/GlobalKKT.lean": {
+      "archive_sha256": "1351439faf64806b22b252e8264b1a299d4eff996841b076efa170caed711ef8",
+      "file": "NT/StatisticsAndLearning/LeastAngleRegression/GlobalKKT.lean"
+    },
+    "Witness/GlobalSelect.lean": {
+      "archive_sha256": "b5dc8a59f423768400d5c660d3ffd007308e242c378c6bdf6c8fc832c599d364",
+      "file": "NT/StatisticsAndLearning/LeastAngleRegression/GlobalSelect.lean",
+      "note_lines": [
+        15
+      ]
+    },
+    "Witness/KnotEvents.lean": {
+      "archive_sha256": "ca2e20f82c38d313c9eb67b8c628eec46762a3690adaf535189d8ee4ab01e5df",
+      "file": "NT/StatisticsAndLearning/LeastAngleRegression/KnotEvents.lean",
+      "note_lines": [
+        25
+      ]
+    },
+    "Witness/KnotPath.lean": {
+      "archive_sha256": "75527c793251223511515e5160d14bef722fba7f4d0d1cc1d45a43a7b467530a",
+      "file": "NT/StatisticsAndLearning/LeastAngleRegression/KnotPath.lean",
+      "note_lines": [
+        7
+      ]
+    },
+    "Witness/LocalWitness.lean": {
+      "archive_sha256": "5d717ed2c2bc2de45753d15835a875a3dfa32a9fedd48baf88321e54d2e14cbc",
+      "file": "NT/StatisticsAndLearning/LeastAngleRegression/LocalWitness.lean",
+      "note_lines": [
+        7
+      ]
+    },
+    "Witness/Optimality.lean": {
+      "archive_sha256": "c58660794fbe71ac2cab5df56b8b74afd57cd8fd8bd1aae8c70a602b70317e19",
+      "file": "NT/StatisticsAndLearning/LeastAngleRegression/Optimality.lean",
+      "note_lines": [
+        7
+      ]
+    },
+    "Witness/PathScale.lean": {
+      "archive_sha256": "0ff73263317327292eaeabad25df62782b80f4959cf4e9914bb59c8d5e94a240",
+      "file": "NT/StatisticsAndLearning/LeastAngleRegression/PathScale.lean"
+    },
+    "Witness/PerturbedGram.lean": {
+      "archive_sha256": "d0e865d6f3a3a3bdb4dc0ddc41ad3b5579485deea6fa30c4feab542ad3da5ef1",
+      "file": "NT/StatisticsAndLearning/LeastAngleRegression/PerturbedGram.lean"
+    },
+    "Witness/ResponseNorm.lean": {
+      "archive_sha256": "6a48d99ce98b7736dc0e4e1708633d6e4136ce97528831110d13f6a21a3e9390",
+      "file": "NT/StatisticsAndLearning/LeastAngleRegression/ResponseNorm.lean"
+    },
+    "Witness/RobustWitness.lean": {
+      "archive_sha256": "64a10bdd95d1b97b83ab3f9fb14eda0f62aae034ade351126f57b92cbec00094",
+      "file": "NT/StatisticsAndLearning/LeastAngleRegression/RobustWitness.lean",
+      "note_lines": [
+        33
+      ]
+    },
+    "Witness/SelectExact.lean": {
+      "archive_sha256": "f06879b83534479c810f7b2654f525dffd14432ce773fa3e0c8ff4bb930eae22",
+      "file": "NT/StatisticsAndLearning/LeastAngleRegression/SelectExact.lean",
+      "note_lines": [
+        15
+      ]
+    },
+    "Witness/SignedBranch.lean": {
+      "archive_sha256": "696122ca5510c6ea69698694d8ebbaa85a7eb4495fdf640e030c4877ba188c2c",
+      "file": "NT/StatisticsAndLearning/LeastAngleRegression/SignedBranch.lean"
+    },
+    "Witness/Statement.lean": {
+      "archive_sha256": "159657d72e0afdfe68a93c4aecfd1666dbfc292aa531fffaf35644f4e9f80948",
+      "file": "NT/StatisticsAndLearning/LeastAngleRegression/Statement.lean"
+    },
+    "Witness/StrictExit.lean": {
+      "archive_sha256": "3eba05949beb35a2f31bfda9157e32299fd1a213d720937e2f805e7f27acc14f",
+      "file": "NT/StatisticsAndLearning/LeastAngleRegression/StrictExit.lean",
+      "note_lines": [
+        33
+      ]
+    },
+    "Witness/SwitchLimit.lean": {
+      "archive_sha256": "0304dfadf70b27fd054fa688f98acedd199df1fd9810b3d2f27dee14072d45fc",
+      "file": "NT/StatisticsAndLearning/LeastAngleRegression/SwitchLimit.lean"
+    },
+    "Witness.lean": {
+      "archive_sha256": "7c6dfca4ad6f0428d05966efba130d60d647d3422add80e52c7c1b7bc18bb7d1",
+      "file": "NT/StatisticsAndLearning/LeastAngleRegression.lean"
+    }
+  }
+}

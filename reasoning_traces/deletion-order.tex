@@ -1,0 +1,49 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\hypersetup{unicode=true,
+  pdftitle={Proof summary: Targeted and random deletion reverse network robustness rankings},
+  pdfsubject={Targeted and uniform deletion can reverse the robustness ranking.},
+  pdfkeywords={Network science, mathematics, Lean 4}}
+\title{Two ways to remove vertices}
+\author{}
+\date{Proof summary for manuscript 026}
+\begin{document}
+\maketitle
+
+Keep the vertex-degree distribution fixed and change the joint law
+of the degrees at the two ends of an edge. The survival of a giant
+component is tested by the forward branching matrix. Uniform deletion
+multiplies this matrix by one scalar; deletion in order of starting
+degree changes its columns by different factors.
+
+\paragraph{Uniform deletion.}
+In the assortative example an upper bound on the growth factor at
+retention $s=3/5$ is
+\[
+ (3/5)(26/25)(13/10)<1.
+\]
+In the disassortative example the degree-five class alone has forward
+mean $(2/5)(96/25)>1$ even at retention $2/5$.
+
+\paragraph{Targeted deletion.}
+Removing the high-degree vertices first destroys the second example's
+advantage. Comparing the remaining types gives the opposite order.
+The paper transfers these strict inequalities to the specified finite
+graph laws at exact deletion counts. A ranking under targeted deletion
+therefore cannot simply be reused for random deletion.
+
+\medskip
+\noindent\emph{Source.} \href{../preprints/newman-2003-deletion-ordering/paper.pdf}{Targeted and random deletion reverse network robustness rankings}.
+\end{document}

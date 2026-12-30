@@ -1,0 +1,46 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\hypersetup{unicode=true,
+  pdftitle={Proof summary: Independent domination above half degree: Graffiti.pc 422c},
+  pdfsubject={Three vertices are needed where the bound predicts two.},
+  pdfkeywords={Graph theory, mathematics, Lean 4}}
+\title{Crossing the half-degree threshold}
+\author{}
+\date{Proof summary for manuscript 056}
+\begin{document}
+\maketitle
+
+Use a clique of order $22$ split into two equal classes and a clique
+of order $21$ split into three equal classes. Add the six independent
+vertices labeled by the possible pairs of classes. A pair is joined
+to every clique vertex except those in its two named classes.
+
+\paragraph{Separating the degrees.}
+The new vertices have degree $11+14=25$. The clique vertices have
+degrees $21+3=24$ and $20+4=24$. Among $49$ vertices, precisely the
+six new ones have degree strictly above half the order. Their
+induced maximum degree is zero.
+
+\paragraph{Counting the forced choices.}
+Selecting one vertex of each clique leaves the pair of their labels
+undominated, so that pair must also be selected. Omitting a clique
+forces at least two agreeing pairs when the other clique is met;
+omitting both forces all six. The independent domination number is
+therefore three. Removing the high-degree vertices leaves independence
+number two, contradicting the proposed bound.
+
+\medskip
+\noindent\emph{Source.} \href{../preprints/delavina-2010-graffiti-422c/paper.pdf}{Independent domination above half degree: Graffiti.pc 422c}.
+\end{document}

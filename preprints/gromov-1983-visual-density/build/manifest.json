@@ -1,0 +1,69 @@
+{
+  "number": "004",
+  "title": "Local density can exceed visual length in hyperbolic three-space",
+  "source": "source/main.tex",
+  "pdf": "../paper.pdf",
+  "source_sha256": "a3265df0308a221c27498c8edbcb9eb2b1b4357b09c08f9fc061aa3d1a50f20b",
+  "pdf_sha256": "37c42aa15ab92d5d107d7ae67c1cc43d2014166649f1632505be2001ef8bed28",
+  "compiler": "Tectonic 0.17.0",
+  "source_reference": "https://doi.org/10.4310/jdg/1214509283",
+  "locator": "§8.3, printed p. 109, referring to Eq. (8.1) on p. 107",
+  "evidence": [
+    {
+      "file": "20261204-gromov-visual-density-counterexample.md",
+      "sha256": "4fc723a17c0c0d7d074832a3012df6f739a17f29d3674d56e2b6a6f6411fac00"
+    },
+    {
+      "file": "20261204-gromov-visual-density-source.md",
+      "sha256": "e6cf02a366d85c65a1d1b8509416d1adfb90770f1f9bd64cc7ef42f6097efa68"
+    },
+    {
+      "file": "20261204-gromov-visual-density-prior-art.md",
+      "sha256": "f5ecc46cbde08ba069cc50e6e8ee9466bb10e1d20c960f4f972b250e34acc2ba"
+    },
+    {
+      "file": "20261204-gromov-visual-density-citation.json",
+      "sha256": "fdcf616431f1694eb1fd99940a85f7d94e66265b26f1102135d49238da5fe0e0"
+    }
+  ],
+  "pages": 3,
+  "archive_source_sha256": "b0380df97778aad31b62b4dfe684a1edd1841e4c6a915967383f376503513dd4",
+  "archive_pdf_sha256": "a03a2f9decab3e6ec16da43d5f19b4ab56f1781c5221c3d735120e15f7256fd4",
+  "proof_summary": {
+    "source": "../../../reasoning_traces/visual-density.tex",
+    "source_sha256": "90a95327d60661e1a5de9322c4811bce729b939f1fdb01a7bda8a1267f9bc8ca",
+    "pdf": "../../../reasoning_traces/visual-density.pdf",
+    "pdf_sha256": "acf35892828472df7899effd6e00c66c4b2ecfb8958b57a8534be2deff3c6fef",
+    "research_record": "../evidence/20261204-gromov-visual-density-counterexample.md",
+    "declaration": "GromovVisual.gromov_1983_local_visual_density_false"
+  },
+  "proof_sources": {
+    "file": "proof-sources.json",
+    "sha256": "c402acdda04df82358c768c8d8066f81a1e74c3a84d454d65de25446df7f1d71",
+    "count": 9
+  },
+  "authors": [
+    "Najam Tariq"
+  ],
+  "subject": "Geometry",
+  "abstract": "We construct a stationary minimal surface with three disjoint circles at infinity and a point of local density two. Two reflected catenoids meet transversely, while one ideal circle is shared. Computing the visual lengths from the crossing gives a normalized total strictly below two. This contradicts the proposed local density bound under Gromov’s homological definition of spanning.",
+  "question": "Does the visual length of the ideal boundary bound the local density at every point of a spanning minimal variety?",
+  "outcome": "Local density can exceed the normalized visual length.",
+  "result_type": "Counterexample",
+  "source_name": "Mikhail Gromov (1983), Section 8.3",
+  "citations": {
+    "citation.bib": "4cdbd12aec1c91a03d53331c96f8f063eda3f969621c929d7cdfb2b860cc78d0",
+    "citation.ris": "8327d586a7e35046f24953e706758634a341df8b8e8729fbe02b8a527c83e11e"
+  },
+  "proof_date": "2026-12-04",
+  "date_record": {
+    "date": "2026-12-04",
+    "basis": "recorded proof edit",
+    "source": "../evidence/20261204-gromov-visual-density-counterexample.md",
+    "note": "Dated proof manuscript.",
+    "record_timestamp": "2026-12-04T19:25:10-08:00",
+    "scope": "Historical record of the argument, not a publication date or an independent timestamp certification."
+  },
+  "external_hypotheses": "The surface and area properties of the hyperbolic model and a homotopy-invariant homology functor vanishing on a point.",
+  "coverage": "conditional"
+}

@@ -1,0 +1,27 @@
+# The product-group quasifuchsian domain is not contractible
+
+December 5, 2026 (America/Los_Angeles). Hand proof against the closed-surface statement of [Fock–Goncharov Conjecture 7.1](20261205-new-1001-fock-goncharov-product-source.md). [Separate prior-art screen](20261205-new-1001-fock-goncharov-product-prior-art.md).
+
+Take \(S\) closed, oriented, of genus two, and \(G=PGL_2\times PGL_2\) over \(\mathbb Q\). This group is split, semisimple and centerless. Let \(X_0\) be the liftable component of the \(PSL_2(\mathbb C)\) character variety of \(\pi_1(S)\). Here “liftable” means that a representation has an \(SL_2(\mathbb C)\) lift. Its component is open and closed, and connected: the two values of the lifting obstruction give the two irreducible components, as recalled in [DeBlois–Kent, §1](https://sites.pitt.edu/~jdeblois/surfaces.pdf#page=2) from the surface-group representation theorems; passing to the character quotient preserves connectedness. A uniformizing Fuchsian character lies in \(X_0\) because its Euler number \(\pm(2g-2)\) is even. For the product group the character space is the product of the two character spaces: representations and conjugations split factorwise.
+
+## A retraction that lies in the required interior and component
+
+Fix a positive uniformizing Fuchsian character \(\rho\). Let \(U\) be a connected open neighborhood of it consisting of ordinary quasifuchsian characters in \(X_0\), by openness of the quasifuchsian locus. For any \(\rho'\in U\) and \(\psi\in X_0\), the product representation \((\rho',\psi)\) is faithful, since its first projection is faithful. Its image is discrete: if a sequence of its elements approaches identity, the first coordinates, in the discrete image of \(\rho'\), are eventually identity, so the corresponding group elements and hence both coordinates are identity. This argument also works with arbitrary polystable \(\psi\) in the character variety and does not ask it to be discrete itself.
+
+Consequently the connected open subset \(U\times X_0\) lies in the discrete-faithful locus and contains \((\rho,\rho)\) in the positive component. All its points therefore belong to the interior required in Definition 7.3. If taking the connected component after taking interior, the same connected open subset lies in that component as well. Projection to the second factor sends this component, and the whole specified interior, into \(X_0\), since the original discrete-faithful component is connected and the lifting obstruction is locally constant. Thus
+\[
+  X_0\ \xrightarrow{\ i:\psi\mapsto(\rho,\psi)\ }\
+  \mathcal Q_{G(\mathbb C),S}
+  \ \xrightarrow{\operatorname{pr}_2}\ X_0
+\]
+is a retraction: the composite is the identity.
+
+## The retract has nonzero reduced homology
+
+By the nonabelian Hodge homeomorphism for the degree-zero \(PGL_2\) component, \(X_0\) is homeomorphic to the moduli space of semistable \(PGL_2\)-Higgs bundles of trivial topological type on a compact complex curve with underlying surface \(S\). See [Mauri, §1 and the \(PGL_2\) quotient description](https://arxiv.org/pdf/2101.04628#page=8). The Hitchin map is proper and equivariant for scaling the Higgs field, with strictly positive weights on the base. The moduli space is semiprojective and its core is the fiber over zero: a point in that fiber has a limit under inverse scaling by properness, whereas a point over a nonzero base vector cannot have such a limit. The inclusion of the core is a homotopy equivalence by [Mauri, Proposition 2.3 and the subsequent Hitchin-map discussion](https://arxiv.org/pdf/2101.04628#page=14), which includes the \(PGL_2\) case.
+
+The core is a compact complex algebraic space of positive dimension. Indeed it contains the zero-Higgs pairs obtained by projectivizing \(L\oplus L^{-1}\) for degree-zero line bundles \(L\) on the genus-two curve. This family has finite identifications (swapping the two summands or a common two-torsion twist), so its image is positive-dimensional. If \(d>0\) is the largest complex dimension of the irreducible components of the core, then \(H_{2d}(\mathrm{core};\mathbb Q)\ne0\): a maximal-dimensional component has a complex-oriented fundamental class, detected in local homology at a smooth point outside the other components. Thus \(X_0\) is not contractible. The retraction implies that the corresponding reduced homology of \(\mathcal Q_{G(\mathbb C),S}\) is nonzero as well.
+
+The right-hand side of the conjectured isomorphism, \(\mathcal L^+_{G,S}\times\mathcal L^+_{G,\overline S}\), is contractible. For this product group the positive spaces are products of ordinary Teichmüller spaces, by rank-one positivity and componentwise positivity of flags; the [original introduction](https://www.numdam.org/article/PMIHES_2006__103__1_0.pdf#page=2) already identifies the rank-one positive space with Teichmüller space and states topological triviality in general. The conjectured spaces therefore cannot even be homeomorphic. This disproves (7.14) for the group class actually specified.
+
+**Verification and provenance.** The retraction and interior/component argument were constructed and checked by hand in this chat. The topology of the retract uses the cited standard nonabelian Hodge and semiprojective-core theorems. No previous campaign result, worker, or automated witness search was used. No independent review or world-priority claim. The argument does not refute a simple-group statement or a modified product definition that imposes a separate quasifuchsian constraint on both projections.

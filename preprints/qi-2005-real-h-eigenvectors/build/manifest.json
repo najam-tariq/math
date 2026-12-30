@@ -1,0 +1,64 @@
+{
+  "number": "001",
+  "title": "Coplanar real H-eigenvectors of symmetric tensors: Qi’s Conjecture 5",
+  "source": "source/main.tex",
+  "pdf": "../paper.pdf",
+  "source_sha256": "9d3a46565ac0b4bc6c19cc5d6286332054c48c2bd4dfc4f18c2d841bfe8db0b4",
+  "pdf_sha256": "5f8e5b6a4297dd35cd08796cc7df8c0a89314e2f58a1ff971af635002325db13",
+  "compiler": "Tectonic 0.17.0",
+  "source_reference": "https://doi.org/10.1016/j.jsc.2005.05.007",
+  "locator": "Conjecture 5",
+  "evidence": [
+    {
+      "file": "20261204-qi-tensor-eigenvectors-counterexample.md",
+      "sha256": "5c290fcd85287f2f5fe6cd749c5735c31cdbd656093a8d560195744b45acf09a"
+    },
+    {
+      "file": "20261204-qi-tensor-eigenvectors-source.md",
+      "sha256": "bc4441591abcf33df8cb7045e6882a8fd8b0b92a0b4d110e648b850e3a668576"
+    },
+    {
+      "file": "20261204-qi-tensor-eigenvectors-citation.json",
+      "sha256": "7df96645812a9edd37d3f39d2c3bf3189bf4b47a703995ffbc6ca0137c222df1"
+    }
+  ],
+  "pages": 3,
+  "archive_source_sha256": "284ca6b6cb356c379665b48af8291ab9f72ccb9f706afd2a65c3397f5385fed9",
+  "archive_pdf_sha256": "795140e5a775afa548f903e5ac0ac4e90f8fb57a40f305da5be5d8ec94ce40ad",
+  "proof_summary": {
+    "source": "../../../reasoning_traces/real-eigenvectors.tex",
+    "source_sha256": "7f8b7971560730a77df3d46c2eb6d40ed8ebdc0dfb482935defb1020659a54e7",
+    "pdf": "../../../reasoning_traces/real-eigenvectors.pdf",
+    "pdf_sha256": "6e708745c472000ca1cd2d1a206fa5926831d72bd0385f1e37a27cc0d6466502",
+    "research_record": "../evidence/20261204-qi-tensor-eigenvectors-counterexample.md",
+    "declaration": "Qi.RealConstruction.conjecture5_false"
+  },
+  "proof_sources": {
+    "file": "proof-sources.json",
+    "sha256": "944c03f82d78f5fb10aba99929df2e0c55561562baa3759a6841537a3552ad78",
+    "count": 33
+  },
+  "authors": [
+    "Najam Tariq"
+  ],
+  "subject": "Multilinear algebra",
+  "abstract": "Does a real symmetric tensor of even order always have a basis of real H-eigenvectors? In dimension three we construct tensors whose entire set of real H-eigenvectors consists of three lines in one plane. The construction transports the critical directions of a quadratic function on the sphere, approximates the resulting function by homogeneous quotients, and corrects the derivatives at the prescribed points. It works for all sufficiently large even orders.",
+  "question": "Must the real H-eigenvectors of a real symmetric tensor of even order span its ambient space?",
+  "outcome": "Three real H-eigenlines can be coplanar and exhaust the possibilities.",
+  "result_type": "Counterexample",
+  "source_name": "Liqun Qi (2005), Conjecture 5",
+  "citations": {
+    "citation.bib": "bdf2e23f20a638ceb82451db5c9bf0d8f8417463d0e46928e022ad7bbb890f18",
+    "citation.ris": "727dfa3cbe886ab7b600a6e3a3b51dc2e6a4af647886a50fde8b04ad766f1762"
+  },
+  "proof_date": "2026-12-04",
+  "date_record": {
+    "date": "2026-12-04",
+    "basis": "recorded proof edit",
+    "source": "../evidence/20261204-qi-tensor-eigenvectors-counterexample.md",
+    "note": "Dated proof manuscript.",
+    "record_timestamp": "2026-12-04T14:45:57-08:00",
+    "scope": "Historical record of the argument, not a publication date or an independent timestamp certification."
+  },
+  "coverage": "full-result"
+}

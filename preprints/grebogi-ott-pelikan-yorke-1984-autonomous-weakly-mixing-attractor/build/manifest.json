@@ -1,0 +1,64 @@
+{
+  "number": "044",
+  "title": "Strange nonchaotic attractors in weakly mixing autonomous flows",
+  "source": "source/main.tex",
+  "pdf": "../paper.pdf",
+  "source_sha256": "110d2994097c0fbd48bd15bf27b6171454ec6db5d0b67f15940798c1d1b8056f",
+  "pdf_sha256": "003fc76a21cd3b610dd8dfef1c062a4f30aea757e113944703241ae671c4eb48",
+  "compiler": "Tectonic 0.17.0",
+  "source_reference": "https://doi.org/10.1016/0167-2789(84)90282-3",
+  "locator": "Printed p. 261, final abstract sentence; right column of p. 262 on parameter measure; definitions on pp. 262–263",
+  "evidence": [
+    {
+      "file": "20261205-phase-c-harder-ten-gopy-autonomous-weak-mixing.md",
+      "sha256": "d9ec3e0942e7237c3a61430f84d60db5c62e12721f2bed491450ec036cc59c08"
+    },
+    {
+      "file": "20261205-phase-c-harder-ten-gopy-autonomous-admission.md",
+      "sha256": "7b415c3f6d590f6e5ce2558621df84c2b9abb38b4cb2f891094280f38cc1389a"
+    },
+    {
+      "file": "20261205-phase-c-harder-ten-gopy-autonomous-audit.md",
+      "sha256": "ca97ad457866214b897f3fa9983a1f04f31f0ebe533fc6ee8cc67f4815eb5220"
+    }
+  ],
+  "pages": 23,
+  "archive_source_sha256": "37f33be2620df21070fd87efc16898feb10b30f82696d19d6fb88193f0463565",
+  "archive_pdf_sha256": "faa9e62c994c6e67bdfd3a45a1025bea1524fdc518c37eab8afb71e325af0e9b",
+  "proof_summary": {
+    "source": "../../../reasoning_traces/strange-nonchaos.tex",
+    "source_sha256": "041cc2426df80a7c801f3b99b124edb0cd3317ad2c6f1b06cc7b50748c21f419",
+    "pdf": "../../../reasoning_traces/strange-nonchaos.pdf",
+    "pdf_sha256": "4ce1fc0d489e633df36a4cbb036a79fe2c102a30e0536046ce31305d610aa2c9",
+    "research_record": "../evidence/20261205-phase-c-harder-ten-gopy-autonomous-weak-mixing.md",
+    "declaration": "AutonomousStrange.BaseProjective.certified_autonomous_family"
+  },
+  "proof_sources": {
+    "file": "proof-sources.json",
+    "sha256": "9052a22dcac3eff35b23f9f6db4672912797707197e528bf2c5b8b3acc459f0c",
+    "count": 313
+  },
+  "authors": [
+    "Najam Tariq"
+  ],
+  "subject": "Dynamical systems",
+  "abstract": "We construct a smooth family of autonomous flows with strange nonchaotic attractors on a positive-measure set of parameters. A projective return map provides contraction while its topological support remains irregular. A variable return time makes the physical flow weakly mixing. The maximal Lyapunov exponent is zero for almost every initial point, yet the common compact limit admits no locally Lipschitz graph patch.",
+  "question": "Must parameters giving strange nonchaotic attractors in an autonomous flow form a set of measure zero?",
+  "outcome": "Strange nonchaos occurs on a positive-measure parameter set.",
+  "result_type": "Counterexample",
+  "source_name": "Grebogi, Ott, Pelikan and Yorke (1984), parameter-measure conjecture",
+  "citations": {
+    "citation.bib": "2c6069afcb1ecb2cea3deb975d21ae33da6a4ee93763445cf49d679d54eba623",
+    "citation.ris": "6216faf15ee93160e71f14317ff79419331f364bb1fed3183306434ff0eda532"
+  },
+  "proof_date": "2026-12-05",
+  "date_record": {
+    "date": "2026-12-05",
+    "basis": "recorded proof edit",
+    "source": "../evidence/20261205-phase-c-harder-ten-gopy-autonomous-weak-mixing.md",
+    "note": "Dated proof manuscript.",
+    "record_timestamp": "2026-12-05T21:27:32-08:00",
+    "scope": "Historical record of the argument, not a publication date or an independent timestamp certification."
+  },
+  "coverage": "full-result"
+}

@@ -1,0 +1,14 @@
+{
+  "challenge_module": "ComparatorChallenges.InformationDimension",
+  "solution_module": "NT.DynamicalSystems.InformationDimension.Conjecture4",
+  "theorem_names": [
+    "FOY.geometric_conjecture4_counterexample"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

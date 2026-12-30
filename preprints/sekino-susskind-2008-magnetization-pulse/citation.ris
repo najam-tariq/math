@@ -1,0 +1,9 @@
+TY  - UNPB
+AU  - Tariq, Najam
+TI  - Erasing two computational basis states does not certify quantum erasure
+PY  - 2026
+DA  - 2026/12/09
+AB  - Can a quantum channel erase a classical bit encoded in the computational basis while transmitting another bit perfectly? Averaging the identity and a bit flip sends both computational basis projections to the same state but fixes two orthogonal phase projections. This two-dimensional example isolates the limitation of a two-label erasure test in arguments about quantum scrambling.
+KW  - Quantum information
+N1  - Manuscript 050 in najam-tariq/math
+ER  -

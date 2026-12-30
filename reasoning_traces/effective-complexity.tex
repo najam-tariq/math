@@ -1,0 +1,49 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\hypersetup{unicode=true,
+  pdftitle={Proof summary: Wider ReLU networks can increase both effective model complexity and test error},
+  pdfsubject={Wider networks can increase both effective complexity and test error.},
+  pdfkeywords={Statistics and learning, mathematics, Lean 4}}
+\title{When finer features lose information}
+\author{}
+\date{Proof summary for manuscript 033}
+\begin{document}
+\maketitle
+
+Partition two separated intervals into $b$ cells of equal probability.
+A continuous triangular feature supported in each cell can be written
+with three ReLU units. The supports are disjoint, so ridge fitting
+separates into scalar problems. The distribution and symmetric label
+noise are the same at every width.
+
+\paragraph{Training and test occupancy.}
+A training observation lies in a cell containing at least itself.
+A fresh test observation may lie in a cell that received no training
+data. Increasing the number of cells reduces conflicting labels in
+the training fit while also reducing the probability that the test
+cell has been seen.
+
+The occupancy bounds compare the actual effective model complexity
+$E_b$ and independent test risk $R_b$. In particular, for
+$1\leq n\leq b/2$ the construction gives
+\[
+ E_{64b}>E_b,\qquad R_{64b}-R_b\geq\frac{15n}{256b}>0.
+\]
+Both widths can lie far above the interpolation regime. The finer
+comparison in the paper allows any fixed positive fractional increase.
+
+\medskip
+\noindent\emph{Source.} \href{../preprints/nakkiran-et-al-2020-overparameterized-emc-reversal/paper.pdf}{Wider ReLU networks can increase both effective model complexity and test error}.
+\end{document}

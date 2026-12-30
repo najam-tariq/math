@@ -1,0 +1,110 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\usepackage{longtable,booktabs,array,calc}
+\usepackage{graphicx,fvextra}
+\usepackage{xurl}
+\newsavebox{\ArchiveBox}
+\newcommand{\ArchiveFit}[1]{%
+  \sbox{\ArchiveBox}{$\displaystyle #1$}%
+  \ifdim\wd\ArchiveBox>\linewidth
+    \resizebox{0.98\linewidth}{!}{\usebox{\ArchiveBox}}%
+  \else\usebox{\ArchiveBox}\fi}
+\providecommand{\passthrough}[1]{#1}
+\makeatletter
+\providecommand*\pandocbounded[1]{#1}
+\makeatother
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\hypersetup{unicode=true,
+  pdftitle={A counterexample to the stable degree bound for permutation polytopes},
+  pdfauthor={Najam Tariq},
+  pdfsubject={Dimension 29 can require permutation degree 60.},
+  pdfkeywords={Representation theory, mathematics, Lean 4}}
+\title{A counterexample to the stable degree bound for permutation polytopes}
+\author{Najam Tariq}
+\date{December 3, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We construct a permutation polytope of dimension 29 such that every stably
+equivalent action of the same group has degree at least 60. We determine its
+character support and count the transitive orbits that any competing action must
+contain. The construction violates the proposed bound of twice the dimension. A
+family indexed by products of primes excludes every universal constant multiple.
+\end{abstract}
+
+\paragraph{Question.}
+Can an action with a representation polytope of dimension d always be replaced by a stably equivalent action of the same group on at most twice d points?
+
+\section{Characters and orbits}
+Baumeister, Haase, Nill and Paffenholz ask in Conjecture 5.2 whether
+an action with a representation polytope of dimension $d$ has a stably
+equivalent permutation action of the same group on at most $2d$ points.
+We use their characterization by nontrivial irreducible constituents.
+
+Let $G$ be finite abelian with character group $V$. An orbit $G/K$
+has character support $K^\perp$ and degree $|K^\perp|$. Conversely
+each subgroup $T\leq V$ is the support of the orbit $G/T^\perp$.
+Thus an action with support $U$ is described by subgroups of $V$
+whose union is $U$, and the degree is the sum of their orders.
+The annihilator of $U$ is the kernel. Since all characters have
+degree one, the affine dimension is $|U|-1$: the trivial constituent
+supplies the constant coordinate. Stable equivalence preserves the
+support, since complexification recovers the conjugate pairs of
+characters from the real representation.
+
+\section{A polytope of dimension 29}
+Take $V=\mathbb F_2^4\times\mathbb F_3^2$ and
+\[
+ X=\{e_1,e_2,e_3,e_4,e_1+e_2+e_3\},\qquad
+ U=(\{0\}\cup X)\times(L_1\cup L_2),
+\]
+where $L_1,L_2$ are the two ternary coordinate lines. For each of the
+ten pairs $(x,L_j)$ take the orbit with support
+$\langle x\rangle\times L_j$. The degree is $10\cdot6=60$ and the
+union is $U$. The support generates $V$, so the action is faithful.
+Since $|U|=6\cdot5=30$, the polytope has dimension 29.
+
+Any orbit of a stably equivalent action must have support inside $U$.
+Its binary projection contains at most one member of $X$: all members
+have odd parity, and adding two different ones gives a nonzero vector
+of even parity. Its ternary projection cannot contain nonzero vectors
+on both lines because their sum lies on neither. For every pair
+$(x,L_j)$ we must cover a character $(x,y)$ with $0\ne y\in L_j$.
+It has order six, so this costs at least six points. Distinct pairs
+require distinct orbits. The minimum degree is therefore 60, greater
+than $2\cdot29$.
+
+\section{No fixed multiple of dimension suffices}
+For a finite set $P$ of primes take $V=\prod_{p\in P}\mathbb F_p^2$
+and choose the two coordinate lines in every factor. Use the product
+of their unions as support. Each choice of one line at every prime
+determines a subgroup of order $\prod_{p\in P}p$. Taking one orbit
+for each choice realizes the support faithfully. Conversely a character
+nonzero at every prime generates the full product of its chosen lines:
+its order is the product of the distinct prime orders. No orbit
+contained in the support can meet two such choices. It follows that
+\[
+ \text{minimum degree}=\prod_{p\in P}2p,\qquad
+ d=\prod_{p\in P}(2p-1)-1.
+\]
+The first five primes give degree $73\,920$ and dimension $36\,854$.
+For initial segments of the primes the logarithm of the ratio exceeds
+$\sum_{p\in P}1/(2p)$, which diverges. This argument concerns stable
+equivalence for a fixed group, not arbitrary combinatorial realizations.
+
+\paragraph{Source.} \href{https://arxiv.org/html/0709.1615v1}{Baumeister, Haase, Nill and Paffenholz (2007), Conjecture 5.2}.
+\href{../../reasoning_traces/permutation-degree.pdf}{One-page proof summary.}
+
+\end{document}

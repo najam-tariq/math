@@ -1,0 +1,31 @@
+{
+  "retrieved_date": "2026-12-04",
+  "original": {
+    "author": "Steve Fisk",
+    "title": "Polynomials, roots, and interlacing",
+    "doi": "10.48550/arXiv.math/0612833",
+    "arxiv_v1_date": "2006-12-28",
+    "original_v1_question": 213,
+    "original_v1_printed_page": 724,
+    "original_v1_pdf_page": 738,
+    "v2_question": 193
+  },
+  "openalex": {
+    "work_id": "W1554584783",
+    "citations": 141,
+    "lookup": "https://api.openalex.org/works/https://doi.org/10.48550/arxiv.math/0612833?select=id,doi,display_name,cited_by_count,publication_year,type",
+    "response": {
+      "id": "https://openalex.org/W1554584783",
+      "doi": "https://doi.org/10.48550/arxiv.math/0612833",
+      "display_name": "Polynomials, roots, and interlacing",
+      "cited_by_count": 141,
+      "publication_year": 2006,
+      "type": "preprint"
+    }
+  },
+  "semantic_scholar": {
+    "work_id": "e5389d870b90004564eb9e1e163a64a8bff6a1f3",
+    "citations": 106,
+    "verified": "same-date earlier lookup; shared source record in ../20261204-fisk-bezout/citation-receipt.json"
+  }
+}

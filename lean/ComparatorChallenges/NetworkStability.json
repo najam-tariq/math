@@ -1,0 +1,14 @@
+{
+  "challenge_module": "ComparatorChallenges.NetworkStability",
+  "solution_module": "NT.NetworkScience.NetworkStability.Comparison",
+  "theorem_names": [
+    "May.may_block_reversal"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

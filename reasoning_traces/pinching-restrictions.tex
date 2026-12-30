@@ -1,0 +1,56 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\hypersetup{unicode=true,
+  pdftitle={Proof summary: Conditional nonuniqueness of a closed-surface basis from pinching data},
+  pdfsubject={Given one compatible basis, a shear produces a distinct one with the same restrictions.},
+  pdfkeywords={Geometry and topology, mathematics, Lean 4}}
+\title{A change of basis that disappears on every cut}
+\author{}
+\date{Proof summary for manuscript 021}
+\begin{document}
+\maketitle
+
+Suppose a compatible basis is given on a closed genus-two surface.
+Pinching a cuff forces its squared
+trace to be four. A function divisible by the corresponding factor
+$t_\gamma^2-4$ is therefore invisible on that boundary.
+
+\paragraph{An equivariant perturbation.}
+For each pants decomposition $P$ send the basis vector with weight
+four on every cuff to
+\[
+ g_P=\prod_{\gamma\in P}(t_\gamma^2-4)
+\]
+and send all other basis vectors to zero. This defines a nonzero
+mapping-class-equivariant operator $N$. The output uses weights at
+most two on each cuff, so $N^2=0$. Thus $I+cN$ is invertible with
+inverse $I-cN$.
+
+\paragraph{Checking the domains.}
+The description of the finite-limit subspaces is crucial: a label
+with a finite limit on a cut must avoid crossing the pinched curves.
+For a full pants decomposition the relevant pinched curve is then
+a cuff. Its factor kills the perturbation under restriction. The
+domains and all labeled restrictions agree after this basis change,
+even though the basis in the interior changes for $c\ne0$. The argument
+does not establish existence of the initial basis.
+
+\paragraph{Formal scope.}
+The Lean proof is conditional. It assumes the surface and character-ring
+model; the perturbation requires a compatible basis.
+
+\medskip
+\noindent\emph{Source.} \href{../preprints/fock-goncharov-2006-closed-basis-boundary-uniqueness/paper.pdf}{Conditional nonuniqueness of a closed-surface basis from pinching data}.
+\end{document}

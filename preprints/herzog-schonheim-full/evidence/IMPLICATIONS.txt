@@ -1,0 +1,23 @@
+Consequences of the conditional prime-tail estimate
+Independent paper deductions; not a new end-to-end Lean verification or a priority claim.
+
+Input. Assume equation (1) of conditional-prime-tail.tex in this directory. Only A=1 is needed here. In a finite exact coset partition let M≥1 bound index multiplicity. For a uniform element of the group, let D be the index of its cell. Each cell of index d has probability 1/d. All logarithms below are natural.
+
+1. A bound on the upper quantiles, not merely on the least index.
+For 0<eps≤1/2 put W=2M/eps. With an absolute constant C one has
+  Pr[log D > C (log W)^2 / log log W] ≤ eps
+for W sufficiently large. Changing constants (or using log(e+log W) as denominator) handles the bounded range.
+
+Choose y=C0 W^B with B≥1 large enough for the input estimate at A=1 and C0 large enough for 2/y≤eps/2. Thus indices with a prime factor greater than y account for ≤eps/2. For x>y the remaining contribution from indices above x is ≤ M times the sum of 1/n over y-smooth integers n>x. Lemma 3.4 of Klein–Koukoulopoulos–Lemieux, https://arxiv.org/pdf/2212.01299 (page 6), bounds this sum by O((log y) u^(-u)) for u=log x/log y, given y>(log x)^3. This is an estimate about integers, not an invocation of their integer-covering theorem for a nonabelian group.
+
+Choose log x=K (log W)^2/log log W, K a sufficiently large absolute constant. For large W, y>(log x)^3 and u log u=(K/B+o(1))log W. Take K>4B. Then the smooth sum is ≤1/W for all sufficiently large W, giving the other eps/2. For bounded W, use the cutoffs at one fixed sufficiently large W0 (then M/W0≤eps/2), and enlarge the constant in the quantile bound. No group parameter enters.
+
+2. Matching worst-case growth already occurs in cyclic groups.
+Let F(M) be the supremum of the smallest index over the above partitions of any finite group, of multiplicity at most M. Taking eps=1/2 gives log F(M)=O((log M)^2/log log M) as M tends to infinity.
+Conversely, Theorem 5 of Filaseta–Ford–Konyagin–Pomerance–Yu, https://www.math.kent.edu/~yu/research/covering.pdf (journal page 510), constructs exact integer covers for every sufficiently large N with all moduli above N and multiplicity ≤exp(sqrt(log N log log N)). Passing to the cyclic group modulo the lcm gives an exact coset partition with the same indices. Choose log N ∼ (1/4)(log M)^2/log log M. Then log N log log N ∼ (1/2)(log M)^2, so the multiplicity is ≤M. Consequently log F(M) is bounded above and below by positive absolute constant multiples of (log M)^2/log log M. This is order sharpness of the logarithm, not a leading constant, an exact cutoff, or an optimal estimate for all covers with overlaps.
+
+3. Entropy. The Shannon entropy in nats of the cell containing a uniformly random group element equals E log D exactly. The same asymptotic upper bound holds for it. To see this, use upper-quantile integration (or split the quantile integral at 2^-j). At eps=2^-j the numerator grows at most as (log(2M)+O(j))^2; use the monotonicity of log(e+log W) to keep the denominator at least its j=1 value. Summing with geometric weights gives O(log²(2M)/log(e+log(2M))). The cyclic examples in §2 give the matching lower order for the supremum since E log D≥log d_min. This concerns the label of a random element, not the entropy of the group or the maximum number of cells.
+
+4. A bounded quotient sees almost the whole partition. Choose x from §1. At most M floor(x) cells have index ≤x. Intersect the kernels of the corresponding actions on cosets. Every retained cell is a full preimage of a cell in the common quotient, with unchanged index, and these images are disjoint. Its order is at most (floor(x)!)^(M floor(x)); it recognizes the original cell label on at least 1−eps of the group, and can return 'other' elsewhere. Its size bound depends only on M,eps. This is not an exact finite reduction for Herzog–Schönheim: improving eps can change and enlarge the quotient. An uncovered quotient point can have probability 1/|Q|, and no bound here puts eps below that value for the same Q.
+
+Formal scope of this addendum. In ${WORKSPACE}/artifacts/smallest-index-review, command ./mathlib-env.sh "$HOME/.elan/bin/lean" QuantileBudget.lean exited 0. {'sorry': 0, 'admit': 0, 'Admitted': 0, 'axiom': 0, 'Axiom': 0}. Only the finite multiplicity-weight grouping was compiled here. The analytic quantile, entropy, lower bound and quotient deductions above are paper arguments from the named inputs.

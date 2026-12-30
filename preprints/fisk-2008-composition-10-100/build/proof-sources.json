@@ -1,0 +1,34 @@
+{
+  "number": "008",
+  "declaration": "FiskComposition.fisk_conjecture_10_100_one_part_one_false",
+  "toolchain": "leanprover/lean4:v4.29.1",
+  "archive_build_sha256": "fd0c260ba63e2b59cd2915d52ce130266a95cd51c46c39ad59d68e886242eea4",
+  "archive_statement_note_sha256": "3c843d976ecd54793a2e14e54c026f89da71c83910150e5e265adeff47b92658",
+  "archive_exit_code": 0,
+  "archive_markers": {
+    "sorry": 0,
+    "admit": 0,
+    "Admitted": 0,
+    "axiom_declarations": 0
+  },
+  "source_root": "../../../lean",
+  "current_receipt": "build-receipt.json",
+  "sources": {
+    "Witness/Closure.lean": {
+      "archive_sha256": "9b80a4e8b012213d883108361e168871275aa021ff24d3484ce458f69f884baa",
+      "file": "NT/PolynomialTheory/PolynomialComposition/Closure.lean"
+    },
+    "Witness/Input.lean": {
+      "archive_sha256": "7f3b5ff4658a45964f0760b86bceb91c5f3a12bac8543b80c496604219e3bd81",
+      "file": "NT/PolynomialTheory/PolynomialComposition/Input.lean"
+    },
+    "Witness/Statement.lean": {
+      "archive_sha256": "1e8c7c170c180b9c9c66b140d924a0bbe65bd79ea6d601b54e65c549b2f04abf",
+      "file": "NT/PolynomialTheory/PolynomialComposition/Statement.lean"
+    },
+    "Witness.lean": {
+      "archive_sha256": "7c11ffd418a1a876d53bcb17f109bcb38435a0c754ba7a8f49ea0fe1045f21b5",
+      "file": "NT/PolynomialTheory/PolynomialComposition.lean"
+    }
+  }
+}

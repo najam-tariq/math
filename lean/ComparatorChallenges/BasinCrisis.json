@@ -1,0 +1,14 @@
+{
+  "challenge_module": "ComparatorChallenges.BasinCrisis",
+  "solution_module": "NT.DynamicalSystems.BasinCrisis.FullyCoupledAperiodicBasinLoss",
+  "theorem_names": [
+    "BasinCrisis.CoupledNewtonData.grebogi_ott_yorke_symmetry_necessity_counterexample"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

@@ -1,0 +1,146 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\usepackage{longtable,booktabs,array,calc}
+\usepackage{graphicx,fvextra}
+\usepackage{xurl}
+\newsavebox{\ArchiveBox}
+\newcommand{\ArchiveFit}[1]{%
+  \sbox{\ArchiveBox}{$\displaystyle #1$}%
+  \ifdim\wd\ArchiveBox>\linewidth
+    \resizebox{0.98\linewidth}{!}{\usebox{\ArchiveBox}}%
+  \else\usebox{\ArchiveBox}\fi}
+\providecommand{\passthrough}[1]{#1}
+\makeatletter
+\providecommand*\pandocbounded[1]{#1}
+\makeatother
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\hypersetup{unicode=true,
+  pdftitle={A decomposable monodromy trace in the Fock–Goncharov positive semiring},
+  pdfauthor={Najam Tariq},
+  pdfsubject={A nonsimple loop gives a trace that splits into two positive terms.},
+  pdfkeywords={Geometry and topology, mathematics, Lean 4}}
+\title{A decomposable monodromy trace in the Fock–Goncharov positive semiring}
+\author{Najam Tariq}
+\date{December 5, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We construct a nonsimple, nonperipheral loop on a once-punctured genus-two
+surface whose squared monodromy has decomposable trace. Trace identities on an
+interior pair of pants give two nonzero summands. Both have positive Laurent
+expressions with integral exponents in every shear chart under consideration.
+The example concerns the assertion for general loops, leaving a restriction to
+simple loops untouched.
+\end{abstract}
+
+\paragraph{Question.}
+Is the trace of each positive power of loop monodromy indecomposable in the semiring of positive Laurent functions?
+
+\section{The printed conjecture and a marked surface}
+
+\href{https://www.numdam.org/article/PMIHES_2006__103__1_0.pdf#page=141}{Fock--Goncharov, Conjecture 9.1, p.~141}
+asserts that the trace of the \(n\)-th power of the universal
+\(PGL_m\) monodromy around a loop is not a sum of two nonzero elements
+of \(\mathbf L_+(\mathcal X_{PGL_m,S})\).
+Here \(n>0\) comes from the preceding Corollary 9.2(a), and
+\href{https://www.numdam.org/article/PMIHES_2006__103__1_0.pdf#page=51}{\S4.3}
+requires nonnegative integer coefficients and integral Laurent exponents
+in every chart. The loop need not be simple.
+
+Glue the three cuffs of a pair of pants to the cuffs of another
+pair of pants with one interior point removed. This gives an oriented
+genus-two surface with one puncture. On the first pair of pants take
+oriented cuff loops \(a,b,c\) with \(abc=1\). Put
+\[
+             \delta=a^2b^{-1},\qquad m=n=2.
+\]
+Van Kampen gives free generators \(a,b,s,t\), with \(s,t\) joining the
+other two glued cuffs to the basepoint at the first. The opposite
+cuffs represent \(a^{-1},sb^{-1}s^{-1},tc^{-1}t^{-1}\). The puncture is
+the inverse of their product. The homomorphism to \(\mathbb Z^2\)
+with \(a,b\) the standard basis and \(s,t\) zero sends the puncture to
+zero and \(\delta\) to \((2,-1)\). The three cuffs and \(\delta\) thus
+are nontrivial and nonperipheral.
+
+For a projective representative \(M\), the determinant-one trace of the
+square is \(\operatorname{tr}(M^2)/\det M\). It is independent of the sign of
+the lift, as in the \href{https://www.numdam.org/article/PMIHES_2006__103__1_0.pdf#page=172}{original trace convention}.
+
+\newpage
+\section{Two summands}
+
+On the positive real part let \(x,y,z\) be the positive determinant-one
+traces of \(a,b,c\). The three geodesic cuffs bound a hyperbolic pair
+of pants. By the negative Fricke octant
+(\href{https://arxiv.org/pdf/0901.1404#page=41}{Goldman, Theorem 4.1.1}),
+for determinant-one lifts \(A,B\) of \(a,b\) with positive traces,
+\(\operatorname{tr}(AB)=-z\).
+The \(SL_2\) trace identity gives
+\[
+ \operatorname{tr}(AB^{-1})=xy+z,\qquad
+ \operatorname{tr}(A^2B^{-1})=(x^2-1)y+xz.
+\]
+Cayley--Hamilton gives \(\operatorname{tr}(D^2)=\operatorname{tr}(D)^2-2\)
+for \(D=A^2B^{-1}\). Expansion yields \(\operatorname{tr}(D^2)=F_1+F_2\), with
+\begin{align*}
+ F_1&=x^2z^2,\\
+ F_2&=x^2(x^2-2)y^2+(y^2-2)+2(x^2-1)xyz .
+\end{align*}
+
+\section{Integer exponents in every chart}
+
+The rank-two chart has one shear coordinate \(X_i\) per internal edge
+(\href{https://www.numdam.org/article/PMIHES_2006__103__1_0.pdf#page=72}{Fock--Goncharov, \S6}).
+The \href{https://doi.org/10.1007/s00209-023-03355-x}{rank-two turn formula}
+expresses a loop's positive trace as the trace of a product of the
+two turn matrices and the diagonal shear matrices:
+\[
+ L=\begin{pmatrix}1&1\\0&1\end{pmatrix},\quad
+ R=\begin{pmatrix}1&0\\1&1\end{pmatrix},\quad
+ \operatorname{diag}(T_i,T_i^{-1}),\qquad T_i=\sqrt{X_i}.
+\]
+Each factor and its product have nonnegative integer Laurent
+coefficients in the \(T_i\) and determinant one. Thus \(x^2-2,y^2-2\),
+the traces of the squared cuff matrices, have such expansions too.
+
+Every monomial of a word has the same exponent parity vector. A turn
+adds zero, and an edge adds its basis vector modulo two, regardless of
+orientation or diagonal order. This makes every squared trace and every
+trace of a square even in the \(T_i\). The three cuff parity vectors
+also add to zero: crossing counts modulo two are unchanged by cancelling
+inverse edges or by conjugation, and \(abc=1\). Hence \(xyz\) is even.
+
+Replacing \(T^{2e}\) by \(X^e\) preserves coefficients. Since
+\(x^2-1=(x^2-2)+1\), both summands are in the positive integral Laurent
+semiring in each chart. At \(T_i=1\) every factor has nonnegative
+entries and diagonal entries at least one; the product does too.
+So \(x,y,z\ge 2\) at this specialization and both summands are nonzero.
+
+A positive chart point has independent coordinates on an open orthant.
+The rational field embeds in the field of real meromorphic germs there,
+where the positive square roots and local determinant-one lifts exist.
+One integral chart expression gives a rational function, and the
+expressions in the other charts represent the same function by
+injectivity. This identifies both summands in the original field.
+
+\paragraph{Formal scope.}
+The Lean proof is conditional. It assumes the marked shear atlas, positive
+lift signs and the function-field model. It checks the surface presentation, exact trace split, integral exponents
+and nonzero summands in every chart.
+
+\paragraph{Source.} \href{https://www.numdam.org/article/PMIHES_2006__103__1_0.pdf\#page=141}{Fock and Goncharov (2006), Conjecture 9.1}.
+\href{../../reasoning_traces/monodromy-trace.pdf}{One-page proof summary.}
+
+\end{document}

@@ -1,0 +1,50 @@
+{
+  "number": "050",
+  "declaration": "MagnetizationPulse.two_label_test_does_not_certify_quantum_input",
+  "toolchain": "leanprover/lean4:v4.29.1",
+  "archive_build_sha256": "1c8e434f617d8d9045cb59aa36ceb468467134a095afd88e06a70c8d9dec1446",
+  "archive_statement_note_sha256": "ac07d73b0df9167970766ffdde06f8b83e80a9d3bf28b86f20187999f2e852d1",
+  "archive_exit_code": 0,
+  "archive_markers": {
+    "sorry": 0,
+    "admit": 0,
+    "Admitted": 0,
+    "axiom_declarations": 0
+  },
+  "source_root": "../../../lean",
+  "current_receipt": "build-receipt.json",
+  "sources": {
+    "Witness/MaskAudit.lean": {
+      "archive_sha256": "a5c824567c1510a54d33ba2329ca74ac5c0e64c2615fa9135f7ba5ef10a3071f",
+      "file": "NT/QuantumInformation/Magnetization/MaskAudit.lean",
+      "note_lines": [
+        9
+      ]
+    },
+    "Witness/PinningPolynomial.lean": {
+      "archive_sha256": "f44d0899109a18bec0e4418caba555e2f85ed6a6cdd50b2acff39f75a07622a1",
+      "file": "NT/QuantumInformation/Magnetization/PinningPolynomial.lean",
+      "note_lines": [
+        8
+      ]
+    },
+    "Witness/PulseBlocks.lean": {
+      "archive_sha256": "a9081243254d98eeb22e225c17570840baf580858f9d73c0acaa2bb34331c953",
+      "file": "NT/QuantumInformation/Magnetization/PulseBlocks.lean",
+      "note_lines": [
+        10
+      ]
+    },
+    "Witness/TwoPulseScope.lean": {
+      "archive_sha256": "c7466d67baeee7bacffec21bd9812e3f877d533be0ed1492f34ee9bd52a85524",
+      "file": "NT/QuantumInformation/Magnetization/TwoPulseScope.lean",
+      "note_lines": [
+        7
+      ]
+    },
+    "Witness.lean": {
+      "archive_sha256": "02204ec01dc64f5b091c3da77d977b043b0e342ecac6fb569c9749623e524ae5",
+      "file": "NT/QuantumInformation/Magnetization.lean"
+    }
+  }
+}

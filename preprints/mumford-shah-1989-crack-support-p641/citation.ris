@@ -1,0 +1,9 @@
+TY  - UNPB
+AU  - Tariq, Najam
+TI  - A counterexample to the Mumford–Shah gradient threshold for cracks
+PY  - 2026
+DA  - 2026/12/05
+AB  - One fixed smooth datum on the unit square contradicts the proposed location rule for optimal cracks at large finite fidelity. On a sequence of dyadic scales, constraining cracks to the predicted region raises the energy infimum strictly. Slice estimates detect the cost of avoiding a narrow notch, and a planar replacement realizes the improvement. The comparison does not assume the existence of a minimizing pair.
+KW  - Analysis
+N1  - Manuscript 025 in najam-tariq/math
+ER  -

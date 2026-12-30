@@ -1,0 +1,131 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\newtheorem{theorem}{Theorem}
+\hypersetup{unicode=true,
+  pdftitle={The minimum permanent of nonnegative integer matrices of order nine with line sum three},
+  pdfauthor={Najam Tariq},
+  pdfsubject={For nonnegative integer matrices of order nine with line sum three, the minimum permanent is 42.},
+  pdfkeywords={Combinatorics, mathematics, Lean 4}}
+\title{The minimum permanent of nonnegative integer matrices of order nine with line sum three}
+\author{Najam Tariq}
+\date{December 3, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+The minimum permanent of a nonnegative integer matrix of order nine with
+every row and column sum three is 42. A binary matrix attains this value. We
+reduce the nonbinary case to a capacity estimate and two smaller orders. An
+independent Lean proof treats the same nonnegative integer class by a
+complete finite enumeration. The result concerns this order and line sum
+only.
+\end{abstract}
+
+\paragraph{Question.}
+At order nine and line sum three, is the minimum permanent over nonnegative integer matrices attained by a binary matrix?
+
+\begin{theorem}
+If $A\in\mathbb Z_{\geq0}^{9\times9}$ has every line sum equal to
+three, then $\operatorname{per} A\geq42$. Equality is possible with entries in
+$\{0,1\}$.
+\end{theorem}
+
+\paragraph{Attainment and inputs.}
+Index the columns from zero. A binary example is specified by the
+following successive row supports:
+\[
+ 012,\quad034,\quad135,\quad246,\quad257,\quad367,\quad458,\quad168,\quad078 .
+\]
+Each column occurs three times. Starting with $F_0(\varnothing)=1$,
+define $F_i(S)=\sum_{j\in S\cap R_i}F_{i-1}(S\smallsetminus\{j\})$ for
+$|S|=i$, where $R_i$ is row $i$'s support. This counts the injections
+from the first $i$ rows onto $S$ and gives $F_9(\{0,\ldots,8\})=42$.
+We use the binary minima 42 and 33 in orders nine and eight,
+respectively~\cite{CW}, and the nonnegative integer lower bound 24 in order
+seven~\cite{small}. All refer to line sum three.
+
+\paragraph{Capacity.}
+Apply the arithmetic--geometric mean inequality to the three
+occurrences in each row, counting multiplicity. The column sums yield
+\[
+ P(x)=\prod_i\Big(\sum_j A_{ij}x_j\Big),\qquad
+ \operatorname{cap}(P)=\inf_{x>0}\frac{P(x)}{\prod_j x_j}=3^9.
+\]
+Equality holds at the all-ones vector. The polynomial is real stable,
+since each linear factor has positive imaginary part when all variables do.
+Extracting the coefficient of degree one in a variable of degree at most
+$d$ preserves stability and reduces capacity by a factor no worse
+than $g(d)=((d-1)/d)^{d-1}$, with $g(1)=1$~\cite{Gurvits}.
+Successive extractions yield the permanent.
+
+If a three occurs, its row and column split off. The remaining order-eight
+matrix gives
+$\operatorname{per} A\geq3\cdot3^8(4/9)^6/2=2048/27$.
+Otherwise any two doubled entries lie in distinct columns. Those
+columns occur in at most two factors each. Extract them first, using
+degree bounds $2,2,3,3,3,3,3,2,1$ to obtain
+$\operatorname{per} A\geq3^9(1/2)^3(4/9)^5=128/3$.
+It remains to handle exactly one doubled entry.
+\paragraph{One doubled entry.}
+Let $A_{ij}=2$ and let the other units in row $i$ and column $j$
+be at $(i,\ell)$ and $(k,j)$. Delete row $i$ and column $j$ to obtain
+$B$. Only row $k$ and column $\ell$ are deficient. A matching avoiding
+$(i,j)$ must use both units. Hence, writing $D$ for the permanent of
+$B$ with row $k$ and column $\ell$ removed, we have
+$\operatorname{per} A=2\operatorname{per} B+D$.
+
+\paragraph{Case 1: $B_{k\ell}=0$.}
+Restore the entry to one. The resulting binary cubic matrix defines
+a bipartite graph with $T\geq33$ perfect matchings. Let $E$ and $Q$
+count those using and avoiding the restored edge $e$. Then
+$E=D$, $Q=\operatorname{per} B$ and $\operatorname{per} A=T+Q$.
+
+For a perfect matching $M$ the complement consists of $c(M)$ even cycles.
+There are $2^{c(M)}$ ordered decompositions into three perfect matchings
+with $M$ first: alternate the other two colors on each cycle. By color
+symmetry the weight of avoiding first matchings is twice that of using
+first matchings. If every avoiding matching has at most three complementary
+cycles, then $8Q\geq4E$, so $Q\geq T/3$ and $\operatorname{per} A\geq44$.
+Otherwise one avoiding matching has four complementary squares on the
+sixteen vertices. The squares alone supply eight matchings avoiding $e$:
+one choice on its square and two on each other square. The original
+matching is a ninth, giving $\operatorname{per} A\geq33+9=42$.
+
+\paragraph{Case 2: $B_{k\ell}=1$.}
+The block on rows $i,k$ and columns $j,\ell$ is
+$\left(\begin{smallmatrix}2&1\\1&1\end{smallmatrix}\right)$.
+Its only outside incidences are from row $k$ to a column $b$ and from
+a row $a$ to column $\ell$. Delete the block rows and columns to form
+$H$. Let $Q_0=\operatorname{per} H$ and let $D_0$ be its minor permanent at $(a,b)$.
+Using neither outside incidence or using both gives
+\[
+ \operatorname{per} A=3Q_0+2D_0\geq2(Q_0+D_0)\geq48.
+\]
+Indeed $Q_0+D_0$ is the permanent after adding one unit at $(a,b)$,
+restoring both line sums in order seven. This proves the theorem.
+\hfill$\mdlgwhtsquare$
+
+\paragraph{Formal proof.}
+The \href{../../reasoning_traces/permanent-nine.pdf}{companion summary}
+describes the separate Lean proof by exhaustive enumeration. Its lower
+bound uses neither the capacity estimate nor the smaller-order minima.
+
+\begin{thebibliography}{9}
+\bibitem{Minc} H. Minc, \href{https://doi.org/10.1080/03081088308817488}{1983 survey}, Conjecture 24.
+\bibitem{CW} Cheon and Wanless, \href{https://users.monash.edu.au/~iwanless/papers/permsurveyLAA.pdf\#page=7}{Table 1 and equation (22)}, p.~320.
+\bibitem{small} \href{https://yair-lavi.com/mincs-list/conjecture-24/index.html}{Minc's list, Conjecture 24}, order seven.
+\bibitem{Gurvits} L. Gurvits, \href{https://arxiv.org/abs/0711.3496}{Capacity inequality for stable homogeneous polynomials}.
+\end{thebibliography}
+
+\end{document}

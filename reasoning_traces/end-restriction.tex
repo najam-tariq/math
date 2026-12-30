@@ -1,0 +1,50 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\hypersetup{unicode=true,
+  pdftitle={Proof summary: Four equal end restrictions from distinct Kleinian local systems},
+  pdfsubject={Distinct global classes can agree on all four ends.},
+  pdfkeywords={Geometry and topology, mathematics, Lean 4}}
+\title{A relative conjugation unseen from the ends}
+\author{}
+\date{Proof summary for manuscript 023}
+\begin{document}
+\maketitle
+
+A four-page book has pages numbered cyclically. Each end sees two
+adjacent pages, never pages one and three together. Use two projective
+factors. In the first keep the convex-cocompact book holonomy fixed;
+it supplies discreteness and faithfulness throughout the deformation.
+
+\paragraph{The second projection.}
+Give pages two and four trivial holonomy. On page one choose the
+generator tuple $(A,D,D,A)$. Its boundary is trivial since
+$[A,D][D,A]=1$. Give page three a simultaneous conjugate of that
+tuple by a matrix $P_s$. The binding relations remain satisfied.
+
+Every end sees at most one nontrivial tuple, so changing $s$ has no
+effect on its conjugacy class. A single conjugation of the book,
+however, would have to respect both tuples. The chosen matrices
+give distinct global classes. Paths to the trivial second projection
+and the openness in the first projection place the examples in the
+required deformation interior. Thus equality of all four marked
+restrictions fails to determine the global class.
+
+\paragraph{Formal scope.}
+The Lean proof is conditional. It assumes the book geometry, rank-one end
+paths and local path connectedness.
+
+\medskip
+\noindent\emph{Source.} \href{../preprints/fock-goncharov-2006-conjecture-7-3-end-restriction-injectivity/paper.pdf}{Four equal end restrictions from distinct Kleinian local systems}.
+\end{document}

@@ -1,0 +1,9 @@
+TY  - UNPB
+AU  - Tariq, Najam
+TI  - The Herzog–Schönheim conjecture for finite almost simple groups
+PY  - 2026
+DA  - 2026/12/02
+AB  - We prove that in every nontrivial partition of a finite almost simple group into cosets of subgroups, two of the subgroups have the same index. The argument separates the parts containing whole fibres of the socle quotient from the parts that cut those fibres. It gives a sufficient condition involving the distinct subgroup indices in the socle and a truncated sum of subgroup orders in the quotient. We verify that condition using the simple-group estimates of Garonzi and Margolis, the solvable-group theorem of Menon, and finite computations with integer and rational arithmetic.
+KW  - Group theory
+N1  - Manuscript 061 in najam-tariq/math
+ER  -

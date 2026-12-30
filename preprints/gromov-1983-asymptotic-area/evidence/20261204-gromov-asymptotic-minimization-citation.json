@@ -1,0 +1,17 @@
+{
+  "retrieved_date": "2026-12-04",
+  "index": "OpenAlex",
+  "work_id": "W1630072945",
+  "cited_by_count": 1013,
+  "doi": "10.4310/jdg/1214509283",
+  "title": "Filling Riemannian manifolds",
+  "journal": "Journal of Differential Geometry",
+  "publication_year": 1983,
+  "publication_type": "peer-reviewed original research article",
+  "printed_conjecture_page": 110,
+  "number": "§8.3, parenthetical sentence immediately after conditions (1) and (2)",
+  "verbatim_endorsement": "(Probably, all minimal varieties which span V satisfy (1) and (2).)",
+  "record": "https://api.openalex.org/works/https://doi.org/10.4310/jdg/1214509283?select=id,display_name,doi,type,cited_by_count,publication_year",
+  "published_wording_scan": "https://www.ihes.fr/~gromov/wp-content/uploads/2018/08/fillingRiemannianManifolds.pdf#page=110",
+  "source": "20261204-gromov-asymptotic-minimization-source.md"
+}

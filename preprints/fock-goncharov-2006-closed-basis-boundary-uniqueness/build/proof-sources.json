@@ -1,0 +1,71 @@
+{
+  "number": "021",
+  "declaration": "FGBasis.closed_basis_not_uniquely_determined",
+  "toolchain": "leanprover/lean4:v4.29.1",
+  "archive_build_sha256": "2b7bc99530d982ad416530666aedf852e43f020c12585c5b2e551a1e44f24de2",
+  "archive_statement_note_sha256": "7d8a75b25d7ad81e95ffcaab9eb112f81834eb54fdec0127894eb4ecdaf09430",
+  "archive_exit_code": 0,
+  "archive_markers": {
+    "sorry": 0,
+    "admit": 0,
+    "Admitted": 0,
+    "axiom_declarations": 0
+  },
+  "source_root": "../../../lean",
+  "current_receipt": "build-receipt.json",
+  "sources": {
+    "Witness/Labels.lean": {
+      "archive_sha256": "c21c9ecbaf3a353744d43a0e0276c22e9aebfbc858f71a587a5a7d82584f28f9",
+      "file": "NT/GeometryAndTopology/ClosedBasis/Labels.lean",
+      "note_lines": [
+        9
+      ]
+    },
+    "Witness/LaurentGrowth.lean": {
+      "archive_sha256": "cc0fb32936e58938f6e48f0b768de19fd6229a81c9643ef4ac4a4e927291d805",
+      "file": "NT/GeometryAndTopology/ClosedBasis/LaurentGrowth.lean",
+      "note_lines": [
+        10
+      ]
+    },
+    "Witness/Pinching.lean": {
+      "archive_sha256": "725b9b7a096c00d24fc34b3c454a46381b60d76b984e94afd2219ca113d55984",
+      "file": "NT/GeometryAndTopology/ClosedBasis/Pinching.lean",
+      "note_lines": [
+        10
+      ]
+    },
+    "Witness/Quantum.lean": {
+      "archive_sha256": "5749dd8bd12dadbf02351fd4f69f5b65491f72c96bcbd06c80aef4044e4279e4",
+      "file": "NT/GeometryAndTopology/ClosedBasis/Quantum.lean",
+      "note_lines": [
+        14
+      ]
+    },
+    "Witness/Shear.lean": {
+      "archive_sha256": "48c8fc6357d730a6b7b28777137b2877ec97afdc32f47f0df23617753a645785",
+      "file": "NT/GeometryAndTopology/ClosedBasis/Shear.lean",
+      "note_lines": [
+        11
+      ]
+    },
+    "Witness/Symmetry.lean": {
+      "archive_sha256": "27a57d4a5aed59ac70ed29c871b0d8b68d4b59eb418a4c8df9e6f7496e09584c",
+      "file": "NT/GeometryAndTopology/ClosedBasis/Symmetry.lean",
+      "note_lines": [
+        11
+      ]
+    },
+    "Witness/Uniqueness.lean": {
+      "archive_sha256": "2d0eebe7f02f46298a074f57bda94fa9ec1549db9810b28fb677c2b250763e42",
+      "file": "NT/GeometryAndTopology/ClosedBasis/Uniqueness.lean",
+      "note_lines": [
+        12
+      ]
+    },
+    "Witness.lean": {
+      "archive_sha256": "f64b7776cf235a0de8e10999ea15861a61a6e6bb674812743a4b54f8b21aab9c",
+      "file": "NT/GeometryAndTopology/ClosedBasis.lean"
+    }
+  }
+}

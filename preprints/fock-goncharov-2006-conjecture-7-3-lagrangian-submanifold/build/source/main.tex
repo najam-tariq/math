@@ -1,0 +1,163 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\usepackage{longtable,booktabs,array,calc}
+\usepackage{graphicx,fvextra}
+\usepackage{xurl}
+\newsavebox{\ArchiveBox}
+\newcommand{\ArchiveFit}[1]{%
+  \sbox{\ArchiveBox}{$\displaystyle #1$}%
+  \ifdim\wd\ArchiveBox>\linewidth
+    \resizebox{0.98\linewidth}{!}{\usebox{\ArchiveBox}}%
+  \else\usebox{\ArchiveBox}\fi}
+\providecommand{\passthrough}[1]{#1}
+\makeatletter
+\providecommand*\pandocbounded[1]{#1}
+\makeatother
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\hypersetup{unicode=true,
+  pdftitle={A quadratic obstruction to smoothness of the end-restriction image},
+  pdfauthor={Najam Tariq},
+  pdfsubject={The difference of the two squared traces obstructs a smooth embedded image.},
+  pdfkeywords={Geometry and topology, mathematics, Lean 4}}
+\title{A quadratic obstruction to smoothness of the end-restriction image}
+\author{Najam Tariq}
+\date{December 5, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+A four-page book gives two curves in the end-restriction image. At their
+common base point the two squared traces both equal 4. Their difference
+vanishes throughout the image and has zero differential at that point. Its
+quadratic term on the sum of the two velocities is nonzero, ruling out a
+smooth embedded Lagrangian submanifold.
+\end{abstract}
+
+\paragraph{Question.}
+Must the image of the end-restriction map be a smooth Lagrangian submanifold?
+
+\section{The Lagrangian-submanifold claim}
+
+\href{https://www.numdam.org/article/PMIHES_2006__103__1_0.pdf#page=108}{Fock--Goncharov,
+Conjecture 7.3, Eq.~(7.17)} asserts that the image of the
+end-restriction map from the principal discrete-faithful deformation
+interior is a Lagrangian submanifold of the product of the
+quasifuchsian end spaces. We show that this image is not even a smooth
+embedded submanifold at one point of the smooth target. This is a
+separate obstruction from noninjectivity.
+
+Use the primitive four-page book with identical genus-two pages
+with one hole, cyclic ends \(12,23,34,41\), and common binding
+\([a_j,b_j][u_j,v_j]=c\). Each adjacent pair of page groups embeds:
+collapse the omitted pages onto a retained page. The equal-page
+convex-cocompact construction of
+\href{https://arxiv.org/pdf/math/9810124#page=13}{Canary--Minsky--Taylor, \S4--4.1}
+supplies \(h\), with identical marked page tuples up to rotations
+centralizing the binding. Each incompressible end restriction is
+ordinary quasifuchsian, joined within that open locus to a positive
+Fuchsian point. Take \(G=PGL_2\times PGL_2\).
+
+Throughout, hold the first projection at \(h\). This ensures discrete
+faithfulness in the product, and openness of convex cocompactness
+gives an open neighborhood with this property. The same reasoning
+holds on each end using the fixed ordinary quasifuchsian projection.
+The second copy of \(h\) can be deformed to the identity by
+contracting its binding-axis rotations and then its common
+generator tuple. Thus a second projection joined to the identity
+in the book representation space gives a point of the required
+principal component. On each end the diagonal ordinary quasifuchsian
+pair is joined to the positive Fuchsian pair before moving the second
+factor. The paths lie in the open discrete-faithful loci. Local path
+connectedness of finite matrix representation spaces and openness of
+the conjugation quotient give interior membership in the specified
+connected components.
+
+\section{Two curves through the same end value}
+
+Write \(E(t)=\operatorname{diag}(e^t,e^{-t})\) in determinant-one
+representatives. Put \((A,D,D,A)\) on page 1, its conjugate by
+\(P\) on page 3, and the identity tuple on page 4, where
+\[
+ A=\begin{pmatrix}2&0\\0&1/2\end{pmatrix},\qquad
+ D=\begin{pmatrix}2&1\\1&1\end{pmatrix},\qquad
+ P\in\left\{I,\ J=\begin{pmatrix}0&-1\\1&0\end{pmatrix}\right\}.
+\]
+Put \((E(t),I,I,I)\) on page 2. These are genuine representations
+with binding the identity; the products of commutators are one.
+They are joined to the trivial second projection by contracting
+the three matrix parameters in \(PSL_2(\mathbb C)\), preserving
+the same tuple pattern.
+
+On the ends containing page 3, conjugate the second projection
+by \(P^{-1}\). At \(t=0\) both end tuples give the same point \(y\).
+Each normalized second projection contains \(A,D\). These have
+no common eigenline: the eigenlines of \(A\) are the coordinate lines,
+neither preserved by \(D\). Their joint projective centralizer is
+trivial. Nonzero traces force projective commutation with both
+lifts to be ordinary commutation; commuting with \(A\) makes
+a matrix diagonal, and commuting with \(D\) makes it scalar.
+The first projections are non-elementary quasifuchsian, with
+the same irreducibility and trivial-centralizer properties.
+The \href{https://arxiv.org/pdf/0902.2589#page=22}{smooth surface
+character locus and local slice} therefore supply a smooth chart of
+the target at \(y\), with local smooth representatives.
+
+Let \(L(s,t)\) be the normalized ambient family obtained by inserting
+\(E(s)\) in the end-12 occurrence of \(a_2\) and \(E(t)\) in the end-23
+occurrence, keeping all other values fixed. The two end relations
+hold separately. Because \(J^{-1}E(t)J=E(-t)\), the two actual image
+curves are \(L(t,t)\) and \(L(t,-t)\). Their velocities sum to the
+velocity of the ambient curve \(L(2t,0)\), by linearity of the
+differential of \(L\) at \((0,0)\).
+
+\section{The quadratic obstruction}
+
+For a tuple of marked end classes put
+\[
+ F=\operatorname{tr}^{2}(\rho_{12}^{(2)}(a_2))-
+   \operatorname{tr}^{2}(\rho_{23}^{(2)}(a_2)).
+\]
+The squared traces descend to the projective quotient. Both
+occurrences come from the same marked word, so \(F=0\) on the
+entire restriction image. At the common base point $y$ both squared
+traces equal $4$, so it is their difference that vanishes.
+
+For any determinant-one matrix path \(M(t)\) through \(I\), the identity
+\[
+ \operatorname{tr}^{2}(M)-4
+    =-4\det(M-I)+\det(M-I)^2
+\]
+shows that \((\operatorname{tr}^{2}(M(t))-4)/t^2\to-4\det(M'(0))\).
+Indeed, \((M(t)-I)/t\to M'(0)\) and the determinant is homogeneous
+of degree two. Choose the local smooth lifts of the two evaluations
+to be \(I\) at \(y\). The quadratic coefficient of \(F\) along a
+curve through \(y\) therefore depends only on its velocity.
+
+Along \(L(2t,0)\), the discrepancy is
+\((e^{2t}-e^{-2t})^2\), whose quotient by \(t^2\) tends to \(16\).
+A smooth embedded submanifold would admit a curve in the image with
+the summed velocity of the two realized curves. Its quadratic
+coefficient would be the same \(16\), while \(F\) is identically zero
+on that curve. This is impossible. The argument addresses the
+assertion of an embedded submanifold, not a singular Lagrangian
+variety or a smooth stratum of one.
+
+\paragraph{Formal scope.}
+The Lean proof is conditional. It assumes the book geometry, local path
+connectedness and a smooth ambient character chart.
+
+\paragraph{Source.} \href{https://www.numdam.org/article/PMIHES_2006__103__1_0.pdf\#page=108}{Fock and Goncharov (2006), Conjecture 7.3}.
+\href{../../reasoning_traces/singular-image.pdf}{One-page proof summary.}
+
+\end{document}

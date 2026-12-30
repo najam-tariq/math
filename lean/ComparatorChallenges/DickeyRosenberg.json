@@ -1,0 +1,14 @@
+{
+  "challenge_module": "ComparatorChallenges.DickeyRosenberg",
+  "solution_module": "NT.Combinatorics.DickeyRosenberg.Main",
+  "theorem_names": [
+    "DickeyRosenberg.conjecture14"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

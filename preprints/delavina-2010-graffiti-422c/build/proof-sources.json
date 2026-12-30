@@ -1,0 +1,34 @@
+{
+  "number": "056",
+  "declaration": "W422.C.conjecture422c_false",
+  "toolchain": "leanprover/lean4:v4.29.1",
+  "archive_build_sha256": "045fee80ebc2e2cec9fc8a5a727352307a60448969f0ecd2c4d35bb42019a285",
+  "archive_statement_note_sha256": "742227640f84a6aa5e73ea7cfe22850edd686194bc1f22a3ecb26074fcb126f2",
+  "archive_exit_code": 0,
+  "archive_markers": {
+    "sorry": 0,
+    "admit": 0,
+    "Admitted": 0,
+    "axiom_declarations": 0
+  },
+  "source_root": "../../../lean",
+  "current_receipt": "build-receipt.json",
+  "sources": {
+    "Witness/Pattern.lean": {
+      "archive_sha256": "900a9d3dd7c753cc6f2dcd37fe6d5599943fd1eb6cd1b35687406aad0594cb4e",
+      "file": "NT/Shared/Graffiti422/Pattern.lean"
+    },
+    "Witness/Statement.lean": {
+      "archive_sha256": "39f4036686ff5b5313a37b712254c1465e4349c6270d7583e2658214beb48db9",
+      "file": "NT/Shared/Graffiti422/Statement.lean"
+    },
+    "Witness/Structure.lean": {
+      "archive_sha256": "107aba12c930a29c322bfa32fe9ba2622eaea4c81454ffc2c9a0c1deb7470e3e",
+      "file": "NT/Shared/Graffiti422/Structure.lean"
+    },
+    "Witness.lean": {
+      "archive_sha256": "1afd8af464ca2d7d99f3264b587d9dc497f52ab2be3745ef21e974006a384b05",
+      "file": "NT/GraphTheory/Graffiti422C.lean"
+    }
+  }
+}

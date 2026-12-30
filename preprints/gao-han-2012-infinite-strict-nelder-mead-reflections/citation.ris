@@ -1,0 +1,9 @@
+TY  - UNPB
+AU  - Tariq, Najam
+TI  - Endless Nelder–Mead reflections on a smooth strongly convex function
+PY  - 2026
+DA  - 2026/12/06
+AB  - A regular tetrahedron in three dimensions can follow the direct reflection branch of the ordinary Nelder–Mead method forever. We choose a sequence of face reflections whose visited vertices are isolated in the visited set. Disjoint smooth perturbations realize the strict comparisons without destroying strong convexity. The simplex retains diameter one, its best vertex stays fixed, and the objective has nonzero gradient at that vertex.
+KW  - Optimization
+N1  - Manuscript 048 in najam-tariq/math
+ER  -

@@ -1,0 +1,65 @@
+{
+  "number": "029",
+  "title": "Local vanishing without global Čech comparison in Serre’s FAC",
+  "source": "source/main.tex",
+  "pdf": "../paper.pdf",
+  "source_sha256": "a52cc0230400990fb56c328f058b25bc2b08276c42dbc10001234e530e6af48c",
+  "pdf_sha256": "3607cda9f30e1cb218944f891e865f8e1d43ab1bf3cb496be58252f94c09af1e",
+  "compiler": "Tectonic 0.17.0",
+  "source_reference": "https://www.college-de-france.fr/media/jean-pierre-serre/UPL5435398796951750634_Serre_FAC.pdf#page=27",
+  "locator": "§29, p. 222, Theorem 1, Remark (1); simplices as in §19, p. 212",
+  "evidence": [
+    {
+      "file": "20261205-ten-distinct-papers-serre-pair-block-disproof.md",
+      "sha256": "0b74e1b468fc305b5f21879354d329506f240397bbf9ea96866423fc0a5f3de4"
+    },
+    {
+      "file": "20261204-new-1001-serre-fac-cover-source.md",
+      "sha256": "fab41ec6c49679be3d44e7bcd13ee5bc0edcb25b00e19bed7fe788062f720bb4"
+    },
+    {
+      "file": "20261205-ten-distinct-papers-serre-pair-block-audit.md",
+      "sha256": "0b2ebcbf172d0ed14f736c10444a90e23c67ec727900bca264c8a3c0471eecf0"
+    }
+  ],
+  "pages": 4,
+  "archive_source_sha256": "8afdf16d5c079cec791142cf80d168bd04bc7ed718255422114e2625aee95ec3",
+  "archive_pdf_sha256": "51b97803b11352d40bafbaa8ce25b20fdf60b98cec35c1c58a5bc20e32c09ba8",
+  "proof_summary": {
+    "source": "../../../reasoning_traces/cech-cover.tex",
+    "source_sha256": "a4517d82da106c9c4f63b076eefc2c4ce9a127bcb4d985e4e18d29793c5547c4",
+    "pdf": "../../../reasoning_traces/cech-cover.pdf",
+    "pdf_sha256": "263f48aad58e077fdc0bb881c2b5e616209f82c7540b653548bbacbd843c09a3",
+    "research_record": "../evidence/20261205-ten-distinct-papers-serre-pair-block-disproof.md",
+    "declaration": "SerreFAC.contreexemple_FAC_29"
+  },
+  "proof_sources": {
+    "file": "proof-sources.json",
+    "sha256": "996052ff86c67b43b13321f6fdfcbdb08bbbd46707ea99766fb7eb5a6ad8419b",
+    "count": 39
+  },
+  "authors": [
+    "Najam Tariq"
+  ],
+  "subject": "Algebraic geometry",
+  "abstract": "We construct a Hausdorff space with the constant integer sheaf and an open cover satisfying the proposed weakening of the Čech comparison criterion. On each fixed original intersection, the positive-degree classes vanish under refinement. Nevertheless the third cohomology of the original cover is zero while a global degree-three class survives. An uncountable family of pair blocks prevents simultaneous elimination.",
+  "question": "Can the cover hypothesis in Serre’s comparison theorem be replaced by elementwise vanishing on every fixed intersection?",
+  "outcome": "Local vanishing can miss a global class in degree three.",
+  "result_type": "Counterexample",
+  "source_name": "Jean-Pierre Serre (1955), Section 29",
+  "citations": {
+    "citation.bib": "8cf79fc89a3d2733c96914e2bf6373d6b022bddd1808adf4fa01b7e9787fec62",
+    "citation.ris": "565d9b8aa3bf0ea1dc0d3f67771bb570cc31e6968fafaacbe891c9db151786e8"
+  },
+  "proof_date": "2026-12-05",
+  "date_record": {
+    "date": "2026-12-05",
+    "basis": "original research note",
+    "source": "../evidence/20261205-ten-distinct-papers-serre-pair-block-disproof.md",
+    "note": "Dated proof manuscript.",
+    "record_timestamp": "2026-12-05T06:10:40-08:00",
+    "scope": "Historical record of the argument, not a publication date or an independent timestamp certification."
+  },
+  "external_hypotheses": "The sheaf and annulus comparison data, the change-of-order comparison and the direct-limit description of Čech cohomology.",
+  "coverage": "conditional"
+}

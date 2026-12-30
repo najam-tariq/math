@@ -1,0 +1,225 @@
+{
+  "number": "052",
+  "declaration": "FeigenbaumSpatial.spatial_obstruction",
+  "toolchain": "leanprover/lean4:v4.29.1",
+  "archive_build_sha256": "6e1e05a504d6cd37b16a6643d9c4eabea38a30382678a965cfd10bb5123eff81",
+  "archive_statement_note_sha256": "a722085b4e20162df422fa6ce3d160a33dec52f4b63a32090dac466fb6169175",
+  "archive_exit_code": 0,
+  "archive_markers": {
+    "sorry": 0,
+    "admit": 0,
+    "Admitted": 0,
+    "axiom_declarations": 0
+  },
+  "source_root": "../../../lean",
+  "current_receipt": "build-receipt.json",
+  "sources": {
+    "Witness/AffineShape.lean": {
+      "archive_sha256": "860421ed024010b6fed170c55c3a0744271b465a32635a861590821bc941d986",
+      "file": "NT/DynamicalSystems/SpatialUniversality/AffineShape.lean",
+      "note_lines": [
+        13
+      ]
+    },
+    "Witness/AlternatingLimit.lean": {
+      "archive_sha256": "0948220aeffb172c1eefbea2ce5cd29a64651d4c8f8a3ed4d0c5e2e458d8cb82",
+      "file": "NT/DynamicalSystems/SpatialUniversality/AlternatingLimit.lean",
+      "note_lines": [
+        14
+      ]
+    },
+    "Witness/AlternatingRoots.lean": {
+      "archive_sha256": "eb1ab5d3eb0563de9c2c6d3268f666f91f7a3a817ce24560498827700be7735f",
+      "file": "NT/DynamicalSystems/SpatialUniversality/AlternatingRoots.lean",
+      "note_lines": [
+        14
+      ]
+    },
+    "Witness/CubicBridge.lean": {
+      "archive_sha256": "9314b60a29e3e586daf45dc7d27f945fd251c78a81b48c1f2b7b6a85417ddb84",
+      "file": "NT/DynamicalSystems/SpatialUniversality/CubicBridge.lean",
+      "note_lines": [
+        11
+      ]
+    },
+    "Witness/EscapingGap.lean": {
+      "archive_sha256": "a6d34549636c4454239231c3ccf9b4405720d3dd94e909b1a3842f03ef68f395",
+      "file": "NT/DynamicalSystems/SpatialUniversality/EscapingGap.lean",
+      "note_lines": [
+        12
+      ]
+    },
+    "Witness/ExactModel.lean": {
+      "archive_sha256": "443c3f6a6e3b678c408bcfe8bfec5029286edf54cabf21fb123bcd02657808e1",
+      "file": "NT/DynamicalSystems/SpatialUniversality/ExactModel.lean",
+      "note_lines": [
+        11
+      ]
+    },
+    "Witness/FiniteExclusion.lean": {
+      "archive_sha256": "b71706b6d33e943b71cab60a3386711d90019de4730588d2e066887d7511d14c",
+      "file": "NT/DynamicalSystems/SpatialUniversality/FiniteExclusion.lean",
+      "note_lines": [
+        27
+      ]
+    },
+    "Witness/FirstHit.lean": {
+      "archive_sha256": "1de87a30e3d681f329679c75fa70c02a409362792e1b09215809e03a0f4cebf7",
+      "file": "NT/DynamicalSystems/SpatialUniversality/FirstHit.lean",
+      "note_lines": [
+        23
+      ]
+    },
+    "Witness/FirstParameter.lean": {
+      "archive_sha256": "809b2268f2c4d10501185c31ce9f8038c18f032396eb13a094e5149536ffa0c5",
+      "file": "NT/DynamicalSystems/SpatialUniversality/FirstParameter.lean",
+      "note_lines": [
+        25
+      ]
+    },
+    "Witness/HarmonicParameter.lean": {
+      "archive_sha256": "fd47a119c55b7e5ccc50bb50f49d0bc289e3147f563b1ac74ad9c79a8ef4b5d7",
+      "file": "NT/DynamicalSystems/SpatialUniversality/HarmonicParameter.lean",
+      "note_lines": [
+        26
+      ]
+    },
+    "Witness/LinearExtension.lean": {
+      "archive_sha256": "8b0557d7b3647fd539f25d8e325a859859404952fe1e5e009e789f93c6f324b4",
+      "file": "NT/DynamicalSystems/SpatialUniversality/LinearExtension.lean",
+      "note_lines": [
+        11
+      ]
+    },
+    "Witness/LiteralRoots.lean": {
+      "archive_sha256": "8ea0d8f22e135b5bf62c871aff9e37fffce4d1480c32360c8b8e84a8c16c14ab",
+      "file": "NT/DynamicalSystems/SpatialUniversality/LiteralRoots.lean",
+      "note_lines": [
+        27
+      ]
+    },
+    "Witness/ModelAttractor.lean": {
+      "archive_sha256": "be197e723d75ba5ea48136d42ac758454a17398d9f067d8e07d93a080495719b",
+      "file": "NT/DynamicalSystems/SpatialUniversality/ModelAttractor.lean",
+      "note_lines": [
+        12
+      ]
+    },
+    "Witness/ModelBands.lean": {
+      "archive_sha256": "0c7d1ce241e68d07aac9daf932f10ea842b3a281e83841aeb636e6cfabe997f1",
+      "file": "NT/DynamicalSystems/SpatialUniversality/ModelBands.lean",
+      "note_lines": [
+        12
+      ]
+    },
+    "Witness/MultiplicativeConjugacy.lean": {
+      "archive_sha256": "c1f3d35a9b4e61783655e41403620c3f6bb893f7428bb681c838cbc88fd1c458",
+      "file": "NT/DynamicalSystems/SpatialUniversality/MultiplicativeConjugacy.lean",
+      "note_lines": [
+        24
+      ]
+    },
+    "Witness/ParameterContraction.lean": {
+      "archive_sha256": "896901131f8e4dc3202a63d4bdc11df63cd296935d41a652a4c476bee69dcb56",
+      "file": "NT/DynamicalSystems/SpatialUniversality/ParameterContraction.lean",
+      "note_lines": [
+        25
+      ]
+    },
+    "Witness/PhysicalFences.lean": {
+      "archive_sha256": "b8651446a11a5181742be69ddd276e10b67240095307312b180612a5c4de334e",
+      "file": "NT/DynamicalSystems/SpatialUniversality/PhysicalFences.lean",
+      "note_lines": [
+        13
+      ]
+    },
+    "Witness/PhysicalReturns.lean": {
+      "archive_sha256": "ab72631d98bb74b2be0a34775e8f07aae5450ea1e5015a71f4bbd88d3babf3f2",
+      "file": "NT/DynamicalSystems/SpatialUniversality/PhysicalReturns.lean",
+      "note_lines": [
+        13
+      ]
+    },
+    "Witness/RegularConjugacy.lean": {
+      "archive_sha256": "31cbb8e3b4579e622543121e7b4649249f86e103ad02bf1b057bf023d9d6923c",
+      "file": "NT/DynamicalSystems/SpatialUniversality/RegularConjugacy.lean",
+      "note_lines": [
+        24
+      ]
+    },
+    "Witness/ReturnTower.lean": {
+      "archive_sha256": "2493acb9847bbbe5f9a6c21d29366529f1e8615cafd8124b624815aedb2124c5",
+      "file": "NT/DynamicalSystems/SpatialUniversality/ReturnTower.lean",
+      "note_lines": [
+        23
+      ]
+    },
+    "Witness/SpatialBands.lean": {
+      "archive_sha256": "38714d6b06efda49e355324d8af97e16caceb71cadc884c82b818456b19474e2",
+      "file": "NT/DynamicalSystems/SpatialUniversality/SpatialBands.lean",
+      "note_lines": [
+        12
+      ]
+    },
+    "Witness/SpatialObstruction.lean": {
+      "archive_sha256": "01ed34e84e59bb2d4df3b0930cc4ba65016c85ac22ab593e23f294bfea7ad634",
+      "file": "NT/DynamicalSystems/SpatialUniversality/SpatialObstruction.lean",
+      "note_lines": [
+        7
+      ]
+    },
+    "Witness/Statement.lean": {
+      "archive_sha256": "1600c2960ec02e63812eab1b2839ebc2af2844694be89f445db7982a15784446",
+      "file": "NT/DynamicalSystems/SpatialUniversality/Statement.lean",
+      "note_lines": [
+        22
+      ]
+    },
+    "Witness/Stationarity.lean": {
+      "archive_sha256": "e39363b2f2824d3410cc8b99bd1b4d24bca25a07ad791a3a9c8346ea9282237a",
+      "file": "NT/DynamicalSystems/SpatialUniversality/Stationarity.lean",
+      "note_lines": [
+        22
+      ]
+    },
+    "Witness/TerminalShape.lean": {
+      "archive_sha256": "9f3d163d14c17a1d520d74620552aa5e3514f160d08fb05f9a00cc19e037bd62",
+      "file": "NT/DynamicalSystems/SpatialUniversality/TerminalShape.lean",
+      "note_lines": [
+        13
+      ]
+    },
+    "Witness/TilePrimitive.lean": {
+      "archive_sha256": "eb765b7692b8600bee96cdc6affe4c37c80fa92caaab09fa39363c77b78efed7",
+      "file": "NT/DynamicalSystems/SpatialUniversality/TilePrimitive.lean",
+      "note_lines": [
+        11
+      ]
+    },
+    "Witness/TileRigidity.lean": {
+      "archive_sha256": "2e0d8d8cd16ad5dd6dd7f1e6782495aada0b85b7b5cab5208c38c4054f78be34",
+      "file": "NT/DynamicalSystems/SpatialUniversality/TileRigidity.lean",
+      "note_lines": [
+        11
+      ]
+    },
+    "Witness/TileSeries.lean": {
+      "archive_sha256": "fd49a48779184d7407f0e6baf439f82e4ee2e12e1cf18c4ae720cdbbd9ac38e7",
+      "file": "NT/DynamicalSystems/SpatialUniversality/TileSeries.lean",
+      "note_lines": [
+        11
+      ]
+    },
+    "Witness/TileSlope.lean": {
+      "archive_sha256": "c49f3775e8d2f8515db82041212f99930923abd445614ce9671dbbd7e5b38676",
+      "file": "NT/DynamicalSystems/SpatialUniversality/TileSlope.lean",
+      "note_lines": [
+        11
+      ]
+    },
+    "Witness.lean": {
+      "archive_sha256": "1d0bb1523d02cf4f7b265f58b4bf26a1dd72fbd888c638af649d5d272a93f0f0",
+      "file": "NT/DynamicalSystems/SpatialUniversality.lean"
+    }
+  }
+}

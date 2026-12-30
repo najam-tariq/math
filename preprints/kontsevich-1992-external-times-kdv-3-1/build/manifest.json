@@ -1,0 +1,65 @@
+{
+  "number": "020",
+  "title": "A quintic counterexample to Kontsevich’s external-time KdV conjecture",
+  "source": "source/main.tex",
+  "pdf": "../paper.pdf",
+  "source_sha256": "b156c9947458b838440aa64408ccaafc2af3ee1bf826a6b431b710e593df52a1",
+  "pdf_sha256": "593b6be5415d28568fed8a9bc8b78fdf84fbaf06b56d9c45941beeb3046c7583",
+  "compiler": "Tectonic 0.17.0",
+  "source_reference": "https://www.ihes.fr/~maxim/TEXTS/Intersection%20theory%20and%20Airy%20function.pdf#page=12",
+  "locator": "p. 12, §3.4, Conjecture 3.1; printed p. 3 gives the external-time normalization",
+  "evidence": [
+    {
+      "file": "20261205-new-1001-kontsevich-external-kdv-proof.md",
+      "sha256": "36ad2f281b9a6d53435e631d02d53efb5a8b399494b31d82db0b4f886e74fe6b"
+    },
+    {
+      "file": "20261205-new-1001-kontsevich-airy-source.md",
+      "sha256": "ae1e26774b31046124c9558577fdd0262636d6f1154397528892a073e8cfbdcb"
+    },
+    {
+      "file": "20261205-new-1001-kontsevich-airy-prior-art.md",
+      "sha256": "0dfcf5ca8692a528d34ce5c6b0005528b9d59838660dbb4898932e0c307a6add",
+      "archive_digest": "b9f9e6adfb3893097a41b2618e65feed9a8e431333228536dcfb59fe4e55ae65"
+    }
+  ],
+  "pages": 2,
+  "archive_source_sha256": "182edc9172dfc0640b4d40ebe39ec33863cca28ce81680f5ef70474a937a40cb",
+  "archive_pdf_sha256": "6cbce6f8cda8a6636ef07b8e5b4b7edee10eaf9867470a6ff012f6a531279e41",
+  "proof_summary": {
+    "source": "../../../reasoning_traces/external-times.tex",
+    "source_sha256": "63b4f3d33c38b2dbd704b1704df6f9ab0c7176e0a6966605631acd1016a291ca",
+    "pdf": "../../../reasoning_traces/external-times.pdf",
+    "pdf_sha256": "bce0261d339405fc25412ced1983fc9d81b272cb4cd8d704c0087a7adcbf8539",
+    "research_record": "../evidence/20261205-new-1001-kontsevich-external-kdv-proof.md",
+    "declaration": "KontsevichExternal.kontsevich31_pure_quintic_refutation"
+  },
+  "proof_sources": {
+    "file": "proof-sources.json",
+    "sha256": "46ad14ab5330ad84c3da1d22f5b71f87a3efc489b2fabdc7636a96fdb1a8dc01",
+    "count": 53
+  },
+  "authors": [
+    "Najam Tariq"
+  ],
+  "subject": "Mathematical physics",
+  "abstract": "We fix a purely quintic potential and regard the independent external times as the variables of the KdV hierarchy. Pairing entries of two fifth traces gives an exact Gaussian moment formula. The resulting expansion through weight five contributes a coefficient of nine to the first KdV residual. Terms of higher weight cannot cancel it. This calculation is independent of the potential-time test.",
+  "question": "With the potential fixed, does the matrix Airy series satisfy the KdV hierarchy in the independent external times?",
+  "outcome": "A purely quintic potential violates the external-time identity.",
+  "result_type": "Counterexample",
+  "source_name": "Maxim Kontsevich (1992), Conjecture 3.1",
+  "citations": {
+    "citation.bib": "5f9d30f060385a65bc766e7ed0fcf17a9d25f162441caea85017c7ab4e49df0e",
+    "citation.ris": "4f97f2cd38740d21c7a3ef9e3bc35584a2e885c1583f864567d67e7bebeef065"
+  },
+  "proof_date": "2026-12-05",
+  "date_record": {
+    "date": "2026-12-05",
+    "basis": "recorded proof edit",
+    "source": "../evidence/20261205-new-1001-kontsevich-external-kdv-proof.md",
+    "note": "Dated proof manuscript.",
+    "record_timestamp": "2026-12-05T00:37:55-08:00",
+    "scope": "Historical record of the argument, not a publication date or an independent timestamp certification."
+  },
+  "coverage": "full-result"
+}

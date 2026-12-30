@@ -1,0 +1,14 @@
+{
+  "challenge_module": "ComparatorChallenges.Loewner",
+  "solution_module": "NT.PolynomialTheory.Loewner",
+  "theorem_names": [
+    "BBLLoewner.question41_false"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

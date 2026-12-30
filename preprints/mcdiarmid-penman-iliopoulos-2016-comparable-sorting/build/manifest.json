@@ -1,0 +1,74 @@
+{
+  "number": "065",
+  "title": "Linear extensions and comparable pairs: a sorting proof for balanced chains",
+  "source": "source/main.tex",
+  "pdf": "../paper.pdf",
+  "source_sha256": "fb7045c74c303e1389fe96257feb213fe3c7feed337ace99d531b3ce9a607179",
+  "pdf_sha256": "cfbde535e05fa427d2108b2655ca523f3b5a17341ee0da626e50d8ca0f0de9b7",
+  "compiler": "Tectonic 0.17.0",
+  "source_reference": "https://arxiv.org/pdf/1603.02901v2#page=21",
+  "locator": "Conjecture 13(a),(b), §7 (arXiv v2)",
+  "evidence": [
+    {
+      "file": "PROOF.md",
+      "sha256": "ec37e4bb4f73e4ad65ea9c6d982012e81c03841565cbdd79cf74d57b28e2525a"
+    },
+    {
+      "file": "record-f159.json",
+      "sha256": "e66d87027207d3b1ede7f65a6e0cc03a32ee556b631c425280353646583a5320",
+      "description": "Earlier sorting bound for the chain construction",
+      "archive_digest": "8ee72efba44ff3b80f0b8e01fceb2a3ba307a0cd630b704e3dedf2e5d3ae2233"
+    },
+    {
+      "file": "record-f162.json",
+      "sha256": "b7fae37a458382210ce9a0f774fd4a8e9f0b642853148e1c28e53b23c1cdb88c",
+      "description": "Sorting and interpolation check",
+      "archive_digest": "561889f2b18b045ea3e6b6e41d9d1026c63385f48f3f811c49154f6664549134"
+    },
+    {
+      "file": "record-f166.json",
+      "sha256": "f5f40d1209f5202a8d94fc77954c41aef5053dfc4b6ce5c0299faaf27340724d",
+      "description": "Separate check of the permanent bound",
+      "archive_digest": "8f624feeaa642e704016c0e7a4ed6bb286da46b042c0ff6e15223dc3f7126ce5"
+    }
+  ],
+  "pages": 2,
+  "archive_source_sha256": "2e4050ddca94ef27a30efcb68111163ce714f7f4108419d5e9c5a69f302e250b",
+  "archive_pdf_sha256": "53f2587cfb14d2d04989d24131bc53cf210ee1a2b8bed5bd0adb29491effd4d0",
+  "proof_summary": {
+    "source": "../../../reasoning_traces/sorting-posets.tex",
+    "source_sha256": "cfebf020847402fd5dba935f459350b96e79b840f57488cf05642ff1422c0865",
+    "pdf": "../../../reasoning_traces/sorting-posets.pdf",
+    "pdf_sha256": "ce026c7a3bc8af6f80aa9572dee477072c68999ce27d97b59f7294e75a200889",
+    "research_record": "../evidence/PROOF.md",
+    "declaration": "ComparableSorting.mcdiarmid_penman_iliopoulos_conjecture13"
+  },
+  "proof_sources": {
+    "file": "proof-sources.json",
+    "sha256": "640a47fc437a43624a84d8f75db2249d07474b0ac5d71608530b94530077efb4",
+    "count": 22
+  },
+  "authors": [
+    "Najam Tariq"
+  ],
+  "subject": "Combinatorics",
+  "abstract": "We determine the minimum number of linear extensions at the comparable-pair cap of a balanced union of chains. Equality characterizes that union up to isomorphism. The proof sorts a ranking by swapping a largest inversion and records the path of each rank through comparable positions. An injection into extensions and supported permutations gives a permanent bound and the corresponding limit for each fixed reciprocal density.",
+  "question": "Which posets minimize the number of linear extensions subject to an upper bound on the number of comparable pairs?",
+  "outcome": "At the stated cap the balanced union of chains uniquely minimizes the count up to isomorphism.",
+  "result_type": "Theorem",
+  "source_name": "McDiarmid, Penman and Iliopoulos (2016), Conjecture 13",
+  "citations": {
+    "citation.bib": "5709f471171cd4c7a04b0c0a5e31f6595ec1b8fb0944797c074a50e90d16f373",
+    "citation.ris": "2629b362b4633b45f723eba856f0ed50c8f95b71a5fd1d99383404f2bdd9e6bc"
+  },
+  "proof_date": "2026-12-03",
+  "date_record": {
+    "date": "2026-12-03",
+    "basis": "dated mathematical record",
+    "source": "../evidence/PROOF.md",
+    "note": "The general sorting argument, as opposed to the earlier three-chain special case.",
+    "record_timestamp": "2026-12-04T00:57Z",
+    "scope": "Historical record of the argument, not a publication date or an independent timestamp certification."
+  },
+  "coverage": "full-result"
+}

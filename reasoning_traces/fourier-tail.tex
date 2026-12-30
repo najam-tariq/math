@@ -1,0 +1,49 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\hypersetup{unicode=true,
+  pdftitle={Proof summary: A Fourier-tail correction in the Cohn–Elkies lifting problem},
+  pdfsubject={The omitted Fourier term cancels the proposed contradiction.},
+  pdfkeywords={Discrete geometry, mathematics, Lean 4}}
+\title{The linear term in the Fourier tail}
+\author{}
+\date{Proof summary for manuscript 014}
+\begin{document}
+\maketitle
+
+The putative contradiction compared two slopes. Write $s(t)=\sin^2(\pi t)$.
+The inversion estimate omitted a tail with leading term
+\[
+ \frac{s(t)^2-(8/15)s(t)^3}{\pi^2t^2}.
+\]
+The numerator has mean $3/8-(8/15)(5/16)=5/24$. Integrating the
+constant mode against $1-\cos(2\pi\epsilon t)$ with the displayed
+denominator gives $5\epsilon/12$ for positive $\epsilon$. The remaining
+integer frequencies contribute no linear term. Both slopes are thus
+$c+5/12$.
+
+\paragraph{What remains valid.}
+Under the stated derivative hypotheses any lift must satisfy
+$f(0)=\sum_{n\ne0}n\,g'_+(n)$. For the spline this gives $c+1/2$,
+which is positive at the proposed value of $c$. The test does not
+exclude that spline.
+
+A separate finite-difference trial forces its decaying seed to have
+one sign. The integral condition then forces the seed to vanish.
+This eliminates that construction, leaving the general lifting
+question undecided by the argument.
+
+\medskip
+\noindent\emph{Source.} \href{../preprints/cohn-elkies-2003-lifting/paper.pdf}{A Fourier-tail correction in the Cohn–Elkies lifting problem}.
+\end{document}

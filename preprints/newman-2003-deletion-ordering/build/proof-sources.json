@@ -1,0 +1,885 @@
+{
+  "number": "026",
+  "declaration": "Newman.Pairing.sampled_exact_reversal",
+  "toolchain": "leanprover/lean4:v4.29.1",
+  "archive_build_sha256": "c420c714d8411e6bac775aecaf53cde5603eb57b627f8b8ba9d88037c79541b4",
+  "archive_statement_note_sha256": "2bb6d796d9a968f098e9993547b9456eab095eae8713d967214b95d6d62171f4",
+  "archive_exit_code": 0,
+  "archive_markers": {
+    "sorry": 0,
+    "admit": 0,
+    "Admitted": 0,
+    "axiom_declarations": 0
+  },
+  "source_root": "../../../lean",
+  "current_receipt": "build-receipt.json",
+  "sources": {
+    "Witness/Arithmetic.lean": {
+      "archive_sha256": "93915a0ad60cc0dbeb544c90d9f86fade96ee09edd0dbd38222165aa6d83ec02",
+      "file": "NT/NetworkScience/DeletionOrdering/Arithmetic.lean"
+    },
+    "Witness/BarePairingCount.lean": {
+      "archive_sha256": "e7cbe9912acbd91fdfb7ab293a959bb6b265eabf05e148b149ea1f9262b6f612",
+      "file": "NT/NetworkScience/DeletionOrdering/BarePairingCount.lean",
+      "note_lines": [
+        23
+      ]
+    },
+    "Witness/BernoulliCountMoments.lean": {
+      "archive_sha256": "d60761c9a7a768b02fa1beffbfe2833bb7580ee4fa5de5700bac9298779aeef6",
+      "file": "NT/NetworkScience/DeletionOrdering/BernoulliCountMoments.lean",
+      "note_lines": [
+        28
+      ]
+    },
+    "Witness/Branching.lean": {
+      "archive_sha256": "348ec173f564759fa7f08cf2a9a9fc37b54a37cae79b67addfbe108d54f1fd53",
+      "file": "NT/NetworkScience/DeletionOrdering/Branching.lean",
+      "note_lines": [
+        6
+      ]
+    },
+    "Witness/BucketCount.lean": {
+      "archive_sha256": "09830cc2976d3251865640753e4371fcedb8d6e85d7f43603ec3ea39c68304b7",
+      "file": "NT/NetworkScience/DeletionOrdering/BucketCount.lean",
+      "note_lines": [
+        23
+      ]
+    },
+    "Witness/ColoredRetainedTrace.lean": {
+      "archive_sha256": "c65b48d3f7e1bff4997beec4331b3f822930245789ea4fbbea89b643dd486bcd",
+      "file": "NT/NetworkScience/DeletionOrdering/ColoredRetainedTrace.lean",
+      "note_lines": [
+        39
+      ]
+    },
+    "Witness/ColoredSubcriticalBound.lean": {
+      "archive_sha256": "abc07c193a1d3a9eaede7e7c331218787150eadbddb3cb1d2d790390bc3a0aa7",
+      "file": "NT/NetworkScience/DeletionOrdering/ColoredSubcriticalBound.lean",
+      "note_lines": [
+        39
+      ]
+    },
+    "Witness/ColoredTrace.lean": {
+      "archive_sha256": "0e2fb8df4b055dbe4e98cadb0732e6dad96d771dbc82d93a40f54cbf0bfe776b",
+      "file": "NT/NetworkScience/DeletionOrdering/ColoredTrace.lean",
+      "note_lines": [
+        39
+      ]
+    },
+    "Witness/ConditionalSimplicity.lean": {
+      "archive_sha256": "60f80506a250f6968e2efad926421a0e01a90a5b5f8f049b6122ce1353cb7dcf",
+      "file": "NT/NetworkScience/DeletionOrdering/ConditionalSimplicity.lean",
+      "note_lines": [
+        30
+      ]
+    },
+    "Witness/ConfigurationExplosion.lean": {
+      "archive_sha256": "b331b50dcc3d5e939b41e4b36b48dd3689475076624d19794345152281e4ccac",
+      "file": "NT/NetworkScience/DeletionOrdering/ConfigurationExplosion.lean",
+      "note_lines": [
+        18
+      ]
+    },
+    "Witness/ConfigurationGiant.lean": {
+      "archive_sha256": "c70c796c008c8952eb93befbf5cb0902eff6c50696984723fd9d27c7b828c8d1",
+      "file": "NT/NetworkScience/DeletionOrdering/ConfigurationGiant.lean",
+      "note_lines": [
+        17
+      ]
+    },
+    "Witness/ConfigurationGiantLimit.lean": {
+      "archive_sha256": "b3fd446db18fa90e3983dbf707c4c66dddd422a87d309edffa50e09ee4bd5e03",
+      "file": "NT/NetworkScience/DeletionOrdering/ConfigurationGiantLimit.lean",
+      "note_lines": [
+        17
+      ]
+    },
+    "Witness/ConfigurationProcess.lean": {
+      "archive_sha256": "b1643d91c23c75f7110071b1065c27a0e8a85402271b178f2a3068b053f4d290",
+      "file": "NT/NetworkScience/DeletionOrdering/ConfigurationProcess.lean",
+      "note_lines": [
+        17
+      ]
+    },
+    "Witness/ConfigurationQueue.lean": {
+      "archive_sha256": "941f6684d19495afe91337cc8d168d3f876d8472595b4b83c4b648e8c1bcf1c8",
+      "file": "NT/NetworkScience/DeletionOrdering/ConfigurationQueue.lean",
+      "note_lines": [
+        17
+      ]
+    },
+    "Witness/ConfigurationRun.lean": {
+      "archive_sha256": "5087c6d1620350366574e0a2801813912264d7ab3e401f1012b14413844f0472",
+      "file": "NT/NetworkScience/DeletionOrdering/ConfigurationRun.lean",
+      "note_lines": [
+        17
+      ]
+    },
+    "Witness/CountTailBalance.lean": {
+      "archive_sha256": "7a94641e72f116e4dea473806d27bd9006f48b57b0c7ac9f24fedab620865a34",
+      "file": "NT/NetworkScience/DeletionOrdering/CountTailBalance.lean",
+      "note_lines": [
+        28
+      ]
+    },
+    "Witness/Depth.lean": {
+      "archive_sha256": "5e32d1e37a7b3e2d0c67e763c0cefeb860bb99cf0a4457ca3548b96c067b2354",
+      "file": "NT/NetworkScience/DeletionOrdering/Depth.lean",
+      "note_lines": [
+        6
+      ]
+    },
+    "Witness/DirectSimplePhaseReversal.lean": {
+      "archive_sha256": "967ddc65790b506201b2082949c4a2b794b1704ceca66de9acd8b1c4160664fe",
+      "file": "NT/NetworkScience/DeletionOrdering/DirectSimplePhaseReversal.lean",
+      "note_lines": [
+        34
+      ]
+    },
+    "Witness/EmpiricalConcentration.lean": {
+      "archive_sha256": "5e1c85376d275eb6327a1fd36b7475a1cf0a5793bcb2c7dc430e2bc77f189d24",
+      "file": "NT/NetworkScience/DeletionOrdering/EmpiricalConcentration.lean",
+      "note_lines": [
+        15
+      ]
+    },
+    "Witness/Equation.lean": {
+      "archive_sha256": "8da5bc686c591f8671a038fb8dca252dc578e4d666c5b89b5f856b0b9e084bee",
+      "file": "NT/NetworkScience/DeletionOrdering/Equation.lean",
+      "note_lines": [
+        6
+      ]
+    },
+    "Witness/ExactPrescribedReversal.lean": {
+      "archive_sha256": "3b5ff58694c569a6aaf3079909fe9b9ae9284b5a04852a368b02c7fff6535686",
+      "file": "NT/NetworkScience/DeletionOrdering/ExactPrescribedReversal.lean",
+      "note_lines": [
+        20
+      ]
+    },
+    "Witness/ExplorationDrift.lean": {
+      "archive_sha256": "1a3670ccea5777ffc885f25e4c97df647310765ecfd4f741b0392c267bb312d6",
+      "file": "NT/NetworkScience/DeletionOrdering/ExplorationDrift.lean",
+      "note_lines": [
+        17
+      ]
+    },
+    "Witness/ExplosionComponents.lean": {
+      "archive_sha256": "a0a1d2330e1085c9a6b3ca078d1265ec28ad9710ac46d79b4c5da8bf673af328",
+      "file": "NT/NetworkScience/DeletionOrdering/ExplosionComponents.lean",
+      "note_lines": [
+        18
+      ]
+    },
+    "Witness/Exposure.lean": {
+      "archive_sha256": "5a445b8c98113468256eedddb88ef0cc3d3b07d138c96722dedc01b93233f01a",
+      "file": "NT/NetworkScience/DeletionOrdering/Exposure.lean",
+      "note_lines": [
+        8
+      ]
+    },
+    "Witness/FiniteAbsence.lean": {
+      "archive_sha256": "701bc2704f5ae44d103b1908a52e328012229db8313b8b84499c224b2d5889e5",
+      "file": "NT/NetworkScience/DeletionOrdering/FiniteAbsence.lean",
+      "note_lines": [
+        9
+      ]
+    },
+    "Witness/FiniteCuts.lean": {
+      "archive_sha256": "fb85319a3f56f2cbbc01456ebdaf1c066432660602c5fe140cd7d6788b337855",
+      "file": "NT/NetworkScience/DeletionOrdering/FiniteCuts.lean",
+      "note_lines": [
+        12
+      ]
+    },
+    "Witness/FixedCountComparison.lean": {
+      "archive_sha256": "1064883c31984728b5a8de5b40df5ca61734ab79357f84898d80b7615bfee4fb",
+      "file": "NT/NetworkScience/DeletionOrdering/FixedCountComparison.lean",
+      "note_lines": [
+        28
+      ]
+    },
+    "Witness/FixedCountPhaseReversal.lean": {
+      "archive_sha256": "9d97f340fd3706eebf33f769ab1fdabf9c56c7a77a47c3f7dea47f0219fae80f",
+      "file": "NT/NetworkScience/DeletionOrdering/FixedCountPhaseReversal.lean",
+      "note_lines": [
+        29
+      ]
+    },
+    "Witness/FixedOutsideRetention.lean": {
+      "archive_sha256": "3ed62ed1270c5c573bf21b20a2fc9280cdfe7ecedab7d0793edcd51e2f238b2b",
+      "file": "NT/NetworkScience/DeletionOrdering/FixedOutsideRetention.lean",
+      "note_lines": [
+        29
+      ]
+    },
+    "Witness/HypergeometricLimit.lean": {
+      "archive_sha256": "7db272f2b8c271b15401ec55d26ef9500c78585a8f683a87bba8c98a58fb3dba",
+      "file": "NT/NetworkScience/DeletionOrdering/HypergeometricLimit.lean",
+      "note_lines": [
+        14
+      ]
+    },
+    "Witness/HypergeometricMoving.lean": {
+      "archive_sha256": "470e708b7e648c874620b4a635ece74a9eb236832aff5f6fb488d4b75743109e",
+      "file": "NT/NetworkScience/DeletionOrdering/HypergeometricMoving.lean"
+    },
+    "Witness/HypergeometricSizes.lean": {
+      "archive_sha256": "1a8e253e1eebb4ab72a229242c85c50f49d0241c8280e8ba795213cd81bc25a7",
+      "file": "NT/NetworkScience/DeletionOrdering/HypergeometricSizes.lean",
+      "note_lines": [
+        26
+      ]
+    },
+    "Witness/IncidenceCardinality.lean": {
+      "archive_sha256": "24483d201676b596145bf1409cefcd9538609531b4c070b8482c6a9bef0a9fa4",
+      "file": "NT/NetworkScience/DeletionOrdering/IncidenceCardinality.lean",
+      "note_lines": [
+        23
+      ]
+    },
+    "Witness/IncidenceConnections.lean": {
+      "archive_sha256": "5d36209e42de499cfa1c49c65941d54240c2e57cc1fa5021e3cac2afe4ad5471",
+      "file": "NT/NetworkScience/DeletionOrdering/IncidenceConnections.lean",
+      "note_lines": [
+        23
+      ]
+    },
+    "Witness/IncidenceRoutes.lean": {
+      "archive_sha256": "45ceb76952a3a1e2165499da85ddb66f202cd6145ca11bd610b527945e940c2c",
+      "file": "NT/NetworkScience/DeletionOrdering/IncidenceRoutes.lean",
+      "note_lines": [
+        23
+      ]
+    },
+    "Witness/InternalDegreeLaw.lean": {
+      "archive_sha256": "639c0a3b97b9e10375a8710a6eac1ac1fa61488b83288318a88f67ca4bad8622",
+      "file": "NT/NetworkScience/DeletionOrdering/InternalDegreeLaw.lean",
+      "note_lines": [
+        15
+      ]
+    },
+    "Witness/InternalGraph.lean": {
+      "archive_sha256": "f37ac0864f3682bf82387ee77695cf63f0809d1173901174446128891aebd950",
+      "file": "NT/NetworkScience/DeletionOrdering/InternalGraph.lean",
+      "note_lines": [
+        15
+      ]
+    },
+    "Witness/InternalMatching.lean": {
+      "archive_sha256": "8fc485aaf9fe6fd1b32959b11ddfad6e86d99d7c5d67334a177ff05666519864",
+      "file": "NT/NetworkScience/DeletionOrdering/InternalMatching.lean",
+      "note_lines": [
+        14
+      ]
+    },
+    "Witness/InternalObservables.lean": {
+      "archive_sha256": "3a70696ade76bdc2d75fae57fa637be1c87d984c66226461f2cf381ac5b2ac48",
+      "file": "NT/NetworkScience/DeletionOrdering/InternalObservables.lean"
+    },
+    "Witness/InternalPatterns.lean": {
+      "archive_sha256": "12d010edc38d0cbf6e9ed839011a46dfda120ae2d0de1b2901920069f6a15599",
+      "file": "NT/NetworkScience/DeletionOrdering/InternalPatterns.lean",
+      "note_lines": [
+        14
+      ]
+    },
+    "Witness/InternalProfile.lean": {
+      "archive_sha256": "12632ee9a0f5c6a25e4434450594679aa22387d958ffbc58e0efa5771cd86744",
+      "file": "NT/NetworkScience/DeletionOrdering/InternalProfile.lean",
+      "note_lines": [
+        20
+      ]
+    },
+    "Witness/InternalSet.lean": {
+      "archive_sha256": "ba830a0dcbb56b7fec4a17c4f963d4a0edf3c48efdcf7fda933b2d44f5e866e4",
+      "file": "NT/NetworkScience/DeletionOrdering/InternalSet.lean",
+      "note_lines": [
+        14
+      ]
+    },
+    "Witness/LiteralLikelihoodComparison.lean": {
+      "archive_sha256": "562891025cb6dd9da0eaf1645be4265fd60cbedc39c00ecbd7df45f1955b0ccf",
+      "file": "NT/NetworkScience/DeletionOrdering/LiteralLikelihoodComparison.lean",
+      "note_lines": [
+        43
+      ]
+    },
+    "Witness/LocalError.lean": {
+      "archive_sha256": "c33608573dd44182a6fd11c7f2815b830d88aa8e1c6455e9e98712b495dd1bd6",
+      "file": "NT/NetworkScience/DeletionOrdering/LocalError.lean",
+      "note_lines": [
+        8
+      ]
+    },
+    "Witness/MatchingConcrete.lean": {
+      "archive_sha256": "576a1e9731ed93abb8897a6de01a1a2bc0da11b555587bdf1a6e12bf3d6aa22a",
+      "file": "NT/NetworkScience/DeletionOrdering/MatchingConcrete.lean",
+      "note_lines": [
+        11
+      ]
+    },
+    "Witness/MatchingDefectMoment.lean": {
+      "archive_sha256": "b50f82ff5a3dd4a54cff1adbac87ff7acf97599e7d11fb5bf24c84857f5d785b",
+      "file": "NT/NetworkScience/DeletionOrdering/MatchingDefectMoment.lean",
+      "note_lines": [
+        32
+      ]
+    },
+    "Witness/MatchingExpectation.lean": {
+      "archive_sha256": "11f054bc851f1bc05c9af1e94a9e13e3b0e62eae38535a332cdad7ddd56e586c",
+      "file": "NT/NetworkScience/DeletionOrdering/MatchingExpectation.lean",
+      "note_lines": [
+        11
+      ]
+    },
+    "Witness/MatchingExposure.lean": {
+      "archive_sha256": "747e0a985757769a16525b4483a9a3edce8e6b53496c1879f1536a6eeab65739",
+      "file": "NT/NetworkScience/DeletionOrdering/MatchingExposure.lean",
+      "note_lines": [
+        11
+      ]
+    },
+    "Witness/MatchingFiniteError.lean": {
+      "archive_sha256": "0d7e8731d2608969e783e7254dcc9b9162fd5d2a505567c128c2649cb817e24f",
+      "file": "NT/NetworkScience/DeletionOrdering/MatchingFiniteError.lean",
+      "note_lines": [
+        11
+      ]
+    },
+    "Witness/MatchingModel.lean": {
+      "archive_sha256": "ddb4cab4517316197bf9ca39e61d6889560f782ac3743d7bd0a1ca85eb1834d6",
+      "file": "NT/NetworkScience/DeletionOrdering/MatchingModel.lean",
+      "note_lines": [
+        11
+      ]
+    },
+    "Witness/MatchingPath.lean": {
+      "archive_sha256": "593e2e9da1438f7a74ac2e1172ef11606485486f888df08c51937a4ee79079e3",
+      "file": "NT/NetworkScience/DeletionOrdering/MatchingPath.lean",
+      "note_lines": [
+        12
+      ]
+    },
+    "Witness/MatchingRepairCounts.lean": {
+      "archive_sha256": "9d1027508a4a6b5d286e2b8459e00bdd66adcb9cb3e6fb4c5392cd96579b3e5e",
+      "file": "NT/NetworkScience/DeletionOrdering/MatchingRepairCounts.lean",
+      "note_lines": [
+        33
+      ]
+    },
+    "Witness/MatchingRepairGeometry.lean": {
+      "archive_sha256": "e59fdac121aae167a34fa844b80b5ae685f720fea1e749951b481dce624cb4a3",
+      "file": "NT/NetworkScience/DeletionOrdering/MatchingRepairGeometry.lean",
+      "note_lines": [
+        33
+      ]
+    },
+    "Witness/MatchingReveal.lean": {
+      "archive_sha256": "65775940e0fba291dde922c8207812b86f2b47cf653dd67530cab32118fe2fc2",
+      "file": "NT/NetworkScience/DeletionOrdering/MatchingReveal.lean",
+      "note_lines": [
+        11
+      ]
+    },
+    "Witness/MatchingSwitchWeights.lean": {
+      "archive_sha256": "716d315ac790fe59d6f1f00d53a2a3ad033915e8260eb7371866d26a7c897cec",
+      "file": "NT/NetworkScience/DeletionOrdering/MatchingSwitchWeights.lean",
+      "note_lines": [
+        32
+      ]
+    },
+    "Witness/MovingInternalDegree.lean": {
+      "archive_sha256": "9c204dbe2838605459ae622d541e1b7e4be6a1b1f9843e80d9f266892521aeb8",
+      "file": "NT/NetworkScience/DeletionOrdering/MovingInternalDegree.lean",
+      "note_lines": [
+        26
+      ]
+    },
+    "Witness/MovingPositiveCuts.lean": {
+      "archive_sha256": "bba9a31001c41a2c11bcfc9e3661dea0c89fe19c0ab8bf7f0d82288fd093ab66",
+      "file": "NT/NetworkScience/DeletionOrdering/MovingPositiveCuts.lean",
+      "note_lines": [
+        26
+      ]
+    },
+    "Witness/MovingPositiveMargins.lean": {
+      "archive_sha256": "4562da3f80717ddf75c4de3f87a941bf678c3d44c60d896b142b1f5960cda7ec",
+      "file": "NT/NetworkScience/DeletionOrdering/MovingPositiveMargins.lean",
+      "note_lines": [
+        26
+      ]
+    },
+    "Witness/MovingReferenceLimit.lean": {
+      "archive_sha256": "1d518ff6e07488b510406483d246be66736779ce01d0797f42df70fc7004b6f7",
+      "file": "NT/NetworkScience/DeletionOrdering/MovingReferenceLimit.lean",
+      "note_lines": [
+        36
+      ]
+    },
+    "Witness/MovingReferenceRounding.lean": {
+      "archive_sha256": "a18e1ac2d3870ebd23a2c35d37a18502264aaab4df3af3bf93d46ff5b448b869",
+      "file": "NT/NetworkScience/DeletionOrdering/MovingReferenceRounding.lean",
+      "note_lines": [
+        36
+      ]
+    },
+    "Witness/MovingSubcriticalRows.lean": {
+      "archive_sha256": "1d769933342cf087cb6e2cc9e64e134b6cdce1c6b83fd2f88f34958fad62451f",
+      "file": "NT/NetworkScience/DeletionOrdering/MovingSubcriticalRows.lean",
+      "note_lines": [
+        39
+      ]
+    },
+    "Witness/MovingTableMasks.lean": {
+      "archive_sha256": "f41ee1c57f203f227cbb33392d32eada8fa0ed01ef164ee3ce539781f6604923",
+      "file": "NT/NetworkScience/DeletionOrdering/MovingTableMasks.lean",
+      "note_lines": [
+        21
+      ]
+    },
+    "Witness/NearbySubcritical.lean": {
+      "archive_sha256": "a2b81a20ab094866d5cc3eacff9ed6692412ba2b41919a89d803098db0ab32ee",
+      "file": "NT/NetworkScience/DeletionOrdering/NearbySubcritical.lean",
+      "note_lines": [
+        26
+      ]
+    },
+    "Witness/NewmanFixedDesigns.lean": {
+      "archive_sha256": "ac36a32e967e5bfb0fd6f80e324e14bc2fa38b5680c0de6933e96c3958f3a3bd",
+      "file": "NT/NetworkScience/DeletionOrdering/NewmanFixedDesigns.lean",
+      "note_lines": [
+        29
+      ]
+    },
+    "Witness/NewmanWeightedConcentration.lean": {
+      "archive_sha256": "6242ec8686c6352ef3f122fb099cafb9fb8245360dd953be11391ef1db2c58bc",
+      "file": "NT/NetworkScience/DeletionOrdering/NewmanWeightedConcentration.lean",
+      "note_lines": [
+        24
+      ]
+    },
+    "Witness/NewmanWeightedGraph.lean": {
+      "archive_sha256": "ce606204aec58a8040c8c13a4b58b6c4ed16940ddf78e531b4364bc113ab1efa",
+      "file": "NT/NetworkScience/DeletionOrdering/NewmanWeightedGraph.lean",
+      "note_lines": [
+        26
+      ]
+    },
+    "Witness/OneTypeStep.lean": {
+      "archive_sha256": "aee91865954b2a5fd9d6bd308f04ef8f3b5ef573d22543e76ae1881fe345eaf8",
+      "file": "NT/NetworkScience/DeletionOrdering/OneTypeStep.lean",
+      "note_lines": [
+        17
+      ]
+    },
+    "Witness/PairBlockEquiv.lean": {
+      "archive_sha256": "90a12ce7b48a0016c8325678b392f32ebdad8cb64cf0038df9a817bb0b13256c",
+      "file": "NT/NetworkScience/DeletionOrdering/PairBlockEquiv.lean",
+      "note_lines": [
+        23
+      ]
+    },
+    "Witness/Pairing.lean": {
+      "archive_sha256": "5a6f0b2bd5b2376efc11154c74de9fca715b934324ec1a258d7641993376d9eb",
+      "file": "NT/NetworkScience/DeletionOrdering/Pairing.lean",
+      "note_lines": [
+        8
+      ]
+    },
+    "Witness/PathCuts.lean": {
+      "archive_sha256": "6180b6836c15103026d7806477b2765c13888c0a9b8a080950c7b12c5a9c7b9a",
+      "file": "NT/NetworkScience/DeletionOrdering/PathCuts.lean",
+      "note_lines": [
+        12
+      ]
+    },
+    "Witness/PoolLaw.lean": {
+      "archive_sha256": "36388659e0f28738e58c6615fa395a78b80666d4d989ea62dc3c69443359a903",
+      "file": "NT/NetworkScience/DeletionOrdering/PoolLaw.lean",
+      "note_lines": [
+        8
+      ]
+    },
+    "Witness/PositiveConditional.lean": {
+      "archive_sha256": "3dbad06a65d220230a91774b297037c5afd2630625f8013445d7f839c66d2e5c",
+      "file": "NT/NetworkScience/DeletionOrdering/PositiveConditional.lean",
+      "note_lines": [
+        20
+      ]
+    },
+    "Witness/PositiveGaps.lean": {
+      "archive_sha256": "b167f34e32db0206982bbf0b4fee3bf983e33a33089b3ddd89b4e4f4d2a6a2e8",
+      "file": "NT/NetworkScience/DeletionOrdering/PositiveGaps.lean",
+      "note_lines": [
+        20
+      ]
+    },
+    "Witness/PrescribedLiteralReversal.lean": {
+      "archive_sha256": "0be859a94e01a4e8dc0bd5ac121ac102a92c0bf82c8efd8ffe08990e72cca1bb",
+      "file": "NT/NetworkScience/DeletionOrdering/PrescribedLiteralReversal.lean",
+      "note_lines": [
+        44
+      ]
+    },
+    "Witness/Protocols.lean": {
+      "archive_sha256": "cb98cda20d0a372fc6f302c786473c855592a11573af4684b6814668d07ba4a9",
+      "file": "NT/NetworkScience/DeletionOrdering/Protocols.lean",
+      "note_lines": [
+        7
+      ]
+    },
+    "Witness/RetainedPath.lean": {
+      "archive_sha256": "bb3d7eb3d29f3b3e0121811c6bb63215929b253c256091255bbeb1efc13a1653",
+      "file": "NT/NetworkScience/DeletionOrdering/RetainedPath.lean",
+      "note_lines": [
+        12
+      ]
+    },
+    "Witness/Retention.lean": {
+      "archive_sha256": "afe2d1e519693dd27b88fb716bf4087526dd5ca3f09035f802484804acddd0a6",
+      "file": "NT/NetworkScience/DeletionOrdering/Retention.lean",
+      "note_lines": [
+        12
+      ]
+    },
+    "Witness/RetentionConcentration.lean": {
+      "archive_sha256": "bda1b44064b22edf3ceb7882bcca3bdcdaa0b85af055786c5a22fe4b03545efb",
+      "file": "NT/NetworkScience/DeletionOrdering/RetentionConcentration.lean",
+      "note_lines": [
+        20
+      ]
+    },
+    "Witness/RetentionFactorization.lean": {
+      "archive_sha256": "9ba25e411a53e2f333a5008ca5315f91cd43cf83df8e1fd918124bfc20a58363",
+      "file": "NT/NetworkScience/DeletionOrdering/RetentionFactorization.lean",
+      "note_lines": [
+        28
+      ]
+    },
+    "Witness/Reversal.lean": {
+      "archive_sha256": "2f143e6ddce01746883f299b65b629bad633a02f3c252d166628fd3defd06c9b",
+      "file": "NT/NetworkScience/DeletionOrdering/Reversal.lean"
+    },
+    "Witness/SampledDegreeLaw.lean": {
+      "archive_sha256": "7549efcd5b3111a33d54978e2f87a2311a41032867b11d228a304f4428de16d3",
+      "file": "NT/NetworkScience/DeletionOrdering/SampledDegreeLaw.lean",
+      "note_lines": [
+        37
+      ]
+    },
+    "Witness/SampledExactReversal.lean": {
+      "archive_sha256": "20fccad3e8336b58a006672e39111a5f9c545a14e09453b2cc2049f032acb39a",
+      "file": "NT/NetworkScience/DeletionOrdering/SampledExactReversal.lean",
+      "note_lines": [
+        43
+      ]
+    },
+    "Witness/SampledInternalDegree.lean": {
+      "archive_sha256": "3ce1a04da4f747cea8ad03bb005a20a3ca017459f124846e55756129d5efa3b1",
+      "file": "NT/NetworkScience/DeletionOrdering/SampledInternalDegree.lean",
+      "note_lines": [
+        41
+      ]
+    },
+    "Witness/SampledInternalProfile.lean": {
+      "archive_sha256": "1cb4be0b84da4a8b2d60f2cf8739de3b887076555ef64a4caa682479025e785e",
+      "file": "NT/NetworkScience/DeletionOrdering/SampledInternalProfile.lean",
+      "note_lines": [
+        41
+      ]
+    },
+    "Witness/SampledLiteralCoupling.lean": {
+      "archive_sha256": "00d3c792dce6b0f5501e4760b190ad1c8aeb0e6fa5ec02c68b69d1ae7c8d68ac",
+      "file": "NT/NetworkScience/DeletionOrdering/SampledLiteralCoupling.lean",
+      "note_lines": [
+        42
+      ]
+    },
+    "Witness/SampledLiteralCuts.lean": {
+      "archive_sha256": "77147bedb3b9751534c7ac4c9900afe8c0a9ba49a77ab58817c4f7e8331893a6",
+      "file": "NT/NetworkScience/DeletionOrdering/SampledLiteralCuts.lean",
+      "note_lines": [
+        42
+      ]
+    },
+    "Witness/SampledLiteralEstimates.lean": {
+      "archive_sha256": "6c738a038907114d62f832db7b3a7b6aa99ebc6f5bb7b670f21625ce4867c55a",
+      "file": "NT/NetworkScience/DeletionOrdering/SampledLiteralEstimates.lean",
+      "note_lines": [
+        43
+      ]
+    },
+    "Witness/SampledLiteralGood.lean": {
+      "archive_sha256": "2ab2e1a5f6687b8265ba882ff0a0d0f47b7e0bf5d1a3d09ad95d7329e4945462",
+      "file": "NT/NetworkScience/DeletionOrdering/SampledLiteralGood.lean",
+      "note_lines": [
+        43
+      ]
+    },
+    "Witness/SampledLiteralRates.lean": {
+      "archive_sha256": "d331896ab6145f420a90f9e4e94eee9d4a2ade00f525a0cee62a1ccad2d2f185",
+      "file": "NT/NetworkScience/DeletionOrdering/SampledLiteralRates.lean",
+      "note_lines": [
+        42
+      ]
+    },
+    "Witness/SampledLiteralTransfer.lean": {
+      "archive_sha256": "c34431ee2450ecf51894f1a80244a5b6cd9558341ed7c0789ee5b88bde9d3170",
+      "file": "NT/NetworkScience/DeletionOrdering/SampledLiteralTransfer.lean",
+      "note_lines": [
+        43
+      ]
+    },
+    "Witness/SampledMixingConcentration.lean": {
+      "archive_sha256": "7b6a90cbcfa0dd6d201148b285a1078d2c0fb3f6a6ae2d39b01e618d30044996",
+      "file": "NT/NetworkScience/DeletionOrdering/SampledMixingConcentration.lean",
+      "note_lines": [
+        37
+      ]
+    },
+    "Witness/SampledNegativeCuts.lean": {
+      "archive_sha256": "3798c8a0497601d65d97ac156b1f2fea543abb045d8ace03024c0ef7c137fd00",
+      "file": "NT/NetworkScience/DeletionOrdering/SampledNegativeCuts.lean",
+      "note_lines": [
+        39
+      ]
+    },
+    "Witness/SampledPhaseTransfer.lean": {
+      "archive_sha256": "3b15de1e5d2e1603c6ad91e592f32c8a1a641e842fe02417be8e79e41feb5816",
+      "file": "NT/NetworkScience/DeletionOrdering/SampledPhaseTransfer.lean",
+      "note_lines": [
+        38
+      ]
+    },
+    "Witness/SampledPositiveConditional.lean": {
+      "archive_sha256": "d6aaaaedf2e825422948aef037d1b35f95b1cd1d90a82ec5358fc6fee33e6159",
+      "file": "NT/NetworkScience/DeletionOrdering/SampledPositiveConditional.lean",
+      "note_lines": [
+        41
+      ]
+    },
+    "Witness/SampledPositiveCuts.lean": {
+      "archive_sha256": "51a49ba0fb60c7df37cfae7d59dee108d51f07b5a3392c7ff61689b98704b7f7",
+      "file": "NT/NetworkScience/DeletionOrdering/SampledPositiveCuts.lean",
+      "note_lines": [
+        41
+      ]
+    },
+    "Witness/SampledPositiveMargins.lean": {
+      "archive_sha256": "a8e76c313319c3ac2e74ea5fae3c34adf7b77ef0ced0334004c7819c77bc79e0",
+      "file": "NT/NetworkScience/DeletionOrdering/SampledPositiveMargins.lean",
+      "note_lines": [
+        41
+      ]
+    },
+    "Witness/SampledStubMargins.lean": {
+      "archive_sha256": "96885c78649442007b98fb0216269c8ecb0f5f10a14593e76428b1b1b6078b7b",
+      "file": "NT/NetworkScience/DeletionOrdering/SampledStubMargins.lean",
+      "note_lines": [
+        37
+      ]
+    },
+    "Witness/SampledWeightedLaws.lean": {
+      "archive_sha256": "0965e44b89ee0e9387e2afef2f1559be81997b6a6467f0a237f289dea7dcb573",
+      "file": "NT/NetworkScience/DeletionOrdering/SampledWeightedLaws.lean",
+      "note_lines": [
+        38
+      ]
+    },
+    "Witness/SimpleGraphMatchings.lean": {
+      "archive_sha256": "f92af28402a9d37a341df326d1fa991d2ad20195dd875451128ceb46cd420c3b",
+      "file": "NT/NetworkScience/DeletionOrdering/SimpleGraphMatchings.lean",
+      "note_lines": [
+        30
+      ]
+    },
+    "Witness/SimpleGraphWeightLaw.lean": {
+      "archive_sha256": "2e10d952efcbe8683a9b00ef92a71f94b851aa39e6ed91c9afec8cefd729438a",
+      "file": "NT/NetworkScience/DeletionOrdering/SimpleGraphWeightLaw.lean",
+      "note_lines": [
+        34
+      ]
+    },
+    "Witness/SiteConfigurationGiant.lean": {
+      "archive_sha256": "05b1e048062ca06725aec8ceb8ddc28652afb0b9e99742a1c622ff063a251c79",
+      "file": "NT/NetworkScience/DeletionOrdering/SiteConfigurationGiant.lean",
+      "note_lines": [
+        18
+      ]
+    },
+    "Witness/SourceStatement.lean": {
+      "archive_sha256": "11483a3e229efa3a0573f323b0535c7abe2023cb34f0f8df2517c6f1da2cb626",
+      "file": "NT/NetworkScience/DeletionOrdering/SourceStatement.lean",
+      "note_lines": [
+        7
+      ]
+    },
+    "Witness/SubcriticalLimit.lean": {
+      "archive_sha256": "fd9c8a32195dc9971516ff42e36c1da1c3e585767033ceca5f458242083ae73f",
+      "file": "NT/NetworkScience/DeletionOrdering/SubcriticalLimit.lean",
+      "note_lines": [
+        9
+      ]
+    },
+    "Witness/SubsetPatterns.lean": {
+      "archive_sha256": "dfae4d0b5ba0d9f29882a967a9e4a61a2268f785b9db75b6f9aca1b3701658e6",
+      "file": "NT/NetworkScience/DeletionOrdering/SubsetPatterns.lean",
+      "note_lines": [
+        14
+      ]
+    },
+    "Witness/SupercriticalCriterion.lean": {
+      "archive_sha256": "e5cf964db6daba92cf6b668c2a4bfac94fd712b0a05bc34d0bcdab1f4db0dc02",
+      "file": "NT/NetworkScience/DeletionOrdering/SupercriticalCriterion.lean",
+      "note_lines": [
+        15,
+        20
+      ]
+    },
+    "Witness/SupercriticalFiniteCuts.lean": {
+      "archive_sha256": "3d85561be12296ae4ea923c770cfa3b58dcc938d16555da8d656f91a4024d218",
+      "file": "NT/NetworkScience/DeletionOrdering/SupercriticalFiniteCuts.lean",
+      "note_lines": [
+        20
+      ]
+    },
+    "Witness/SupercriticalInput.lean": {
+      "archive_sha256": "6bbbfba664e5ffab168356445998f6e50bf93e414384ee3aef3ad2e4bb8ec375",
+      "file": "NT/NetworkScience/DeletionOrdering/SupercriticalInput.lean",
+      "note_lines": [
+        15
+      ]
+    },
+    "Witness/TableCutBounds.lean": {
+      "archive_sha256": "2bb1254cf7c41f6aefc381caca115f58d33d85375d8322e3f64282d85cd1cd90",
+      "file": "NT/NetworkScience/DeletionOrdering/TableCutBounds.lean"
+    },
+    "Witness/TableEntropy.lean": {
+      "archive_sha256": "121844e80ff11c28c8f1e66fb69059d3242728669074b160350e16ffb34e5e1a",
+      "file": "NT/NetworkScience/DeletionOrdering/TableEntropy.lean",
+      "note_lines": [
+        24
+      ]
+    },
+    "Witness/Tables.lean": {
+      "archive_sha256": "122479bc445ece17716a90e0842083f3841f6095decbf3f7b122496d2af5d004",
+      "file": "NT/NetworkScience/DeletionOrdering/Tables.lean",
+      "note_lines": [
+        5
+      ]
+    },
+    "Witness/UniformFixedCounts.lean": {
+      "archive_sha256": "3c51bc4af4ab44a013c3fc844f28f480958efd51bc77786896337c03df5b225a",
+      "file": "NT/NetworkScience/DeletionOrdering/UniformFixedCounts.lean",
+      "note_lines": [
+        28
+      ]
+    },
+    "Witness/UniformLaw.lean": {
+      "archive_sha256": "000c78c2161963ee6238ad71885e0139133f75ca1565900b0f161fd5c6c3930e",
+      "file": "NT/NetworkScience/DeletionOrdering/UniformLaw.lean"
+    },
+    "Witness/UniformStirling.lean": {
+      "archive_sha256": "ac56bd69b838baaed4d8562059032700394860410182a89be52a31212c0e5387",
+      "file": "NT/NetworkScience/DeletionOrdering/UniformStirling.lean",
+      "note_lines": [
+        24
+      ]
+    },
+    "Witness/WeightedEntropyExpansion.lean": {
+      "archive_sha256": "9da56fe3b1281552f6e4bc20542a83539df4333c80cc83ae1baebc6c7653b5d0",
+      "file": "NT/NetworkScience/DeletionOrdering/WeightedEntropyExpansion.lean",
+      "note_lines": [
+        24
+      ]
+    },
+    "Witness/WeightedFixedCoupling.lean": {
+      "archive_sha256": "bbf3a34938feb525542d45f1c1bbc0be69382a1f80f7bbaee052e5c0f33c26c8",
+      "file": "NT/NetworkScience/DeletionOrdering/WeightedFixedCoupling.lean",
+      "note_lines": [
+        29
+      ]
+    },
+    "Witness/WeightedLogMass.lean": {
+      "archive_sha256": "4ec792b6cb2802326226ddc57719fe994bedfdcb1b7106a003de4e264ba9b6dc",
+      "file": "NT/NetworkScience/DeletionOrdering/WeightedLogMass.lean"
+    },
+    "Witness/WeightedMatchingLaw.lean": {
+      "archive_sha256": "c962453607fe854ef41beb6ba8a4e92aa8629d8265652c9192066b803c2c6159",
+      "file": "NT/NetworkScience/DeletionOrdering/WeightedMatchingLaw.lean",
+      "note_lines": [
+        21
+      ]
+    },
+    "Witness/WeightedNegativeCuts.lean": {
+      "archive_sha256": "6a4c972a4e012902fd080ae543c403c3afefeff9bd4c2a35fedfc8f7aec59491",
+      "file": "NT/NetworkScience/DeletionOrdering/WeightedNegativeCuts.lean",
+      "note_lines": [
+        26
+      ]
+    },
+    "Witness/WeightedPartnerBound.lean": {
+      "archive_sha256": "ad2f124ff34c4be0fed63018f7866d54f8cb2953f8807b463445c236462fdc86",
+      "file": "NT/NetworkScience/DeletionOrdering/WeightedPartnerBound.lean",
+      "note_lines": [
+        32
+      ]
+    },
+    "Witness/WeightedPhaseAverage.lean": {
+      "archive_sha256": "3c2dc83a0860764607504231a7204f97a5de594cfd24c1ad5e5bf87686c48962",
+      "file": "NT/NetworkScience/DeletionOrdering/WeightedPhaseAverage.lean",
+      "note_lines": [
+        26
+      ]
+    },
+    "Witness/WeightedPhaseReversal.lean": {
+      "archive_sha256": "4f917e4105ae51436bed31a4013c7e9fd1c1ecbcb86425ed5d90cf897a654195",
+      "file": "NT/NetworkScience/DeletionOrdering/WeightedPhaseReversal.lean",
+      "note_lines": [
+        26
+      ]
+    },
+    "Witness/WeightedRepairCounting.lean": {
+      "archive_sha256": "e233aa08e890ee63a8c6c2ad430219b2a7ac85df3e81c8fca3e41c325e114655",
+      "file": "NT/NetworkScience/DeletionOrdering/WeightedRepairCounting.lean",
+      "note_lines": [
+        33
+      ]
+    },
+    "Witness/WeightedSimplicityBound.lean": {
+      "archive_sha256": "112092ad02faaf6a6be003e71df3751039067bcb578f9ce76158e3109f522f82",
+      "file": "NT/NetworkScience/DeletionOrdering/WeightedSimplicityBound.lean",
+      "note_lines": [
+        33
+      ]
+    },
+    "Witness/WeightedTableConcentration.lean": {
+      "archive_sha256": "2ac00f0400ba5f2c2d34e164481237b8e64977d5eb9ae59c72097aa479466a92",
+      "file": "NT/NetworkScience/DeletionOrdering/WeightedTableConcentration.lean",
+      "note_lines": [
+        24,
+        36
+      ]
+    },
+    "Witness/WeightedTransfer.lean": {
+      "archive_sha256": "53d9192c747afca66026cc06839c76638d617ac05a7945658dbd2f909cb9af02",
+      "file": "NT/NetworkScience/DeletionOrdering/WeightedTransfer.lean",
+      "note_lines": [
+        26
+      ]
+    },
+    "Witness/WeightedTwoPairs.lean": {
+      "archive_sha256": "40da13858f95ee41c764b8409c5364cc923b8b08e5c630fe4b2c24eebb8bdbc7",
+      "file": "NT/NetworkScience/DeletionOrdering/WeightedTwoPairs.lean",
+      "note_lines": [
+        32
+      ]
+    },
+    "Witness.lean": {
+      "archive_sha256": "14965e446839bcd0f533af9cc0e3617ac013df28620df04e6d350bbde4ebae0d",
+      "file": "NT/NetworkScience/DeletionOrdering.lean"
+    }
+  }
+}

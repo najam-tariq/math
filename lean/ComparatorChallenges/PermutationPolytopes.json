@@ -1,0 +1,14 @@
+{
+  "challenge_module": "ComparatorChallenges.PermutationPolytopes",
+  "solution_module": "NT.RepresentationTheory.PermutationPolytopes.Statement",
+  "theorem_names": [
+    "PermutationPolytope.permutation_polytope_conjecture_5_2_false"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

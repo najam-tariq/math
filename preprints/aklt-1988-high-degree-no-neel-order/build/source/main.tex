@@ -1,0 +1,261 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\usepackage{longtable,booktabs,array,calc}
+\usepackage{graphicx,fvextra}
+\usepackage{xurl}
+\newsavebox{\ArchiveBox}
+\newcommand{\ArchiveFit}[1]{%
+  \sbox{\ArchiveBox}{$\displaystyle #1$}%
+  \ifdim\wd\ArchiveBox>\linewidth
+    \resizebox{0.98\linewidth}{!}{\usebox{\ArchiveBox}}%
+  \else\usebox{\ArchiveBox}\fi}
+\providecommand{\passthrough}[1]{#1}
+\makeatletter
+\providecommand*\pandocbounded[1]{#1}
+\makeatother
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\hypersetup{unicode=true,
+  pdftitle={Absence of Néel order in AKLT lattices of high degree and dimension},
+  pdfauthor={Najam Tariq},
+  pdfsubject={Néel order can fail at arbitrarily large dimension and degree.},
+  pdfkeywords={Mathematical physics, mathematics, Lean 4}}
+\title{Absence of Néel order in AKLT lattices of high degree and dimension}
+\author{Najam Tariq}
+\date{December 5, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We construct connected periodic bipartite lattices with arbitrarily high
+dimension and coordination number on which the stated AKLT model lacks Néel
+order. Replacing each coarse bond by a chain of regular pieces weakens
+transmission between cells without lowering the common degree. A coherent-state
+calculation controls correlations for frustration-free states. A separate
+estimate excludes squared macroscopic order for general algebraic ground states.
+\end{abstract}
+
+\paragraph{Question.}
+Does sufficiently large lattice dimension and coordination number force Néel order in the stated AKLT model?
+
+For every \(d\ge2\) the construction is a connected, simple, bipartite, \(\mathbb Z^d\)-periodic lattice of degree \(z=2d\) at \textbf{every} site, with spin \(s=z/2=d\) and the same maximum-spin projector on every bond of Eq. (4.1). Arbitrary valence-bond boundary conditions, including the authors' symmetry-breaking boundary spins, give zero bulk staggered magnetization and exponentially decaying spin correlations. Moreover the squared staggered magnetization per squared volume vanishes for every infinite-volume ground state, without assuming translation invariance or the vanishing of each bond energy separately. No spectral-gap assertion is needed to contradict the ordered phase.
+
+\section{A single-degree lattice with weak communication between its
+cells}\label{a-single-degree-lattice-with-weak-communication-between-its-cells}
+
+Start with the coarse lattice \(\mathbb Z^d\) and choose \(r\ge1\) such
+that \(3^r\ge8d+1\). For each coarse bond remove that bond and insert a
+chain of \(r\) identical, mutually disjoint finite pieces. A piece is
+\(K_{z,z}\) with a single edge removed. Its two endpoints of the removed
+edge, in opposite colors, serve as its two ports, each of degree
+\(z-1\). Connect the coarse sites at the two ends and the consecutive
+pieces by single edges, each using a port once. The original sites
+(hubs) now have one edge per original coarse bond, hence degree
+\(2d=z\). Both ports and every other site in every piece have degree
+exactly \(z\). Bipartition extends the coarse bipartition: passing
+through a piece changes color between its ports, and the connecting
+bonds also change color, so an entire chain changes color between hubs.
+The graph has finite cells under ordinary coarse translations. It is
+quasi-isometric to \(\mathbb Z^d\) (collapse the finite bond pieces, and
+note that the lengths of replacements are bounded at fixed \(d,r\)),
+with growth of degree \(d\). Even-sided coarse tori give finite
+translation-invariant bipartite periodic approximants with all these
+degrees. The model does not introduce low-spin sites, weakened bond
+coefficients, multiple edges, disconnected components, or couplings of
+growing range in the resulting graph.
+
+\section{Exact classical reduction, including boundary
+weights}\label{exact-classical-reduction-including-boundary-weights}
+
+Use the spin-polynomial realization: local spin \(s=z/2\) is the space
+of binary forms of degree \(z\), and the singlet on edge \(ij\) is the
+factor \(\Delta_{ij}=u_i v_j-v_i u_j\). On a pair of sites the map
+setting the two spinor variables equal is the nonzero equivariant
+projection onto the maximum spin \(z\), in its binary-form realization.
+Its kernel is exactly the multiples of \(\Delta_{ij}\) of bidegree
+\((z,z)\): the inclusion follows by substitution and both subspaces have
+dimension \((z+1)^2-(2z+1)=z^2\). The same criterion holds with
+arbitrary other variables by expansion in their coefficients. Distinct
+edge determinants are nonassociate irreducibles, so a state killed by
+all internal edge projectors on a finite graph is precisely
+\(Q\prod_{ij}\Delta_{ij}\), where the polynomial \(Q\) has degree
+\(z-\deg_{\Lambda}(i)\) at site \(i\). Conversely every such state is
+killed by the projectors. For a finite coarse box use all its hubs and
+complete all chains whose two hubs lie in the box. Then only boundary
+hubs can appear in \(Q\). This includes the finite-box VBS states with
+any boundary spinors and, by taking pure-state decompositions, any
+density matrix supported on the common kernel.
+
+Spin coherent states resolve the single-site identity with normalized
+measure \((2s+1)d\nu(n)\), where \(\nu\) is uniform on \(\mathbb S^2\).
+Evaluation of the spin polynomial on normalized spinors gives the
+coherent-state density. Each squared singlet factor contributes
+\((1-n_i\cdot n_j)/2\); a common normalization cancels in expectations.
+Stagger the directions by \(u_i=\epsilon_i n_i\) with
+\(\epsilon_i\in\{1,-1\}\) the bipartite sign. The law of \(u\) has
+density proportional to \[
+ D(u_{\partial})\prod_{ij\in E(\Lambda)}(1+u_i\cdot u_j),
+\] where \(D\) is a nonnegative weight only on boundary hubs, from
+\(|Q|^2\) or a nonnegative mixture of such weights. After conditioning
+on their directions, \textbf{any} such boundary weight disappears. This
+handles entangled as well as product quantum boundary choices. The
+probability density from a nonzero state is well-defined; the zero sets
+of the bond factors do not prevent the interior integrations.
+
+For completeness, the coherent-state symbol of \(S_i^a\), in the
+resolution of identity convention, is \((s+1)n_i^a\). Indeed the
+integral operator defined by
+\((2s+1)\int n^a|n\rangle\langle n|\,d\nu(n)\) transforms as spin 1,
+which occurs once in
+\(\operatorname{End}(\operatorname{Sym}^{2s}\mathbb C^2)\). The
+coefficient is \(1/(s+1)\) by pairing with \(S_i^a\) under trace and
+using \(\langle n|S_i^a|n\rangle=sn^a\), \(\int (n^a)^2d\nu=1/3\) and
+\(\operatorname{Tr}[(S_i^a)^2]=(2s+1)s(s+1)/3\). For distinct sites the
+symbols multiply. Therefore the staggered one-point spin expectation and
+the staggered two-point spin correlation for distinct sites are
+\((s+1)\mathbb E[u_i^a]\) and \((s+1)^2\mathbb E[u_i^a u_j^b]\),
+respectively. This argument uses the physical spin \(s=d\) at all sites.
+
+For a single piece, let \(L,R\) denote its classical port directions
+under the normalized law with just its internal bonds and no external
+ones. Rotational invariance gives \(\mathbb EL=\mathbb ER=0\) and
+\(\mathbb E[L_aR_b]=c\delta_{ab}\), where \(c=\mathbb E[L\cdot R]/3\)
+satisfies \(|c|\le1/3\). Integrating the piece and both connecting bonds
+thus replaces their factor by \[
+ \mathbb E[(1+u\cdot L)(1+R\cdot v)]=1+c\,u\cdot v.
+\] This calculation works with an incoming factor \(1+b\,u\cdot L\),
+giving the same formula with \(c\) replaced by \(bc\). Hence a chain of
+\(r\) pieces gives the \textbf{exact} coarse bond weight
+\(1+\gamma u\cdot v\), \(\gamma=c^r\), \(|\gamma|\le3^{-r}\). In
+particular the bound is independent of how strongly the vertices of an
+individual dense piece correlate. Integrating all chains leaves this
+same coarse lattice model with whatever boundary-hub weight was present.
+Given the hub directions, the interiors of distinct chains are
+conditionally independent, and each chain depends only on its two
+endpoint hubs.
+
+\section{Boundary order and long-range correlations are
+absent}\label{boundary-order-and-long-range-correlations-are-absent}
+
+In the coarse model, changing one neighbor direction in the conditional
+law of a hub changes that law in total variation by at most
+\(b=2|\gamma|/(1-|\gamma|)\). To check this, absorb all other
+conditional factors into a probability \(\lambda\), and compare the two
+multipliers \(f_w(u)=1+\gamma u\cdot w\). Each normalizer is at least
+\(1-|\gamma|\) and \(\|f_w-f_{w'}\|_\infty\le2|\gamma|\). Normalizing
+inside the total variation norm gives the stated bound. Thus
+\(q=2d b\le4d/(3^r-1)\le1/2\).
+
+Here is the resulting comparison without a uniform-boundary assumption.
+For two specified choices of fixed directions on the boundary of a
+finite hub domain, start the two hub Gibbs laws in any coupling. Update
+a uniformly chosen free hub in both copies by maximal coupling of its
+conditional laws. Each marginal stays stationary, and at an updated hub
+the probability of disagreement is at most \(b\) times the sum of
+disagreement probabilities at neighboring free hubs plus \(b\) for each
+differing fixed neighbor; use a telescoping change of one neighbor at a
+time. Average over update sites. If \(C\) is the free-site matrix with
+entries \(b\) on neighbor pairs and 0 otherwise, and \(a\) is the vector
+of boundary contributions, the resulting disagreement vector is bounded
+iteratively by the affine map \(p\mapsto(1-1/N)p+(Cp+a)/N\) for \(N\)
+free sites. Its linear part has row sum at most \(1-(1-q)/N<1\). In the
+limit of the bound, it gives \(\sum_{k\ge0}C^k a\). Paths in this sum
+must reach a differing fixed site, so at distance at least \(R\) the
+bound is \(\sum_{k\ge R}q^k=q^R/(1-q)\). The same argument allows
+additional fixed spins inside the domain, with distance to the set where
+the fixed values differ. Marginals on a finite set are bounded by
+summing these individual disagreement probabilities. This proves
+boundary independence in the limit of increasing boxes; arbitrary
+mixtures over boundary spins give the same limit.
+
+It also proves exponential decay for covariance of bounded functions of
+two disjoint finite hub sets: condition on the second set and compare
+any two fixed values there while holding the exterior boundary fixed,
+then use the bound just proved and integrate. In the limit, the hub law
+is rotationally invariant, because rotating the boundary produces the
+same local limits. It follows that all single directions have zero
+expectation. Distinct chain interiors are independent given the hubs,
+and their bounded conditional means use only the two endpoints of their
+chain. The same covariance estimate therefore bounds two-point functions
+involving gadget vertices, after replacing each vertex in a separate
+chain by its conditional mean on those endpoints. Pairs in the same
+chain stay within a fixed distance at fixed \(d,r\) and can be bounded
+by 1. This proves zero staggered magnetization and exponential decay of
+staggered spin correlations in \textbf{every} infinite state satisfying
+zero expectation of every bond projector, including all limits of
+symmetry-breaking VBS boundary choices in the paper. Indeed restrictions
+of such a state have the kernel support and boundary mixture described
+in §2. Exponential decay is for fixed \(d,r\); no uniform estimate in
+dimension is needed.
+
+\section{No squared macroscopic order even for ground states not
+assumed frustration
+free}\label{no-squared-macroscopic-order-even-for-ground-states-not-assumed-frustration-free}
+
+Let \(\omega\) be any infinite-volume algebraic ground state, with
+\(\omega(A^*[H,A])\ge0\) for local \(A\). If \(\Lambda\) is a finite
+vertex set, write \(H_\Lambda\) for its internal edge projectors and
+\(H_\partial\) for crossing edge projectors. Choose a unit vector
+\(\psi\) in the kernel of \(H_\Lambda\) (take the bond-product
+polynomial times any nonzero completion of its local degrees). Apply the
+ground-state inequality to the local operators
+\(A_j=|\psi\rangle\langle j|\), one per orthonormal basis vector on
+\(\Lambda\), and sum. Edges entirely outside commute with these
+operators, \(\sum_jA_j^*A_j=I\), and the replacement sends \(H_\Lambda\)
+to zero. Since each crossing projector is between 0 and \(I\), its image
+under the unital replacement map also is. Consequently \[
+ 0\le\omega(H_\Lambda)\le\omega(H_\Lambda+H_\partial)\le |E_\partial|.
+\] In particular every translation-invariant ground state is frustration
+free: boxes consisting of complete cells have \(O(N^{d-1})\) crossing
+edges, whereas each periodic edge type occurs \(\asymp N^d\) times, with
+nonnegative constant expectation on its orbit. Also every weak-star
+limit of averages of translates of \(\omega\) over coarse boxes is
+translation invariant and still a ground state, since the defining
+inequality is linear, local and translation invariant. Such limits exist
+by compactness of the state space.
+
+For a fixed spin component \(a\), let \(M_N\) be the spatial average of
+the signed spins \(\epsilon_i S_i^a\) over a box of cells of side \(N\).
+For fixed side \(L\), average the translates of \(M_L\) over the
+\(N\)-box, correcting the sign for coarse translations which exchange
+colors. The resulting operator differs from \(M_N\) in norm by \(o(1)\)
+as \(N\to\infty\) with \(L\) fixed: each cell away from an \(O(L)\)
+boundary layer is counted with the same weight, and spin norms and the
+cell size are fixed. In any state, the expectation of the square of an
+average of self-adjoint operators is at most the average of the
+expectations of their squares (expand the sum of squares of pairwise
+differences). Thus \[\ArchiveFit{
+ \limsup_{N\to\infty}\omega(M_N^2)
+ \le \sup_{\bar\omega}\bar\omega(M_L^2),
+}\] where the supremum is over cluster limits of those translation
+averages; the sign corrections vanish on the squares. All these limits
+are frustration free as just proved. Their one-point functions vanish
+and their staggered correlations decay exponentially by §3. Summing over
+pairs, including the bounded diagonal terms, gives
+\(\bar\omega(M_L^2)\le C_d/L^d\) uniformly in the limits, since each
+cell contains a fixed number of spins and the exponential in coarse
+distance is summable. Let \(L\to\infty\). This proves
+\(\lim_N\omega(M_N^2)=0\) for each Cartesian component. In particular
+neither a state with nonzero macroscopic staggered moment nor a
+symmetric mixture with positive squared staggered moment can realize a
+Néel phase in these examples.
+
+\section{Exact contradiction and
+scope}\label{exact-contradiction-and-scope}
+
+Since both \(d\) and the common degree \(z=2d\) tend to infinity in this family, no pair of universal sufficiently-large thresholds in the stated arbitrary-periodic-lattice clause can imply Néel order. The obstruction is a finite-cell lattice geometry effect: the dense pieces make the local degree large but the two-port transfer decays along each coarse bond. The result does not concern a separate claim restricted to the usual undecorated hypercubic lattice or to vertex-transitive graphs; neither restriction appears in the exact §4.1 clause. See \href{evidence/20261205-ten-distinct-papers-aklt-high-degree-audit.md}{separate source and prior-art audit}.
+
+\paragraph{Source.} \href{https://projecteuclid.org/journals/communications-in-mathematical-physics/volume-115/issue-3/Valence-bond-ground-states-in-isotropic-quantum-antiferromagnets/cmp/1104161001.pdf\#page=29}{Affleck, Kennedy, Lieb and Tasaki (1988), Section 4.1}.
+\href{../../reasoning_traces/decorated-lattice.pdf}{One-page proof summary.}
+
+\end{document}

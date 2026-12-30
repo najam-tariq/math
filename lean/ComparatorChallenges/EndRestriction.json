@@ -1,0 +1,14 @@
+{
+  "challenge_module": "ComparatorChallenges.EndRestriction",
+  "solution_module": "NT.Shared.EndRepresentations.Geometry",
+  "theorem_names": [
+    "FGEnds.not_end_restriction_injective"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

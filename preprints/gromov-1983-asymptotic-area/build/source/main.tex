@@ -1,0 +1,184 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\usepackage{longtable,booktabs,array,calc}
+\usepackage{graphicx,fvextra}
+\usepackage{xurl}
+\newsavebox{\ArchiveBox}
+\newcommand{\ArchiveFit}[1]{%
+  \sbox{\ArchiveBox}{$\displaystyle #1$}%
+  \ifdim\wd\ArchiveBox>\linewidth
+    \resizebox{0.98\linewidth}{!}{\usebox{\ArchiveBox}}%
+  \else\usebox{\ArchiveBox}\fi}
+\providecommand{\passthrough}[1]{#1}
+\makeatletter
+\providecommand*\pandocbounded[1]{#1}
+\makeatother
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\hypersetup{unicode=true,
+  pdftitle={Failure of asymptotic area minimization in hyperbolic three-space},
+  pdfauthor={Najam Tariq},
+  pdfsubject={A competitor with the same boundary costs a third of the area in the limit.},
+  pdfkeywords={Geometry, mathematics, Lean 4}}
+\title{Failure of asymptotic area minimization in hyperbolic three-space}
+\author{Najam Tariq}
+\date{December 4, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We exhibit a smooth embedded minimal surface whose area in large balls is
+asymptotically three times that of a competitor with exactly the same truncated
+boundary. Two catenoids with different waists share the same ideal circles.
+Pairing their nearby boundary curves by thin annuli preserves all six finite
+boundary circles while removing most of the area. The surface satisfies the
+stipulated growth condition.
+\end{abstract}
+
+\paragraph{Question.}
+Does the stated growth condition force a spanning minimal surface to minimize area asymptotically among competitors with the same truncated boundary?
+
+\section{The printed expectation}
+
+On \href{https://www.ihes.fr/~gromov/wp-content/uploads/2018/08/fillingRiemannianManifolds.pdf#page=110}{p.~110 of \S8.3}, Gromov predicts that all minimal varieties
+spanning \(V\) satisfy conditions (1) and (2). Condition (1) is a finite
+upper exponential growth requirement formulated as a lower limit.
+Condition (2) requires that, for each center on the variety and each
+\(\varepsilon>0\), every sufficiently large truncation have volume less
+than \(1+\varepsilon\) times that of every competitor spanning its
+truncated boundary. We construct a smooth, closed, embedded minimal
+two-variety in \(H^3\) satisfying (1). At one center, competitors with
+exactly the same truncated boundary have asymptotically one third of
+its area.
+
+\section{Two different waists and the same circles}
+
+Use hyperbolic Fermi coordinates \((r,z,\theta)\) about the axis, with
+metric \(dr^2+\cosh^2r\,dz^2+\sinh^2r\,d\theta^2\). Write \(P_s=\{z=s\}\)
+for the totally geodesic plane normal to the axis. Put
+\[
+ Q(r)=\sinh r\cosh r,\quad
+ p_b(r)=\frac{Q(b)}{\cosh r\sqrt{Q(r)^2-Q(b)^2}},\quad
+ h_b(r)=\int_r^\infty p_b(t)\,dt,\quad a_b=h_b(b).
+\]
+For every \(b>0\) the two graphs \(z=\pm(a_b-h_b(r))\), \(r\ge b\),
+form the classical spherical catenoid: the first integral of the
+rotational area integrand \(\sinh r\sqrt{1+\cosh^2r\,(z')^2}\) is
+\(\pm Q(b)\), and the two graphs join smoothly in the coordinate
+\(\sqrt{r-b}\). See \href{https://archive.intlpress.com/site/pub/files/_fulltext/journals/ajm/2019/0023/0002/AJM-2019-0023-0002-a004.pdf#page=8}{Wang, \S3}.
+
+The identity \(4Q(r)=e^{2r}-e^{-2r}\) gives
+\(Q(b+t)\ge e^{2t}Q(b)\). For \(t>0\),
+\[
+ 0<p_b(b+t)\le\frac{1}{\cosh b\sqrt{e^{4t}-1}}
+             \le\frac{e^{-t}}{2\cosh b\sqrt t}.
+\]
+The last step uses \(e^{4t}-1=2e^{2t}\sinh(2t)\ge4te^{2t}\).
+The majorant is integrable. For fixed \(t>0\), the shifted integrand
+tends to zero as \(b\downarrow0\). Dominated convergence gives
+continuity and the limit zero at \(0\); the factor \(1/\cosh b\)
+gives the limit zero at infinity. Since \(a_1>0\), there are
+\(0<b_1<1<b_2\) with \(a_{b_1}=a_{b_2}=a_1/2=:a\).
+
+For \(r\ge b_2\), the integrands on \(t>r\) are strictly ordered with
+\(Q(b)\), so \(h_{b_1}(r)<h_{b_2}(r)\le a\).
+The upper graphs of the two catenoids are therefore disjoint, as are
+their lower graphs; their signs also exclude a mixed intersection.
+All their points lie strictly between \(P_{-a}\) and \(P_a\).
+Consequently \(W=P_{-a}\sqcup P_a\sqcup C_1\sqcup C_2\) is a smooth
+closed minimal variety. Its ideal boundary \(V\) is the two
+circles of the planes, and each circle bounds the corresponding
+disk in the projective closure. Thus \(W\) spans \(V\) in the printed
+homological sense.
+
+For \(t\ge r>b\), the square-root denominator grows by at least
+\(e^{2(t-r)}\). This gives \(h_b(r)\le p_b(r)/2\) and
+\(\cosh r\,p_b(r)=O(e^{-2r})\). In particular \(h_b(r)=O(e^{-3r})\).
+Matching points at fixed \(r,\theta\) on an end and a plane gives
+distance at most \(\cosh r\,h_b(r)\to0\). The cone over each circle
+approaches its plane in both directions: the Lorentz pairing of a
+cone ray with the plane normal decays as \(e^{-t}\), and the
+projections of the rays cover the plane. Hence \(W\) has the stated
+cone asymptotics.
+
+\section{The actual truncated boundary and the competitor}
+
+Choose \(w=(0,a)\) on the upper plane. The sphere equation is
+\(\cosh r\cosh(z-a)=\cosh R\).
+Let \(L(t)=\log\cosh t\). Along each end,
+\(L(r)+L(z-a)\) is strictly increasing for large \(r\):
+\(L'(r)\to1\), \(|L'|\le1\), and \(|z'|=p_b(r)\to0\).
+The waist region remains inside each large ball. Since \(|z-a|\le2a\),
+the shell function lies between \(L(r)\) and \(L(r+2a)\).
+Thus for every large \(R\) there is exactly one crossing circle
+on each end, at \(r_i^\pm\in[R-2a,R]\), and one on each plane
+at \(r_P^\pm\) in that interval.
+
+\clearpage
+\subsection{The two annuli}
+The logged sphere equation and the Lipschitz bound for \(L\) give
+\[
+\bigl|L(r_i^\pm)-L(r_P^\pm)\bigr|
+      \le |z_i^\pm-(\pm a)|=h_{b_i}(r_i^\pm)=O(e^{-3R}).
+\]
+Since \(L'(r)\ge1/2\) for all large \(r\),
+\(|r_i^\pm-r_P^\pm|=O(e^{-3R})\).
+At each sign join the two catenoid crossing circles by linearly
+interpolating their meridian coordinates \((r,z)\) at fixed angle.
+The interpolation is contained in the ball by convexity of
+\(L(r)+L(z-a)\). Distinct meridian endpoints and positive radii give
+an annulus with precisely those two circles as its boundary.
+Its area is bounded by
+\[
+ 2\pi e^R\bigl(|\Delta r|+e^R|\Delta z|\bigr)=O(e^{-R});
+\]
+this follows by integrating
+\(\sinh r\sqrt{(\Delta r)^2+\cosh^2r\,(\Delta z)^2}\)
+over the unit interpolation interval.
+Keep the two truncated plane disks. Their boundary circles and the
+four annulus boundary circles are exactly \(W\cap S_w(R)\).
+Opposite orientations on the two catenoids allow matching the
+oriented circles as well. The union \(D_R\) is a competitor in the ball.
+
+\section{Area comparison}
+
+The two plane disks have total area
+\[
+ A_P(R)=2\pi\bigl((1+\operatorname{sech}(2a))\cosh R-2\bigr).
+\]
+Each catenoid end has area \(2\pi\cosh r_i^\pm+O(1)\).
+Indeed the excess of its integrand over \(\sinh r\) is integrable:
+near the waist it is bounded by \(\sinh r\,\cosh r\,p_b(r)\);
+at infinity it is bounded by
+\(\sinh r\,(\cosh r\,p_b(r))^2=O(e^{-3r})\).
+Replacing \(r_i^\pm\) by \(r_P^\pm\) changes \(\cosh r\) by
+\(O(e^{-2R})\). Therefore
+\[
+ \operatorname{area}(W\cap B_w(R))=3A_P(R)+O(1),\qquad
+ A_P(R)\le\operatorname{area}(D_R)\le A_P(R)+O(e^{-R}).
+\]
+The area ratio tends to three, so (2) fails already at
+\(\varepsilon=1\). The density ratio to the hyperbolic two-ball
+area \(2\pi(\cosh R-1)\) tends to \(3(1+\operatorname{sech}(2a))\).
+It follows that the logarithmic expression in (1) tends to zero at
+this center. Theorem 8.3.A takes (2) as a hypothesis; the example
+does not dispute that theorem.
+
+\paragraph{Formal scope.}
+The Lean proof is conditional. It assumes the classical minimal-surface,
+boundary and area formulas for the catenoids.
+
+\paragraph{Source.} \href{https://doi.org/10.4310/jdg/1214509283}{Mikhail Gromov (1983), Section 8.3}.
+\href{../../reasoning_traces/asymptotic-area.pdf}{One-page proof summary.}
+
+\end{document}

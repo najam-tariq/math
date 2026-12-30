@@ -1,0 +1,49 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\hypersetup{unicode=true,
+  pdftitle={Proof summary: An additive bound for covering numbers of coprime products},
+  pdfsubject={An additive inequality implies the conjectured product bound.},
+  pdfkeywords={Number theory, mathematics, Lean 4}}
+\title{Counting rectangles in the uncovered set}
+\author{}
+\date{Proof summary for manuscript 064}
+\begin{document}
+\maketitle
+
+Let $r(n)$ be the maximum number of residues covered by choosing at
+most one class for each divisor modulus greater than one. Write
+$c(n)=1+r(n)/n$. For coprime $m,n$ represent residues modulo $mn$
+as pairs. Classes with pure moduli cover rows or columns; mixed
+moduli give rectangles.
+
+\paragraph{Controlling the remaining room.}
+Normalize the prime-power choices, moving any redundant class inside
+an earlier class to a fresh position. If the pure choices cover
+$R$ residues modulo $m$ and $S$ modulo $n$, their union covers
+$nR+mS-RS$ pairs. The divisor-slice estimates bound the sum of
+available widths in the uncovered set by $R$, and the sum of heights
+by $S$.
+
+There is at most one rectangle for each pair of nontrivial divisor
+moduli. Its contribution is at most its available width times its
+height. The mixed contribution is therefore at most $RS$. Dividing
+by $mn$ gives the stronger inequality
+\[
+ c(mn)\leq c(m)+c(n)-1.
+\]
+
+\medskip
+\noindent\emph{Source.} \href{../preprints/mcnew-setty-2025-conjecture-4-4/paper.pdf}{An additive bound for covering numbers of coprime products}.
+\end{document}

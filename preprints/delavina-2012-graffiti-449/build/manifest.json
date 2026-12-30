@@ -1,0 +1,66 @@
+{
+  "number": "068",
+  "title": "Two-independence and cuts in the high-degree core: Graffiti.pc 449",
+  "source": "source/main.tex",
+  "pdf": "../paper.pdf",
+  "source_sha256": "18cc8f188fb1da1cc8f46ce0e465c6ad906b2239d6acce88c977c2f91dbe96e4",
+  "pdf_sha256": "10b9fd4a531d59b83c4ccca8e1421116236ceea7dd5a4b2e7bfff7108f55a948",
+  "compiler": "Tectonic 0.17.0",
+  "source_reference": "https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/conjectures.json",
+  "locator": "Graffiti.pc, entry 449 (2012)",
+  "evidence": [
+    {
+      "file": "PROOF.md",
+      "sha256": "bd80ee1ebe92a520af993a3b4737a9d72cfb9be66657395c9a42e5f9868ffaba",
+      "archive_digest": "196c44effd71fb7408afa251ebd22af147fc6fd0bb6b81824c086981f68fa910"
+    },
+    {
+      "file": "prior-public-proof.json",
+      "sha256": "8ebcf99725b70f3d2012cc7e936437b1a6be3703bea13dc0f8e5f15b6d63eaee"
+    },
+    {
+      "file": "source.json",
+      "sha256": "826d52ca547e440e5921d2a6c604d9a7d6347479c8e510d2944281ad5aaf26bd",
+      "description": "Archived statement of entry 449"
+    }
+  ],
+  "pages": 1,
+  "archive_source_sha256": "0657353dfb036a1bffee53ce619b57b59c63bafc35c0e7918d29c83299c768dc",
+  "archive_pdf_sha256": "729aae73c66ebf6bbe3656eb1b1d82c72389e46efd1c59999c92cf2cca663571",
+  "proof_summary": {
+    "source": "../../../reasoning_traces/high-degree-cut.tex",
+    "source_sha256": "d514328b55bbabd2932e6230f4a80dc8ef0908ce424dacce41f8b7d7e6176aa7",
+    "pdf": "../../../reasoning_traces/high-degree-cut.pdf",
+    "pdf_sha256": "4a8c164883c1ff1846147110e2e7207ef747067360bde4be88d1743e36cdb501",
+    "research_record": "../evidence/PROOF.md",
+    "declaration": "W449.alphaTwo_bound"
+  },
+  "proof_sources": {
+    "file": "proof-sources.json",
+    "sha256": "91790c2fe1fc82a19fcac4ebf6fd0fbb2b42e2eac7f2906c0366cbf2e49092cf",
+    "count": 2
+  },
+  "authors": [
+    "Najam Tariq"
+  ],
+  "subject": "Graph theory",
+  "abstract": "For a vertex set inducing maximum degree at most one, we bound its size by counting edges from selected high-degree vertices to the rest of the graph. The resulting inequality uses the maximum cut of the high-degree core and implies the stated bound in terms of the number of induced edges. We give a formalization of the previously published counting argument and record its attribution.",
+  "question": "How does the cut structure on vertices of degree at least three constrain the size of a set inducing maximum degree one or less?",
+  "outcome": "The published inequality follows from a stronger cut bound.",
+  "result_type": "Known result",
+  "source_name": "DeLaViña (2012), Graffiti.pc 449",
+  "citations": {
+    "citation.bib": "6243c4f6b5d7d8646f65fea0c432c73b7c4366c9186a99c04897632d69f86f84",
+    "citation.ris": "89540a7a849dd330b1264e359f4484dec6088a3505cc0809f20bd01cf8ed2b75"
+  },
+  "proof_date": "2026-12-03",
+  "date_record": {
+    "date": "2026-12-03",
+    "basis": "dated mathematical record",
+    "source": "../evidence/PROOF.md",
+    "note": "Date of this derivation. Siddhant Dubey’s prior public proof is dated July 23, 2026.",
+    "record_timestamp": "2026-12-04T02:57Z",
+    "scope": "Historical record of the argument, not a publication date or an independent timestamp certification."
+  },
+  "coverage": "full-result"
+}

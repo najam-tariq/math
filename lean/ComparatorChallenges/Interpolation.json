@@ -1,0 +1,14 @@
+{
+  "challenge_module": "ComparatorChallenges.Interpolation",
+  "solution_module": "NT.StatisticsAndLearning.Interpolation.MainReversal",
+  "theorem_names": [
+    "EMC.large_sample_overparameterized_reversal"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

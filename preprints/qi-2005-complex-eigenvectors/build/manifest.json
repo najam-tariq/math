@@ -1,0 +1,75 @@
+{
+  "number": "007",
+  "title": "A real cubic with only two complex eigenlines: Qi’s Conjecture 4",
+  "source": "source/main.tex",
+  "pdf": "../paper.pdf",
+  "source_sha256": "4bd2ae3df1e8bd6ecda3f01fb3cddc22c08d4c9a50dc48332f13717e40e98ada",
+  "pdf_sha256": "bee2b3fc2f2d58f7c3c6cf762026620bc54012206d6eee97f586298bb20c7fe4",
+  "compiler": "Tectonic 0.17.0",
+  "source_reference": "https://doi.org/10.1016/j.jsc.2005.05.007",
+  "locator": "Conjecture 4",
+  "evidence": [
+    {
+      "file": "20261204-qi-complex-span-cubic-counterexample.md",
+      "sha256": "c6c7c0b71958826c6e10ed8a61c6c30c3a8c2ba19d8d83c1d110584c20b81fd6"
+    },
+    {
+      "file": "20261204-qi-complex-span-cubic-source.md",
+      "sha256": "54655518201c930e2565d1463fb915ddf4867fb6d63e1d73d3e68a7986177c61",
+      "archive_digest": "034242be05739a80fe9394b9a4296629661f7c732bd340077bcef1414c5204b4"
+    },
+    {
+      "file": "20261204-qi-complex-span-cubic-prior-art.md",
+      "sha256": "9b68a86a6819fbde4a9a4d835f55e91a24bdedd2b27680224b13ca4aa3b0d2cd"
+    },
+    {
+      "file": "20261204-qi-complex-span-hand-test.md",
+      "sha256": "b0b6c409f4dffbd4e0fb96ddf859a4dc55638e0b3eb642b89308ea67e05233fb",
+      "archive_digest": "1cb8cab2259feeaf8456e7dba4628da6cafa0a6350eb546bbe69f0108edd3c99"
+    },
+    {
+      "file": "20261204-qi-complex-one-coupling-test.md",
+      "sha256": "43c5be8ed04c693df22620a04747d7bfc0292bce750ca25b9832a3500ead4a01",
+      "description": "Earlier test of a single coupling"
+    }
+  ],
+  "pages": 2,
+  "archive_source_sha256": "2138d25f8a482a2c20d181dc9cefcc31708b0bae63f96ba54d6fcd241d10ebd9",
+  "archive_pdf_sha256": "4d8f3f801f905540ea2414bfa5fdcadac5cc761fb879371fd5ef713956ade1c2",
+  "proof_summary": {
+    "source": "../../../reasoning_traces/complex-eigenvectors.tex",
+    "source_sha256": "c56336742f66c4a8db4f25ff5ae9eea560f0d8d7e15f2fd63b6d8cf2ef28736e",
+    "pdf": "../../../reasoning_traces/complex-eigenvectors.pdf",
+    "pdf_sha256": "9f03e90ee5e9295a2bd4fb99839777c0cb04ad0c565fde45847d0ff18a36c632",
+    "research_record": "../evidence/20261204-qi-complex-span-cubic-counterexample.md",
+    "declaration": "Qi.ComplexCubic.conjecture4_false"
+  },
+  "proof_sources": {
+    "file": "proof-sources.json",
+    "sha256": "919352864576a83468a452b931954f036c242e0d9b3937cad66640b5a43d875c",
+    "count": 4
+  },
+  "authors": [
+    "Najam Tariq"
+  ],
+  "subject": "Multilinear algebra",
+  "abstract": "A real symmetric cubic tensor in three variables need not have three linearly independent complex eigenvectors. We express the tensor eigenvalue equation as a singularity condition on a pencil of cubics. A change of coordinates makes every member except two equivalent up to scale to the Fermat cubic. The two exceptional parameters give precisely two projective eigenlines.",
+  "question": "Must a symmetric tensor in dimension n have n linearly independent complex eigenvectors under Qi’s tensor eigenvalue equation?",
+  "outcome": "A real cubic has only two complex eigenlines in three dimensions.",
+  "result_type": "Counterexample",
+  "source_name": "Liqun Qi (2005), Conjecture 4",
+  "citations": {
+    "citation.bib": "52aae95c8ff55d2b2f0c51343d05739caedda5d496558eaaabeb3e4467a07580",
+    "citation.ris": "93a322455afebf3a31cae314d4d1a7242ac5f0818812045e601964483ebdd1f5"
+  },
+  "proof_date": "2026-12-04",
+  "date_record": {
+    "date": "2026-12-04",
+    "basis": "original research note",
+    "source": "../evidence/20261204-qi-complex-span-cubic-counterexample.md",
+    "note": "Dated proof manuscript.",
+    "record_timestamp": "2026-12-04T20:59:31-08:00",
+    "scope": "Historical record of the argument, not a publication date or an independent timestamp certification."
+  },
+  "coverage": "full-result"
+}

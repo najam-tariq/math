@@ -1,0 +1,66 @@
+{
+  "number": "053",
+  "title": "A counterexample to the stable degree bound for permutation polytopes",
+  "source": "source/main.tex",
+  "pdf": "../paper.pdf",
+  "source_sha256": "352f26085168f18ba967bacf8c89e94716a4d6cf2044a8e549f0a7253267a9ee",
+  "pdf_sha256": "76da2865fdb0b90375a70442527462f6734efd152d220f3901ba71ada86ff92e",
+  "compiler": "Tectonic 0.17.0",
+  "source_reference": "https://arxiv.org/html/0709.1615v1",
+  "locator": "Conjecture 5.2 (2007)",
+  "evidence": [
+    {
+      "file": "PROOF.md",
+      "sha256": "e62a9b71c8237b4d2b26110902e25ee26249188cb063f04ad4c0d9f70abf11b4"
+    },
+    {
+      "file": "independent-degree60-referee.json",
+      "sha256": "17ddf0d9b562ecdd710ebed19f746d27dd9393a298576379603c92dc6952ff53"
+    },
+    {
+      "file": "record-f142.json",
+      "sha256": "286437e6389e12888a65a9aeefa08aabc63fbc7bb3c3534af96906cdeaea2de9",
+      "description": "Degree-60 witness and orbit count",
+      "archive_digest": "43ac714d3c163810debda3cd3513ab23a2efcb8734b25746b1f76991ece5ba34"
+    }
+  ],
+  "pages": 2,
+  "archive_source_sha256": "cbfde6f4e6112372e4963c339e9a12aeeec8d6a6b4b16b048cb3f2eaaf118db6",
+  "archive_pdf_sha256": "078b2698aea03118e9b2c5366526f537266d2e2e3d448535ebde86bb8769052e",
+  "proof_summary": {
+    "source": "../../../reasoning_traces/permutation-degree.tex",
+    "source_sha256": "70ed3022278ccaac7c9577767ae286208e02754cb4d9d68b46131cf8ff36ce50",
+    "pdf": "../../../reasoning_traces/permutation-degree.pdf",
+    "pdf_sha256": "7d65faee2a6535bfce11becbdb39586837aff0fc76104076ab5a1b2dae5a562a",
+    "research_record": "../evidence/PROOF.md",
+    "declaration": "PermutationPolytope.permutation_polytope_conjecture_5_2_false"
+  },
+  "proof_sources": {
+    "file": "proof-sources.json",
+    "sha256": "62af4ff7a6225503fd85b7a9dff1cab9eb547d6a10d984057315afd53d24f310",
+    "count": 20
+  },
+  "authors": [
+    "Najam Tariq"
+  ],
+  "subject": "Representation theory",
+  "abstract": "We construct a permutation polytope of dimension 29 such that every stably equivalent action of the same group has degree at least 60. We determine its character support and count the transitive orbits that any competing action must contain. The construction violates the proposed bound of twice the dimension. A family indexed by products of primes excludes every universal constant multiple.",
+  "question": "Can an action with a representation polytope of dimension d always be replaced by a stably equivalent action of the same group on at most twice d points?",
+  "outcome": "Dimension 29 can require permutation degree 60.",
+  "result_type": "Counterexample",
+  "source_name": "Baumeister, Haase, Nill and Paffenholz (2007), Conjecture 5.2",
+  "citations": {
+    "citation.bib": "3da60f55dd941b1d7b8cbad7423af01511ae26ad41ac1368daf04b2ee6cf1e7e",
+    "citation.ris": "934b3b95bfa07ddecee604b9d7c802ee4e30b61172aedfc0be227c95aa350b88"
+  },
+  "proof_date": "2026-12-03",
+  "date_record": {
+    "date": "2026-12-03",
+    "basis": "dated mathematical record",
+    "source": "../evidence/record-f142.json",
+    "note": "The smaller degree-60 action and orbit count.",
+    "record_timestamp": "2026-12-03T23:21:48Z",
+    "scope": "Historical record of the argument, not a publication date or an independent timestamp certification."
+  },
+  "coverage": "full-result"
+}

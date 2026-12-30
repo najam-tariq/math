@@ -1,0 +1,2199 @@
+{
+  "number": "044",
+  "declaration": "AutonomousStrange.BaseProjective.certified_autonomous_family",
+  "toolchain": "leanprover/lean4:v4.29.1",
+  "archive_build_sha256": "bb5db42c1e4f3cd373b03f001c82bb5a19b3202b42114f5005265713b11c5433",
+  "archive_statement_note_sha256": "017ff311eefcf5d6964bb0f0db2ae24961f416c75f4a3c3b3bf1a6a768a66b0a",
+  "archive_exit_code": 0,
+  "archive_markers": {
+    "sorry": 0,
+    "admit": 0,
+    "Admitted": 0,
+    "axiom_declarations": 0
+  },
+  "source_root": "../../../lean",
+  "current_receipt": "build-receipt.json",
+  "sources": {
+    "Witness/AutonomousPositiveParameterCylinder.lean": {
+      "archive_sha256": "8f44a6c774a7512f3102dce417de4e95b31a400e239f274ea4871a7111398b3f",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/AutonomousPositiveParameterCylinder.lean",
+      "note_lines": [
+        36
+      ]
+    },
+    "Witness/BaseDiophantine.lean": {
+      "archive_sha256": "7ff09c006c7d38775a48dc918833c96e006debbb2499de4c132c837c2af93533",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseDiophantine.lean",
+      "note_lines": [
+        5
+      ]
+    },
+    "Witness/BaseProjectiveAllScaleParameters.lean": {
+      "archive_sha256": "60bfb7996b3775efffb3a645738b41518885488bb7fbe48e3904a22f3e7e84ac",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveAllScaleParameters.lean",
+      "note_lines": [
+        73
+      ]
+    },
+    "Witness/BaseProjectiveBackwardCocycle.lean": {
+      "archive_sha256": "dd2a791e724d2bdad659473ea83327a704f3706beeeb6d53c2a60a6dddf701ee",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveBackwardCocycle.lean",
+      "note_lines": [
+        32
+      ]
+    },
+    "Witness/BaseProjectiveBandLimitClearance.lean": {
+      "archive_sha256": "4534bbf9ddb4357cefe85349cd5da629d1023e5b8018bb10af80b6d2f7aa7ac2",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveBandLimitClearance.lean",
+      "note_lines": [
+        77
+      ]
+    },
+    "Witness/BaseProjectiveBandLimitDensity.lean": {
+      "archive_sha256": "91341853af718f8c86b61f963e2dd2727393321494e3d92b633d19f266fedaf0",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveBandLimitDensity.lean",
+      "note_lines": [
+        77
+      ]
+    },
+    "Witness/BaseProjectiveBranchGrowth.lean": {
+      "archive_sha256": "6cb016183971085bc16a47e63025ac5c670c8065a06fae23264a2a6729d908b6",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveBranchGrowth.lean",
+      "note_lines": [
+        74
+      ]
+    },
+    "Witness/BaseProjectiveBranchLimit.lean": {
+      "archive_sha256": "88d089eed9a4ba8d382abe85840a0731269f0817c53c26ef5267e8b66648f1b6",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveBranchLimit.lean",
+      "note_lines": [
+        73
+      ]
+    },
+    "Witness/BaseProjectiveBranchMeasure.lean": {
+      "archive_sha256": "4592fa5b8ceb4d7b60ca81d4b21f2896e8117712bf8b358e4a2abb80256d8003",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveBranchMeasure.lean",
+      "note_lines": [
+        66
+      ]
+    },
+    "Witness/BaseProjectiveChart.lean": {
+      "archive_sha256": "62b1bc7369990c3099d835451fd54b3e47ebfa3b93043213d3cd444901e8cda8",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveChart.lean",
+      "note_lines": [
+        5
+      ]
+    },
+    "Witness/BaseProjectiveCleanBaseVisits.lean": {
+      "archive_sha256": "40abc70f7909c1c88b3494239271b95a22cae86e489f90b9076527213de96283",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveCleanBaseVisits.lean",
+      "note_lines": [
+        75
+      ]
+    },
+    "Witness/BaseProjectiveCleanStartMeasure.lean": {
+      "archive_sha256": "f2dca466f2f31f3d63757156014b9e92e3576bebd795a6397a19fb9137f2c98e",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveCleanStartMeasure.lean",
+      "note_lines": [
+        76
+      ]
+    },
+    "Witness/BaseProjectiveClosedParentObstruction.lean": {
+      "archive_sha256": "c51aac1bfbcdb68343689a1acc1b7c8bfed3e2b878b258d3e08be340250f5368",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveClosedParentObstruction.lean",
+      "note_lines": [
+        58
+      ]
+    },
+    "Witness/BaseProjectiveCocycle.lean": {
+      "archive_sha256": "e7a39e72afa1ebb32591ab350f2d7bcc08de89091cf26d13d8140a685350e99b",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveCocycle.lean",
+      "note_lines": [
+        6
+      ]
+    },
+    "Witness/BaseProjectiveCommonReturnWindow.lean": {
+      "archive_sha256": "1ec91f7dd97031ff3764d1f7b8edca1d5494523ae41ea0eecb63343cb6c00ef7",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveCommonReturnWindow.lean",
+      "note_lines": [
+        57
+      ]
+    },
+    "Witness/BaseProjectiveConcreteMinimality.lean": {
+      "archive_sha256": "ffeeaff622a1141636b438844d95cbdbefc5ca42036e9e70037794e4bc0bf85d",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveConcreteMinimality.lean",
+      "note_lines": [
+        77
+      ]
+    },
+    "Witness/BaseProjectiveConcreteTwistInput.lean": {
+      "archive_sha256": "93a7c0bbcff1f5bd900e5083ad50dca7db98a466c111b01dad95d4effe33e683",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveConcreteTwistInput.lean",
+      "note_lines": [
+        78
+      ]
+    },
+    "Witness/BaseProjectiveConcreteTwoScale.lean": {
+      "archive_sha256": "53138c9469dbd7c2e11e01abc7ae147ecb81192552d797b43ec0c38e1cd938a7",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveConcreteTwoScale.lean",
+      "note_lines": [
+        51
+      ]
+    },
+    "Witness/BaseProjectiveContraction.lean": {
+      "archive_sha256": "cc4bc1dca2f69429e6f7c2b323bdc19475eab0e227e944333b2a26cd5bb4819c",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveContraction.lean",
+      "note_lines": [
+        6
+      ]
+    },
+    "Witness/BaseProjectiveCriticalBands.lean": {
+      "archive_sha256": "603084a5c0b352fc40ec3c2125115b0f634833e433e47709bf8d9b9b59a94799",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveCriticalBands.lean",
+      "note_lines": [
+        41
+      ]
+    },
+    "Witness/BaseProjectiveCriticalComponents.lean": {
+      "archive_sha256": "dccab5249762d7887c1c9b11a116e3a9f8c1939cbb739222ac02fa0b9e8dc09e",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveCriticalComponents.lean",
+      "note_lines": [
+        41
+      ]
+    },
+    "Witness/BaseProjectiveCriticalCrossings.lean": {
+      "archive_sha256": "1cf53648fcd9ad93d3a9d94637e4538ac96a8d609682edf5a6f2ce226b01e09f",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveCriticalCrossings.lean",
+      "note_lines": [
+        41
+      ]
+    },
+    "Witness/BaseProjectiveCriticalLowerWidth.lean": {
+      "archive_sha256": "abea8ed0338633d7c71d95093b456f98632d649718508c53a331b10610f20b33",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveCriticalLowerWidth.lean",
+      "note_lines": [
+        75
+      ]
+    },
+    "Witness/BaseProjectiveCriticalStart.lean": {
+      "archive_sha256": "32ec765ef3b3247b7941878e7e14e37b9e5ba59afcc02f50bb1223815ba8ad65",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveCriticalStart.lean",
+      "note_lines": [
+        40
+      ]
+    },
+    "Witness/BaseProjectiveCriticalStripWidths.lean": {
+      "archive_sha256": "bb8abc5acf74d50d8673aede96c3f62b26af15f661748ca83a091bf5c4e7dfe6",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveCriticalStripWidths.lean",
+      "note_lines": [
+        59
+      ]
+    },
+    "Witness/BaseProjectiveCriticalVelocities.lean": {
+      "archive_sha256": "8e335bc2e1535788313f1b0d3790e307d405a467b5f5f339bcef91b66fe20849",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveCriticalVelocities.lean",
+      "note_lines": [
+        42
+      ]
+    },
+    "Witness/BaseProjectiveCriticalWidths.lean": {
+      "archive_sha256": "e384f01cdd38f9cad383da6b23ffe58510161b2a09b16792087c448505f07953",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveCriticalWidths.lean",
+      "note_lines": [
+        41
+      ]
+    },
+    "Witness/BaseProjectiveCrossingTransport.lean": {
+      "archive_sha256": "1019fb8e55f2bb417c6af9b5d9a711c8cac4917b63ef8b1b44c64e9d4d075a90",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveCrossingTransport.lean",
+      "note_lines": [
+        76
+      ]
+    },
+    "Witness/BaseProjectiveDirectionalSeparation.lean": {
+      "archive_sha256": "65bd2de61f684c0ebcc2031f0645ddd20be40c0d392a29aecfc7a64456243905",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveDirectionalSeparation.lean",
+      "note_lines": [
+        34
+      ]
+    },
+    "Witness/BaseProjectiveDyadicParameterBudget.lean": {
+      "archive_sha256": "e3e2330ef69fd6c661c76b74745fe4c276f59564504274d974054460c1e4420e",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveDyadicParameterBudget.lean",
+      "note_lines": [
+        68
+      ]
+    },
+    "Witness/BaseProjectiveExclusionPartition.lean": {
+      "archive_sha256": "a2a4c8f697d035c00677b064a4dc8fcaa09c0911e1d3c47fab344ddd77242306",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveExclusionPartition.lean",
+      "note_lines": [
+        66
+      ]
+    },
+    "Witness/BaseProjectiveExcursionVelocities.lean": {
+      "archive_sha256": "c6e8a14208122db287363e43a26cc3e747ae936cb3ea6c973e53c908f21c75c5",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveExcursionVelocities.lean",
+      "note_lines": [
+        54
+      ]
+    },
+    "Witness/BaseProjectiveExpandingBandVisits.lean": {
+      "archive_sha256": "8db275a9374299d4f0f5b790114325e06559779690c4e8dc6315ca1bd4f500d7",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveExpandingBandVisits.lean",
+      "note_lines": [
+        76
+      ]
+    },
+    "Witness/BaseProjectiveFiberDerivative.lean": {
+      "archive_sha256": "638f18faed07b767b790b9db3f5dac020d69cb36de5b50a2f4f03f2196653b92",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveFiberDerivative.lean",
+      "note_lines": [
+        7
+      ]
+    },
+    "Witness/BaseProjectiveFiberRates.lean": {
+      "archive_sha256": "eab4d1795d10bc664f05d0bd5a2f5cb77e5dc0a4ee0df58cd01b7d1e87c48be5",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveFiberRates.lean",
+      "note_lines": [
+        7
+      ]
+    },
+    "Witness/BaseProjectiveFiberSegments.lean": {
+      "archive_sha256": "9344b19ba1af04b2b31a614d4050bfcc5c242ef852d91ab8e3759246cc8916e4",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveFiberSegments.lean",
+      "note_lines": [
+        7
+      ]
+    },
+    "Witness/BaseProjectiveFifthBaseWidth.lean": {
+      "archive_sha256": "8b27c28bd11703e254d47bbb474eb690329284b81d726816f1f210e96aa15dcb",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveFifthBaseWidth.lean",
+      "note_lines": [
+        67
+      ]
+    },
+    "Witness/BaseProjectiveFifthCleanWindows.lean": {
+      "archive_sha256": "5cbe24158436c4f8a46eb3dd2db998659e9d6d7196c9e4a60466a6f3ab50c43d",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveFifthCleanWindows.lean",
+      "note_lines": [
+        66
+      ]
+    },
+    "Witness/BaseProjectiveFifthClosure.lean": {
+      "archive_sha256": "27ae5d5510cb4d7fe57eee829846afaec0743288a64cae280591e692aeee0c2a",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveFifthClosure.lean",
+      "note_lines": [
+        67
+      ]
+    },
+    "Witness/BaseProjectiveFifthEndpointMotion.lean": {
+      "archive_sha256": "869dade4750f8724dab31c9a8dcf53f1750b4e2084763a1b0b142fad80f91bb2",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveFifthEndpointMotion.lean",
+      "note_lines": [
+        68
+      ]
+    },
+    "Witness/BaseProjectiveFifthEndpointVelocity.lean": {
+      "archive_sha256": "17ba1f088973834d0716bdda0679218df3e544e04f87063623065bd2162e502e",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveFifthEndpointVelocity.lean",
+      "note_lines": [
+        68
+      ]
+    },
+    "Witness/BaseProjectiveFifthExclusion.lean": {
+      "archive_sha256": "f9795aa3e5cb8028b006126e334fad44dd59b20f60a12b7adb55846faa4dfe22",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveFifthExclusion.lean",
+      "note_lines": [
+        66
+      ]
+    },
+    "Witness/BaseProjectiveFifthMixedSeparation.lean": {
+      "archive_sha256": "234b942b565c151b8eb8671506c199c5d8d31ad074364eaca27cb5a6c2fc1fe1",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveFifthMixedSeparation.lean",
+      "note_lines": [
+        66
+      ]
+    },
+    "Witness/BaseProjectiveFifthMovingArcs.lean": {
+      "archive_sha256": "500f342fe196c261d31346d27b0e82751f3318415c64684f48c0632f27354fba",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveFifthMovingArcs.lean",
+      "note_lines": [
+        68
+      ]
+    },
+    "Witness/BaseProjectiveFifthOrbitCertificate.lean": {
+      "archive_sha256": "86a5eeaed545b552d692b2a153a8f9f0b7687932f0a2e45bb44eeb98b74a0e7c",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveFifthOrbitCertificate.lean",
+      "note_lines": [
+        67
+      ]
+    },
+    "Witness/BaseProjectiveFifthOverlapGeometry.lean": {
+      "archive_sha256": "9e17360011327f3970a959003aaf3149ca5945de077d8a636f097a27f8ba92b4",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveFifthOverlapGeometry.lean",
+      "note_lines": [
+        67
+      ]
+    },
+    "Witness/BaseProjectiveFifthOverlapIntervals.lean": {
+      "archive_sha256": "5f6f4301f5f0313e0731002dc501ca2bfe262a86f8804cc9345048805d9466f2",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveFifthOverlapIntervals.lean",
+      "note_lines": [
+        67
+      ]
+    },
+    "Witness/BaseProjectiveFifthSeedOrbits.lean": {
+      "archive_sha256": "cbe68977b9b4613bca0597eb7adbb9e174ff8d08e7eab7713ea1e0e7888321a7",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveFifthSeedOrbits.lean",
+      "note_lines": [
+        67
+      ]
+    },
+    "Witness/BaseProjectiveFifthSplitInterior.lean": {
+      "archive_sha256": "9065bc98aa22b6839c6f9f9ad80062d172a97113b6c2fdc1d880f0280f3f899d",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveFifthSplitInterior.lean",
+      "note_lines": [
+        67
+      ]
+    },
+    "Witness/BaseProjectiveFifthStripDirectional.lean": {
+      "archive_sha256": "645e273515491548d6692a35512bd54aceaabdab9028cba678a8f07348aca319",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveFifthStripDirectional.lean",
+      "note_lines": [
+        67
+      ]
+    },
+    "Witness/BaseProjectiveFifthStripWidths.lean": {
+      "archive_sha256": "562cb336a2387f635e09a6308b22fcef0eeea578d8a81c8a25fcb5f6f8ac8041",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveFifthStripWidths.lean",
+      "note_lines": [
+        67
+      ]
+    },
+    "Witness/BaseProjectiveFifthSuffixBudget.lean": {
+      "archive_sha256": "8e9967ec5c737d6049406f4eba039132680d5c9514535b882abaec24e8ca5d76",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveFifthSuffixBudget.lean",
+      "note_lines": [
+        67
+      ]
+    },
+    "Witness/BaseProjectiveFirstArcs.lean": {
+      "archive_sha256": "311210a0cc35c7f3d23dfb5f4ae90eb76ff86028b10d978574444994cef10855",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveFirstArcs.lean",
+      "note_lines": [
+        40
+      ]
+    },
+    "Witness/BaseProjectiveFirstHigherBaseWidth.lean": {
+      "archive_sha256": "73c089b85539af4647f1a754a263987d4ce14e2f4f52c29a46dd009112c7ff7c",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveFirstHigherBaseWidth.lean",
+      "note_lines": [
+        45
+      ]
+    },
+    "Witness/BaseProjectiveFirstHigherEndpointMotion.lean": {
+      "archive_sha256": "2a44e1fd501fb8de523772b1a6f48f3e620bad8546c995a6535c4ff181ddc053",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveFirstHigherEndpointMotion.lean",
+      "note_lines": [
+        49
+      ]
+    },
+    "Witness/BaseProjectiveFirstHigherEndpoints.lean": {
+      "archive_sha256": "03700541c59d6b785885689aaa38836543f5f143f566670d2193a0966f907d83",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveFirstHigherEndpoints.lean",
+      "note_lines": [
+        48
+      ]
+    },
+    "Witness/BaseProjectiveFirstHigherExponentialWidth.lean": {
+      "archive_sha256": "2297ed7fe62c182fb3b92be986f4297798eb80ea95d406719047337f5e53cb68",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveFirstHigherExponentialWidth.lean",
+      "note_lines": [
+        46
+      ]
+    },
+    "Witness/BaseProjectiveFirstHigherIntervals.lean": {
+      "archive_sha256": "6ef4085296f8f5f845663b7891c8d3976c33ce1e8f3de422717cd0150949841e",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveFirstHigherIntervals.lean",
+      "note_lines": [
+        47
+      ]
+    },
+    "Witness/BaseProjectiveFirstHigherNonempty.lean": {
+      "archive_sha256": "b95a0fe893ef0bbb13fe87eab6a6bf06ed18cafdb54ac739471ff2bcddaf48ea",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveFirstHigherNonempty.lean",
+      "note_lines": [
+        45
+      ]
+    },
+    "Witness/BaseProjectiveFirstHigherRecurrence.lean": {
+      "archive_sha256": "01da89b136c8700ec5c036797d124f6e472b1cc3bb5ac66874b503d35f53b995",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveFirstHigherRecurrence.lean",
+      "note_lines": [
+        50
+      ]
+    },
+    "Witness/BaseProjectiveFirstHigherRegion.lean": {
+      "archive_sha256": "1efaa4dcf38e85b8df3bbf1087c4b08d3b6d770ff54f28cfae3d8db6fee02bfe",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveFirstHigherRegion.lean",
+      "note_lines": [
+        44
+      ]
+    },
+    "Witness/BaseProjectiveFirstHigherTwistExclusion.lean": {
+      "archive_sha256": "7ab1feaad39a0c668387e824d1cd7e6c3e686b0a89f8505226ecfdda912a4320",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveFirstHigherTwistExclusion.lean",
+      "note_lines": [
+        50
+      ]
+    },
+    "Witness/BaseProjectiveFirstHigherVelocity.lean": {
+      "archive_sha256": "be46c71a8268540f26319e7f42e25d677a2debcff760b79a8c56db21dc2c3305",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveFirstHigherVelocity.lean",
+      "note_lines": [
+        49
+      ]
+    },
+    "Witness/BaseProjectiveFirstScale.lean": {
+      "archive_sha256": "220ba125fe3095010b931e179454410a7a673505bd6efc3a0b4d228fee191cbd",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveFirstScale.lean",
+      "note_lines": [
+        40
+      ]
+    },
+    "Witness/BaseProjectiveFirstStripAngle.lean": {
+      "archive_sha256": "39f968ace59a961f71604bdaf534bcd93848c3657dcfa90bb047702cb7202ad3",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveFirstStripAngle.lean",
+      "note_lines": [
+        45
+      ]
+    },
+    "Witness/BaseProjectiveFirstStripExtremes.lean": {
+      "archive_sha256": "4fcf7615e50ae3fcd72b80b06e3823b6b4435b68fb77e387839ee46c86ca758d",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveFirstStripExtremes.lean",
+      "note_lines": [
+        48
+      ]
+    },
+    "Witness/BaseProjectiveFirstStripGraphDeriv.lean": {
+      "archive_sha256": "72dbc26589969e122c82c18e98aa54f35a45e6ab5b76c02077f63d735cd1d06a",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveFirstStripGraphDeriv.lean",
+      "note_lines": [
+        46
+      ]
+    },
+    "Witness/BaseProjectiveFirstStripMetric.lean": {
+      "archive_sha256": "a0f27bf9f2a0a508ccb3dffa574fa2669fa07813ee0e339d8500c5e9a6323104",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveFirstStripMetric.lean",
+      "note_lines": [
+        44
+      ]
+    },
+    "Witness/BaseProjectiveFirstStripOrbits.lean": {
+      "archive_sha256": "e9bff70647c9478498be799d8e9ec766d0b921fd3c95971528c13a783587a173",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveFirstStripOrbits.lean",
+      "note_lines": [
+        44
+      ]
+    },
+    "Witness/BaseProjectiveFirstStripSmooth.lean": {
+      "archive_sha256": "827bfab8759c6fe30339c3793d9cd098e84b11067587efcb9f2ba1d93c3a0e51",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveFirstStripSmooth.lean",
+      "note_lines": [
+        49
+      ]
+    },
+    "Witness/BaseProjectiveFirstStripTransverse.lean": {
+      "archive_sha256": "1893331cac2f03541896853b054a35b5a27c4fd4b85cdd1fd2916b34eee8c294",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveFirstStripTransverse.lean",
+      "note_lines": [
+        46
+      ]
+    },
+    "Witness/BaseProjectiveFourthBaseWidth.lean": {
+      "archive_sha256": "0b97b554b0ebabb9e530e4746456c6096942e20eb5f68bc372a4cd4a7b425113",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveFourthBaseWidth.lean",
+      "note_lines": [
+        64
+      ]
+    },
+    "Witness/BaseProjectiveFourthCleanWindows.lean": {
+      "archive_sha256": "f9fddb7ff2c87a2f99691f36cdf59ee85aaad6660f069d6330dd7e74735e5ad7",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveFourthCleanWindows.lean",
+      "note_lines": [
+        63
+      ]
+    },
+    "Witness/BaseProjectiveFourthClosure.lean": {
+      "archive_sha256": "5058af7d85e01197ced71e202bfd25e76612c27780e1de1216727b803f587411",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveFourthClosure.lean",
+      "note_lines": [
+        65
+      ]
+    },
+    "Witness/BaseProjectiveFourthEndpointMotion.lean": {
+      "archive_sha256": "31789e5abaeedc82be606d16b686419fda84ead58fb5b02efbd923ebdb60a7b5",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveFourthEndpointMotion.lean",
+      "note_lines": [
+        65
+      ]
+    },
+    "Witness/BaseProjectiveFourthEndpointVelocity.lean": {
+      "archive_sha256": "7827caf8c9d29603ea70386db12524a8995b0b6b7edbd0e6ba59b28314f7f835",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveFourthEndpointVelocity.lean",
+      "note_lines": [
+        65
+      ]
+    },
+    "Witness/BaseProjectiveFourthExclusion.lean": {
+      "archive_sha256": "9a0cb7c1d1d5b647bd15c8b5f5f72930a7472407d08df16314bb06e63df64afe",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveFourthExclusion.lean",
+      "note_lines": [
+        62
+      ]
+    },
+    "Witness/BaseProjectiveFourthMixedSeparation.lean": {
+      "archive_sha256": "8d4283186ce0d571cb2a7b77f41da0b5ea292addd084e2dc63f37601ef0bfcff",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveFourthMixedSeparation.lean",
+      "note_lines": [
+        63
+      ]
+    },
+    "Witness/BaseProjectiveFourthMovingArcs.lean": {
+      "archive_sha256": "94b4c4523bf2f2638f368d19b2b74884ebaaf697291a3e4355850bcbd8deb48e",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveFourthMovingArcs.lean",
+      "note_lines": [
+        65
+      ]
+    },
+    "Witness/BaseProjectiveFourthOrbitCertificate.lean": {
+      "archive_sha256": "0b504c914e830505a396d6a64d2a8f6cb09b1942c9f77d7a9d326ef308a25651",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveFourthOrbitCertificate.lean",
+      "note_lines": [
+        64
+      ]
+    },
+    "Witness/BaseProjectiveFourthOverlapGeometry.lean": {
+      "archive_sha256": "e06041539f58317f0c38a9b0c37c2c4b12f66bc02f155b44dddf35eded175388",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveFourthOverlapGeometry.lean",
+      "note_lines": [
+        64
+      ]
+    },
+    "Witness/BaseProjectiveFourthOverlapIntervals.lean": {
+      "archive_sha256": "4574e95f01ec55b0bf255cee3fa8ce44d12f0eb10b63268070827d6be7ce94b6",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveFourthOverlapIntervals.lean",
+      "note_lines": [
+        65
+      ]
+    },
+    "Witness/BaseProjectiveFourthSeedOrbits.lean": {
+      "archive_sha256": "1135a61531c019d3aca4a06e35e6cc458d82e70cc7ae3e7807ec2ae6546842d1",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveFourthSeedOrbits.lean",
+      "note_lines": [
+        64
+      ]
+    },
+    "Witness/BaseProjectiveFourthSplitInterior.lean": {
+      "archive_sha256": "36481a1e509d3da5c7308ce747208a18eeb111e70f274beffac928518428e9f5",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveFourthSplitInterior.lean",
+      "note_lines": [
+        65
+      ]
+    },
+    "Witness/BaseProjectiveFourthStripDirectional.lean": {
+      "archive_sha256": "980e3a25508ea8b548988b4540d12d784a99ff5af503962a5e0f556e6ca7ade9",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveFourthStripDirectional.lean",
+      "note_lines": [
+        64
+      ]
+    },
+    "Witness/BaseProjectiveFourthStripWidths.lean": {
+      "archive_sha256": "54f8089b85f2829c69582fbb5fe006cdb72117335ef19f4c4efe5f6390e73ccf",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveFourthStripWidths.lean",
+      "note_lines": [
+        64
+      ]
+    },
+    "Witness/BaseProjectiveFourthSuffixBudget.lean": {
+      "archive_sha256": "2775fc0f76757c655908af243ef9e3325145f790c8f39aa7664303abc2f36ae7",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveFourthSuffixBudget.lean",
+      "note_lines": [
+        64
+      ]
+    },
+    "Witness/BaseProjectiveFullFiberLimit.lean": {
+      "archive_sha256": "019051151ab3b4ffe46c54b8d6b12ab8e34b1bfaff5bb7e578fa98a4f792b162",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveFullFiberLimit.lean",
+      "note_lines": [
+        76
+      ]
+    },
+    "Witness/BaseProjectiveGlobalChordBounds.lean": {
+      "archive_sha256": "09461f9af2fa04c4d7b0aeec4e14d13f230020ec0b76cc0715382256bd26099a",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveGlobalChordBounds.lean",
+      "note_lines": [
+        53
+      ]
+    },
+    "Witness/BaseProjectiveGraphExponent.lean": {
+      "archive_sha256": "c8e486dfabce86b6501276170c1827daeb560caccabfe48778d17f083aa78a41",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveGraphExponent.lean",
+      "note_lines": [
+        36
+      ]
+    },
+    "Witness/BaseProjectiveHigherExcursionObstruction.lean": {
+      "archive_sha256": "087c02b5f69035c677fb061d7e2cdbce9b359c76b5e065dcab9609327cea0a36",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveHigherExcursionObstruction.lean",
+      "note_lines": [
+        57
+      ]
+    },
+    "Witness/BaseProjectiveHigherMovingArcs.lean": {
+      "archive_sha256": "5cbeccdfce3af45c081a6b05ec6f16547dc39e6f94de0c9ba5900561c8da4d8a",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveHigherMovingArcs.lean",
+      "note_lines": [
+        56
+      ]
+    },
+    "Witness/BaseProjectiveInitialCrossHorizon.lean": {
+      "archive_sha256": "22236821ac7a068b08eb5199343cbc808d3b8ce912c0443be67661d80b99f195",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveInitialCrossHorizon.lean",
+      "note_lines": [
+        51
+      ]
+    },
+    "Witness/BaseProjectiveInitialRecurrence.lean": {
+      "archive_sha256": "5f031c332b6753ea7a458c2eb9d084ee126bc07a57e1187dbd490661a3f9d0ee",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveInitialRecurrence.lean",
+      "note_lines": [
+        43
+      ]
+    },
+    "Witness/BaseProjectiveInitialTwistCell.lean": {
+      "archive_sha256": "f925eac923d14f1e91b25f9b842242d936a1b5101a84b0ea04b895c874d8e38e",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveInitialTwistCell.lean",
+      "note_lines": [
+        51
+      ]
+    },
+    "Witness/BaseProjectiveInitialTwistExclusion.lean": {
+      "archive_sha256": "18533c593fcc37f9476ef31237b6ad69ea30b2802ce13b470decf2049bce21e8",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveInitialTwistExclusion.lean",
+      "note_lines": [
+        43
+      ]
+    },
+    "Witness/BaseProjectiveLogLimits.lean": {
+      "archive_sha256": "52e1f73893c9f3a3b11f959b0c3dac5deafbd4458cc970a6f9fa8ec0bcd8c04d",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveLogLimits.lean",
+      "note_lines": [
+        35
+      ]
+    },
+    "Witness/BaseProjectiveLogSubadditivity.lean": {
+      "archive_sha256": "6310206376b9d702f436ab9e087f19b1739826d84f051334336d7f544c3034ac",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveLogSubadditivity.lean",
+      "note_lines": [
+        35
+      ]
+    },
+    "Witness/BaseProjectiveMeasurableLines.lean": {
+      "archive_sha256": "99e54f4185944461edc35f1098e6cb2aa486780de21172b5bcefdcf745d82e7f",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveMeasurableLines.lean",
+      "note_lines": [
+        32
+      ]
+    },
+    "Witness/BaseProjectiveMixedItineraryProtection.lean": {
+      "archive_sha256": "f7acb04bc7b78c4e716e14fb302bf14c58753f0c25a0ee6098094f3cd2729596",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveMixedItineraryProtection.lean",
+      "note_lines": [
+        58
+      ]
+    },
+    "Witness/BaseProjectiveMovingArcExclusion.lean": {
+      "archive_sha256": "3013bfede7f66e408c073c5ba6bee8ee99397cdbbf0b7073ad6706ec367b4011",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveMovingArcExclusion.lean",
+      "note_lines": [
+        56
+      ]
+    },
+    "Witness/BaseProjectiveMovingArcShiftCount.lean": {
+      "archive_sha256": "099e23db83dd4190584a6f3c1e6ea6199334f70c2b03650cd7a2532f539bec3b",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveMovingArcShiftCount.lean",
+      "note_lines": [
+        56
+      ]
+    },
+    "Witness/BaseProjectiveMovingCriticalTransition.lean": {
+      "archive_sha256": "76f14958c5319a0f6023b0754342eebbdfc8b4a2b73e6729c8050d5dc0a1a531",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveMovingCriticalTransition.lean",
+      "note_lines": [
+        71
+      ]
+    },
+    "Witness/BaseProjectiveMovingHistoryChoices.lean": {
+      "archive_sha256": "f1d1a916eae967d73674065efe5c205dfd877ea181ba6048b5afd49b37e2f400",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveMovingHistoryChoices.lean",
+      "note_lines": [
+        70
+      ]
+    },
+    "Witness/BaseProjectiveMovingRoot.lean": {
+      "archive_sha256": "51878c1f361aff7ef1d93813370a00564c816688e56513ea2b4ad5cc846e68e6",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveMovingRoot.lean",
+      "note_lines": [
+        68
+      ]
+    },
+    "Witness/BaseProjectiveMovingTerminalHistory.lean": {
+      "archive_sha256": "e2017eae44187b301ac99b25de9b84a12f3bd0d15ab77f8a0b28da954a45bd4e",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveMovingTerminalHistory.lean",
+      "note_lines": [
+        72
+      ]
+    },
+    "Witness/BaseProjectiveNestedIntervalStep.lean": {
+      "archive_sha256": "17e373cffeda96d916b48184beefe2d92a8f77b5bf804a49ee1ad1d87d9ab3af",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveNestedIntervalStep.lean",
+      "note_lines": [
+        68
+      ]
+    },
+    "Witness/BaseProjectiveNextExclusionBudget.lean": {
+      "archive_sha256": "31315f24f908fbe0b028fd56352f1ee25743ff25298dedbeaf5e793bb15512ba",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveNextExclusionBudget.lean",
+      "note_lines": [
+        65
+      ]
+    },
+    "Witness/BaseProjectiveOpenOrbitRecovery.lean": {
+      "archive_sha256": "6e77a8cc4de76be9b740c7bcb199168e391d3c39e466d18723147403eeff2aad",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveOpenOrbitRecovery.lean",
+      "note_lines": [
+        75
+      ]
+    },
+    "Witness/BaseProjectiveOperatorGrowth.lean": {
+      "archive_sha256": "3af139a7941663103b6580f88542c4301f63abd92dd9339dde41f46729acb438",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveOperatorGrowth.lean",
+      "note_lines": [
+        33
+      ]
+    },
+    "Witness/BaseProjectiveOrbitReciprocity.lean": {
+      "archive_sha256": "fdef58866c96d323155beab20ba83982515c62bc60ae2fe032257255373f5c27",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveOrbitReciprocity.lean",
+      "note_lines": [
+        34
+      ]
+    },
+    "Witness/BaseProjectiveOrderedItinerary.lean": {
+      "archive_sha256": "483d8ab3a15f5a24987b2c713d788edab6e223b5e0d01c3d6e8f38d4e31fc8ae",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveOrderedItinerary.lean",
+      "note_lines": [
+        63
+      ]
+    },
+    "Witness/BaseProjectiveParameterExponent.lean": {
+      "archive_sha256": "0366ba4750371d30344cf7db1d3d2e17c7c3f3473815ea583a07274db7a38d7a",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveParameterExponent.lean",
+      "note_lines": [
+        35
+      ]
+    },
+    "Witness/BaseProjectiveParameterFubini.lean": {
+      "archive_sha256": "bbdca9fe77803f92b81e08a723ef7abd0aa842c1ec05b0ff7685ae0d2425b54f",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveParameterFubini.lean",
+      "note_lines": [
+        36
+      ]
+    },
+    "Witness/BaseProjectiveParameterPackage.lean": {
+      "archive_sha256": "9bcc3b53c8b94cb01bfc9522f5e1e2b3c6d3583049468b795b7c445f7246f7e1",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveParameterPackage.lean",
+      "note_lines": [
+        36
+      ]
+    },
+    "Witness/BaseProjectivePositiveExponentVolume.lean": {
+      "archive_sha256": "81333242a7ffb80dabaa66dbb0823f10978b5802f085d5360928ca51681ea9f1",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectivePositiveExponentVolume.lean",
+      "note_lines": [
+        74
+      ]
+    },
+    "Witness/BaseProjectiveQuantitativeSecondCell.lean": {
+      "archive_sha256": "404c13fdf2fa510cf2de56a46b6d707f469b722a276edf2dddce5b6858eef2ce",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveQuantitativeSecondCell.lean",
+      "note_lines": [
+        56
+      ]
+    },
+    "Witness/BaseProjectiveRecurrenceStrips.lean": {
+      "archive_sha256": "39cc47f80f784cbc7f3a504f3206e4269e570b7ca08f45281fb0bbdb13a3c4d1",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveRecurrenceStrips.lean",
+      "note_lines": [
+        43
+      ]
+    },
+    "Witness/BaseProjectiveRelativeExclusionStep.lean": {
+      "archive_sha256": "9f399c0520da164153c1c4d17ce7c7595e027dbd6f06280df1eb8f85184f0a96",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveRelativeExclusionStep.lean",
+      "note_lines": [
+        68
+      ]
+    },
+    "Witness/BaseProjectiveRelativeMeasure.lean": {
+      "archive_sha256": "a96c0cd1d9df75a729b3bbf660aad65c9e48becf7cd57db5355843a881342a25",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveRelativeMeasure.lean",
+      "note_lines": [
+        67
+      ]
+    },
+    "Witness/BaseProjectiveReturn.lean": {
+      "archive_sha256": "76a1c57bf7c2509f12864731623b5e1a6d15d799acfd75f273eb74fd265e885b",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveReturn.lean",
+      "note_lines": [
+        5
+      ]
+    },
+    "Witness/BaseProjectiveReturnCellPartition.lean": {
+      "archive_sha256": "d3afb4b6449a81bc4983b558b44b5a2b9ebb497351fba0e2ff9aad7a3daf01f1",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveReturnCellPartition.lean",
+      "note_lines": [
+        66
+      ]
+    },
+    "Witness/BaseProjectiveScheduledBandCrossings.lean": {
+      "archive_sha256": "02e774bcc348a8dd4da457d9ad3289809b0ee1ddfcfd60576da88fe29f0425ea",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveScheduledBandCrossings.lean",
+      "note_lines": [
+        76
+      ]
+    },
+    "Witness/BaseProjectiveScheduledBaseWindows.lean": {
+      "archive_sha256": "2cece56dff5cc1ca31518dd507dbc8ae46bd2bb9a61a6ef9ab8e6863114d7b40",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveScheduledBaseWindows.lean",
+      "note_lines": [
+        74
+      ]
+    },
+    "Witness/BaseProjectiveScheduledBudget.lean": {
+      "archive_sha256": "76ae1f2032105ff701171c6b5737c813009066dfd5a4c923e5590396a4b30705",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveScheduledBudget.lean",
+      "note_lines": [
+        73
+      ]
+    },
+    "Witness/BaseProjectiveScheduledCellStart.lean": {
+      "archive_sha256": "a6646a47dff9b0622ab4e8ac63fe0e9e7c7cb13128cb4500048d41b5b88b8ddf",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveScheduledCellStart.lean",
+      "note_lines": [
+        73
+      ]
+    },
+    "Witness/BaseProjectiveScheduledCleanProbes.lean": {
+      "archive_sha256": "06a67b18a915300ee8aaa9a9e2fcc63741edaa53cf9d02a5982d85531c5f8bba",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveScheduledCleanProbes.lean",
+      "note_lines": [
+        75
+      ]
+    },
+    "Witness/BaseProjectiveScheduledLayers.lean": {
+      "archive_sha256": "f4b4b4bb79ef8da5fdd9eb7672704e05cd27e112e53de4e3ce1b3ebc56f1f4e0",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveScheduledLayers.lean",
+      "note_lines": [
+        73
+      ]
+    },
+    "Witness/BaseProjectiveScheduledMovingCells.lean": {
+      "archive_sha256": "01603b71421dc4e487c6342017e51cd33e41a4147520e477d6a47206de823d49",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveScheduledMovingCells.lean",
+      "note_lines": [
+        73
+      ]
+    },
+    "Witness/BaseProjectiveScheduledSeedVisits.lean": {
+      "archive_sha256": "3daf2057fde11c4080a0eea2ee319589777eb97e57c3b39857e82a355272d545",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveScheduledSeedVisits.lean",
+      "note_lines": [
+        75
+      ]
+    },
+    "Witness/BaseProjectiveSecondBaseWidth.lean": {
+      "archive_sha256": "adf5e5f76d9561a2bc1194078b144bdd6aa4ae6124c29b0fb5f23e5562eee482",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveSecondBaseWidth.lean",
+      "note_lines": [
+        54
+      ]
+    },
+    "Witness/BaseProjectiveSecondEndpointMotion.lean": {
+      "archive_sha256": "0b9a414f634bc29845c81f71fabb6642d2818216ab85987cf97d30d483b35167",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveSecondEndpointMotion.lean",
+      "note_lines": [
+        55
+      ]
+    },
+    "Witness/BaseProjectiveSecondEndpointVelocity.lean": {
+      "archive_sha256": "2acca31c9d8287b9ed3f1cbffb16927f5de99089ca8d3566e0b265d709631c81",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveSecondEndpointVelocity.lean",
+      "note_lines": [
+        55
+      ]
+    },
+    "Witness/BaseProjectiveSecondHigherRegion.lean": {
+      "archive_sha256": "75ea1095c011536e108155a8f399ead31a7edd6be4acb4862a3637f1afb17ca2",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveSecondHigherRegion.lean",
+      "note_lines": [
+        52
+      ]
+    },
+    "Witness/BaseProjectiveSecondOrbitCell.lean": {
+      "archive_sha256": "b1a44ef0fc3f9f9849ac54777e82b023b408bc262de6e37b9e9a713584585000",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveSecondOrbitCell.lean",
+      "note_lines": [
+        56
+      ]
+    },
+    "Witness/BaseProjectiveSecondOverlapCrossing.lean": {
+      "archive_sha256": "a4595a024b356e3b931c6c9f78711ab0bdbc5497691ce00bdf51937a90534592",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveSecondOverlapCrossing.lean",
+      "note_lines": [
+        53,
+        59
+      ]
+    },
+    "Witness/BaseProjectiveSecondOverlapExtremes.lean": {
+      "archive_sha256": "9c9a614951ae44798a061a024b03b49e8fb35090ec616e5c2cc2b824ed6dae6e",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveSecondOverlapExtremes.lean",
+      "note_lines": [
+        55
+      ]
+    },
+    "Witness/BaseProjectiveSecondOverlapGeometry.lean": {
+      "archive_sha256": "4c3d4bbb2aa7e1495ebbdf17980e7521c1f4381427efedd754e2fb5f1a9a5ca1",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveSecondOverlapGeometry.lean",
+      "note_lines": [
+        53
+      ]
+    },
+    "Witness/BaseProjectiveSecondOverlapIntervals.lean": {
+      "archive_sha256": "cfe52e6532038e5d80ff8f66976e68a6af6dd60433c81b6baf142efeeef2200b",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveSecondOverlapIntervals.lean",
+      "note_lines": [
+        55
+      ]
+    },
+    "Witness/BaseProjectiveSecondStripDirectional.lean": {
+      "archive_sha256": "5e1db0922d0dadb7509e15ecb4430dc2c816bcab2762bfaab029017dce390f20",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveSecondStripDirectional.lean",
+      "note_lines": [
+        54
+      ]
+    },
+    "Witness/BaseProjectiveSecondStripExcursions.lean": {
+      "archive_sha256": "0c145ef7653f5573144bda67b38d9cf9495f219f06441c52de86f2ddb526bd0f",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveSecondStripExcursions.lean",
+      "note_lines": [
+        52
+      ]
+    },
+    "Witness/BaseProjectiveSecondStripFactorization.lean": {
+      "archive_sha256": "c3bdc6f28efd7dc9e33f170d977ce59a38627afc01933942961b50ff4cd4b801",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveSecondStripFactorization.lean",
+      "note_lines": [
+        53,
+        59
+      ]
+    },
+    "Witness/BaseProjectiveSecondStripSeedOrbits.lean": {
+      "archive_sha256": "f8136927c232a6a56ebdb6266b0104eaa440dc99f924572e56887413def7d4e2",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveSecondStripSeedOrbits.lean",
+      "note_lines": [
+        52
+      ]
+    },
+    "Witness/BaseProjectiveSecondStripWidths.lean": {
+      "archive_sha256": "ee5ae62e049f71f6760ca095e297a3640c9a9e48ded7ead02a539e94a18bf5d5",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveSecondStripWidths.lean",
+      "note_lines": [
+        53
+      ]
+    },
+    "Witness/BaseProjectiveSelection.lean": {
+      "archive_sha256": "77fe47e2762cda6d449fa45423a26a4923d65a1215836e342ce5cb04cf081f86",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveSelection.lean",
+      "note_lines": [
+        6
+      ]
+    },
+    "Witness/BaseProjectiveSineMovingArcs.lean": {
+      "archive_sha256": "6fb5b22bb40bf59a133aa306fc96419c4800d980e877ac4546c0b6b11538e880",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveSineMovingArcs.lean",
+      "note_lines": [
+        68
+      ]
+    },
+    "Witness/BaseProjectiveSingleOrbitExponent.lean": {
+      "archive_sha256": "b79d6ec96006e15939a3b25dda11d644a19994bceb92bdf09734c8df4d7845e3",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveSingleOrbitExponent.lean",
+      "note_lines": [
+        74
+      ]
+    },
+    "Witness/BaseProjectiveSixthBranchGeometry.lean": {
+      "archive_sha256": "089249cbddd890d3767f7472243723cfaeecfbe343761d847b357b0c20a0bbac",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveSixthBranchGeometry.lean",
+      "note_lines": [
+        70
+      ]
+    },
+    "Witness/BaseProjectiveSixthBranchMotion.lean": {
+      "archive_sha256": "5bc47133c3338d75ff55898680b6605d0a633c0c80fe29868e4a03601821be18",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveSixthBranchMotion.lean",
+      "note_lines": [
+        71
+      ]
+    },
+    "Witness/BaseProjectiveSixthMixedLabels.lean": {
+      "archive_sha256": "817f2d878545e93dd2c6b225f7fdde6ae0b7c762b4d2ab3f6606d7bc89945abe",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveSixthMixedLabels.lean",
+      "note_lines": [
+        70
+      ]
+    },
+    "Witness/BaseProjectiveSixthRelativeExclusion.lean": {
+      "archive_sha256": "f76527fc0d8f3f5256b3dae7c5850c55c284075fffd384861afa62622f9a1b25",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveSixthRelativeExclusion.lean",
+      "note_lines": [
+        69
+      ]
+    },
+    "Witness/BaseProjectiveSixthRelativeMixed.lean": {
+      "archive_sha256": "85856191ecc331d4d240bf900216e04a1047ad7788c58dc7d23d3610f184084f",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveSixthRelativeMixed.lean",
+      "note_lines": [
+        70
+      ]
+    },
+    "Witness/BaseProjectiveSixthScaleStart.lean": {
+      "archive_sha256": "5293fd9d56d22147cc9c0e6f3097475c89434471f51213934fd9aee020956693",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveSixthScaleStart.lean",
+      "note_lines": [
+        69
+      ]
+    },
+    "Witness/BaseProjectiveSixthSeedOrbits.lean": {
+      "archive_sha256": "289571f00171b65960bd5dda29724cdc8a1055a0a564677987979a7e5caf596a",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveSixthSeedOrbits.lean",
+      "note_lines": [
+        70
+      ]
+    },
+    "Witness/BaseProjectiveSplitFromNorms.lean": {
+      "archive_sha256": "bd9f423987527878c3d94ff4055c49d834ad57b9f66b5be74dbb9d4ccf29c6ee",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveSplitFromNorms.lean",
+      "note_lines": [
+        34
+      ]
+    },
+    "Witness/BaseProjectiveSplitGrowth.lean": {
+      "archive_sha256": "65c967ea6620ccc12f672e9dfdcc23265a3d00060a1df06d63eab8529f1aa581",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveSplitGrowth.lean",
+      "note_lines": [
+        6
+      ]
+    },
+    "Witness/BaseProjectiveSplitSelection.lean": {
+      "archive_sha256": "a114e089714843c0890ee61bbb9a8d4e0e7e887f2ed709628353094723968df7",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveSplitSelection.lean",
+      "note_lines": [
+        32
+      ]
+    },
+    "Witness/BaseProjectiveStripCurveDeriv.lean": {
+      "archive_sha256": "304daad94c3178644e4ec2bdee769a9b3c5de8a067d37d8b652c02ece704acb3",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveStripCurveDeriv.lean",
+      "note_lines": [
+        46
+      ]
+    },
+    "Witness/BaseProjectiveStripDerivativeBounds.lean": {
+      "archive_sha256": "95b785fdcb6f26f574c9855944fb861d28c80981775305a9eda8676d9a5d080a",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveStripDerivativeBounds.lean",
+      "note_lines": [
+        46
+      ]
+    },
+    "Witness/BaseProjectiveStripDirectionalFromSuffix.lean": {
+      "archive_sha256": "b30b81390665a2fc229f0a8829c4e8bfa790f90de9d591fcc9b8968dff351ade",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveStripDirectionalFromSuffix.lean",
+      "note_lines": [
+        64
+      ]
+    },
+    "Witness/BaseProjectiveTerminalHistoryAppend.lean": {
+      "archive_sha256": "75f8191f092247abe051b41e7150533fe41176e9f74b6ae7a458f63e3d9e6416",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveTerminalHistoryAppend.lean",
+      "note_lines": [
+        70
+      ]
+    },
+    "Witness/BaseProjectiveTerminalOverlapStage.lean": {
+      "archive_sha256": "6b137f521f29633916df2e7f3f45f37a939ea9b52ff0186585aaa975e3bba32b",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveTerminalOverlapStage.lean",
+      "note_lines": [
+        70
+      ]
+    },
+    "Witness/BaseProjectiveTerminalSeedEstimates.lean": {
+      "archive_sha256": "2bd9a0051a304c41be380e1647e563350db5baf58eece5d29fdd5dbb7f0f3d1c",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveTerminalSeedEstimates.lean",
+      "note_lines": [
+        67
+      ]
+    },
+    "Witness/BaseProjectiveTerminalSeedScheme.lean": {
+      "archive_sha256": "ab67ccc8d2e77d00680fcdc1cc4920f98ef8a3287def8293f47570bb501ebe09",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveTerminalSeedScheme.lean",
+      "note_lines": [
+        67
+      ]
+    },
+    "Witness/BaseProjectiveTerminalStageBaseWidth.lean": {
+      "archive_sha256": "c1cf2bce2bdf0fb0ef824909f487aed69f490db68808d9a0d1feb5fea72fc3ff",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveTerminalStageBaseWidth.lean",
+      "note_lines": [
+        71
+      ]
+    },
+    "Witness/BaseProjectiveTerminalStageBounds.lean": {
+      "archive_sha256": "b825e69c037e410fcc52bb487b77a003ad5e076618ce44c49a4d117e369f5ac9",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveTerminalStageBounds.lean",
+      "note_lines": [
+        70
+      ]
+    },
+    "Witness/BaseProjectiveTerminalStageClosure.lean": {
+      "archive_sha256": "30c465846aef01b3ea7e991341522290b9fe5c54de73a42d226cd0c4bc97a461",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveTerminalStageClosure.lean",
+      "note_lines": [
+        71
+      ]
+    },
+    "Witness/BaseProjectiveTerminalStageGeometry.lean": {
+      "archive_sha256": "4373d99573a8597a841ee8c65533de0732b325c9169f39574474e6a713d64dfb",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveTerminalStageGeometry.lean",
+      "note_lines": [
+        70
+      ]
+    },
+    "Witness/BaseProjectiveTerminalStageInterval.lean": {
+      "archive_sha256": "67e37f5c33bb19ae180d7c16602602a9a65c16797ed4dc33948ab297658faebd",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveTerminalStageInterval.lean",
+      "note_lines": [
+        70
+      ]
+    },
+    "Witness/BaseProjectiveTerminalStageVelocity.lean": {
+      "archive_sha256": "cbc5f975b7ecbd5f83faf0517407096e07ba43c83b839274733fba40ce19da13",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveTerminalStageVelocity.lean",
+      "note_lines": [
+        71
+      ]
+    },
+    "Witness/BaseProjectiveThirdBaseWidth.lean": {
+      "archive_sha256": "e558b34dfaf822f4f0ce45ed6e76b98db072acacc3436edb8f3d3fefb8c2342a",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveThirdBaseWidth.lean",
+      "note_lines": [
+        60
+      ]
+    },
+    "Witness/BaseProjectiveThirdCleanWindows.lean": {
+      "archive_sha256": "5727733956aaf52c1b400d22432268b5e4c016aa3ed0f7f74f9711c94564734b",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveThirdCleanWindows.lean",
+      "note_lines": [
+        57
+      ]
+    },
+    "Witness/BaseProjectiveThirdClosure.lean": {
+      "archive_sha256": "cd3871339203cc6785a6b8180c679b28b058622d01de7637547ecb4ddc682960",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveThirdClosure.lean",
+      "note_lines": [
+        61
+      ]
+    },
+    "Witness/BaseProjectiveThirdEndpointMotion.lean": {
+      "archive_sha256": "944de9eed88ce1e6714485306187b7750d5aeea3bab9f5ba05e65076b4767ae7",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveThirdEndpointMotion.lean",
+      "note_lines": [
+        62
+      ]
+    },
+    "Witness/BaseProjectiveThirdEndpointVelocity.lean": {
+      "archive_sha256": "32d00f8b3311c2d0d6be4f3b07690db30e4e09eb3d4772ce7d808e80ca913d40",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveThirdEndpointVelocity.lean",
+      "note_lines": [
+        62
+      ]
+    },
+    "Witness/BaseProjectiveThirdLegControl.lean": {
+      "archive_sha256": "beae369ece49d456e67e6737b1195063e58bf10875a6aabee015436aa204d385",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveThirdLegControl.lean",
+      "note_lines": [
+        58
+      ]
+    },
+    "Witness/BaseProjectiveThirdMixedSeparation.lean": {
+      "archive_sha256": "73a0f25624fa9e11198b7ec9747cd7457956280bfdc4f94edba7bd050ae28787",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveThirdMixedSeparation.lean",
+      "note_lines": [
+        57
+      ]
+    },
+    "Witness/BaseProjectiveThirdMovingArcs.lean": {
+      "archive_sha256": "b08ad657d0df4027f8217f6f2bbdbb3c031ddf81a895104ac69eb12afb469da0",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveThirdMovingArcs.lean",
+      "note_lines": [
+        62
+      ]
+    },
+    "Witness/BaseProjectiveThirdOrbitCertificate.lean": {
+      "archive_sha256": "3ceb4cf38c2753fa0cf56f32bdcd8cce93b26c37e5800d249e8222a18b671c2e",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveThirdOrbitCertificate.lean",
+      "note_lines": [
+        58
+      ]
+    },
+    "Witness/BaseProjectiveThirdOverlapExtremes.lean": {
+      "archive_sha256": "659abcf4e668ca43a8e188532aa48719a9373d0925811ec17ab7dc334f3eae7a",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveThirdOverlapExtremes.lean",
+      "note_lines": [
+        61
+      ]
+    },
+    "Witness/BaseProjectiveThirdOverlapGeometry.lean": {
+      "archive_sha256": "6d4543782dec3fe54c050ac011125b41222d41b843c2c6be6112a8f2e9d82c23",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveThirdOverlapGeometry.lean",
+      "note_lines": [
+        59
+      ]
+    },
+    "Witness/BaseProjectiveThirdOverlapIntervals.lean": {
+      "archive_sha256": "32e3be4e93b331ed77ba706ce4824ecfbdf6873357b4338ba985f753f21f4bac",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveThirdOverlapIntervals.lean",
+      "note_lines": [
+        61
+      ]
+    },
+    "Witness/BaseProjectiveThirdSeedOrbits.lean": {
+      "archive_sha256": "2cb1bf11faec3b84e3d7c517ecb8e1cea53579929f7a337bee6ed5fcc0a5c671",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveThirdSeedOrbits.lean",
+      "note_lines": [
+        58
+      ]
+    },
+    "Witness/BaseProjectiveThirdSelfSeparation.lean": {
+      "archive_sha256": "7408f45e464174327f634e1841166bae8b57a6801657a4ed6aae42329acc2966",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveThirdSelfSeparation.lean",
+      "note_lines": [
+        56
+      ]
+    },
+    "Witness/BaseProjectiveThirdSplitInterior.lean": {
+      "archive_sha256": "99827a94aec27cd3dab40d816e213ece9e5f0314d4aa568835f08bf5dfec52a4",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveThirdSplitInterior.lean",
+      "note_lines": [
+        61
+      ]
+    },
+    "Witness/BaseProjectiveThirdStripDirectional.lean": {
+      "archive_sha256": "acb3e2b108d6f36ac71c741e970bc6c01619742a79d875c5e8a9a8e877cb94e9",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveThirdStripDirectional.lean",
+      "note_lines": [
+        60
+      ]
+    },
+    "Witness/BaseProjectiveThirdStripWidths.lean": {
+      "archive_sha256": "52973a489946c4fbe4bd36b3dbd76eb3ab5d450349c397a0c644303e6ebcbcbc",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveThirdStripWidths.lean",
+      "note_lines": [
+        59
+      ]
+    },
+    "Witness/BaseProjectiveTimeReversal.lean": {
+      "archive_sha256": "525d3c36a00a41eb2f06565ef78244481ec36d2551c6ce02be8cc671642dd757",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveTimeReversal.lean",
+      "note_lines": [
+        77
+      ]
+    },
+    "Witness/BaseProjectiveTwoScaleSeedSelection.lean": {
+      "archive_sha256": "55451382d31d99f6e3849b31bbb946ee26228535780eb5d8753123531777e07d",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveTwoScaleSeedSelection.lean",
+      "note_lines": [
+        51
+      ]
+    },
+    "Witness/BaseProjectiveUniformMixedChoices.lean": {
+      "archive_sha256": "3dd8c053b92771d88bc8428f531d7388fd28e3999d17671b3f007860cf1082a7",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveUniformMixedChoices.lean",
+      "note_lines": [
+        69
+      ]
+    },
+    "Witness/BaseProjectiveUniformReturnBudget.lean": {
+      "archive_sha256": "2384e7d8812fb1a17ff7a750ecb7e3d3de301b87404841703462071d811e853b",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveUniformReturnBudget.lean",
+      "note_lines": [
+        69
+      ]
+    },
+    "Witness/BaseProjectiveUniformScaleArithmetic.lean": {
+      "archive_sha256": "cf7d32c0d4af7e34cf8999fa860ea8410ad880dae11a0b5d1b4e67b78feb283c",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveUniformScaleArithmetic.lean",
+      "note_lines": [
+        69
+      ]
+    },
+    "Witness/BaseProjectiveUniformScaleTransition.lean": {
+      "archive_sha256": "e19d594e229df0657481920da10e107b62fae7debb21dc060b7724f54e197f40",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveUniformScaleTransition.lean",
+      "note_lines": [
+        69
+      ]
+    },
+    "Witness/BaseProjectiveVelocityMultipliers.lean": {
+      "archive_sha256": "0ceb00ff75be57c9007bdc647a0b266e9581e57d36e306753109efe55ef7f524",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveVelocityMultipliers.lean",
+      "note_lines": [
+        60
+      ]
+    },
+    "Witness/BaseProjectiveVerticalBandLimit.lean": {
+      "archive_sha256": "4c04297892b6ddab83c09c90f962321a2295c120c137fd15f8decd16133b2569",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveVerticalBandLimit.lean",
+      "note_lines": [
+        76
+      ]
+    },
+    "Witness/BaseProjectiveWeightedReturnWindow.lean": {
+      "archive_sha256": "f5e800649e3292d58e538366cb6118a0323b970421fbaa884dc20e96a64ae130",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseProjectiveWeightedReturnWindow.lean",
+      "note_lines": [
+        68
+      ]
+    },
+    "Witness/BaseSineTransversality.lean": {
+      "archive_sha256": "807451b50fd2feb3866c4d56a98ed164026a9b809e1fcf0fba5b26d68bcbbf78",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BaseSineTransversality.lean",
+      "note_lines": [
+        5
+      ]
+    },
+    "Witness/BoundedPointwiseErgodic.lean": {
+      "archive_sha256": "4dba63f22854c3270df745d363526beefecc5f6243cade3bb7a5cc8fa500bbab",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BoundedPointwiseErgodic.lean",
+      "note_lines": [
+        31
+      ]
+    },
+    "Witness/BoundedSubadditiveErgodic.lean": {
+      "archive_sha256": "616ee7320efeab50a779124fa65d932477b0c2f90ff61e69963a5150fd03cc8d",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/BoundedSubadditiveErgodic.lean",
+      "note_lines": [
+        35
+      ]
+    },
+    "Witness/CertifiedAutonomousFamily.lean": {
+      "archive_sha256": "5ea5d4b7aec8ff1c308be1e1f252e350e091931a5f6380937c77a55807139a00",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/CertifiedAutonomousFamily.lean",
+      "note_lines": [
+        39
+      ]
+    },
+    "Witness/CertifiedAutonomousProduct.lean": {
+      "archive_sha256": "fef5e07caad374d49e5f438294b5a01fa61a5c32972f42efb3257d26d6167519",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/CertifiedAutonomousProduct.lean",
+      "note_lines": [
+        39
+      ]
+    },
+    "Witness/ClockCocycle.lean": {
+      "archive_sha256": "4bce1ce05476bc56319b10a5f25955ccf632d487beffe00524ab517f437ff680",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/ClockCocycle.lean",
+      "note_lines": [
+        16
+      ]
+    },
+    "Witness/ClockDenominators.lean": {
+      "archive_sha256": "8a209389dcf7954efc73515cfad1d73716208933d8f6c15c875141939a8380cb",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/ClockDenominators.lean",
+      "note_lines": [
+        14
+      ]
+    },
+    "Witness/ClockExceptionCountability.lean": {
+      "archive_sha256": "96c72483145b7bd39bad1c71b9f024f16f39577f8f0a5736dc1a12301ce90607",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/ClockExceptionCountability.lean",
+      "note_lines": [
+        15
+      ]
+    },
+    "Witness/ClockMinimalParameters.lean": {
+      "archive_sha256": "1ab5c1c802f6575615cc572e7387e99e707b0f3b68bb52f93ccd1f4e5b7360ea",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/ClockMinimalParameters.lean",
+      "note_lines": [
+        15
+      ]
+    },
+    "Witness/ClockMinimalSet.lean": {
+      "archive_sha256": "626f51c0695a0e3edea00d3b70b84ea87c9ff9a3edbfb4a90ceefa727c583165",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/ClockMinimalSet.lean",
+      "note_lines": [
+        15
+      ]
+    },
+    "Witness/ClockModes.lean": {
+      "archive_sha256": "e1b75c8769978584b475821a8f8d0bb1da75920d16dba641e763a5d9a5be6658",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/ClockModes.lean",
+      "note_lines": [
+        14
+      ]
+    },
+    "Witness/ClockProfile.lean": {
+      "archive_sha256": "ae210cb21bc6c869ee25ec6cfc7eac2c28c94cc56363147dada6b25e25cead18",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/ClockProfile.lean",
+      "note_lines": [
+        13
+      ]
+    },
+    "Witness/ClockRoofExpansion.lean": {
+      "archive_sha256": "d8284a4a34a2648054d77c70b7d20bd3bedad65bc30b1c3a2b2ad090da97d93c",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/ClockRoofExpansion.lean",
+      "note_lines": [
+        14
+      ]
+    },
+    "Witness/ClockRoofRegularity.lean": {
+      "archive_sha256": "b017199cf99d4f870cc561b9b5b0b4b5333dde13d432c9e05e11cb37080f2905",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/ClockRoofRegularity.lean",
+      "note_lines": [
+        14
+      ]
+    },
+    "Witness/ClockRotationConstruction.lean": {
+      "archive_sha256": "e099f6fa55ab1bb0729d2fb7e8595d55eaa537affead8dc527d80b6f36eef8b3",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/ClockRotationConstruction.lean",
+      "note_lines": [
+        15
+      ]
+    },
+    "Witness/ClockRotationMeasure.lean": {
+      "archive_sha256": "4b9a3f7ddf4d9c94db9f0507901aa9e71de0d4036a5ef131815fbe240146b4fe",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/ClockRotationMeasure.lean",
+      "note_lines": [
+        15
+      ]
+    },
+    "Witness/ClockSectionFactor.lean": {
+      "archive_sha256": "01b9722216818b5e28bf44e463de48029ae9dd440a4e92ce1b6a8caf9ba926a1",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/ClockSectionFactor.lean",
+      "note_lines": [
+        15
+      ]
+    },
+    "Witness/ClockSectionFourier.lean": {
+      "archive_sha256": "850f0beb8eef0b969b24105e615551250c9c66d4b1b6e9f0cc598d0962c0b327",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/ClockSectionFourier.lean",
+      "note_lines": [
+        17
+      ]
+    },
+    "Witness/ClockSpectralMean.lean": {
+      "archive_sha256": "c490518b50990d978c3f5f3e5b4cc78422636850303189cea4a44b6e9dfd60ec",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/ClockSpectralMean.lean",
+      "note_lines": [
+        16
+      ]
+    },
+    "Witness/ClockTranslation.lean": {
+      "archive_sha256": "ecf695ef53dfc3cd2f227db6c68d04ce5b9f6a604eaa6689039de054711a8e90",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/ClockTranslation.lean",
+      "note_lines": [
+        16
+      ]
+    },
+    "Witness/ConcreteCertifiedAutonomousFamily.lean": {
+      "archive_sha256": "b9bdf15aadbfe730f1fb6588df9ea34a44a0e9d3c958b1ee715c9c8a4de65dd4",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/ConcreteCertifiedAutonomousFamily.lean",
+      "note_lines": [
+        78
+      ]
+    },
+    "Witness/CosineRoofAverage.lean": {
+      "archive_sha256": "931a8546ad478de75f5120b79eb35ddeb4affb17a9a862fb1f1b5ccafa5d138f",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/CosineRoofAverage.lean",
+      "note_lines": [
+        30
+      ]
+    },
+    "Witness/CosineSuspension.lean": {
+      "archive_sha256": "00e87267bb07cc1e3c9accf5e3a7e863306aea82b5ce84004a1791fb4e3fca7f",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/CosineSuspension.lean",
+      "note_lines": [
+        19
+      ]
+    },
+    "Witness/Discrepancy.lean": {
+      "archive_sha256": "ba1b65a799d53b12b18e13dc90a34b5cc2baab460017e69a098c347ad5640ca7",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/Discrepancy.lean",
+      "note_lines": [
+        9
+      ]
+    },
+    "Witness/ErgodicMaximalIntegral.lean": {
+      "archive_sha256": "9cc1e717a4348399bd88264e45ee95e8e9ce96560e635d7fe13b3c2d14d0845f",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/ErgodicMaximalIntegral.lean",
+      "note_lines": [
+        31
+      ]
+    },
+    "Witness/FiniteExcursionProduct.lean": {
+      "archive_sha256": "45f98b47403c9c53e6c9f98e32cf5652f89f94129d528c94704a12f67f1e2257",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/FiniteExcursionProduct.lean",
+      "note_lines": [
+        53
+      ]
+    },
+    "Witness/ForwardLimit.lean": {
+      "archive_sha256": "459fb65f17bcd7e45c389f416a00e5badf86735787f48086e3ef98ae881002a7",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/ForwardLimit.lean"
+    },
+    "Witness/MeasurableRoofFlow.lean": {
+      "archive_sha256": "4522370f246cedf7e2dea831df71dc60988bf60bbd49667152a0a0abe0152461",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/MeasurableRoofFlow.lean",
+      "note_lines": [
+        19
+      ]
+    },
+    "Witness/MinimalParameterBorel.lean": {
+      "archive_sha256": "185b94874f20949530b86219d6e2b75b3ea7d5fcaff41f06141d0280b06e32bc",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/MinimalParameterBorel.lean",
+      "note_lines": [
+        36
+      ]
+    },
+    "Witness/NestedExcursionCount.lean": {
+      "archive_sha256": "1cb2fb71dee9200feafb1206b22a53a1a61305d469c92d9d49d4f2af622bd048",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/NestedExcursionCount.lean",
+      "note_lines": [
+        58
+      ]
+    },
+    "Witness/NowhereLipschitz.lean": {
+      "archive_sha256": "4b4ceba72d0b84b9d2dcd1dce04223224adc1179b64428b0f7e666ae1714e675",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/NowhereLipschitz.lean",
+      "note_lines": [
+        12
+      ]
+    },
+    "Witness/OrderedExcursions.lean": {
+      "archive_sha256": "a614d7cd9256e0effe71104a61e1ceb3448037b1ccf81c539d6633d5481b2493",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/OrderedExcursions.lean",
+      "note_lines": [
+        63
+      ]
+    },
+    "Witness/PhaseWindow.lean": {
+      "archive_sha256": "5fd0a85e6b94c74db1a9c06caab5ba53975587a25f7df38fb70af2d80ab65361",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/PhaseWindow.lean",
+      "note_lines": [
+        10
+      ]
+    },
+    "Witness/PlaneAreaNorm.lean": {
+      "archive_sha256": "fae448c041c742ba448fd579ef268ce0f2f75e8fdf75ff1301b0883d043a365c",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/PlaneAreaNorm.lean",
+      "note_lines": [
+        33
+      ]
+    },
+    "Witness/PlaneLeastStretchOrbit.lean": {
+      "archive_sha256": "337a85db787540cf526ec94a974d168c9ccd1095600bc7924a1dc1114495af4f",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/PlaneLeastStretchOrbit.lean",
+      "note_lines": [
+        33
+      ]
+    },
+    "Witness/PlaneStableLimit.lean": {
+      "archive_sha256": "bb28cc42488b77fdfb5cc3effb8ffa2bbfc37132041a27f2a608a1fff165869b",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/PlaneStableLimit.lean",
+      "note_lines": [
+        33
+      ]
+    },
+    "Witness/ProductSpectralNoTorusFactor.lean": {
+      "archive_sha256": "7c300ff73dfa2b6d2142682e3fd060f0758480863c3a63ff7da581b5aedf3fbc",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/ProductSpectralNoTorusFactor.lean",
+      "note_lines": [
+        39
+      ]
+    },
+    "Witness/ResponseCertificate.lean": {
+      "archive_sha256": "c2bdb63f65f8c1adbaab4bdc3d4f1156bf10da7ee17ab4fc3e0ce65d8c788c83",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/ResponseCertificate.lean",
+      "note_lines": [
+        12
+      ]
+    },
+    "Witness/ResponseCompleteProductFlow.lean": {
+      "archive_sha256": "241e4d3cd8c3ebd2b57055a30a185c380adf55d0e2d13a984627f606af3de898",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/ResponseCompleteProductFlow.lean",
+      "note_lines": [
+        25
+      ]
+    },
+    "Witness/ResponseCompleteTrajectories.lean": {
+      "archive_sha256": "203fb222685fd0e14a593d59ed97d2862b6e7f6774ce28df9b2d0679dba47003",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/ResponseCompleteTrajectories.lean",
+      "note_lines": [
+        25
+      ]
+    },
+    "Witness/ResponseExternalParameterFamily.lean": {
+      "archive_sha256": "b792aeeadfdbf95066ed356a5a4bbd9f1356c1139f6889cecd155185277b96ce",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/ResponseExternalParameterFamily.lean",
+      "note_lines": [
+        37
+      ]
+    },
+    "Witness/ResponseGraph.lean": {
+      "archive_sha256": "de5862328e57ae6d86695058ba39691e417509b84f86c4de88e05cfd8e4aff06",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/ResponseGraph.lean",
+      "note_lines": [
+        8
+      ]
+    },
+    "Witness/ResponseIsotopyAngle.lean": {
+      "archive_sha256": "4bbb4593842bcbe29b0d95a870b7a4047b1c72e114a765b6842cfe0fb851ca3f",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/ResponseIsotopyAngle.lean",
+      "note_lines": [
+        24
+      ]
+    },
+    "Witness/ResponseIsotopyRealInverse.lean": {
+      "archive_sha256": "2c8ddafcec771f88d900f34656b95a06d9f6e8582a5189833a9f4cdb1c99c6b6",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/ResponseIsotopyRealInverse.lean",
+      "note_lines": [
+        24
+      ]
+    },
+    "Witness/ResponseLiftedReturnClock.lean": {
+      "archive_sha256": "6178ddc07eadc4b6be428fbc6852f5b55c626ae3d40d519d094f2634d031d67c",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/ResponseLiftedReturnClock.lean",
+      "note_lines": [
+        25
+      ]
+    },
+    "Witness/ResponseParameterField.lean": {
+      "archive_sha256": "5884dc842e7319b3590459df7cd22f15af6fa8890b62786324dc0bbfa56b56b5",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/ResponseParameterField.lean",
+      "note_lines": [
+        37
+      ]
+    },
+    "Witness/ResponseParameterIsotopy.lean": {
+      "archive_sha256": "e80e0454a63cbb3bb4e7c9278441977f1613b1cf69f51a642f59a1c0f0d04ad6",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/ResponseParameterIsotopy.lean",
+      "note_lines": [
+        37
+      ]
+    },
+    "Witness/ResponsePassageClock.lean": {
+      "archive_sha256": "3da2ce0fa3fc10b0bedbd577387bd0327a95e731429d4daa7d872b3e8066102e",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/ResponsePassageClock.lean",
+      "note_lines": [
+        24
+      ]
+    },
+    "Witness/ResponsePassageClockInverseSmooth.lean": {
+      "archive_sha256": "770b8f0dbba1a8083ece3e9b835fb90f6b609adc33f9397f6e3f084b8fe131ce",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/ResponsePassageClockInverseSmooth.lean",
+      "note_lines": [
+        26
+      ]
+    },
+    "Witness/ResponsePassageDeck.lean": {
+      "archive_sha256": "a4a6b3862fdd52c36382db90e1c667e572c828a4ac3bc77387a954e43a9db4b0",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/ResponsePassageDeck.lean",
+      "note_lines": [
+        25
+      ]
+    },
+    "Witness/ResponsePassageVector.lean": {
+      "archive_sha256": "808c73c1706c1222d669b97b8ba15b0d18da17605c8d67232517875e678a90e9",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/ResponsePassageVector.lean",
+      "note_lines": [
+        24
+      ]
+    },
+    "Witness/ResponsePeriodicPassage.lean": {
+      "archive_sha256": "95cff64d1c21a8c3facbc14665aa904df632b62874dd85d9caa4a3dafd32919e",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/ResponsePeriodicPassage.lean",
+      "note_lines": [
+        25
+      ]
+    },
+    "Witness/ResponseProductAmbientMeasure.lean": {
+      "archive_sha256": "8524aea0ac39a5e731475492e351b0b53bc03f0d65feda9e9a25940c7b1da452",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/ResponseProductAmbientMeasure.lean",
+      "note_lines": [
+        39
+      ]
+    },
+    "Witness/ResponseProductAttractorDynamics.lean": {
+      "archive_sha256": "57716c0015a1f41813bccad812f223761924da633cd6c2c1e22e375cd742795e",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/ResponseProductAttractorDynamics.lean",
+      "note_lines": [
+        28
+      ]
+    },
+    "Witness/ResponseProductAttractorRough.lean": {
+      "archive_sha256": "420760e3b0481c0a787fd7347c658819bd5e0b42ffa5e3fe2e4ca843653559f9",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/ResponseProductAttractorRough.lean",
+      "note_lines": [
+        28
+      ]
+    },
+    "Witness/ResponseProductAttractorThin.lean": {
+      "archive_sha256": "b5ec66788ed7e31af482d5d547eb28cc8896ffca685bf4038adbd1cae9378e9b",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/ResponseProductAttractorThin.lean",
+      "note_lines": [
+        28
+      ]
+    },
+    "Witness/ResponseProductDerivativeBounds.lean": {
+      "archive_sha256": "9c5257d1e86dae594d6e7ae1b54ac6dc9d82ad155ad16ab72973a974784a91ba",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/ResponseProductDerivativeBounds.lean",
+      "note_lines": [
+        27
+      ]
+    },
+    "Witness/ResponseProductDiffeomorph.lean": {
+      "archive_sha256": "74cd6763673e69ce9b0ac788d6c1368772e28cf0c4c9cb89d9feee0b356113ea",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/ResponseProductDiffeomorph.lean",
+      "note_lines": [
+        26
+      ]
+    },
+    "Witness/ResponseProductFlatAtlas.lean": {
+      "archive_sha256": "ed99fe44db600cf0add46c77c755c5356ddf3fe407fa84f03b3b9f4dfec69425",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/ResponseProductFlatAtlas.lean",
+      "note_lines": [
+        25
+      ]
+    },
+    "Witness/ResponseProductForwardLimit.lean": {
+      "archive_sha256": "cefbbc259200fa806da68e97c43389d6aedfe0787e0b469f8bf591250d5991f1",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/ResponseProductForwardLimit.lean",
+      "note_lines": [
+        28
+      ]
+    },
+    "Witness/ResponseProductIdentification.lean": {
+      "archive_sha256": "fe78b23b2c7182fde595c7c29aa692a0b41c187bf0ebef885c3fb8657defbdd2",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/ResponseProductIdentification.lean",
+      "note_lines": [
+        26
+      ]
+    },
+    "Witness/ResponseProductIdentificationSmooth.lean": {
+      "archive_sha256": "73279fb2e4af59ca7c78c204f45deee168d43730c663568f9684f3d4d8f506e1",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/ResponseProductIdentificationSmooth.lean",
+      "note_lines": [
+        26
+      ]
+    },
+    "Witness/ResponseProductInvariantMeasure.lean": {
+      "archive_sha256": "73cc12743d5edab538792adbdc9559ad7c5f31a09f1a826f201d1f10accefbfa",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/ResponseProductInvariantMeasure.lean",
+      "note_lines": [
+        29
+      ]
+    },
+    "Witness/ResponseProductLyapunov.lean": {
+      "archive_sha256": "5e0412d2ef7eb494d774bbadc4ac61514a15ee0284a14f6e5586725aa718e834",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/ResponseProductLyapunov.lean",
+      "note_lines": [
+        27
+      ]
+    },
+    "Witness/ResponseProductLyapunovCharts.lean": {
+      "archive_sha256": "1dd2e0cb33d043a804643e894f8db109028f9485c19e0280f5165fa0865f174f",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/ResponseProductLyapunovCharts.lean",
+      "note_lines": [
+        27
+      ]
+    },
+    "Witness/ResponseProductLyapunovVolume.lean": {
+      "archive_sha256": "d4ca9a3baf7bf7855a7bdc7fc07605c7c0a75d4696de96931a9e9df58a2c3c46",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/ResponseProductLyapunovVolume.lean",
+      "note_lines": [
+        27
+      ]
+    },
+    "Witness/ResponseProductMeasureIsomorphism.lean": {
+      "archive_sha256": "cfd5a55677c1992225532252bc1fbedcfb0c3f788ee8d92b5d3ec91ff94a1760",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/ResponseProductMeasureIsomorphism.lean",
+      "note_lines": [
+        29
+      ]
+    },
+    "Witness/ResponseProductNoPiecewiseSurface.lean": {
+      "archive_sha256": "55e9413e919fbfbd783565cfeded2a4cbb06be08b39b8e1a4baaa851a34c0dcf",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/ResponseProductNoPiecewiseSurface.lean",
+      "note_lines": [
+        38
+      ]
+    },
+    "Witness/ResponseProductNoRegularCover.lean": {
+      "archive_sha256": "157d022d2d0b4e94efbf5a15939be33f6a3674ec9f458868e8045b129486c6d0",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/ResponseProductNoRegularCover.lean",
+      "note_lines": [
+        38
+      ]
+    },
+    "Witness/ResponseProductPhysicalCover.lean": {
+      "archive_sha256": "87f9258b0a1294a615cf45d26a8e6187d605a7d3547cd5056e5daa5029f96b27",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/ResponseProductPhysicalCover.lean",
+      "note_lines": [
+        31
+      ]
+    },
+    "Witness/ResponseProductPhysicalNorms.lean": {
+      "archive_sha256": "eea150a0bfe1cc81ee63725f5384a4f2b65a3720c34d96197969dd77fc1a0e52",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/ResponseProductPhysicalNorms.lean",
+      "note_lines": [
+        34
+      ]
+    },
+    "Witness/ResponseProductPhysicalSplit.lean": {
+      "archive_sha256": "d1c48731bf85fb34b7a7b296779d1ca54e708ad618996db4d53a27655228b7b3",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/ResponseProductPhysicalSplit.lean",
+      "note_lines": [
+        32
+      ]
+    },
+    "Witness/ResponseProductPositiveExponent.lean": {
+      "archive_sha256": "3322402fc84f53db6e6acac9dc00a6046943cb8e47a1b4935b1ffee552e7eab9",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/ResponseProductPositiveExponent.lean",
+      "note_lines": [
+        35
+      ]
+    },
+    "Witness/ResponseProductSmoothAction.lean": {
+      "archive_sha256": "a09fd8762fb483892c92fdf2dfb51f48c371cb7eaf3743b6e905e8ef6a15a7a0",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/ResponseProductSmoothAction.lean",
+      "note_lines": [
+        26
+      ]
+    },
+    "Witness/ResponseProductTimeAverages.lean": {
+      "archive_sha256": "52113018635cdbd19fc51df57320346963d5a241283303a63f83407484a6563e",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/ResponseProductTimeAverages.lean",
+      "note_lines": [
+        30
+      ]
+    },
+    "Witness/ResponseProductTimeConjugacy.lean": {
+      "archive_sha256": "d46207e8f9ffb2fbfc1a886cd0e00826c724fc5bed8f70e03d344665bd9b8abf",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/ResponseProductTimeConjugacy.lean",
+      "note_lines": [
+        26
+      ]
+    },
+    "Witness/ResponseProductVector.lean": {
+      "archive_sha256": "4898e30bed90b3257240b89e7b5fb1a0961ba5179ace1f5a6f79ecb0ca12d801",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/ResponseProductVector.lean",
+      "note_lines": [
+        25
+      ]
+    },
+    "Witness/ResponseReturnTimeGrowth.lean": {
+      "archive_sha256": "0735d973dbc27dfcdaedc3aeb9482865a1bc767f52bc7b68f4d63b02adb5c0f8",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/ResponseReturnTimeGrowth.lean",
+      "note_lines": [
+        20
+      ]
+    },
+    "Witness/ResponseRoofClock.lean": {
+      "archive_sha256": "45f93ee046822090a993637cbb9816ea577ab018566cd1e05a49705ab9bc71cd",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/ResponseRoofClock.lean",
+      "note_lines": [
+        21
+      ]
+    },
+    "Witness/ResponseRoofSignedCharts.lean": {
+      "archive_sha256": "269602f5f98c1ee61eb742e59738a0a41d840b913a9c20e8fcbdef88a9f72b0d",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/ResponseRoofSignedCharts.lean",
+      "note_lines": [
+        21
+      ]
+    },
+    "Witness/ResponseRoofSmoothAtlas.lean": {
+      "archive_sha256": "4a921f4c4d7966b9767057461c476db29b17d1cde62e3c249226c883a3f8f234",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/ResponseRoofSmoothAtlas.lean",
+      "note_lines": [
+        23
+      ]
+    },
+    "Witness/ResponseRoofSmoothBranches.lean": {
+      "archive_sha256": "9780609d174282ae2403b4aa0b91b23635f9df3df5a466c25de2ae705bf4d759",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/ResponseRoofSmoothBranches.lean",
+      "note_lines": [
+        23
+      ]
+    },
+    "Witness/ResponseRoofSmoothTime.lean": {
+      "archive_sha256": "2d1824232e91de7e93918af9794e98889105950898e28b5259542de008f3c149",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/ResponseRoofSmoothTime.lean",
+      "note_lines": [
+        23
+      ]
+    },
+    "Witness/ResponseRoofTimeCharts.lean": {
+      "archive_sha256": "d8b0cab59891089b1abc80cb3b01013dafb9632145f7a06cfa9e20558484cb6b",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/ResponseRoofTimeCharts.lean",
+      "note_lines": [
+        21
+      ]
+    },
+    "Witness/ResponseRoofTimeRates.lean": {
+      "archive_sha256": "98beac68d565bdd3c0692ca097f08b8fcd333f58d7128c9c6bad7f57a200f994",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/ResponseRoofTimeRates.lean",
+      "note_lines": [
+        21
+      ]
+    },
+    "Witness/ResponseRoofTopologicalCharts.lean": {
+      "archive_sha256": "b0aa16cf57a4b8a9f5cdfc9326a6679cb6e968528981f20ff7f941a907d3ec58",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/ResponseRoofTopologicalCharts.lean",
+      "note_lines": [
+        22
+      ]
+    },
+    "Witness/ResponseRotationEmpirical.lean": {
+      "archive_sha256": "655a47749d79d140daa64f360e22d2f086f8430f524cf52e61128667fd0c64ae",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/ResponseRotationEmpirical.lean",
+      "note_lines": [
+        31
+      ]
+    },
+    "Witness/ResponseRotationPointwise.lean": {
+      "archive_sha256": "faf32113246907ce34a44f688e868733bdd02c8732e12d7f52ed8b48b85dfa76",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/ResponseRotationPointwise.lean",
+      "note_lines": [
+        31
+      ]
+    },
+    "Witness/ResponseSectionDerivative.lean": {
+      "archive_sha256": "735526f275f24679d91f197cc51a71f4559d537c4bac019c62387dc5d143d8f2",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/ResponseSectionDerivative.lean",
+      "note_lines": [
+        20
+      ]
+    },
+    "Witness/ResponseSectionEmpirical.lean": {
+      "archive_sha256": "a85629f063e5e14fc19506bfcce3529c2f6042f286acaf5661e835753e64f200",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/ResponseSectionEmpirical.lean",
+      "note_lines": [
+        31
+      ]
+    },
+    "Witness/ResponseSectionIsotopy.lean": {
+      "archive_sha256": "7b49407d1b787e9ef8ec25f330aa4dfee431ae5a82d4145c993746075f001fed",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/ResponseSectionIsotopy.lean",
+      "note_lines": [
+        24
+      ]
+    },
+    "Witness/ResponseSectionLyapunov.lean": {
+      "archive_sha256": "322ccc1890552381564cdb62a95176a80058f9b893ee767f7ae02d34ea2061ad",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/ResponseSectionLyapunov.lean",
+      "note_lines": [
+        20
+      ]
+    },
+    "Witness/ResponseSectionSmoothLifts.lean": {
+      "archive_sha256": "319d24878439a165a086d7365b76142bcc11a5c071bf0a087802af37dd7af5c7",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/ResponseSectionSmoothLifts.lean",
+      "note_lines": [
+        23
+      ]
+    },
+    "Witness/ResponseSectionTypical.lean": {
+      "archive_sha256": "6a7e44e06560425a76bead9d3a0d732f7b81d514a615d7fcdb94a59ca2d8309d",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/ResponseSectionTypical.lean",
+      "note_lines": [
+        31
+      ]
+    },
+    "Witness/ResponseTriangularGrowth.lean": {
+      "archive_sha256": "18f3fc2873427cafcf1b02a5c1afc44ceaa9589f6bac402c324d64d97f96bad7",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/ResponseTriangularGrowth.lean",
+      "note_lines": [
+        20
+      ]
+    },
+    "Witness/RoofEigenReduction.lean": {
+      "archive_sha256": "0aac197df2a60c50c7a5e3f6f19ab3e6d6040ae61bbd2a9deee7ab163a5803b2",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/RoofEigenReduction.lean",
+      "note_lines": [
+        18
+      ]
+    },
+    "Witness/RoofFlowMeasure.lean": {
+      "archive_sha256": "2fd3d714495b2445314584923afa40653e88ae65a97325b14127a51d369d52df",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/RoofFlowMeasure.lean",
+      "note_lines": [
+        19
+      ]
+    },
+    "Witness/RoofForwardLimit.lean": {
+      "archive_sha256": "28dc09cfb78d1311e1aafae70694e1edb537d812f4074328e3beab6de880bf07",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/RoofForwardLimit.lean",
+      "note_lines": [
+        28
+      ]
+    },
+    "Witness/RoofMeasureTransport.lean": {
+      "archive_sha256": "3fe524f48f2c1d7981d0b36e91898b5602f8fbd4a44f985cf4611194d6556a34",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/RoofMeasureTransport.lean",
+      "note_lines": [
+        29
+      ]
+    },
+    "Witness/RoofQuotientTopology.lean": {
+      "archive_sha256": "0d3c92eb4df9d5ec05904b4e5cf1fb7d6273e9a078cda5df56824e61169f4e90",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/RoofQuotientTopology.lean",
+      "note_lines": [
+        22
+      ]
+    },
+    "Witness/RoofReturnHeights.lean": {
+      "archive_sha256": "a2cdc99e226c91ccccb9e83d91b014c50cc30739d77151530ab8f96b861ece11",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/RoofReturnHeights.lean",
+      "note_lines": [
+        19
+      ]
+    },
+    "Witness/RoofReturnTimeDerivative.lean": {
+      "archive_sha256": "40eca3d36aba5d3b6549075eaf056b7e3071ba175a67bb1a190bb77bc46ccb75",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/RoofReturnTimeDerivative.lean",
+      "note_lines": [
+        20
+      ]
+    },
+    "Witness/RoofSection.lean": {
+      "archive_sha256": "acd4306d1477daa970b39b68936f6e7387cbe02a4f98480019c0fd6f8c8b4e3a",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/RoofSection.lean",
+      "note_lines": [
+        18
+      ]
+    },
+    "Witness/RoofTimeAverages.lean": {
+      "archive_sha256": "4078f3bd1124a6ddc32335f599cd133b8962d8a6febd07a28938601b934acd0c",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/RoofTimeAverages.lean",
+      "note_lines": [
+        30
+      ]
+    },
+    "Witness/RoughGraphNoRegularCover.lean": {
+      "archive_sha256": "989ae60febd9bcad5c1931c274e508d17197b211a8616d1359a6f80e99aaaef5",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/RoughGraphNoRegularCover.lean",
+      "note_lines": [
+        38
+      ]
+    },
+    "Witness/RoughGraphRegularPieces.lean": {
+      "archive_sha256": "d5cf58e3492d6e3a9a73972f14f9081b51e404f55d4bcc07b83bbc951381f3dc",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/RoughGraphRegularPieces.lean",
+      "note_lines": [
+        38
+      ]
+    },
+    "Witness/SeparatedExcursionCount.lean": {
+      "archive_sha256": "9e63e65e81213767b539edb790dbde1180fcdda9da600b99972a24ceb1d5078f",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/SeparatedExcursionCount.lean",
+      "note_lines": [
+        52
+      ]
+    },
+    "Witness/SeparatedExcursionEnvelope.lean": {
+      "archive_sha256": "6bf1c0769427f337d13152f151e43c8ad66363d76951e4f5def6b23d113fea73",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/SeparatedExcursionEnvelope.lean",
+      "note_lines": [
+        54
+      ]
+    },
+    "Witness/SmoothPhaseWindow.lean": {
+      "archive_sha256": "949a4b037d3ecbb6288dcd4a07fd7febb454b7a428f2ca801ae5973d02870dba",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/SmoothPhaseWindow.lean",
+      "note_lines": [
+        10
+      ]
+    },
+    "Witness/SmoothResponseChoice.lean": {
+      "archive_sha256": "4c77459958cf6a848361d350a43ccf9854738a6ef3e0b8e4df858434359fdc9c",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/SmoothResponseChoice.lean",
+      "note_lines": [
+        11
+      ]
+    },
+    "Witness/SmoothResponseParameters.lean": {
+      "archive_sha256": "67968ca7e37d5471cb5e4be4169178de9780e84edeffc53bbbcfec2f55510614",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/SmoothResponseParameters.lean",
+      "note_lines": [
+        11
+      ]
+    },
+    "Witness/SubadditiveLowerLimit.lean": {
+      "archive_sha256": "47214cf9d4143ec45d0ee8610363540481e99de7e5abd24c58d009093e2383fd",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/SubadditiveLowerLimit.lean"
+    },
+    "Witness/SubadditiveShortBlocks.lean": {
+      "archive_sha256": "79b2dd5e7c30cfd21c705c81e09b9a7338eb7fefda24c95f1887a27e6138c024",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/SubadditiveShortBlocks.lean"
+    },
+    "Witness/TerminalSuffixExcursions.lean": {
+      "archive_sha256": "63a56d7ea2d70af2dde745d075cb060ae2b70df4ae131fd22a5b4fa8b546f472",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/TerminalSuffixExcursions.lean",
+      "note_lines": [
+        60
+      ]
+    },
+    "Witness/TerminalSuffixForcing.lean": {
+      "archive_sha256": "d43be1926115b4e71fd526981a2f957080cdbf1616a698a274e6baec3ff9b18a",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/TerminalSuffixForcing.lean",
+      "note_lines": [
+        60
+      ]
+    },
+    "Witness/TwoLevelExcursions.lean": {
+      "archive_sha256": "c2381e754324ffe16c547084dad87733d09a775aab23ed94da25e919bbd1063c",
+      "file": "NT/DynamicalSystems/AutonomousAttractor/TwoLevelExcursions.lean",
+      "note_lines": [
+        58
+      ]
+    },
+    "Witness.lean": {
+      "archive_sha256": "fac6b39f268f98896cdf60951ee3bd8b723633e012f6277fdfe654ac70c23474",
+      "file": "NT/DynamicalSystems/AutonomousAttractor.lean"
+    }
+  }
+}

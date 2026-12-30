@@ -1,0 +1,9 @@
+TY  - UNPB
+AU  - Tariq, Najam
+TI  - Why quotient counts do not suffice in the Herzog–Schönheim problem
+PY  - 2026
+DA  - 2026/12/03
+AB  - We construct subgroups of pairwise distinct indices whose cosets can satisfy exact fiber counts in every quotient under the specified valuation bounds. No choice of translates partitions the group. The example uses a product of alternating groups in which the quotients discard coordinates that force an overlap. It identifies a limitation of quotient tests, leaving the unrestricted Herzog–Schönheim conjecture open.
+KW  - Group theory
+N1  - Manuscript 062 in najam-tariq/math
+ER  -

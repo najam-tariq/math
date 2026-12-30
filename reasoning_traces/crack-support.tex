@@ -1,0 +1,47 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\hypersetup{unicode=true,
+  pdftitle={Proof summary: A counterexample to the Mumford–Shah gradient threshold for cracks},
+  pdfsubject={Imposing the gradient threshold can raise the energy infimum.},
+  pdfkeywords={Analysis, mathematics, Lean 4}}
+\title{A narrow gap in the predicted crack set}
+\author{}
+\date{Proof summary for manuscript 025}
+\begin{document}
+\maketitle
+
+A single smooth datum on the unit square contains a sequence of
+separated test regions. At successive dyadic fidelity scales one
+region has a profile that favors a cut, except for a small notch
+where the squared gradient is below the proposed threshold one.
+
+\paragraph{The cost of avoiding a notch.}
+On horizontal slices compare the best fits before and after inserting
+a cut. Near-optimality forces a jump of definite size. If a planar
+crack avoids the notch, neighboring uncut slices must either depart
+from that profile or approximate its jump with a large derivative.
+The first choice costs vertical energy and the second horizontal
+energy.
+
+\paragraph{Returning to the square.}
+A local replacement extends the favorable one-dimensional fit and
+joins it to the exterior across buffer strips. The cost of joining
+is smaller than the gain. This gives a strict gap between the two
+infima for all sufficiently late scales with $\mu\nu/2=1$.
+The comparison needs no assumption that either infimum is attained.
+
+\medskip
+\noindent\emph{Source.} \href{../preprints/mumford-shah-1989-crack-support-p641/paper.pdf}{A counterexample to the Mumford–Shah gradient threshold for cracks}.
+\end{document}

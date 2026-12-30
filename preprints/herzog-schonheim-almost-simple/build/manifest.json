@@ -1,0 +1,95 @@
+{
+  "number": "061",
+  "title": "The Herzog–Schönheim conjecture for finite almost simple groups",
+  "source": "source/main.tex",
+  "pdf": "../paper.pdf",
+  "source_sha256": "80924193547398c227523e47c2f8af66d07c4552316cdd33846346c59614b66c",
+  "pdf_sha256": "f9e9a7e04dea3bb0ab5bfa3c00b875c356ec4f09d47978ba7b970617929e768b",
+  "compiler": "Tectonic 0.17.0",
+  "source_reference": "https://www.erdosproblems.com/274",
+  "locator": "Erdős Problem 274, finite almost simple case",
+  "evidence": [
+    {
+      "file": "review-and-priority.txt",
+      "sha256": "cbbacc8bf5d7df5a7097585f9121f2b5aadfecff60f47514fe4eb28a50ac1345"
+    },
+    {
+      "file": "verify.py",
+      "sha256": "ede61e941ecf903e521acf721f244b8148f0af71413535e8560227965c3175fb"
+    },
+    {
+      "file": "Extension.lean",
+      "sha256": "e7b5ee75178a036a95ec768240193bd998114409270f3e514f32f668cddaa014"
+    },
+    {
+      "file": "tables.json",
+      "sha256": "fb21a0b723bc164d060c3c2697bea0c56947dcb369467eaba417698e610d3f60"
+    },
+    {
+      "file": "draft-history.json",
+      "sha256": "bf3267fac53f12122c768bde53a90987bfc048fc2b190c25dbcd3ceb4d3fa41c",
+      "description": "Earlier draft dates and source identifiers"
+    }
+  ],
+  "pages": 67,
+  "archive_source_sha256": "5c9ad3da92c612da2def8486fdb199e51d5124d74cbc330f878f6a108aff41bd",
+  "archive_pdf_sha256": "e0760f3ae7565df68dcb781c7c6dac9a189d27fc9af1e093d109fdaf93f6ce85",
+  "proof_summary": {
+    "source": "../../../reasoning_traces/coset-partitions.tex",
+    "source_sha256": "0e32e1392f494bb509aa449f754644adff28f55e8aec5ce79fa84192a88fca11",
+    "pdf": "../../../reasoning_traces/coset-partitions.pdf",
+    "pdf_sha256": "93d9f38741fa564dd6fd6863d748a57c5f920cbf3be544d25cb04e0c1b0ef703",
+    "research_record": "../evidence/draft-history.json",
+    "declaration": "HS.AlmostSimple.theorem_one"
+  },
+  "proof_sources": {
+    "file": "proof-sources.json",
+    "sha256": "87531794c6dda7a5f25edb511e68785042226c39170f7bfc63a835b9d2c5a143",
+    "count": 752
+  },
+  "authors": [
+    "Najam Tariq"
+  ],
+  "subject": "Group theory",
+  "abstract": "We prove that in every nontrivial partition of a finite almost simple group into cosets of subgroups, two of the subgroups have the same index. The argument separates the parts containing whole fibres of the socle quotient from the parts that cut those fibres. It gives a sufficient condition involving the distinct subgroup indices in the socle and a truncated sum of subgroup orders in the quotient. We verify that condition using the simple-group estimates of Garonzi and Margolis, the solvable-group theorem of Menon, and finite computations with integer and rational arithmetic.",
+  "question": "Must a nontrivial partition of a finite almost simple group into cosets repeat a subgroup index?",
+  "outcome": "Nontrivial coset partitions of almost simple groups repeat an index.",
+  "result_type": "Restricted theorem",
+  "source_name": "Herzog and Schönheim (1974), Erdős problem 274",
+  "citations": {
+    "citation.bib": "1843907e386f8c26e00f2fbe3c89ca74d6c0c0f8b918a876d5a7934b9f8243e2",
+    "citation.ris": "79ce3071b8d484bd7d866a014f46ec47f323198546c61ea958bcab46fedcfbf5"
+  },
+  "proof_date": "2026-12-02",
+  "date_record": {
+    "date": "2026-12-02",
+    "basis": "working preprint",
+    "source": "../evidence/draft-history.json",
+    "note": "The working preprint and two revised drafts are dated December 2. The signed submission materials and author review are dated December 3.",
+    "record_timestamp": "2026-12-02T14:24:11+00:00",
+    "drafts": [
+      {
+        "date": "2026-12-02T14:24:11+00:00",
+        "pages": 7,
+        "sha256": "b9dc9efde8e44e9ff4392a451784a38648f54646e77b1b250667b9fc6abc17fc"
+      },
+      {
+        "date": "2026-12-02T14:30:54+00:00",
+        "pages": 14,
+        "sha256": "ba3c9a02b24ee35218833ebcef11c0b062e8ea5caf9efdf2810454787e21f5cc"
+      },
+      {
+        "date": "2026-12-02T14:41:38+00:00",
+        "pages": 16,
+        "sha256": "087a370e0f119985a4439ff351e7f3dc0f8993aed41e40cde6dc9c0c258ef595"
+      }
+    ],
+    "scope": "Historical record of the argument, not a publication date or an independent timestamp certification."
+  },
+  "coverage": "full-result",
+  "table_generators": {
+    "generate_projective_residual.py": "cee84bc32a7b20c4eeedcb08cb5f74d7135c23d957761b274d5eff923798d88b",
+    "generate_quadratic_residual.py": "220d573fe52e2549d76d57b5cf81d93d61398d4be7ead4f95ba0915ef6994363",
+    "generate_unitary_residual.py": "642813bcb72005639582375bffbf9892ec6fa52fd4c614cf80bb41009b92ef47"
+  }
+}

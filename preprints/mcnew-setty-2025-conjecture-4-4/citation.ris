@@ -1,0 +1,9 @@
+TY  - UNPB
+AU  - Tariq, Najam
+TI  - An additive bound for covering numbers of coprime products
+PY  - 2026
+DA  - 2026/12/03
+AB  - We prove an additive inequality for the normalized covering function of McNew and Setty. For coprime factors the value at the product is at most the sum of the two values minus one. After normalizing the prime-power classes, the Chinese remainder theorem turns the remaining mixed moduli into rectangles in the uncovered set. Bounding their total contribution proves the conjectured multiplicative inequality and improves it for nontrivial factors.
+KW  - Number theory
+N1  - Manuscript 064 in najam-tariq/math
+ER  -

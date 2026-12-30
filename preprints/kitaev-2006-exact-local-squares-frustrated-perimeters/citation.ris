@@ -1,0 +1,9 @@
+TY  - UNPB
+AU  - Tariq, Najam
+TI  - A gapped lattice Hamiltonian without an exact local sum of squares
+PY  - 2026
+DA  - 2026/12/05
+AB  - We construct a nearest-neighbor qubit Hamiltonian on the square lattice with an all-up product ground state and spectral gap one. A signed functional on frustrated perimeters is positive on short arcs but takes a negative value on the shifted energy. Rapidly decaying tails cannot account for this discrepancy. The obstruction rules out the proposed exact decomposition into local squares annihilating the ground state.
+KW  - Mathematical physics
+N1  - Manuscript 039 in najam-tariq/math
+ER  -

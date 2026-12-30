@@ -1,0 +1,14 @@
+{
+  "challenge_module": "ComparatorChallenges.Graffiti247",
+  "solution_module": "NT.GraphTheory.Graffiti247",
+  "theorem_names": [
+    "W247.conjecture247_false"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

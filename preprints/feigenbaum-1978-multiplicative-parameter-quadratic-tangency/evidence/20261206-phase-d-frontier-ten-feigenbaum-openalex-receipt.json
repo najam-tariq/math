@@ -1,0 +1,11 @@
+{
+  "retrieved_on_pacific": "2026-12-06",
+  "index": "OpenAlex",
+  "request": "https://api.openalex.org/works/https://doi.org/10.1007/BF01020332?select=id,doi,display_name,cited_by_count",
+  "response": {
+    "id": "https://openalex.org/W2168711358",
+    "doi": "https://doi.org/10.1007/bf01020332",
+    "display_name": "Quantitative universality for a class of nonlinear transformations",
+    "cited_by_count": 4099
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "challenge_module": "ComparatorChallenges.Bezout",
+  "solution_module": "NT.PolynomialTheory.Bezout",
+  "theorem_names": [
+    "FiskBezout.question210_false"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

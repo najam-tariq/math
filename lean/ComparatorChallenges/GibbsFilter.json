@@ -1,0 +1,14 @@
+{
+  "challenge_module": "ComparatorChallenges.GibbsFilter",
+  "solution_module": "NT.StatisticsAndLearning.GibbsFilter.Main",
+  "theorem_names": [
+    "ParticleGibbs.documented_particle_results"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

@@ -1,0 +1,114 @@
+{
+  "number": "052",
+  "title": "A stationary preimage obstructs a proposed Feigenbaum scaling example",
+  "source": "source/main.tex",
+  "pdf": "../paper.pdf",
+  "source_sha256": "249e1255381e0eaed84c26c4243b5cd92f4a24b978318d10b739e698f29793d7",
+  "pdf_sha256": "4146e2daf4f1753bbd8608153809fcbdd4de634f250b3d439d7a4dcc55c8bcf8",
+  "compiler": "Tectonic 0.17.0",
+  "source_reference": "https://sites.math.rutgers.edu/~zeilberg/Bio21/MF78.pdf#page=12",
+  "locator": "Printed pp. 35, 46–47, spatial universality at fixed critical order; p. 31, inverse-image slopes; p. 49, parameter selection.",
+  "evidence": [
+    {
+      "file": "20261206-phase-d-frontier-ten-feigenbaum-exact-quadratic-tip.md",
+      "sha256": "879b0394915cca95c1de71ef8502d771145aacc215dee1c1549a6cdc164898fc"
+    },
+    {
+      "file": "20261206-phase-d-frontier-ten-feigenbaum-admission.md",
+      "sha256": "90303907bba4fe7e5e7e21c3c0cc9e707d75cad6d9e7b33f56a1c101571688ae"
+    },
+    {
+      "file": "20261206-phase-d-frontier-ten-feigenbaum-cantor-and-parameter-derivative.md",
+      "sha256": "6d70e179e8eabcce489d057a9332c44dc0a69ecb390b660d0719d930d31668e6"
+    },
+    {
+      "file": "20261206-phase-d-frontier-ten-feigenbaum-superstable-cascade.md",
+      "sha256": "8ba191db5397faa2cf692e7ff877d4f2a97e8c73136146b847dea746c5b2cf0a"
+    },
+    {
+      "file": "20261206-phase-d-frontier-ten-feigenbaum-first-zero-and-scope.md",
+      "sha256": "77c1459c44218445a0b5b8ff3f32c44767d4d4f20901f39ece40cb64b031b9e8"
+    },
+    {
+      "file": "20261206-phase-d-frontier-ten-feigenbaum-conjugacy-obstruction.md",
+      "sha256": "42923d7af79d72dfeb146bd68237f25382f5c18d7676614a27929aaa32d29afa"
+    },
+    {
+      "file": "20261206-phase-d-frontier-ten-feigenbaum-anchored-multiplicative-cascade.md",
+      "sha256": "9befa101c5b8e88dc1bff62c0960922c79137089a53a0a8cc3a609e10beaa0f7",
+      "archive_digest": "b65d65a36858fe46ba3ccbe2609f3a0b4e9fdfa1a342d4918da54b60d1bbc483"
+    },
+    {
+      "file": "20261206-phase-d-frontier-ten-feigenbaum-earliest-kneading-and-finite-slopes.md",
+      "sha256": "0c1c5dcc3bb57492b7407c22dfddd8f3bd58b1f503ddb987422da472b170e6f5"
+    },
+    {
+      "file": "20261206-phase-d-frontier-ten-feigenbaum-pulse-parameter-tests.md",
+      "sha256": "26b1f972904f245d2c8914cff3ddb6ea9d0ba76f10e46e3ca7b9f4443096996f"
+    },
+    {
+      "file": "20261206-phase-d-frontier-ten-feigenbaum-return-pairing.md",
+      "sha256": "fa8270b01e4d5dfb1d9de1cfb3ddf05097b7fa63f04e5c62d3c94380dca5a5b8",
+      "description": "Return pairing"
+    },
+    {
+      "file": "20261206-phase-d-frontier-ten-feigenbaum-rational-piece-obstruction.md",
+      "sha256": "210063b39975c0b2912f006e1b131fb2ebe4401207a4f71561dec5970d586608",
+      "description": "Rational pieces"
+    },
+    {
+      "file": "20261206-phase-d-frontier-ten-feigenbaum-gap-power-coordinate.md",
+      "sha256": "b7309f34c74aae83ae94b5aa3311ac94bf0653f18d5673e318274fc953d9f290",
+      "description": "Coordinate change"
+    },
+    {
+      "file": "20261206-phase-d-frontier-ten-feigenbaum-mobius-coding-branch.md",
+      "sha256": "809132ac038635fd0535436fe114ad9f5d6a7c7020a7a585cbd20debd6fd76c3",
+      "description": "Coding obstruction"
+    },
+    {
+      "file": "20261206-phase-d-frontier-ten-feigenbaum-height-protection-limit.md",
+      "sha256": "8cce9aaa752a0c7980701608b132c83c8c7bfba913a8702435bd4e9ce4fb4ca3",
+      "description": "Height estimate"
+    }
+  ],
+  "pages": 5,
+  "archive_source_sha256": "fd2f38c1734b52d8096e320a2351ca82b5157ee66bc447bdb93a5cd16a910c23",
+  "archive_pdf_sha256": "0ca25ed5e6b2aefa37e4d561a0e4b996f7768647f8ea311694d98f5f3ec6761f",
+  "proof_summary": {
+    "source": "../../../reasoning_traces/stationary-preimage.tex",
+    "source_sha256": "95e46f9e8175309882f0385fe7c63b519f18e0adc495350a49fd0c78ba4ea726",
+    "pdf": "../../../reasoning_traces/stationary-preimage.pdf",
+    "pdf_sha256": "a02239f4de97f2f2007845696a6c9a1947db1750b6bceac12060d96ba55f1cdb",
+    "research_record": "../evidence/20261206-phase-d-frontier-ten-feigenbaum-first-zero-and-scope.md",
+    "declaration": "FeigenbaumSpatial.spatial_obstruction"
+  },
+  "proof_sources": {
+    "file": "proof-sources.json",
+    "sha256": "cb8c4dc61c2191f1aaa71a981a12d116bb23ac7e8e1bce74e35872445b22238f",
+    "count": 30
+  },
+  "authors": [
+    "Najam Tariq"
+  ],
+  "subject": "Dynamical systems",
+  "abstract": "A self-similar return construction gives different spatial scales for maps with exactly quadratic maxima. We show that every map in the specified parameter interval also has a stationary preimage of its critical point. The resulting flatness survives at the scaled first hits and defeats two proposed coordinate repairs. These maps therefore do not establish a counterexample to the original spatial universality claim.",
+  "question": "Do the two return scales refute spatial universality when the forward derivative must be nonzero at the right preimage?",
+  "outcome": "The forward derivative vanishes at a preimage of the critical point.",
+  "result_type": "Obstruction",
+  "source_name": "Mitchell Feigenbaum (1978), spatial scaling",
+  "citations": {
+    "citation.bib": "7fe0eb27f68c745ee565cbb20523ae6a7a65f08411d7b29b185f661f1cb35dfe",
+    "citation.ris": "bba3062f44e4813fde120b570eb65ecbb861f6f1f9ee3e7e8d19843bb6311195"
+  },
+  "proof_date": "2026-12-06",
+  "date_record": {
+    "date": "2026-12-06",
+    "basis": "correction",
+    "source": "../evidence/20261206-phase-d-frontier-ten-feigenbaum-first-zero-and-scope.md",
+    "note": "First recorded obstruction to the inverse-slope argument.",
+    "record_timestamp": "2026-12-06T13:28:51-08:00",
+    "scope": "Historical record of the argument, not a publication date or an independent timestamp certification."
+  },
+  "coverage": "full-result"
+}

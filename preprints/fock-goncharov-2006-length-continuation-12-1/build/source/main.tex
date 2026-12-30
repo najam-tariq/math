@@ -1,0 +1,155 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\usepackage{longtable,booktabs,array,calc}
+\usepackage{graphicx,fvextra}
+\usepackage{xurl}
+\newsavebox{\ArchiveBox}
+\newcommand{\ArchiveFit}[1]{%
+  \sbox{\ArchiveBox}{$\displaystyle #1$}%
+  \ifdim\wd\ArchiveBox>\linewidth
+    \resizebox{0.98\linewidth}{!}{\usebox{\ArchiveBox}}%
+  \else\usebox{\ArchiveBox}\fi}
+\providecommand{\passthrough}[1]{#1}
+\makeatletter
+\providecommand*\pandocbounded[1]{#1}
+\makeatother
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\hypersetup{unicode=true,
+  pdftitle={Lamination length beyond the quasifuchsian domain},
+  pdfauthor={Najam Tariq},
+  pdfsubject={One loop's length continues beyond the quasifuchsian domain.},
+  pdfkeywords={Geometry and topology, mathematics, Lean 4}}
+\title{Lamination length beyond the quasifuchsian domain}
+\author{Najam Tariq}
+\date{December 5, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+The length of a simple generator on a once-punctured torus admits a holomorphic
+continuation beyond the quasifuchsian domain. A squared trace gives a
+single-valued formula on an open set of framed representations. We vary the
+second generator while keeping the peripheral commutator fixed. The path ends at
+a nonfaithful representation where the formula is still holomorphic.
+\end{abstract}
+
+\paragraph{Question.}
+Is the quasifuchsian domain the largest possible domain of analytic continuation for every real lamination length?
+
+\section{The length pairing and its continuation}
+
+\href{https://www.numdam.org/article/PMIHES_2006__103__1_0.pdf#page=171}{Fock--Goncharov,
+Conjecture 12.1} says that for each real \(\mathcal A\)-lamination
+the pairing \(I(l,\cdot)\) is analytically continuable exactly to the
+quasifuchsian domain in the complex framed \(PSL_2\) space.
+On the once-punctured torus, take \(l\) to be the weight-one
+simple nonperipheral generator \(a\), with \(b\) a generator meeting
+it once. The peripheral word is \([a,b]\).
+\href{https://www.numdam.org/article/PMIHES_2006__103__1_0.pdf#page=169}{Definition 12.3(2)}
+makes this pairing the positive hyperbolic length of \(a\).
+
+A framed point is a pair of projective generator matrices and an
+invariant line of their commutator, up to simultaneous conjugacy.
+Use determinant-one representatives \(A,B\) and a nonzero vector of
+that line. The function \(w=(\operatorname{tr} A)^2\) descends to this
+quotient: on an arbitrary invertible representative it is
+\((\operatorname{tr} A)^2/\det A\). It is unchanged by conjugacy,
+independent rescaling of the two representatives, and rescaling
+of the line vector. On the complex open set \(\operatorname{Re}w>4\) put
+\[
+ F=2\log\left(\frac{\sqrt w+\sqrt{w-4}}2\right).
+\]
+Both square roots have positive real part, and their average does
+too, so the specified logarithm is single-valued and holomorphic.
+The displayed invariant formula is analytic in the matrix coordinates.
+
+On the real positive locus one may take the lift of \(a\) diagonal
+with entries \(\lambda,\lambda^{-1}\), \(\lambda>1\). The
+root expression is \(\lambda\). The diagonal action multiplies
+the imaginary coordinate in the upper half-plane by \(\lambda^2\).
+Hyperbolic distance is bounded below by the absolute change in
+the logarithm of that coordinate, with equality on the vertical
+axis. Thus \(F=2\log\lambda\) is the geodesic length, the minimum
+displacement of the holonomy of \(a\). This identifies the continuation
+with the pairing on the positive locus, including its starting germ.
+
+\section{A marked path out of the domain}
+
+Take the real determinant-one matrices
+\[
+ A=\operatorname{diag}(\lambda,\lambda^{-1}),\qquad
+ B=\begin{pmatrix}p&q\\q&s\end{pmatrix},\qquad
+ \lambda=\frac{3+\sqrt5}{2},\quad q=\frac2{\sqrt5},
+\]
+where \(p=3(\sqrt5-1)/(2\sqrt5)\) and
+\(s=3(\sqrt5+1)/(2\sqrt5)\). Their three Fricke traces are \((3,3,3)\).
+The peripheral commutator is nonscalar with trace \(-2\).
+\href{https://arxiv.org/pdf/0901.1404#page=42}{Goldman's marked Fricke criterion,
+Theorem 4.1.2}, identifies this positive cusp triple with a complete
+hyperbolic punctured torus. The cusp gives its unique peripheral frame.
+
+Replace \(B\) by \(B(t)=B\operatorname{diag}(t,t^{-1})\) for \(t\ne0\).
+The twisting factor commutes with \(A\), so the commutator and its
+unique fixed line do not change. The straight segment from \(1\) to
+\(i\sqrt{s/p}\) avoids zero. The pair is irreducible along it, since
+both off-diagonal entries of \(B(t)\) are nonzero in the eigenbasis
+of \(A\). At the endpoint \(\operatorname{tr}B(t)=0\), hence
+\(B(t)^2=-I\). The projective image of the nontrivial word \(b^2\)
+is the identity, so the endpoint is not quasifuchsian.
+All points of the path have \(w=9\).
+
+\section{The open framed chart near the path}
+
+To describe the quotient chart, work in a projective basis near
+any point of the path. The distinct eigenlines of \(A\) can be
+chosen holomorphically: take local eigenvalues by the square root of
+the nonzero discriminant, and take a nonvanishing column of each
+eigenprojection. Order them by the eigenvalue ratio \(|a|>1\).
+Normalize the projective representatives and the remaining
+diagonal conjugation to obtain
+\[
+ A'=\operatorname{diag}(a,1),\qquad
+ B'=\begin{pmatrix}1&1\\c&d\end{pmatrix},\qquad
+ \text{frame }[z:1].
+\]
+The two normalizing entries of the original \(B(t)\) are \(pt\)
+and \(q/t\), both nonzero. The frame has both coordinates nonzero
+in this basis: for the path's commutator both off-diagonal entries
+are nonzero. Since the marked commutator fixes the frame,
+direct multiplication gives
+\[
+  a-c(a+1)z+cdz^2=0,\qquad
+  d=\frac{c(a+1)z-a}{cz^2}.
+\]
+The third coordinate therefore solves the framing relation without
+requiring the commutator to remain parabolic. The three coordinates
+\((a,c,z)\), with the indicated denominators and determinants nonzero,
+give an open quotient chart. In these coordinates \(w=(a+1)^2/a\).
+An ordered normal form is unique because conjugation preserving the
+ordered diagonal matrix is diagonal, and the two normalized entries
+of \(B'\) fix the remaining projective diagonal ratio.
+
+For the path, \(a=\lambda^2\),
+\(c=q^2/(p^2t^2)\), \(d=s/(pt^2)\) and \(z=(a+1)/(2d)\);
+the latter is the repeated root for the parabolic.
+
+\paragraph{Formal scope.}
+The Lean proof is conditional. It assumes the marked Fricke criterion and
+the displacement formula for geodesic length. It checks the framed quotient, normalization, invariant line and analytic
+descent along the path for this lamination.
+
+\paragraph{Source.} \href{https://www.numdam.org/article/PMIHES_2006__103__1_0.pdf\#page=171}{Fock and Goncharov (2006), Conjecture 12.1}.
+\href{../../reasoning_traces/lamination-length.pdf}{One-page proof summary.}
+
+\end{document}

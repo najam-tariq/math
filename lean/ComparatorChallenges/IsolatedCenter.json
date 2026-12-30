@@ -1,0 +1,14 @@
+{
+  "challenge_module": "ComparatorChallenges.IsolatedCenter",
+  "solution_module": "NT.NetworkScience.IsolatedCenter.Confinement",
+  "theorem_names": [
+    "Flock.disconnected_local_minimum_and_open_basin"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

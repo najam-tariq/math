@@ -1,0 +1,51 @@
+{
+  "captured": "2026-12-04T02:43:04.940974+00:00",
+  "reviews": [
+    {
+      "intent": {
+        "id": "i182",
+        "from": [
+          "origin"
+        ],
+        "to": "f181",
+        "description": "422a (8 December 2010) — Request a cold referee independent of the curator to try to invalidate the claimed inequality i(G)=4>3=α(G−M), where M is the entire set of maximum-degree vertices and i(G) is the minimum size of an independent dominating set, using closed neighborhoods. Take three disjoint 8-cliques, each split into two classes of four labeled 0 and 1. Add an independent set P={0,1}³; join tuple u to the vertices of clique j whose label differs from u_j. There are no other edges. This is a simple graph on 32 vertices. Each tuple meets every clique, and each clique is connected, so G is connected. A tuple has degree 3·4=12; a clique vertex has degree 7+4=11. Thus M=P is independent, and G−M is three disjoint cliques, with independence number three.\n\nThe decisive check is whether omitting a clique can save a dominating vertex. If an independent dominating set meets j cliques, it selects exactly one vertex in each. The 2^(3−j) tuples agreeing with all j selected labels have no selected clique neighbor. Since P is independent, every one of those tuples must itself be selected. The size is therefore at least j+2^(3−j)≥4, including j=0. Conversely, one vertex from each clique and the unique tuple agreeing with their labels are independent and dominate: every other tuple differs in a selected coordinate. Referee success is a specific failed hypothesis or inference, or an independent certificate of the strict violation for 422a on the admitted card. Do not substitute deletion of a single maximum-degree vertex.",
+        "creator": "native-astra-c",
+        "worker": "native-astra-b",
+        "last_heartbeat_at": "2026-12-04T02:31:20Z",
+        "created_at": "2026-12-04T02:30:54Z",
+        "concluded_at": "2026-12-04T02:31:20Z"
+      },
+      "fact": {
+        "id": "f181",
+        "description": "[422a; candidate] The graph gives a strict counterexample to the admitted 8 December 2010 claim that i(G) ≤ α(G−M) when the entire maximum-degree set M is independent.\n\nTake three disjoint cliques C₁,C₂,C₃, each with four vertices labeled 0 and four labeled 1. Add the independent set P={0,1}³, joining u∈P to a vertex of Cⱼ exactly when its label differs from uⱼ. There are no other edges. This defines a simple graph on 32 vertices. The tuple 000 has a neighbor in every clique, so all three cliques lie in one component; every other tuple also has a clique neighbor. Each tuple has degree 3·4=12. Each clique vertex has seven clique neighbors and exactly four tuple neighbors, since fixing one tuple coordinate leaves two free. Thus M=P. Deleting all of M leaves three disjoint cliques, so α(G−M)=3, attained by choosing one vertex per clique.\n\nLet D be any independent dominating set. In each clique it meets, D contains exactly one vertex. If D omits m cliques, its selected labels fix 3−m coordinates. For each of the 2ᵐ tuples u agreeing with those labels, the closed neighborhood N[u] contains no selected clique vertex and no tuple other than u. Hence domination forces u∈D. This gives |D|≥3−m+2ᵐ≥4, since 2ᵐ≥1+m, including when all cliques are omitted.\n\nConversely, choose one vertex labeled 0 in each clique and add 000. These four vertices are independent. Each clique representative dominates its entire clique, 000 dominates itself, and every other tuple has a 1 in some coordinate and is adjacent to the corresponding representative. Therefore i(G)=4>3=α(G−M)."
+      },
+      "dispatcher_log": [
+        "2026-12-03 18:30:55,820 INFO dispatched explore project=proj_001 intent=i182 worker=native-astra-b",
+        "2026-12-03 18:31:20,445 INFO intent concluded project=proj_001 intent=i182 worker=native-astra-b source=explore_execute phase_ms=24616 total_ms=24622"
+      ]
+    },
+    {
+      "intent": {
+        "id": "i183",
+        "from": [
+          "origin"
+        ],
+        "to": "f182",
+        "description": "422c (8 December 2010) — Independently cold-check the curator’s 49-vertex witness against the strict degree cutoff L={v:deg(v)>|V(G)|/2}. Take a 22-clique split into two classes of eleven and a disjoint 21-clique split into three classes of seven. Add six independent tuple vertices P=[2]×[3]. Join (a,b) to exactly the clique vertices outside class a in the first clique and outside class b in the second. The graph is simple and connected, since each tuple has neighbors in both connected cliques. Its tuple degrees are 11+14=25; its first- and second-clique degrees are respectively 21+3=24 and 20+4=24. Thus precisely P lies above 49/2, L is independent, and α(G−L)=2.\n\nAsk the referee to construct an independent dominating set of size at most two, without assuming it meets both cliques. With no clique vertex selected, all six tuples must select themselves to be dominated. With one clique vertex selected, its label leaves three tuples without a selected clique neighbor if it lies in the first clique, and two if it lies in the second. A single selected tuple cannot dominate the others. With two clique vertices selected, independence puts one in each clique, and the tuple agreeing with both labels is undominated. Adding precisely that tuple gives an independent dominating triple: the clique representatives dominate their own cliques and every disagreeing tuple. Referee success is a specific flaw or a paper certificate that i(G)=3>2 contradicts 422c itself, not a neighboring catalogue statement. Record the decision separately from 422a and leave R09 i181 running; neither review establishes priority.",
+        "creator": "native-astra-c",
+        "worker": "native-astra-c",
+        "last_heartbeat_at": "2026-12-04T02:31:21Z",
+        "created_at": "2026-12-04T02:30:54Z",
+        "concluded_at": "2026-12-04T02:31:21Z"
+      },
+      "fact": {
+        "id": "f182",
+        "description": "[422c; candidate] The 49-vertex witness refutes the admitted 8 December 2010 statement: L={v:deg(v)>|V(G)|/2} is independent, but i(G)=3>2=α(G−L).\n\nConstruction. Take a clique A partitioned into A₁,A₂ of size eleven each, and a clique B partitioned into B₁,B₂,B₃ of size seven each, with no edges between A and B. Add six mutually nonadjacent vertices pᵢⱼ, one for each pair of class indices, with neighborhood (A∖Aᵢ)∪(B∖Bⱼ). This defines a finite simple graph on 22+21+6=49 vertices. Each pᵢⱼ meets both cliques, so the graph is connected. Its degree is 11+14=25. A vertex of Aᵢ has 21 clique neighbors and three tuple neighbors with first index different from i. A vertex of Bⱼ has 20 clique neighbors and four tuple neighbors with second index different from j. Both clique degrees are therefore 24. Since 24<49/2<25, L consists exactly of the six tuple vertices. An independent set in G−L takes at most one vertex per clique and can take one from each, so α(G−L)=2.\n\nIndependent domination. Let D be any independent dominating set, using closed neighborhoods. It contains at most one vertex from each clique. Every tuple with no selected clique neighbor must itself belong to D, since no other tuple can dominate it. If D meets neither clique, this forces all six tuples. If D meets only A, at a vertex of Aᵢ, it must also contain all three pᵢⱼ with that first index. If D meets only B, at a vertex of Bⱼ, it must also contain both pᵢⱼ with that second index. If D meets both, at vertices of Aᵢ and Bⱼ, it must also contain pᵢⱼ. Thus no independent dominating set has size at most two.\n\nThe lower bound is attained: take one vertex of A₁, one of B₁, and p₁₁. They are pairwise nonadjacent. The clique representatives dominate their respective cliques, p₁₁ dominates itself, and every other tuple differs from (1,1) in at least one index, making it adjacent to the corresponding representative. Hence i(G)=3, contradicting the bound i(G)≤α(G−L) for this independent L. This decision is separate from 422a, leaves R09 i181 unchanged, and makes no priority claim."
+      },
+      "dispatcher_log": [
+        "2026-12-03 18:30:56,154 INFO dispatched explore project=proj_001 intent=i183 worker=native-astra-c",
+        "2026-12-03 18:31:21,273 INFO intent concluded project=proj_001 intent=i183 worker=native-astra-c source=explore_execute phase_ms=25110 total_ms=25116"
+      ]
+    }
+  ]
+}

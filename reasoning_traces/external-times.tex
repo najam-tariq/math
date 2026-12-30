@@ -1,0 +1,51 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\hypersetup{unicode=true,
+  pdftitle={Proof summary: A quintic counterexample to Kontsevich’s external-time KdV conjecture},
+  pdfsubject={A purely quintic potential violates the external-time identity.},
+  pdfkeywords={Mathematical physics, mathematics, Lean 4}}
+\title{A fifth moment test in the external times}
+\author{}
+\date{Proof summary for manuscript 020}
+\begin{document}
+\maketitle
+
+Fix a purely quintic potential with $s_2=1$. Now it is the external
+times that vary. Oddness kills the first Gaussian expectation of the
+quintic trace. Its square supplies the low-weight term needed to test
+the first KdV equation.
+
+\paragraph{Keeping track of the contractions.}
+Pair a marked entry of one cyclic trace. A pairing with another entry
+in the same trace splits the cycle; a pairing with an entry of another
+trace joins two cycles. Iterating this rule yields, for
+$p_j=\operatorname{tr}\Lambda^{-j}$,
+\[
+ \mathbb E\big[(\operatorname{tr}X^5)^2\big]
+   =180p_1^5+600p_1^2p_3+165p_5 .
+\]
+At identity precision these terms are distinguished by the powers
+$N^5,N^3,N$.
+
+\paragraph{An isolated coefficient.}
+In the independent external times the weight-five expansion suffices:
+the two linear contributions to the residual are $27T_1$ and
+$-18T_1$. Higher weights cannot change their sum $9T_1$.
+This test uses a different choice of times from the potential-variable
+calculation.
+
+\medskip
+\noindent\emph{Source.} \href{../preprints/kontsevich-1992-external-times-kdv-3-1/paper.pdf}{A quintic counterexample to Kontsevich’s external-time KdV conjecture}.
+\end{document}

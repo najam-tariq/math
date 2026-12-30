@@ -1,0 +1,14 @@
+{
+  "challenge_module": "ComparatorChallenges.LoopyGames",
+  "solution_module": "NT.GraphTheory.LoopyGames.FullReplay",
+  "theorem_names": [
+    "KNSV.knsv_conjecture_8_1_false"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

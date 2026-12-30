@@ -1,0 +1,71 @@
+{
+  "number": "017",
+  "declaration": "FGTrace.not_conjecture9_1",
+  "toolchain": "leanprover/lean4:v4.29.1",
+  "archive_build_sha256": "7ad67da49f2f59c8fffdcb4ac178d1f8089a18d6eef7aacad78a6aed481a69e6",
+  "archive_statement_note_sha256": "efb380afc61d787497513280eb9b014edb440e3523cbd25c9c5f055c7edde625",
+  "archive_exit_code": 0,
+  "archive_markers": {
+    "sorry": 0,
+    "admit": 0,
+    "Admitted": 0,
+    "axiom_declarations": 0
+  },
+  "source_root": "../../../lean",
+  "current_receipt": "build-receipt.json",
+  "sources": {
+    "Witness/Chart.lean": {
+      "archive_sha256": "543c6e4639a58cad7f3cce65445117122a80be0a11e43c2e2c4bea69278681fb",
+      "file": "NT/GeometryAndTopology/TraceIndecomposability/Chart.lean",
+      "note_lines": [
+        9
+      ]
+    },
+    "Witness/FunctionField.lean": {
+      "archive_sha256": "91ed72edd9b48ee84357e340c6f02edde3ceea0490a3e0c9cb245ea1dbd22db7",
+      "file": "NT/GeometryAndTopology/TraceIndecomposability/FunctionField.lean",
+      "note_lines": [
+        10
+      ]
+    },
+    "Witness/Laurent.lean": {
+      "archive_sha256": "fea30454fcada25916cf0c2f4c70432cfb8c2bf57c3d5e87afd5470f6398b02b",
+      "file": "NT/GeometryAndTopology/TraceIndecomposability/Laurent.lean",
+      "note_lines": [
+        9
+      ]
+    },
+    "Witness/Main.lean": {
+      "archive_sha256": "98eb365b437dc951c5f3897bf085c0a7d4fa7a0733e3443c952565b73c4e8ac0",
+      "file": "NT/GeometryAndTopology/TraceIndecomposability/Main.lean",
+      "note_lines": [
+        8
+      ]
+    },
+    "Witness/Surface.lean": {
+      "archive_sha256": "62d778b25137e88df6f67b28442fd04cbf00d986aa420bab55ff75cd304867d6",
+      "file": "NT/GeometryAndTopology/TraceIndecomposability/Surface.lean",
+      "note_lines": [
+        7
+      ]
+    },
+    "Witness/Trace.lean": {
+      "archive_sha256": "6844fce498395e2bac95ef033bd3478fbffb3680821dd0c8d0069e499328da3c",
+      "file": "NT/GeometryAndTopology/TraceIndecomposability/Trace.lean",
+      "note_lines": [
+        8
+      ]
+    },
+    "Witness/Words.lean": {
+      "archive_sha256": "71c82951cc913ffb1cfb705c28fc5a3172b39e88fe41a6c1b09a9b0967f1cf4c",
+      "file": "NT/GeometryAndTopology/TraceIndecomposability/Words.lean",
+      "note_lines": [
+        9
+      ]
+    },
+    "Witness.lean": {
+      "archive_sha256": "2abdce421a7dd40a89908f225305c2982398e10ed6b640c58f11d1d0e96aeae6",
+      "file": "NT/GeometryAndTopology/TraceIndecomposability.lean"
+    }
+  }
+}

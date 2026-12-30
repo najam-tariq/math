@@ -1,0 +1,50 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\hypersetup{unicode=true,
+  pdftitle={Proof summary: Positive definite matrix coefficients and a Hurwitz-unstable determinant},
+  pdfsubject={The determinant can vanish in the right half-plane.},
+  pdfkeywords={Polynomial theory, mathematics, Lean 4}}
+\title{A determinant with a right-half-plane zero}
+\author{}
+\date{Proof summary for manuscript 012}
+\begin{document}
+\maketitle
+
+Choose the cubics
+\[
+ g=(x+1)(x+2)(x+3),\qquad h=(x+29)(x+41)(x+65).
+\]
+They have positive coefficients and only real negative roots. The
+matrices in the construction have quadratic forms $72(u+v)^2+v^2$
+and $(u+v)^2+v^2$. These are positive definite, and the two matrices
+do not commute.
+
+\paragraph{Factoring before solving.}
+The joint expression in the coordinates $u+v,v$ has coefficients
+$72g+h$ and $g+h$. The coordinate change has determinant one, so
+\[
+ \det(gM_1+hM_2)=(72g+h)(g+h).
+\]
+Only the first factor is needed. Direct multiplication gives
+\[
+ 72g+h=(73x+713)(x^2-2x+109).
+\]
+The quadratic is $(x-1)^2+108$. Thus $1\pm6i\sqrt3$ are zeros of the
+determinant, both strictly inside the open right half-plane. Positivity
+of the matrices and real-rootedness of the two cubics do not suffice.
+
+\medskip
+\noindent\emph{Source.} \href{../preprints/fisk-2006-matrix-sum/paper.pdf}{Positive definite matrix coefficients and a Hurwitz-unstable determinant}.
+\end{document}

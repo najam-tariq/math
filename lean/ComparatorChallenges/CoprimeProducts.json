@@ -1,0 +1,14 @@
+{
+  "challenge_module": "ComparatorChallenges.CoprimeProducts",
+  "solution_module": "NT.NumberTheory.CoprimeProducts.Statement",
+  "theorem_names": [
+    "McNewSetty.mcnew_setty_conjecture_4_4"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

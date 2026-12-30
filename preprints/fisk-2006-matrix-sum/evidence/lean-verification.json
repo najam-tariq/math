@@ -1,0 +1,28 @@
+{
+  "execution_cwd": "${MATHLIB_CACHE}",
+  "command": "lake env lean archive/main-research/20261204-fisk-matrix-sum/FiskMatrixSum.lean",
+  "exit_code": 0,
+  "checked_date": "2026-12-04",
+  "lean": "4.29.1 (f72c35b3f637c8c6571d353742168ab66cc22c00)",
+  "mathlib_commit": "5e932f97dd25535344f80f9dd8da3aab83df0fe6",
+  "declarations": [
+    "FiskMatrixSum.inputs_expand",
+    "FiskMatrixSum.all_input_coefficients_positive",
+    "FiskMatrixSum.input_roots_real_negative",
+    "FiskMatrixSum.matrix_forms_positive",
+    "FiskMatrixSum.determinant_factorization",
+    "FiskMatrixSum.determinant_not_hurwitz"
+  ],
+  "axiom_closure": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "file_markers": {
+    "sorry": 0,
+    "admit": 0,
+    "Admitted": 0,
+    "added_axiom": 0
+  },
+  "scope": "Checks the explicit real-rooted degree-three inputs, input coefficient list, both positive-definite forms, the determinant factorization and its specified right-half-plane zero; no computational construction search."
+}

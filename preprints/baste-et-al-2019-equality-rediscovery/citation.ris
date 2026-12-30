@@ -1,0 +1,9 @@
+TY  - UNPB
+AU  - Tariq, Najam
+TI  - A degree-four counterexample to equality for minimum maximal matchings
+PY  - 2026
+DA  - 2026/12/03
+AB  - We give a connected four-regular graph on 24 vertices that contains the proposed spanning pattern for equality but admits a maximal matching of size ten instead of eleven. Three modified complete bipartite blocks provide the graph. The four vertices left unmatched are independent, which certifies maximality. This example concerns the equality clause, for which an earlier cubic counterexample is also known.
+KW  - Graph theory
+N1  - Manuscript 067 in najam-tariq/math
+ER  -

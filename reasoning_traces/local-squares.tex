@@ -1,0 +1,50 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\hypersetup{unicode=true,
+  pdftitle={Proof summary: A gapped lattice Hamiltonian without an exact local sum of squares},
+  pdfsubject={A gapped model need not be an exact sum of local squares.},
+  pdfkeywords={Mathematical physics, mathematics, Lean 4}}
+\title{A signed test that is positive on short arcs}
+\author{}
+\date{Proof summary for manuscript 039}
+\begin{document}
+\maketitle
+
+On a sequence of square-lattice perimeters prescribe edge signs with
+product $-1$. Every spin configuration violates an odd number of
+preferences. A cheap edge and a pin single out the all-up configuration
+as the minimizer. Subtract the minimum on each perimeter. Together
+with the remaining local terms this yields a product ground state
+and gap one.
+
+\paragraph{Testing an exact representation.}
+On a large perimeter let $\rho_1$ and $\rho_3$ be the one- and
+three-violation ensembles of the construction. The signed functional
+\[
+ \ell=\tfrac32\rho_1-\tfrac12\rho_3
+\]
+cancels the violation probability on every sufficiently short arc.
+Its restriction there is a positive state, although the test of the
+shifted energy is negative.
+
+Short-range squares must give nonnegative values under these local
+restrictions. The rapid decay required in the proposed representation
+bounds the remaining contribution on large perimeters. It cannot
+compensate for the negative test. The obstruction concerns exact
+representation, even at the level of finite spin flips.
+
+\medskip
+\noindent\emph{Source.} \href{../preprints/kitaev-2006-exact-local-squares-frustrated-perimeters/paper.pdf}{A gapped lattice Hamiltonian without an exact local sum of squares}.
+\end{document}

@@ -1,0 +1,51 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\hypersetup{unicode=true,
+  pdftitle={Proof summary: A symplectic counterexample to Knutson–Tao saturation},
+  pdfsubject={Doubling the weights changes the invariant dimension from zero to one.},
+  pdfkeywords={Representation theory, mathematics, Lean 4}}
+\title{An invariant that appears after doubling}
+\author{}
+\date{Proof summary for manuscript 002}
+\begin{document}
+\maketitle
+
+For $\operatorname{Sp}(8,\mathbb C)$ consider the three highest weights
+\[
+ (4,4,4,3),\qquad (4,2,1,1),\qquad (4,4,1,0).
+\]
+Their sum is $(12,10,6,4)$. The relevance of these even coordinates is that
+a torus element with semisimple centralizer can have only signs as eigenvalues.
+
+\paragraph{The extra hypothesis.}
+The symplectic form pairs reciprocal eigenspaces. An eigenvalue other than
+$1$ or $-1$ contributes a general linear factor on one member of the pair
+and hence a central torus. With signs alone, the centralizer is a product
+of symplectic groups. The sum character is trivial on all such elements.
+
+\paragraph{The multiplicity test.}
+Evaluate the signed weight multiplicity sums at scales one and two. They
+give invariant dimensions zero and one, respectively. Thus the obstruction
+survives the centralizer test. The interpretation of these integer sums uses
+the stated Weyl and Kostant formulas and the representation theoretic
+identification of multiplicity with invariant dimension.
+
+\paragraph{Formal scope.}
+The Lean proof is conditional. It assumes the centralizer criterion and the
+character formulas for tensor multiplicities.
+
+\medskip
+\noindent\emph{Source.} \href{../preprints/knutson-tao-1999-symplectic-saturation/paper.pdf}{A symplectic counterexample to Knutson–Tao saturation}.
+\end{document}

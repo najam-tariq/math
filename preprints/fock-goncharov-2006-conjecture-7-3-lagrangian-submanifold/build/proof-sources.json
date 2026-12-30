@@ -1,0 +1,92 @@
+{
+  "number": "024",
+  "declaration": "FGEnds.not_embedded_end_image",
+  "toolchain": "leanprover/lean4:v4.29.1",
+  "archive_build_sha256": "e1514670706fb2b033d6ec879f4b2cd8af4c000d584224dc3b46f57d46e9cc91",
+  "archive_statement_note_sha256": "3967e36ab34c6c1db3f115a85b67b75f1eff1602be8ef95adac3626c036447b6",
+  "archive_exit_code": 0,
+  "archive_markers": {
+    "sorry": 0,
+    "admit": 0,
+    "Admitted": 0,
+    "axiom_declarations": 0
+  },
+  "source_root": "../../../lean",
+  "current_receipt": "build-receipt.json",
+  "sources": {
+    "Witness/AxisLimit.lean": {
+      "archive_sha256": "54ea091854aa2e5a181e1f8bb2c0f8146137096294653d1e5d2a6b2051c5bc23",
+      "file": "NT/GeometryAndTopology/LagrangianEnds/AxisLimit.lean",
+      "note_lines": [
+        8
+      ]
+    },
+    "Witness/Book.lean": {
+      "archive_sha256": "9dd164eb1a05a6173b1e15271aa6159d1d3f05c88dfbb9a831f25753e587d335",
+      "file": "NT/Shared/EndRepresentations/Book.lean"
+    },
+    "Witness/Deformation.lean": {
+      "archive_sha256": "f15fe0bd887afad37a152126b03a5bc27e4c53fc18848d2b114ee249330b70ff",
+      "file": "NT/Shared/EndRepresentations/Deformation.lean"
+    },
+    "Witness/EndCurves.lean": {
+      "archive_sha256": "7f567dc6ed64e5499069159fbfe4b115f8f2e565ef040c4fe940e678985fe712",
+      "file": "NT/GeometryAndTopology/LagrangianEnds/EndCurves.lean",
+      "note_lines": [
+        5
+      ]
+    },
+    "Witness/Examples.lean": {
+      "archive_sha256": "991315a404356d05e40ab86a15db380f854b4ed6aee9aa2915fdc34cc33ac043",
+      "file": "NT/Shared/EndRepresentations/Examples.lean"
+    },
+    "Witness/Geometry.lean": {
+      "archive_sha256": "380411e61730c3ecf3255ce5e9f25f7059606b3f8a7f8dcd462982efaf732538",
+      "file": "NT/Shared/EndRepresentations/Geometry.lean"
+    },
+    "Witness/LocalTangent.lean": {
+      "archive_sha256": "2c78dd250bbd8f4501a727e5198b838e2b45478d56789e5dd91e7b36de57ff24",
+      "file": "NT/GeometryAndTopology/LagrangianEnds/LocalTangent.lean",
+      "note_lines": [
+        8
+      ]
+    },
+    "Witness/PlaneLift.lean": {
+      "archive_sha256": "c8d3c26e0e47b5ef9301b16b3da54a75fe5f89e86dee63c5c2c5eb6cb0bf1d51",
+      "file": "NT/GeometryAndTopology/LagrangianEnds/PlaneLift.lean",
+      "note_lines": [
+        7
+      ]
+    },
+    "Witness/Projective.lean": {
+      "archive_sha256": "678646afd3824c6aa7c0a5b41c1fef3807680ec2f47921bf52fd1dda4dc0da4c",
+      "file": "NT/Shared/EndRepresentations/Projective.lean"
+    },
+    "Witness/Quadratic.lean": {
+      "archive_sha256": "6b9f1eb04d5c55b9b9e3d90bf25fe880f22b7f48a6647efa5c444347b583208a",
+      "file": "NT/GeometryAndTopology/LagrangianEnds/Quadratic.lean",
+      "note_lines": [
+        8
+      ]
+    },
+    "Witness/RegularPoint.lean": {
+      "archive_sha256": "ba3db57a90deb65ded9be7bbecd3675fd6a30d281b4e01398b7b15a9af7af43e",
+      "file": "NT/GeometryAndTopology/LagrangianEnds/RegularPoint.lean",
+      "note_lines": [
+        6
+      ]
+    },
+    "Witness/Singular.lean": {
+      "archive_sha256": "af3de5cccc4172c8e21a97159f71eec4539a1bcc5ac1eef6d8fa02195c091d15",
+      "file": "NT/GeometryAndTopology/LagrangianEnds/Singular.lean",
+      "note_lines": [
+        7,
+        8
+      ]
+    },
+    "Witness.lean": {
+      "archive_sha256": "31bb1efd127d10ccc5f166457f433a74db2344deadc7fea44f089a0fc8e1c73d",
+      "file": "NT/GeometryAndTopology/LagrangianEnds.lean"
+    }
+  }
+}

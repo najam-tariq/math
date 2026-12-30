@@ -1,0 +1,48 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\hypersetup{unicode=true,
+  pdftitle={Proof summary: Unbounded degrees of freedom at the last two-variable Lasso fit},
+  pdfsubject={A two-predictor fit can have unbounded degrees of freedom.},
+  pdfkeywords={Statistics and learning, mathematics, Lean 4}}
+\title{A jump in the last two-variable fit}
+\author{}
+\date{Proof summary for manuscript 046}
+\begin{document}
+\maketitle
+
+Fix a full-rank design with four centered columns in five observations.
+Follow the Lasso path backwards to identify the last knot with exactly
+two nonzero coefficients. On opposite sides of a switching plane
+the selected fit has different affine formulas. The one-sided values
+at a point of that plane are
+\[
+ f_-^0=2X_1+X_2,\qquad f_+^0=X_1+\tfrac12 X_4 .
+\]
+
+\paragraph{The direction of the jump.}
+For the chosen unit normal $\widehat g$,
+$(f_+^0-f_-^0)^T\widehat g=4/(5\sqrt{10})$. A purely tangential
+jump would not give the same effect. Put the Gaussian mean one
+noise standard deviation $\sigma$ from the plane. Both sides then
+retain positive probability as $\sigma$ decreases.
+
+The jump contributes a term of order $\sigma$ to the covariance.
+Dividing by $\sigma^2$ in the degrees-of-freedom formula produces
+unbounded growth. Exact ties have probability zero, so a tie-breaking
+rule cannot account for it.
+
+\medskip
+\noindent\emph{Source.} \href{../preprints/efron-hastie-johnstone-tibshirani-2004-last-lasso-unbounded-degrees-of-freedom/paper.pdf}{Unbounded degrees of freedom at the last two-variable Lasso fit}.
+\end{document}

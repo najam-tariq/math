@@ -1,0 +1,5 @@
+vertex partitions per graph: 27644437 27644437
+polychromate coefficient tables equal: 1
+block sizes 3,6: 1584 1584
+block sizes 4,5: 4887 4888
+loopy witness: 6471 6472

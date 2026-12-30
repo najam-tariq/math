@@ -1,0 +1,251 @@
+{
+  "number": "062",
+  "declaration": "HS.Packets.manuscript_quotient_nonconverse",
+  "toolchain": "leanprover/lean4:v4.29.1",
+  "archive_build_sha256": "81777cce1604881c2433cf62b1ee4ec99f679b00b4f35f0ea03fb3b51eb7a3f8",
+  "archive_statement_note_sha256": "419579f22ece1e3b28aecc2dda5cc89ba972111b4d995cea04752138090577b6",
+  "archive_exit_code": 0,
+  "archive_markers": {
+    "sorry": 0,
+    "admit": 0,
+    "Admitted": 0,
+    "axiom_declarations": 0
+  },
+  "source_root": "../../../lean",
+  "current_receipt": "build-receipt.json",
+  "sources": {
+    "Witness/AlternatingFactors.lean": {
+      "archive_sha256": "d20913b8250086da0ef82fc5e3be8bf617038be0d420f989756f18edb62c2e0d",
+      "file": "NT/GroupTheory/CosetPartitions/AlternatingFactors.lean",
+      "note_lines": [
+        17
+      ]
+    },
+    "Witness/AlternatingRoster.lean": {
+      "archive_sha256": "68f70c6b01e2beddba5815dba29ddaaad5b8d315333d34f3d22cd2e8ba754ee8",
+      "file": "NT/GroupTheory/CosetPartitions/AlternatingRoster.lean",
+      "note_lines": [
+        18
+      ]
+    },
+    "Witness/AlternatingValuation.lean": {
+      "archive_sha256": "5fb5fd24fb9190999a4b45c5bd89099360401b8af21081e64e857b246ba237fd",
+      "file": "NT/GroupTheory/CosetPartitions/AlternatingValuation.lean",
+      "note_lines": [
+        19
+      ]
+    },
+    "Witness/CommonDisplacement.lean": {
+      "archive_sha256": "07f09be979e328aa30f26d79ad8c8c5dfc9cb32a82eb193a90335af35c5c6b4e",
+      "file": "NT/GroupTheory/CosetPartitions/CommonDisplacement.lean",
+      "note_lines": [
+        14
+      ]
+    },
+    "Witness/DisplacementGeometry.lean": {
+      "archive_sha256": "35580a2dc427ece93f691427dde35ca8e6903f15a3445f1f7b174f0df4db0a7e",
+      "file": "NT/GroupTheory/CosetPartitions/DisplacementGeometry.lean",
+      "note_lines": [
+        13
+      ]
+    },
+    "Witness/DisplacementReduction.lean": {
+      "archive_sha256": "699da2c6f141b4a2c2a5f4043d10550d8111f41aa451bcc905418c750eb02be7",
+      "file": "NT/GroupTheory/CosetPartitions/DisplacementReduction.lean",
+      "note_lines": [
+        9
+      ]
+    },
+    "Witness/DivisorSupply.lean": {
+      "archive_sha256": "6f9a122f36eb2acf3957bf4774b8b1ecd00e1000e067c175463bd9ad54365f13",
+      "file": "NT/GroupTheory/CosetPartitions/DivisorSupply.lean",
+      "note_lines": [
+        19
+      ]
+    },
+    "Witness/ExactFibres.lean": {
+      "archive_sha256": "4fd822d93c2d07a5df4ac92ec8bc21ba5a95cff7447a5f3bcc552e2207b506ec",
+      "file": "NT/GroupTheory/CosetPartitions/ExactFibres.lean",
+      "note_lines": [
+        8
+      ]
+    },
+    "Witness/FourMoverArithmetic.lean": {
+      "archive_sha256": "2f6794361055349b18c6f71c09044abaafe063f43c22b306978112da8b7b8840",
+      "file": "NT/GroupTheory/CosetPartitions/FourMoverArithmetic.lean",
+      "note_lines": [
+        14
+      ]
+    },
+    "Witness/LeastCore.lean": {
+      "archive_sha256": "3f0bfb45c9e901b39d0c7695687d617f0f66706f5664e4ad6362f941c0be2b12",
+      "file": "NT/GroupTheory/CosetPartitions/LeastCore.lean",
+      "note_lines": [
+        15
+      ]
+    },
+    "Witness/ManuscriptPackets.lean": {
+      "archive_sha256": "5d5f7e8ff2b40bbba86c594a588402b5a52859df37092792c8a57c1df8411ce8",
+      "file": "NT/GroupTheory/CosetPartitions/ManuscriptPackets.lean",
+      "note_lines": [
+        19
+      ]
+    },
+    "Witness/MovingSupport.lean": {
+      "archive_sha256": "c96d1f13a55badc4d7621f03b6895f0d3861375a4e4bc1fa409d3015d8f13e60",
+      "file": "NT/GroupTheory/CosetPartitions/MovingSupport.lean",
+      "note_lines": [
+        10
+      ]
+    },
+    "Witness/NormalizedPackets.lean": {
+      "archive_sha256": "eb7bbc7c33d8bd48712da0623faca8997d09ba292b78309ae40576b0b089d9a8",
+      "file": "NT/GroupTheory/CosetPartitions/NormalizedPackets.lean"
+    },
+    "Witness/PacketBinary.lean": {
+      "archive_sha256": "44949223cb25043257d4bea1178bc83c2bcb989c82fc323720f09cdb88158d1d",
+      "file": "NT/GroupTheory/CosetPartitions/PacketBinary.lean",
+      "note_lines": [
+        19
+      ]
+    },
+    "Witness/PacketCertificate.lean": {
+      "archive_sha256": "8292dbc7990b5dfe1948f5ba9324936c6af51a61cbcadc45b77dae864a937222",
+      "file": "NT/GroupTheory/CosetPartitions/PacketCertificate.lean"
+    },
+    "Witness/PacketLabels.lean": {
+      "archive_sha256": "666fff4574c6f42fadc7358a2ae5db62977688275efa28b4d28dae80fa9f0d06",
+      "file": "NT/GroupTheory/CosetPartitions/PacketLabels.lean"
+    },
+    "Witness/PacketRounding.lean": {
+      "archive_sha256": "c2124b6d7cf866d68e24a7b82173f76aa30049cc71ff4db7e43e1c9d7babbe3e",
+      "file": "NT/GroupTheory/CosetPartitions/PacketRounding.lean",
+      "note_lines": [
+        19
+      ]
+    },
+    "Witness/PacketSelection.lean": {
+      "archive_sha256": "f798c64087ec56672c5f5627ed37dc63ac9370e265b7974317019dbb5b571d23",
+      "file": "NT/GroupTheory/CosetPartitions/PacketSelection.lean",
+      "note_lines": [
+        19
+      ]
+    },
+    "Witness/PrimeAggregateCertificate.lean": {
+      "archive_sha256": "aecaef0408dcc3bcdce12bf187508eb2adb411eb8a2660e3a884eff7403d5fab",
+      "file": "NT/GroupTheory/CosetPartitions/PrimeAggregateCertificate.lean",
+      "note_lines": [
+        20
+      ]
+    },
+    "Witness/PrimeScan.lean": {
+      "archive_sha256": "d405ed0405bf524d51e636c26da4ccf37bc666eb394d21ce769e6bd402ece766",
+      "file": "NT/GroupTheory/CosetPartitions/PrimeScan.lean",
+      "note_lines": [
+        20
+      ]
+    },
+    "Witness/PrimeSieve.lean": {
+      "archive_sha256": "b83b0b29edcd65eee25d40aa5d9b73e7a8d14d8c754dc1cc518a9f841ad7e5d3",
+      "file": "NT/GroupTheory/CosetPartitions/PrimeSieve.lean",
+      "note_lines": [
+        20
+      ]
+    },
+    "Witness/PrivateCoordinates.lean": {
+      "archive_sha256": "eecb312f84e52bffaf5ea8cc065c9445098c8b18799ddd14da36a9bf100a5ea3",
+      "file": "NT/GroupTheory/CosetPartitions/PrivateCoordinates.lean",
+      "note_lines": [
+        17
+      ]
+    },
+    "Witness/PrivateProjection.lean": {
+      "archive_sha256": "2c50260782572feba99a22f528ef1a724998af27d236171418d601d2e3dfdfd6",
+      "file": "NT/GroupTheory/CosetPartitions/PrivateProjection.lean",
+      "note_lines": [
+        21
+      ]
+    },
+    "Witness/PrivateQuotients.lean": {
+      "archive_sha256": "2231616f564418376880fc94441a7d3a3d73618d944bbedaaac465c6513a8477",
+      "file": "NT/GroupTheory/CosetPartitions/PrivateQuotients.lean",
+      "note_lines": [
+        18
+      ]
+    },
+    "Witness/QuotientSublevels.lean": {
+      "archive_sha256": "3c17838fd9e0991aad1dec22a49fce2d781cb255d9f81019dcac22634d4ca33c",
+      "file": "NT/GroupTheory/CosetPartitions/QuotientSublevels.lean",
+      "note_lines": [
+        11
+      ]
+    },
+    "Witness/QuotientThreshold.lean": {
+      "archive_sha256": "3eb2b82e454a17996f642fb7712f8b88c5d8f37767a3c4b0d3ac45e0e5c2fa23",
+      "file": "NT/GroupTheory/CosetPartitions/QuotientThreshold.lean",
+      "note_lines": [
+        21
+      ]
+    },
+    "Witness/RadiusOne.lean": {
+      "archive_sha256": "c1c81e9ff74e02b47a4e1c1958de82a98c3e89bb9e448d9b52459a2ab7ca73ba",
+      "file": "NT/GroupTheory/CosetPartitions/RadiusOne.lean",
+      "note_lines": [
+        11
+      ]
+    },
+    "Witness/RadiusTwo.lean": {
+      "archive_sha256": "9d9a1ccd15f0fcb62838cb68da3c34801ffd4e24062dce949925ce3430d43c99",
+      "file": "NT/GroupTheory/CosetPartitions/RadiusTwo.lean",
+      "note_lines": [
+        15
+      ]
+    },
+    "Witness/RosterGroupFacts.lean": {
+      "archive_sha256": "ab43065ddc5c9055c9778ea7127af03335549867e576952a5cbef0c17d06a937",
+      "file": "NT/GroupTheory/CosetPartitions/RosterGroupFacts.lean",
+      "note_lines": [
+        17
+      ]
+    },
+    "Witness/SLFiveKernel.lean": {
+      "archive_sha256": "37f9f68c107e0d9b68d3a4706c1e94c4f121eb766667f94a237e0d371aab16bd",
+      "file": "NT/GroupTheory/CosetPartitions/SLFiveKernel.lean",
+      "note_lines": [
+        21
+      ]
+    },
+    "Witness/SmallOddsBound.lean": {
+      "archive_sha256": "d9ff11e9917ec53e29fe4d3f968e02534ff2caf3819bad1dec31669abca0fa02",
+      "file": "NT/GroupTheory/CosetPartitions/SmallOddsBound.lean",
+      "note_lines": [
+        20
+      ]
+    },
+    "Witness/TagBalance.lean": {
+      "archive_sha256": "b6a25bbd3adfa50c3956afddb7bdb1478f57892c18d52036c6661da4b7239895",
+      "file": "NT/GroupTheory/CosetPartitions/TagBalance.lean",
+      "note_lines": [
+        18
+      ]
+    },
+    "Witness/TagRefinements.lean": {
+      "archive_sha256": "ec686405d7d58bd1001949cb70f07c6e22be2339f22d4431909758b7d4534eef",
+      "file": "NT/GroupTheory/CosetPartitions/TagRefinements.lean",
+      "note_lines": [
+        21
+      ]
+    },
+    "Witness/ValuationKernel.lean": {
+      "archive_sha256": "dba3fb8d435bc6af41cabdac1bfd792196173abd1c824efc24e83dfb4d61b0f6",
+      "file": "NT/GroupTheory/CosetPartitions/ValuationKernel.lean",
+      "note_lines": [
+        7
+      ]
+    },
+    "Witness.lean": {
+      "archive_sha256": "c0ec8cf28db1320b80d52d74775e876dccb62c821ea56f14bf3a36701b28ea55",
+      "file": "NT/GroupTheory/CosetPartitions.lean"
+    }
+  }
+}

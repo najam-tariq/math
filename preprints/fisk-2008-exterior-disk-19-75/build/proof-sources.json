@@ -1,0 +1,26 @@
+{
+  "number": "009",
+  "declaration": "FiskExteriorDisk.fisk_conjecture_19_75_false",
+  "toolchain": "leanprover/lean4:v4.29.1",
+  "archive_build_sha256": "2beba53bb3ce84cf0e0dca876990ca42f129e9406bde4acdf933b390651ebe64",
+  "archive_statement_note_sha256": "535ff80c44eae8f94cbcc97aaa6a95755b59f9317ace1f875912327fbd588801",
+  "archive_exit_code": 0,
+  "archive_markers": {
+    "sorry": 0,
+    "admit": 0,
+    "Admitted": 0,
+    "axiom_declarations": 0
+  },
+  "source_root": "../../../lean",
+  "current_receipt": "build-receipt.json",
+  "sources": {
+    "Witness/Statement.lean": {
+      "archive_sha256": "d74e3ce479b18e6acb2d1656382f3be2b0737677aac45f6ea9be319fc0b89d81",
+      "file": "NT/PolynomialTheory/ExteriorDisks/Statement.lean"
+    },
+    "Witness.lean": {
+      "archive_sha256": "efecabe783f0be35eee81874e00751f408d6257fd90e7e06e1e0eb6b26ff2ad6",
+      "file": "NT/PolynomialTheory/ExteriorDisks.lean"
+    }
+  }
+}

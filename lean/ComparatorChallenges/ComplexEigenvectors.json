@@ -1,0 +1,14 @@
+{
+  "challenge_module": "ComparatorChallenges.ComplexEigenvectors",
+  "solution_module": "NT.MultilinearAlgebra.ComplexEigenvectors",
+  "theorem_names": [
+    "Qi.ComplexCubic.conjecture4_false"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

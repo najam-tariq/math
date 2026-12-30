@@ -1,0 +1,276 @@
+{
+  "number": "029",
+  "declaration": "SerreFAC.contreexemple_FAC_29",
+  "toolchain": "leanprover/lean4:v4.29.1",
+  "archive_build_sha256": "4fdbc4cfc5a72600ffbd2cbd66df55ca39c465d83e47670de03d0a9e826e7a38",
+  "archive_statement_note_sha256": "a87c407a20f054d561e21fded657a537c70ab7651e6a43d82a3e91d8bad46fd2",
+  "archive_exit_code": 0,
+  "archive_markers": {
+    "sorry": 0,
+    "admit": 0,
+    "Admitted": 0,
+    "axiom_declarations": 0
+  },
+  "source_root": "../../../lean",
+  "current_receipt": "build-receipt.json",
+  "sources": {
+    "Witness/ActualWindows.lean": {
+      "archive_sha256": "6d28ff4ff18e1391e9a35bd1bb1c051467e5d457a7d5d03ba59141efe857551f",
+      "file": "NT/AlgebraicGeometry/CechCohomology/ActualWindows.lean",
+      "note_lines": [
+        19
+      ]
+    },
+    "Witness/AngularCaps.lean": {
+      "archive_sha256": "9a1bb4a0e83434e83b9fba4e5fcba822aa6a70697afd4f19ca13125090473992",
+      "file": "NT/AlgebraicGeometry/CechCohomology/AngularCaps.lean",
+      "note_lines": [
+        17
+      ]
+    },
+    "Witness/Augmentation.lean": {
+      "archive_sha256": "5159ec71474980eff831394deca7eccca97e4f7bc10e2206e1cb446bf3a7aa8f",
+      "file": "NT/AlgebraicGeometry/CechCohomology/Augmentation.lean",
+      "note_lines": [
+        18
+      ]
+    },
+    "Witness/BlockCalculation.lean": {
+      "archive_sha256": "3527058fe99cca883ce215df26ecd373644ef696fb6bff87520ac04901f839f1",
+      "file": "NT/AlgebraicGeometry/CechCohomology/BlockCalculation.lean",
+      "note_lines": [
+        18
+      ]
+    },
+    "Witness/BlockGeometry.lean": {
+      "archive_sha256": "c452817bd8968349ccf9df5e0836850f31637b8854b028d4727abff8614d9b70",
+      "file": "NT/AlgebraicGeometry/CechCohomology/BlockGeometry.lean",
+      "note_lines": [
+        12
+      ]
+    },
+    "Witness/BlockNaturality.lean": {
+      "archive_sha256": "feec0c5718687d98f02bf9659f87b5f4097ade4b7eddaf1f3593c08df8222414",
+      "file": "NT/AlgebraicGeometry/CechCohomology/BlockNaturality.lean",
+      "note_lines": [
+        24
+      ]
+    },
+    "Witness/BoxBasis.lean": {
+      "archive_sha256": "fc3fedea2b7984974405eab81f01a633c4dc1ab46abdb4ee4c98d7ea4150ee22",
+      "file": "NT/AlgebraicGeometry/CechCohomology/BoxBasis.lean",
+      "note_lines": [
+        17
+      ]
+    },
+    "Witness/BoxIntersections.lean": {
+      "archive_sha256": "77d78be4ed5d91000ea0a7beed6e567dc57305530596927891bf9b3df0b1c022",
+      "file": "NT/AlgebraicGeometry/CechCohomology/BoxIntersections.lean"
+    },
+    "Witness/CechCochains.lean": {
+      "archive_sha256": "f12918fb35c2fc41fd6b01c93f1e08b0764e9e84ee320a26d6aa838b011bac36",
+      "file": "NT/AlgebraicGeometry/CechCohomology/CechCochains.lean",
+      "note_lines": [
+        13
+      ]
+    },
+    "Witness/CechComplex.lean": {
+      "archive_sha256": "3c48c374f5d106bbd663ba872a05400d3d0a53b8edbee87733a898140d6d6b10",
+      "file": "NT/AlgebraicGeometry/CechCohomology/CechComplex.lean",
+      "note_lines": [
+        13
+      ]
+    },
+    "Witness/CohomologyTransport.lean": {
+      "archive_sha256": "5f23727abce806d2d2fc09935a0a991f5bb1eba65104febaf7b0a6b55876e1a9",
+      "file": "NT/AlgebraicGeometry/CechCohomology/CohomologyTransport.lean",
+      "note_lines": [
+        21
+      ]
+    },
+    "Witness/CoverCongr.lean": {
+      "archive_sha256": "d742397056457768fdd23701ed7346702086f8beb097a65816e0927054f1e999",
+      "file": "NT/AlgebraicGeometry/CechCohomology/CoverCongr.lean"
+    },
+    "Witness/Covers.lean": {
+      "archive_sha256": "083e3bd124f9281ed4432f565ec4d0cffce35f10e3e11be7b8c3fd82d2ecce01",
+      "file": "NT/AlgebraicGeometry/CechCohomology/Covers.lean",
+      "note_lines": [
+        11
+      ]
+    },
+    "Witness/DegreeOne.lean": {
+      "archive_sha256": "61a8e7a3971c6d963b9b6a3b34b87218ba0a4fb2b384df43223fa1fa8a8b28c5",
+      "file": "NT/AlgebraicGeometry/CechCohomology/DegreeOne.lean",
+      "note_lines": [
+        13
+      ]
+    },
+    "Witness/FixedOpen.lean": {
+      "archive_sha256": "cc1292fbccefcd819a19df5860bb50c5b5024fdb0b58e4056e8c728970584274",
+      "file": "NT/AlgebraicGeometry/CechCohomology/FixedOpen.lean",
+      "note_lines": [
+        14
+      ]
+    },
+    "Witness/FixedOpenAlgebra.lean": {
+      "archive_sha256": "4254ec930f0024716dddbd451df6f3bb55d55734f064fab5de797bad2630a103",
+      "file": "NT/AlgebraicGeometry/CechCohomology/FixedOpenAlgebra.lean",
+      "note_lines": [
+        14
+      ]
+    },
+    "Witness/FixedOpenClass.lean": {
+      "archive_sha256": "8142e28cd4e40da48366d44fafbf9af1b9c324d3fe7d784f41f3baf931ab9a9d",
+      "file": "NT/AlgebraicGeometry/CechCohomology/FixedOpenClass.lean",
+      "note_lines": [
+        18
+      ]
+    },
+    "Witness/FixedOpenKernel.lean": {
+      "archive_sha256": "9b8bad83476322cb99a13b022d0b6b7121114fa0879d21da984b8f6b689f78f9",
+      "file": "NT/AlgebraicGeometry/CechCohomology/FixedOpenKernel.lean",
+      "note_lines": [
+        14
+      ]
+    },
+    "Witness/FixedOpenShift.lean": {
+      "archive_sha256": "5f5b49b48758cf64c2e7d4262bf503bfcc88844e6f2904db85e975788f646f6a",
+      "file": "NT/AlgebraicGeometry/CechCohomology/FixedOpenShift.lean",
+      "note_lines": [
+        14
+      ]
+    },
+    "Witness/FullMember.lean": {
+      "archive_sha256": "c1ae40c22ac0e3d7d4402fd59e53ce938307d9e03102893e70fbc0f92f19d3e7",
+      "file": "NT/AlgebraicGeometry/CechCohomology/FullMember.lean",
+      "note_lines": [
+        18
+      ]
+    },
+    "Witness/GoodBoxGeometry.lean": {
+      "archive_sha256": "eb5efc7784d521fd40c3ec63fa2f3f61380dafe23b3575ed365bc898f4d526dc",
+      "file": "NT/AlgebraicGeometry/CechCohomology/GoodBoxGeometry.lean",
+      "note_lines": [
+        17
+      ]
+    },
+    "Witness/GoodCoverComparison.lean": {
+      "archive_sha256": "07b91b6626277e6bbbb5bff4de32e64fb7baef4b50522c8a6dcb60c006dc5871",
+      "file": "NT/AlgebraicGeometry/CechCohomology/GoodCoverComparison.lean",
+      "note_lines": [
+        17
+      ]
+    },
+    "Witness/IndexSubset.lean": {
+      "archive_sha256": "41b2830621584f843542a4de4d19c3c1bbfa9f07153e548a873a9630d1af5eb4",
+      "file": "NT/AlgebraicGeometry/CechCohomology/IndexSubset.lean",
+      "note_lines": [
+        19
+      ]
+    },
+    "Witness/MonoRefinement.lean": {
+      "archive_sha256": "204378eb78bc5a6851466d91ce99d812807d8431b60e38bc9ff9c18eaacb09bf",
+      "file": "NT/AlgebraicGeometry/CechCohomology/MonoRefinement.lean",
+      "note_lines": [
+        23
+      ]
+    },
+    "Witness/Omissions.lean": {
+      "archive_sha256": "ce064821af40befe3bf0b403ddb9b64d9f9f3e03523a5390cf4d70ae924c15c7",
+      "file": "NT/AlgebraicGeometry/CechCohomology/Omissions.lean",
+      "note_lines": [
+        15
+      ]
+    },
+    "Witness/OrderChange.lean": {
+      "archive_sha256": "4997c4f8cb7c9cea84c4d55ebf2b2cf9a78e4145c06b64993fc63223dc43a3f7",
+      "file": "NT/AlgebraicGeometry/CechCohomology/OrderChange.lean",
+      "note_lines": [
+        19
+      ]
+    },
+    "Witness/OriginalZero.lean": {
+      "archive_sha256": "46d8d5efa0f2ce494f644f7b9ce6c065f7fc5bbbb49d9d72082c1364d16c88c7",
+      "file": "NT/AlgebraicGeometry/CechCohomology/OriginalZero.lean",
+      "note_lines": [
+        19
+      ]
+    },
+    "Witness/PairSpace.lean": {
+      "archive_sha256": "ea4240bc788ef5fcd671f9df40a87d1baf46fc24768cc3dd62f993d489538dd3",
+      "file": "NT/AlgebraicGeometry/CechCohomology/PairSpace.lean",
+      "note_lines": [
+        11
+      ]
+    },
+    "Witness/PolarGeometry.lean": {
+      "archive_sha256": "826b17b03c0ef3e7c1ffb8ff1d8cec38ba6aeaf88d5662545b187ea072014c94",
+      "file": "NT/AlgebraicGeometry/CechCohomology/PolarGeometry.lean"
+    },
+    "Witness/ProductCohomology.lean": {
+      "archive_sha256": "8ca25e3c65e78793331a7cef5b9d207f76c8158a75c64998da6229418580e7eb",
+      "file": "NT/AlgebraicGeometry/CechCohomology/ProductCohomology.lean",
+      "note_lines": [
+        13
+      ]
+    },
+    "Witness/RefinementSquares.lean": {
+      "archive_sha256": "d234e578cb284c2061b7f530b6ff9bb43946dc363265316688883fea59492c27",
+      "file": "NT/AlgebraicGeometry/CechCohomology/RefinementSquares.lean",
+      "note_lines": [
+        24
+      ]
+    },
+    "Witness/SerreGlobal.lean": {
+      "archive_sha256": "24a0db99de04cadf61b122181921ce3fcdaade5ace6cb5ae6b8130ff44c07097",
+      "file": "NT/AlgebraicGeometry/CechCohomology/SerreGlobal.lean",
+      "note_lines": [
+        24
+      ]
+    },
+    "Witness/SpaceTransport.lean": {
+      "archive_sha256": "0f1c8c3b2ec85f0afba700eb2a8e16829a6eb1d40db6c4c2128f957853f5bc87",
+      "file": "NT/AlgebraicGeometry/CechCohomology/SpaceTransport.lean",
+      "note_lines": [
+        19
+      ]
+    },
+    "Witness/StageBlocks.lean": {
+      "archive_sha256": "a0957f84cb78f36d3245973dbbcbb92aa51ca734ce1e154d7eb7d45d99320413",
+      "file": "NT/AlgebraicGeometry/CechCohomology/StageBlocks.lean"
+    },
+    "Witness/StageCoordinates.lean": {
+      "archive_sha256": "f36e01dd4ab83ae85a08676a2b6437febd91107fe3c507684649f6acdc94cb92",
+      "file": "NT/AlgebraicGeometry/CechCohomology/StageCoordinates.lean",
+      "note_lines": [
+        21
+      ]
+    },
+    "Witness/StageOrders.lean": {
+      "archive_sha256": "2217233ec776321880602605427f689d6e712ed0c773819858a42495e72d10a0",
+      "file": "NT/AlgebraicGeometry/CechCohomology/StageOrders.lean",
+      "note_lines": [
+        23
+      ]
+    },
+    "Witness/Transitions.lean": {
+      "archive_sha256": "399527e7cdcb9e8747812496331c9c2ea816e8b7b6900d2b04ac7263affaa3ed",
+      "file": "NT/AlgebraicGeometry/CechCohomology/Transitions.lean",
+      "note_lines": [
+        15
+      ]
+    },
+    "Witness/Windows.lean": {
+      "archive_sha256": "ecf29fcbe7bc7274848ddd108f362233f711708f4d1b57a49851779c9dcd4e3b",
+      "file": "NT/AlgebraicGeometry/CechCohomology/Windows.lean",
+      "note_lines": [
+        12
+      ]
+    },
+    "Witness.lean": {
+      "archive_sha256": "e942910c5575d27266deef04c970a315a2221a5b80590099dace97cc308f31bd",
+      "file": "NT/AlgebraicGeometry/CechCohomology.lean"
+    }
+  }
+}

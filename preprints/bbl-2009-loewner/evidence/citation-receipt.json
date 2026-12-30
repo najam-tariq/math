@@ -1,0 +1,29 @@
+{
+  "retrieved_date": "2026-12-04",
+  "source": {
+    "title": "Negative dependence and the geometry of polynomials",
+    "authors": [
+      "Julius Borcea",
+      "Petter Brändén",
+      "Thomas M. Liggett"
+    ],
+    "arxiv": "0707.2340",
+    "v1_publication_date": "2007-07-16",
+    "journal_doi": "10.1090/S0894-0347-08-00618-8",
+    "journal_year": 2009,
+    "journal_print_page": 547,
+    "original_v1_page": 26,
+    "statement": "Question 4.1"
+  },
+  "index": "OpenAlex",
+  "work_id": "W2008095352",
+  "count": 336,
+  "response": {
+    "id": "https://openalex.org/W2008095352",
+    "doi": "https://doi.org/10.1090/s0894-0347-08-00618-8",
+    "display_name": "Negative dependence and the geometry of polynomials",
+    "publication_year": 2008,
+    "publication_date": "2008-09-19",
+    "cited_by_count": 336
+  }
+}

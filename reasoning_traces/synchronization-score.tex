@@ -1,0 +1,48 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\hypersetup{unicode=true,
+  pdftitle={Proof summary: Stable synchronization with unbounded linear stress on degree-three graphs},
+  pdfsubject={Equal linear scores can give opposite synchronization outcomes.},
+  pdfkeywords={Network science, mathematics, Lean 4}}
+\title{A linear score that misses synchronization}
+\author{}
+\date{Proof summary for manuscript 032}
+\begin{document}
+\maketitle
+
+Join corresponding leaves of two complete binary trees by paths of
+length $3k+2$, and connect the two roots by one edge. Take the number
+of leaves on each side to be the least power of two at least $3k+2$.
+The graph has maximum degree three and order proportional to $k^2$.
+
+\paragraph{A nonlinear circulation.}
+Set the tree phases to zero. Along each long path use zero drops at
+the ends and repeat $(a,a,-2a)$ with $a=\pi/6$ in between. The phase
+drops sum to zero, but the sines in a triple sum to
+\[
+ 2\sin a-\sin(2a)>0 .
+\]
+Defining frequencies by the divergence of these sine flows gives a
+cohesive stable equilibrium with bounded frequencies.
+
+The linear solve must reconcile the accumulated discrepancy with
+the single edge joining the roots. Its score grows on the order of
+$\sqrt n$. A second frequency vector on the same graph attains the
+same score without a synchronized state, excluding a criterion based
+on that scalar alone.
+
+\medskip
+\noindent\emph{Source.} \href{../preprints/dorfler-chertkov-bullo-2013-unbounded-sync-score/paper.pdf}{Stable synchronization with unbounded linear stress on degree-three graphs}.
+\end{document}

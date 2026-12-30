@@ -1,0 +1,74 @@
+{
+  "number": "047",
+  "title": "Quadratic tangency changes the Feigenbaum parameter-gap ratio",
+  "source": "source/main.tex",
+  "pdf": "../paper.pdf",
+  "source_sha256": "4205dfc7c96c3ad29a248e7722645fb29f89b9f3aa87bdf0e2ccb89319aaf60b",
+  "pdf_sha256": "24278d4cb31151c3931bbae07c93de4ecab632591bf007795330dbcfa5c47d80",
+  "compiler": "Tectonic 0.17.0",
+  "source_reference": "https://doi.org/10.1007/BF01020332",
+  "locator": "Printed p. 30, universal parameter-gap ratio from a stable r-point seed; p. 46, any m; p. 49, Appendix B, Eq. (B1).",
+  "evidence": [
+    {
+      "file": "20261206-phase-d-frontier-ten-feigenbaum-parameter-quadratic-tangency.md",
+      "sha256": "3c44403e0ff028a921034ec6492e7d1bbcfbe7b9681bcace01203432d4e97377",
+      "archive_digest": "840388bd61babb98eba352648b98b44b45cc4c97fab940ed5e24b5179aebbaba"
+    },
+    {
+      "file": "20261206-phase-d-frontier-ten-feigenbaum-parameter-scope-audit.md",
+      "sha256": "7ace5e9b4fab4101309b62220bd274a5cba0103d060a34c99ef608ae9d879988"
+    },
+    {
+      "file": "20261206-phase-d-frontier-ten-feigenbaum-openalex-receipt.json",
+      "sha256": "ca6eaaecf25dbf9f0d9e96fbf807dbc353fdba749900b92fa910f769105de949"
+    },
+    {
+      "file": "20261206-phase-d-frontier-ten-feigenbaum-admission.md",
+      "sha256": "bd260893301e93aabc784bdc6d54852ee23f3049329387a5944ff310dcb8200d",
+      "archive_digest": "90303907bba4fe7e5e7e21c3c0cc9e707d75cad6d9e7b33f56a1c101571688ae"
+    },
+    {
+      "file": "20261206-phase-d-frontier-ten-feigenbaum-gap-return-nonconvergence.md",
+      "sha256": "07988994f1010d4352d82b7dac4d972558acfb31a352124ece13d6fcd04bc9fa"
+    }
+  ],
+  "pages": 88,
+  "archive_source_sha256": "fa93d8302547b4db37cd19d6c22100b029080b02b25c7fae7c56accfcaf45d7e",
+  "archive_pdf_sha256": "2da803cf03a3d107b5a07153ce4abb49d047d491d79836df561a2d1de3940bfd",
+  "proof_summary": {
+    "source": "../../../reasoning_traces/parameter-scaling.tex",
+    "source_sha256": "8a88afd31056babe45fcfcd127af02e8379cfe0201e50805131d6b0f768ffb97",
+    "pdf": "../../../reasoning_traces/parameter-scaling.pdf",
+    "pdf_sha256": "c81f9891f6159d4a0766bd8d8fb5d48466ecaf51405aaea9a85f8b2c8c413591",
+    "research_record": "../evidence/20261206-phase-d-frontier-ten-feigenbaum-parameter-quadratic-tangency.md",
+    "declaration": "FeigenbaumTangency.LanfordFlipBox.printed_ratio_false"
+  },
+  "proof_sources": {
+    "file": "proof-sources.json",
+    "sha256": "b64a62c37b6a55fbe687e04def76872fa76a233dd3a77e20a6fb5f1e2d345263",
+    "count": 5228
+  },
+  "authors": [
+    "Najam Tariq"
+  ],
+  "subject": "Dynamical systems",
+  "abstract": "We construct a smooth multiplicative family with a quadratic maximum and a stable seed whose successive period doublings have a limiting parameter-gap ratio below three. Quadratic contact with the renormalization leaf changes the transverse scaling rate to its square root. The proof checks the first new superstable returns and the intervening stability losses. It does not challenge scaling theorems that explicitly assume transversality.",
+  "question": "Does a quadratic maximum force a common asymptotic ratio of parameter gaps in every period-doubling cascade under multiplication of a fixed shape?",
+  "outcome": "Quadratic contact gives a limiting parameter-gap ratio below three.",
+  "result_type": "Counterexample",
+  "source_name": "Mitchell Feigenbaum (1978), parameter scaling",
+  "citations": {
+    "citation.bib": "55a3b8bbc5d2c9fe28c3b36f01b72b49cffca84f8a6ec70a7814b8489c794764",
+    "citation.ris": "cb60814c87b994c6cb857b5e00d84d598cbbd8e320d94c34f7f341a7c055beca"
+  },
+  "proof_date": "2026-12-06",
+  "date_record": {
+    "date": "2026-12-06",
+    "basis": "recorded proof edit",
+    "source": "../evidence/20261206-phase-d-frontier-ten-feigenbaum-parameter-quadratic-tangency.md",
+    "note": "Dated proof manuscript.",
+    "record_timestamp": "2026-12-06T17:00:09-08:00",
+    "scope": "Historical record of the argument, not a publication date or an independent timestamp certification."
+  },
+  "coverage": "full-result"
+}

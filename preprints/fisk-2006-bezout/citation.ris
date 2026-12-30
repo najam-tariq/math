@@ -1,0 +1,9 @@
+TY  - UNPB
+AU  - Tariq, Najam
+TI  - A Bézout matrix entry that fails Hurwitz stability
+PY  - 2026
+DA  - 2026/12/04
+AB  - We give two positive-coefficient bivariate quadratics satisfying the required real-slice and upper-half-plane conditions. The constant entry of their Bézout matrix has two zeros with real part 1/15. The construction separates stability of the input polynomials from Hurwitz stability of individual matrix entries and answers Fisk’s question in the negative.
+KW  - Polynomial theory
+N1  - Manuscript 010 in najam-tariq/math
+ER  -

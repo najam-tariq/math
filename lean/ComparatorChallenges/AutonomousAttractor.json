@@ -1,0 +1,14 @@
+{
+  "challenge_module": "ComparatorChallenges.AutonomousAttractor",
+  "solution_module": "NT.DynamicalSystems.AutonomousAttractor.ConcreteCertifiedAutonomousFamily",
+  "theorem_names": [
+    "AutonomousStrange.BaseProjective.certified_autonomous_family"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

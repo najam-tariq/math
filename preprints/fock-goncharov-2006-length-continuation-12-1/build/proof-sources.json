@@ -1,0 +1,127 @@
+{
+  "number": "016",
+  "declaration": "FGLength.not_published_exclusion",
+  "toolchain": "leanprover/lean4:v4.29.1",
+  "archive_build_sha256": "b949d28301a966d39340ad5a379f00019dca1a66e001a415a07ebe1d8d6e6f42",
+  "archive_statement_note_sha256": "09518d837e7f432ebbee9125e955257b77264ac26ae56eb29ae3c393b25bc0ba",
+  "archive_exit_code": 0,
+  "archive_markers": {
+    "sorry": 0,
+    "admit": 0,
+    "Admitted": 0,
+    "axiom_declarations": 0
+  },
+  "source_root": "../../../lean",
+  "current_receipt": "build-receipt.json",
+  "sources": {
+    "Witness/CoverBridge.lean": {
+      "archive_sha256": "ae439f81a95c2b21ab4edb21affd443a52f98c11f21d5626504bac1e881315a8",
+      "file": "NT/GeometryAndTopology/LengthContinuation/CoverBridge.lean"
+    },
+    "Witness/ExactPath.lean": {
+      "archive_sha256": "599012ed7b2f8599772c4e8415e9bfda6a238082b41259f10fba8624cec5c007",
+      "file": "NT/GeometryAndTopology/LengthContinuation/ExactPath.lean",
+      "note_lines": [
+        7
+      ]
+    },
+    "Witness/ExplicitData.lean": {
+      "archive_sha256": "24708ce136dac27169d8b8c3bd563b3d294b821e136ef616db39de5601525d5d",
+      "file": "NT/GeometryAndTopology/LengthContinuation/ExplicitData.lean",
+      "note_lines": [
+        7
+      ]
+    },
+    "Witness/FaithfulStart.lean": {
+      "archive_sha256": "168a612542dafed74d64afe66a91a72399d0f340ed21fb92a060a4472a84e641",
+      "file": "NT/GeometryAndTopology/LengthContinuation/FaithfulStart.lean"
+    },
+    "Witness/FrameSlice.lean": {
+      "archive_sha256": "84e7b32ce3b4f487fe658913c59ab06f278d9057d1c04432374984d7f82f6829",
+      "file": "NT/GeometryAndTopology/LengthContinuation/FrameSlice.lean",
+      "note_lines": [
+        6
+      ]
+    },
+    "Witness/FramedModuli.lean": {
+      "archive_sha256": "b09382e62a41ca78dc06b8dab3fedda2626fa9d9c71adbbd6178484855eac9da",
+      "file": "NT/GeometryAndTopology/LengthContinuation/FramedModuli.lean",
+      "note_lines": [
+        5
+      ]
+    },
+    "Witness/IntegralDiscreteness.lean": {
+      "archive_sha256": "a9b8d5bf5a1adca2b93b5c3fa059fdad6b06d2c7e079204972a10a9716daa4f8",
+      "file": "NT/GeometryAndTopology/LengthContinuation/IntegralDiscreteness.lean"
+    },
+    "Witness/LengthChart.lean": {
+      "archive_sha256": "4063af265b8427e6b2dabd4bc25c86aaa70c33e1224abd01f9c8523fc196fe99",
+      "file": "NT/GeometryAndTopology/LengthContinuation/LengthChart.lean"
+    },
+    "Witness/MatrixPath.lean": {
+      "archive_sha256": "b00e74ff8bc83e3e66919a911e24eb673281e0f7096efc6119a0e9ef2580ad74",
+      "file": "NT/GeometryAndTopology/LengthContinuation/MatrixPath.lean"
+    },
+    "Witness/MetricBridge.lean": {
+      "archive_sha256": "1a2bcac8acfc99d62b8d8344e60778a5a17b2cf74d6d0e4eaa5398039f9f3294",
+      "file": "NT/GeometryAndTopology/LengthContinuation/MetricBridge.lean"
+    },
+    "Witness/ModularCover.lean": {
+      "archive_sha256": "233193df5993305ad8b6027c6f859bb508d66043133a964150366332b4229ced",
+      "file": "NT/GeometryAndTopology/LengthContinuation/ModularCover.lean"
+    },
+    "Witness/PeripheralFrame.lean": {
+      "archive_sha256": "688cde3b0aaede95f57be3b86d1525d2bef546a7c4a3dd6bf1cf9476f26a8cd7",
+      "file": "NT/GeometryAndTopology/LengthContinuation/PeripheralFrame.lean"
+    },
+    "Witness/ProjectiveFrames.lean": {
+      "archive_sha256": "c17a6d41725390d5f314f3cf69348093d73127f25a6c55d47e16331b303fa97e",
+      "file": "NT/GeometryAndTopology/LengthContinuation/ProjectiveFrames.lean",
+      "note_lines": [
+        5
+      ]
+    },
+    "Witness/ProjectivePath.lean": {
+      "archive_sha256": "bf0d6eae39ce838c004974892fa61b14dbce1363e8c269c1e46200e582a4b503",
+      "file": "NT/GeometryAndTopology/LengthContinuation/ProjectivePath.lean"
+    },
+    "Witness/PublishedClaim.lean": {
+      "archive_sha256": "866d1032059d302956009c98fe4b88095a0525f1d0869cbbd7ea8333b490b603",
+      "file": "NT/GeometryAndTopology/LengthContinuation/PublishedClaim.lean",
+      "note_lines": [
+        8
+      ]
+    },
+    "Witness/RealBase.lean": {
+      "archive_sha256": "88d6eaf481051b19dff4da86bbecdf86540b7a9fccda1b686da39e99bc306935",
+      "file": "NT/GeometryAndTopology/LengthContinuation/RealBase.lean"
+    },
+    "Witness/RealConjugacy.lean": {
+      "archive_sha256": "b3c7566df0a8ac6bfb4f44f6f2d8a4b0c7875a952ed933890e82eea2ca1a5d5d",
+      "file": "NT/GeometryAndTopology/LengthContinuation/RealConjugacy.lean"
+    },
+    "Witness/SingleCusp.lean": {
+      "archive_sha256": "d179a5268e1d909579c417cbfe07409d742b7cbf005c6a1368fd18c053201a3b",
+      "file": "NT/GeometryAndTopology/LengthContinuation/SingleCusp.lean"
+    },
+    "Witness/SlicePath.lean": {
+      "archive_sha256": "f3ce0dba484de51412e89dbaa56a2ee28a19a05b6e5a658288627d1b9ca6d46a",
+      "file": "NT/GeometryAndTopology/LengthContinuation/SlicePath.lean",
+      "note_lines": [
+        6
+      ]
+    },
+    "Witness/Statement.lean": {
+      "archive_sha256": "81f6eacf41ab0b88899a2c6b8f0cf3795bc036e348853c16177d79a5b79e5196",
+      "file": "NT/GeometryAndTopology/LengthContinuation/Statement.lean"
+    },
+    "Witness/TileVolume.lean": {
+      "archive_sha256": "3f4ae57b2971f5d9a2dad818f1fc1b39a15e43b4824b874defe44fee063bb3e1",
+      "file": "NT/GeometryAndTopology/LengthContinuation/TileVolume.lean"
+    },
+    "Witness.lean": {
+      "archive_sha256": "843e83a54126d96a1966ee124c92a96eedf310feb6ed575097a4d4ef0709dbc1",
+      "file": "NT/GeometryAndTopology/LengthContinuation.lean"
+    }
+  }
+}

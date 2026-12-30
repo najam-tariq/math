@@ -1,0 +1,75 @@
+{
+  "number": "006",
+  "title": "Failure of asymptotic area minimization in hyperbolic three-space",
+  "source": "source/main.tex",
+  "pdf": "../paper.pdf",
+  "source_sha256": "7383ea52978a346e18029d1079712761956b7e0b33d4619900cf381f210a1d07",
+  "pdf_sha256": "faa60f2b54cf00acab9384c7060c048bbef2587e297aa7860891e02ee66e30a2",
+  "compiler": "Tectonic 0.17.0",
+  "source_reference": "https://doi.org/10.4310/jdg/1214509283",
+  "locator": "§8.3, explicit parenthetical expectation immediately following conditions (1) and (2)",
+  "evidence": [
+    {
+      "file": "20261204-gromov-asymptotic-minimization-counterexample.md",
+      "sha256": "337bd150fd5ae76a6de2f76ae4d853645ce5a1093adcb279fc65960a1465d61e"
+    },
+    {
+      "file": "20261204-gromov-asymptotic-minimization-source.md",
+      "sha256": "e8faa81b4ba02c4f212735320e8de3ba7f3aef9f9b634a796fa5b717ec9b02eb"
+    },
+    {
+      "file": "20261204-gromov-asymptotic-minimization-prior-art.md",
+      "sha256": "52475660086e69736dbfed1b9c69a5072ae4557b9d142f52f148ac048797a52f",
+      "archive_digest": "493b1b6834aa670a1e8471ebf71341d0cf0e17cf2da0eaaae60bcd27833c2e61"
+    },
+    {
+      "file": "20261204-gromov-asymptotic-minimization-citation.json",
+      "sha256": "375f56256548fae391ec4491f81e97740f0584705d2f7b2dd4173a377a08408b"
+    },
+    {
+      "file": "20261204-gromov-visual-density-counterexample.md",
+      "sha256": "494555b94fb397da9e5a168647ae0e1f0a088c980993cb4e3284d7dbffc77cc5",
+      "archive_digest": "4fc723a17c0c0d7d074832a3012df6f739a17f29d3674d56e2b6a6f6411fac00"
+    }
+  ],
+  "pages": 3,
+  "archive_source_sha256": "6fdc648d243e9ab2e9133347099181db9829c62281d2cf27ce80e07a2a5d0009",
+  "archive_pdf_sha256": "3ffb7012622f581d4b05d128bf6a45a1c5d419ffe26344f3f9712c929b7ff207",
+  "proof_summary": {
+    "source": "../../../reasoning_traces/asymptotic-area.tex",
+    "source_sha256": "dcc1d3e5ac822f2c09de5aa78fe55768e0b7ae1f83c770f006352eebf1993b20",
+    "pdf": "../../../reasoning_traces/asymptotic-area.pdf",
+    "pdf_sha256": "b9e0b414195e32fefa91ed4cd31a740b9480be5dc987c88186a2b7d05e08d2f6",
+    "research_record": "../evidence/20261204-gromov-asymptotic-minimization-counterexample.md",
+    "declaration": "GromovArea.gromov_1983_asymptotic_minimization_false"
+  },
+  "proof_sources": {
+    "file": "proof-sources.json",
+    "sha256": "32b3b6f6e29266c3ce7cfdfb7c2da3af71bee9e91b890ed9c27f726f15b944df",
+    "count": 11
+  },
+  "authors": [
+    "Najam Tariq"
+  ],
+  "subject": "Geometry",
+  "abstract": "We exhibit a smooth embedded minimal surface whose area in large balls is asymptotically three times that of a competitor with exactly the same truncated boundary. Two catenoids with different waists share the same ideal circles. Pairing their nearby boundary curves by thin annuli preserves all six finite boundary circles while removing most of the area. The surface satisfies the stipulated growth condition.",
+  "question": "Does the stated growth condition force a spanning minimal surface to minimize area asymptotically among competitors with the same truncated boundary?",
+  "outcome": "A competitor with the same boundary costs a third of the area in the limit.",
+  "result_type": "Counterexample",
+  "source_name": "Mikhail Gromov (1983), Section 8.3",
+  "citations": {
+    "citation.bib": "fffd81395e7b39718e46d577ae7752ff3e204a09051d17be2696964f61397898",
+    "citation.ris": "a80c9e17452e332d8087368db6d0de69fa84eae2dc9d900bc4d59670d5cbc870"
+  },
+  "proof_date": "2026-12-04",
+  "date_record": {
+    "date": "2026-12-04",
+    "basis": "recorded proof edit",
+    "source": "../evidence/20261204-gromov-asymptotic-minimization-counterexample.md",
+    "note": "Dated proof manuscript.",
+    "record_timestamp": "2026-12-04T20:31:19-08:00",
+    "scope": "Historical record of the argument, not a publication date or an independent timestamp certification."
+  },
+  "external_hypotheses": "The classical geometric input for the hyperbolic catenoids, including minimality, boundary behavior and area formulas.",
+  "coverage": "conditional"
+}

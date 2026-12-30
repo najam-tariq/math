@@ -1,0 +1,9 @@
+TY  - UNPB
+AU  - Tariq, Najam
+TI  - Two cliques and a hub prevent almost-sure pulse synchronization
+PY  - 2026
+DA  - 2026/12/05
+AB  - A connected graph of fourteen identical pulse-coupled oscillators need not synchronize for almost every choice of initial phases. Under the instantaneous cascade rule with complete reset, the event dynamics admit a contracting three-event return map. Strict recruitment inequalities put an open set of initial states into its basin. The two cliques continue to fire separately at arbitrarily late physical times.
+KW  - Dynamical systems
+N1  - Manuscript 037 in najam-tariq/math
+ER  -

@@ -1,0 +1,49 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\hypersetup{unicode=true,
+  pdftitle={Proof summary: Failure of a Gaussian information window for generalized baker maps},
+  pdfsubject={A bin inside the proposed window exceeds the Gaussian estimate.},
+  pdfkeywords={Dynamical systems, mathematics, Lean 4}}
+\title{A cubic term inside the Gaussian window}
+\author{}
+\date{Proof summary for manuscript 045}
+\begin{document}
+\maketitle
+
+For a separated generalized baker map, stop the symbolic cylinders
+at the scale of the square mesh. Comparing cylinder mass with actual
+cell mass permits estimates for the information of a fixed grid.
+It also controls the error in replacing the grid's mean and variance
+by their leading asymptotics.
+
+\paragraph{A scale where the difference survives.}
+Write $t$ for the logarithmic scale and $x$ for the displacement of
+the symbol frequency from its mean. The exact and Gaussian rate
+functions agree through second order. Their difference is
+\[
+ \Gamma x^3+O(x^4).
+\]
+When $\Gamma\ne0$, take the sign opposite to $\Gamma$ and a displacement
+of order $t^{-1/4}$. Then $tx^3$ has magnitude of order $t^{1/4}$,
+whereas $tx^4$ stays bounded.
+
+The resulting bin lies inside the proposed window. Its logarithmic
+probability ratio to the Gaussian grows without bound, even after
+using the actual grid mean and variance. This concerns relative
+probabilities away from the center.
+
+\medskip
+\noindent\emph{Source.} \href{../preprints/farmer-ott-yorke-1983-fixed-grid-gaussian-window/paper.pdf}{Failure of a Gaussian information window for generalized baker maps}.
+\end{document}

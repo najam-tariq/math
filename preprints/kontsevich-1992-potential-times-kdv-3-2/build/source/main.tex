@@ -1,0 +1,94 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\usepackage{longtable,booktabs,array,calc}
+\usepackage{graphicx,fvextra}
+\usepackage{xurl}
+\newsavebox{\ArchiveBox}
+\newcommand{\ArchiveFit}[1]{%
+  \sbox{\ArchiveBox}{$\displaystyle #1$}%
+  \ifdim\wd\ArchiveBox>\linewidth
+    \resizebox{0.98\linewidth}{!}{\usebox{\ArchiveBox}}%
+  \else\usebox{\ArchiveBox}\fi}
+\providecommand{\passthrough}[1]{#1}
+\makeatletter
+\providecommand*\pandocbounded[1]{#1}
+\makeatother
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\hypersetup{unicode=true,
+  pdftitle={A Gaussian obstruction to the KdV identity in Kontsevich’s potential times},
+  pdfauthor={Najam Tariq},
+  pdfsubject={A Gaussian coefficient violates the first KdV identity.},
+  pdfkeywords={Mathematical physics, mathematics, Lean 4}}
+\title{A Gaussian obstruction to the KdV identity in Kontsevich’s potential times}
+\author{Najam Tariq}
+\date{December 5, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We test the first bilinear KdV equation for the matrix Airy series in the
+potential variables. The scalar Gaussian integral satisfies the constant term of
+the identity but fails at the next even coefficient. In arbitrary positive
+dimension the residual coefficient is six times the trace of the inverse cube of
+the precision matrix. It is nonzero for every positive diagonal precision.
+\end{abstract}
+
+\paragraph{Question.}
+With external parameters fixed, does the matrix Airy series satisfy the KdV hierarchy in the potential variables?
+
+A necessary KdV tau-function identity in the standard odd times is
+\((D_1^4-4D_1D_3)\tau\cdot\tau=0\), with \(D\) the bilinear Hirota
+derivative
+(e.g.~\href{https://doi.org/10.1073/pnas.2101917118}{Alexandrov,
+\emph{KdV solves BKP}}). For \(F=\log\tau\), expansion and division by
+\(2\tau^2\) give \[
+F_{1111}+6 F_{11}^2-4 F_{13}=0.
+\] This uses \(\tau\) with invertible constant term and is valid for the
+formal series.
+
+For Conjecture 3.2 set \(T_1=x=s_0\), \(T_3=y=s_1/3\); put
+\(s_{j\ge2}=0\). Specialize the fixed \(t\)-parameters by a scalar
+positive \(\Lambda=(\lambda)\), and write \(v=1/\lambda\). With \(X\) a
+centered real Gaussian of variance \(v\), the formal series is \[
+Z=\mathbb E\exp(\mathrm i x X-\mathrm i y X^3/2).
+\] Let \(F=\log Z\). At \(y=0\), \(F=-vx^2/2\), so \(F_{11}=-v\),
+\(F_{1111}=0\). Differentiating once in \(y\) at zero uses the Gaussian
+tilted by \(\exp(\mathrm i x X)\). Its formal mean is \(\mathrm i v x\)
+and variance \(v\) (complete the square as a moment identity, without
+needing convergence of an integral with complex parameters). Therefore
+\[\ArchiveFit{
+F_3(x,0)=-\tfrac{\mathrm i}{2}\left((\mathrm i v x)^3+3v\,\mathrm i v x\right)
+=\tfrac32 v^2x-\tfrac12 v^3x^3,
+\qquad
+F_{13}(x,0)=\tfrac32v^2-\tfrac32v^3x^2.
+}\] The first KdV identity would require \(0+6v^2-4F_{13}=0\), but the
+residual is exactly \(6v^3x^2\). It agrees at \(x=0\) and fails at the
+next even coefficient. In terms of the field \(U=F_{11}\), this also
+violates the actual evolution equation: \(U\) is spatially constant at
+\(y=0\), yet \(\partial_y U=-3v^3x\).
+
+\paragraph{Matrix specialization.}
+For any positive diagonal precision $\Lambda$, the tilt shifts $X$ to
+$X+\mathrm i x\Lambda^{-1}$ with covariance unchanged. Consequently
+$F(x,0)=-x^2\operatorname{tr}(\Lambda^{-1})/2$. In
+$F_3(x,0)=-\mathrm i\mathbb E\operatorname{tr}(X+\mathrm i x\Lambda^{-1})^3/2$
+the cubic coefficient is $-\operatorname{tr}(\Lambda^{-3})/2$; the remaining
+terms have degree at most one by symmetry. The residual therefore has
+quadratic coefficient $6\operatorname{tr}(\Lambda^{-3})$, which becomes
+$6N\lambda^{-3}$ under $\Lambda=\lambda I_N$. This obstruction concerns
+potential times and does not dispute the usual cubic model in external times.
+\nobreak\par\nobreak\smallskip\noindent\emph{Source.} \href{https://www.ihes.fr/~maxim/TEXTS/Intersection\%20theory\%20and\%20Airy\%20function.pdf\#page=12}{Maxim Kontsevich (1992), Conjecture 3.2}.
+\href{../../reasoning_traces/potential-times.pdf}{One-page proof summary.}
+
+\end{document}

@@ -1,0 +1,46 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\hypersetup{unicode=true,
+  pdftitle={Proof summary: Total domination and path covers: a counterexample to Graffiti.pc 247},
+  pdfsubject={Total domination number 5 is less than twice the path-cover number 3.},
+  pdfkeywords={Graph theory, mathematics, Lean 4}}
+\title{One hub and four almost complete graphs}
+\author{}
+\date{Proof summary for manuscript 054}
+\begin{document}
+\maketitle
+
+Delete one edge from each of four disjoint copies of $K_9$. Join
+the two exposed endpoints of every deleted edge to a common new
+vertex $z$. The graph is connected, has $37$ vertices, and is
+$8$-regular, including at the hub.
+
+\paragraph{Total domination.}
+Take the hub and one exposed endpoint in each copy. Every selected
+vertex also has a selected neighbor. Conversely, if the hub is
+selected, each copy still needs one of its own vertices to dominate
+the internal vertices. Without the hub at least two are required
+in each copy. The total domination number is five.
+
+\paragraph{Path cover.}
+Removing the hub leaves four components. Deleting a vertex from a
+cover by $k$ disjoint paths leaves at most $k+1$ paths, so $k\geq3$.
+Hamiltonian paths in two of the copies can be joined through the
+hub, leaving one path in each other copy. Hence the path-cover
+number is three and the proposed inequality would require $5\geq6$.
+
+\medskip
+\noindent\emph{Source.} \href{../preprints/delavina-2007-graffiti-247/paper.pdf}{Total domination and path covers: a counterexample to Graffiti.pc 247}.
+\end{document}

@@ -1,0 +1,43 @@
+{
+  "captured": "2026-12-04T02:29:31.707929+00:00",
+  "url": "https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/conjectures.json",
+  "entries": [
+    {
+      "id": "422a",
+      "status": "open",
+      "substatus": null,
+      "statement": "<p><i>Let G be a connected graph on n &gt; 3 vertices and M the vertices of maximum degree. Then i(G) &le; &alpha;(G[V-M)]) + 2FLOOR[E(G[M])/3]. </i></p>",
+      "comment": [],
+      "counterexample-urls": [],
+      "date-of-announcement": "Dec. 8 2010",
+      "heuristic": "dalmatian",
+      "batch": "Upper Bounds on the independent domination for connected graphs.",
+      "keywords": [],
+      "definitions": [
+        7,
+        46,
+        5,
+        67,
+        100
+      ]
+    },
+    {
+      "id": "422c",
+      "status": "open",
+      "substatus": null,
+      "statement": "<p><i>Let G be a connected graph on n &gt; 3 vertices and A the vertices of degree at most n/2. Then i(G) &le; &alpha;(G[A)])+2FLOOR[&Delta;(G[V-A])/3]. </i></p>",
+      "comment": [],
+      "counterexample-urls": [],
+      "date-of-announcement": "Dec. 8 2010",
+      "heuristic": "dalmatian",
+      "batch": "Upper Bounds on the independent domination for connected graphs.",
+      "keywords": [],
+      "definitions": [
+        7,
+        46,
+        5,
+        12
+      ]
+    }
+  ]
+}

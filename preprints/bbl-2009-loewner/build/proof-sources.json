@@ -1,0 +1,30 @@
+{
+  "number": "011",
+  "declaration": "BBLLoewner.question41_false",
+  "toolchain": "leanprover/lean4:v4.29.1",
+  "archive_build_sha256": "57b0ca8870c2f7350ff8920809f36041e1038ceb33b779edca20d7cde4479f20",
+  "archive_statement_note_sha256": "b30d8888d1b7b3bd6d8c85e3832be1083adf38cc054bf0772acabc3f2f171145",
+  "archive_exit_code": 0,
+  "archive_markers": {
+    "sorry": 0,
+    "admit": 0,
+    "Admitted": 0,
+    "axiom_declarations": 0
+  },
+  "source_root": "../../../lean",
+  "current_receipt": "build-receipt.json",
+  "sources": {
+    "Witness/Arithmetic.lean": {
+      "archive_sha256": "51d2613b43fbefa69cf26eb2c835e6dcb0a791cc0053104ffbbb6cf46e94c0d1",
+      "file": "NT/PolynomialTheory/Loewner/Arithmetic.lean"
+    },
+    "Witness/Statement.lean": {
+      "archive_sha256": "34a7ced26b037ad7d3ff3b0af04665a0fd7f4a26b3bd67c16337c994c9b22290",
+      "file": "NT/PolynomialTheory/Loewner/Statement.lean"
+    },
+    "Witness.lean": {
+      "archive_sha256": "678f4851a96e94fea28eb7545430279a745ceeecf81c98c7b2bf569ffce940f8",
+      "file": "NT/PolynomialTheory/Loewner.lean"
+    }
+  }
+}

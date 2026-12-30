@@ -1,0 +1,194 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\usepackage{longtable,booktabs,array,calc}
+\usepackage{graphicx,fvextra}
+\usepackage{xurl}
+\newsavebox{\ArchiveBox}
+\newcommand{\ArchiveFit}[1]{%
+  \sbox{\ArchiveBox}{$\displaystyle #1$}%
+  \ifdim\wd\ArchiveBox>\linewidth
+    \resizebox{0.98\linewidth}{!}{\usebox{\ArchiveBox}}%
+  \else\usebox{\ArchiveBox}\fi}
+\providecommand{\passthrough}[1]{#1}
+\makeatletter
+\providecommand*\pandocbounded[1]{#1}
+\makeatother
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\hypersetup{unicode=true,
+  pdftitle={Sparse branching and the failure of Cheeger’s Conjecture 4.65},
+  pdfauthor={Najam Tariq},
+  pdfsubject={Sparse branching defeats both conclusions in dimension one.},
+  pdfkeywords={Metric geometry, mathematics, Lean 4}}
+\title{Sparse branching and the failure of Cheeger’s Conjecture 4.65}
+\author{Najam Tariq}
+\date{December 5, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We construct a geodesic doubling space of Hausdorff dimension one with a weak
+Poincaré inequality and a one-dimensional differentiability chart. Doubling
+sheets only at square subdivision levels preserves dimension but leaves visible
+branches in selected blow-ups at every point. The space has non-normed measured
+tangents, and every countable union of Lipschitz curves has reference measure
+zero.
+\end{abstract}
+
+\paragraph{Question.}
+Does agreement of analytic and Hausdorff dimensions force normed tangents and rectifiability under doubling and a weak Poincaré inequality?
+
+\paragraph{The inverse system.}
+Start with the unit interval \(X_0\), one
+edge, measure \(\mu_0=\mathcal L^1|_{[0,1]}\). At step \(n\ge1\), bisect
+every edge of \(X_{n-1}\), with new edge length \(r_n=2^{-n}\). If \(n\)
+is not a positive perfect square, this subdivision is \(X_n\) and the
+bonding map is the identity of the underlying space. If \(n\) is a
+perfect square, take two copies of the subdivided graph and identify
+each \textbf{new} midpoint in one copy with its corresponding midpoint
+in the other. Do not identify pre-existing vertices across copies. Use
+the shortest-path metric \(d_n\) and fold to \(X_{n-1}\) by the map
+\(\pi_{n-1}\) that erases the copy label. Set
+\(b(n)=\lfloor\sqrt n\rfloor\). Give every edge arclength density
+\(2^{-b(n)}\), with no atoms at vertices. There are exactly
+\(2^{n+b(n)}\) edges, since bisection doubles the count and a square
+step doubles it again without identifying any edges. The measures are
+probabilities and the fold maps push \(\mu_n\) forward to \(\mu_{n-1}\).
+
+\paragraph{All six inverse-system conditions.}
+In
+\href{https://d-nb.info/1325880825/34\#page=4}{Cheeger--Kleiner,
+Definition 2.10} use subdivision factor 2. (1) Each graph is connected,
+and valence is bounded by 4. Only new midpoints are glued, where the
+degree is 4; all old degrees stay the same under copying. The projection
+to the initial interval is length-preserving on each edge and
+1-Lipschitz, so each edge is isometric to its interval in the path
+metric. (2) The maps to the subdivided predecessors are simplicial and
+isometric on edges. At every lift of every vertex, every incident
+direction downstairs is covered; this gives openness. (3) If a fiber has
+two points, they can reach a glued midpoint in their own copies along an
+incident old edge, each at distance at most \(r_n\). The fiber diameter
+is at most \(2r_n\). Singletons present no issue. (4) The density is
+constant and equal on all edges at each level. (5) Pushforward was
+checked above. (6) The incidence-mass ratio in Eq. (2.9) is 1 at a glued
+midpoint (two half-weight lifts of either adjoining edge), \(1/2\) at a
+vertex in either separate sheet (one half-weight lift of every incident
+edge), and 1 at an identity stage. In each case it is independent of the
+incident edge used. The graphs are therefore admissible with uniform
+constants.
+
+For clarity, for \(a,b\in X_n\) the projected distance is no larger than
+\(d_n(a,b)\). A whole sheet is an isometric section of the fold: its
+inherited path gives the upper bound and the 1-Lipschitz fold gives the
+lower bound. Use the sheet containing \(a\) and then move within the
+fiber of the projection of \(b\), to conclude at a branching step \[
+ 0\le d_n(a,b)-d_{n-1}(\pi_{n-1}a,\pi_{n-1}b)\le 2r_n.
+\] At an identity step the difference is zero. Thus the inverse limit
+\(X\) with the increasing limit distance \(d\) is compact (the distance
+is a uniform limit of the continuous projected distances on the compact
+inverse limit). Its natural projections \(P_n:X\to X_n\) are surjective
+and 1-Lipschitz. The distortion is bounded by \[\ArchiveFit{
+ 0\le d(x,y)-d_n(P_nx,P_ny)\le
+ \varepsilon_n:=\sum_{k>n,\ k\text{ a square}}2r_k\le 2r_n.
+}\] The compatible probabilities give a Borel probability \(\mu\) on
+\(X\), with \((P_n)_\#\mu=\mu_n\). Every ball about \(x\) contains the
+inverse image of a small ball about \(P_nx\) for a sufficiently large
+\(n\), by the distortion bound, so \(\mu\) has full support. Using
+\(P_n\), the spaces converge also in measured Gromov--Hausdorff
+distance. As a compact limit of geodesic graphs, \(X\) is geodesic (for
+instance, limit points of lifts of graph midpoints give actual
+midpoints). Cheeger--Kleiner Theorem 1.1 gives doubling and a
+\((1,1)\)-Poincaré inequality; Hölder gives Cheeger's required
+inequality for \(p>1\). The original §4 allows the Lipschitz function
+formulation on proper quasiconvex spaces. Cheeger--Kleiner's
+\href{https://d-nb.info/1325880825/34\#page=22}{Theorem 9.1} gives
+cotangent dimension one \(\mu\)-almost everywhere. These results apply
+to the six conditions just checked, including the subdivision-only
+stages.
+
+\paragraph{Equality of the two dimensions.}
+Inverse images of closed
+level-\(n\) edges cover \(X\), and each has diameter at most
+\(r_n+\varepsilon_n\le3r_n\). For any \(s>1\), the sum of the
+\(s\)-powers of their diameters is at most \(3^s 2^{b(n)-(s-1)n}\),
+which tends to zero. Hence \(\dim_H X\le1\). More precisely, every set
+\(E\) of positive \(\mu\)-measure has \(\dim_HE\ge1\): the 1-Lipschitz
+map \(P_0\) pushes \(\mu\) to Lebesgue probability, so any covering of
+\(P_0(E)\) by intervals has total length at least \(\mu(E)\). This
+proves \(\dim_HE=1\). Take Cheeger's countable chart cover after
+dropping null chart sets and restricting to the conull set of analytic
+dimension one. Each remaining chart has \(k(\alpha)=1=\dim_H U_\alpha\).
+This is equality with Hausdorff dimension, not merely topological
+dimension or an upper bound.
+
+\paragraph{A non-Minkowski tangent.}
+At every square level \(n\), every
+point of \(X_n\) is at distance at most \(r_n\) from a new vertex
+\(w_n\) of degree 4 along an incident edge. The four incident half-edges
+of length \(r_n/2\) form an isometric four-armed star: a path between
+tips avoiding \(w_n\) must traverse at least \(r_n/2\) toward an outer
+endpoint on each of the two edges. This also gives the correct
+intervening distances on the half-edges. Successively choosing fixed
+sheets in all later spaces gives an isometric section \(X_n\to X\)
+through which this star lifts. The lifted center is within
+\(r_n+\varepsilon_n\) of any \(x\) with \(P_nx\) within \(r_n\) of
+\(w_n\).
+
+Blow up at any \(x\) along square levels by \(1/r_n\). Measured pointed
+Gromov--Hausdorff compactness for doubling spaces gives a subsequential
+tangent, normalizing the measure on unit balls as in Cheeger's tangent
+definition. The four tips, their center, and the marked basepoint stay
+in uniformly bounded balls, so the limit still contains four distinct
+points at distance \(1/2\) from the common center and distance 1 from
+one another. This excludes the normed line. It also excludes every other
+finite-dimensional normed space, as follows. At the square levels
+\(n=j^2\) we have
+\(\varepsilon_n/r_n\le 4\cdot 2^{-((j+1)^2-j^2)}\to0\). A bounded-radius
+ball in the limit is therefore a limit of balls in the rescaled graphs
+\(X_n\) with unit edge lengths and degree at most 4. For fixed \(R\), a
+ball of radius \(R\) meets at most \(N(R)\) edges, independently of
+\(n\): all such edges can be reached from an endpoint of the starting
+edge by at most \(\lceil R\rceil+2\) edge steps, with at most four
+choices per step. A radius-\(R\) ball in the tangent consequently has
+covers of mesh \(O(\delta)\) with \(O_R(1/\delta)\) sets (subdivide
+these unit edges before passing to the limit). Its Hausdorff dimension
+is at most one. A normed space of dimension at least two has Hausdorff
+dimension at least two, and the trivial dimension-zero normed space
+cannot contain the four tips. This proves failure of the first asserted
+conclusion at every \(x\).
+
+\paragraph{Failure of \(\mu\)-rectifiability.}
+If \(r_{n+1}<r\le r_n\) then
+\[\ArchiveFit{
+ \mu(B_d(x,r))\le \mu_n(B_{d_n}(P_nx,r))\le N(1)\,2^{-b(n)}r_n,
+ \qquad
+ \frac{\mu(B_d(x,r))}{r}\le 2N(1)\,2^{-b(n)}\longrightarrow0
+}\] uniformly in \(x\). Here a radius-\(r_n\) graph ball meets only a
+bounded number of level-\(n\) edges by the same valence estimate. If
+\(\mathcal H^1(E)<\infty\), cover \(E\) by sets of small diameter and
+enclose each nonempty set in a ball of at most twice its diameter. The
+uniform estimate bounds \(\mu^*(E)\) by an arbitrarily small constant
+times \(\mathcal H^1(E)+1\), so \(\mu^*(E)=0\); singletons also have
+zero measure. Every Lipschitz image of a bounded subset of the line has
+finite \(\mathcal H^1\), and domains in the line may be exhausted by
+bounded pieces. Thus countably many curves cannot carry \(\mu\). This
+proves failure even for the convention of rectifiability that asks only
+for measure coverage and imposes no separate absolute continuity
+condition.
+
+The two contradictions concern the printed hypotheses and both conclusions. The proof uses previously published inverse-system machinery, but the sparse schedule, the dimension equality and its use against Conjecture 4.65 were derived by hand here. See the \href{evidence/20261205-ten-distinct-papers-cheeger-prior-art.md}{separate earlier-work audit}.
+
+\paragraph{Source.} \href{https://www.math.stonybrook.edu/~schul/past_teaching/mat678-fall11/Cheeger_DiffLipFuncs-1999-GAFA.pdf\#page=36}{Jeff Cheeger (1999), Conjecture 4.65}.
+\href{../../reasoning_traces/sparse-branching.pdf}{One-page proof summary.}
+
+\end{document}

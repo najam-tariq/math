@@ -1,0 +1,13 @@
+{
+  "kind": "Archived mathematical report excerpt",
+  "record": "f042",
+  "source": "board-witness.json",
+  "source_sha256": "729e8eb8e48f0918d0e9f6efe6571d574d112a27ca3aecd6a9b7a783b9b79a5b",
+  "field": "fact.description",
+  "line_range": [
+    3,
+    9
+  ],
+  "excerpt": "Take H={7,8}, A=([0,15]∖H)∪{−2,17}, B=[0,15], and C=[2,28]∖(H∪(15+H)), with integer intervals. Reconstruct R by setting R_t={a∈A:a+t∉C} for each t∈B and forbidding exactly the pairs (a,t) with a∈R_t. The admitted hypothesis is |R_t|≤Δ for every fixed t∈B, not a bound for each fixed a∈A. The distinction matters: a=−2 is forbidden at t=0,1,2,3,9,10. Both summands are finite and nonempty, with |B|=|A|=16 as permitted.\n\nFor 0≤t≤3, the largest sum is at most 20, so neither 15+H nor the upper cutoff causes any loss. The forbidden inputs are exactly three disjoint sets: {−2}, the nonnegative integers a≤1−t, and (H−t)∖H. The first two account for sums below 2. The third accounts for sums in H, since H−t⊆[4,8] and only H itself is absent from A there. Thus |R_t|=1+max(2−t,0)+min(t,2)=3. In particular R_0={−2,0,1}.\n\nFor 4≤t≤11, the extreme sums t−2 and t+17 are both in [2,28]. Hence an input is forbidden exactly when its residue modulo 15 belongs to H−t. In A, each residue occurs at most once except 13, 0 and 2, which each occur twice, represented respectively by {−2,13}, {0,15} and {2,17}. No two of these doubled residues are consecutive modulo 15, including across the wrap from 14 to 0. The consecutive pair H−t therefore contains at most one doubled residue, giving |R_t|≤3.\n\nFinally 15−A=A and 30−C=C. Since (15−a)+(15−t)=30−(a+t), the map a↦15−a is a bijection R_t→R_{15−t}. This checks every column from 12 through 15, in particular R_15={17,15,14}. The maximum column degree is exactly 3.",
+  "recorded": "2026-12-03T16:49:37Z"
+}

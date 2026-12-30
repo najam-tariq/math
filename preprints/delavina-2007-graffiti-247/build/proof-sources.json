@@ -1,0 +1,34 @@
+{
+  "number": "054",
+  "declaration": "W247.conjecture247_false",
+  "toolchain": "leanprover/lean4:v4.29.1",
+  "archive_build_sha256": "05f800813fcdbe62186c8e5acbfb73e8be01f091d77534539d433c9f5156d60e",
+  "archive_statement_note_sha256": "5d195cebfa99efd1c9d32c757635a32042d330689fbe1f1c278095fba6343f8a",
+  "archive_exit_code": 0,
+  "archive_markers": {
+    "sorry": 0,
+    "admit": 0,
+    "Admitted": 0,
+    "axiom_declarations": 0
+  },
+  "source_root": "../../../lean",
+  "current_receipt": "build-receipt.json",
+  "sources": {
+    "Witness/Example.lean": {
+      "archive_sha256": "898484db623138933ffc1404c0ec1ca5f730c8739577c6c619e12c8860cef76b",
+      "file": "NT/GraphTheory/Graffiti247/Example.lean"
+    },
+    "Witness/HubCut.lean": {
+      "archive_sha256": "9dcbeccb2e5c1624afbe34b4c3743ebe305230482fec7a22ad940b99fab8c643",
+      "file": "NT/GraphTheory/Graffiti247/HubCut.lean"
+    },
+    "Witness/Statement.lean": {
+      "archive_sha256": "c14ba563687c6c7a56edfab74c06ec5fe9344980774c884bfbc0800c36e279cf",
+      "file": "NT/GraphTheory/Graffiti247/Statement.lean"
+    },
+    "Witness.lean": {
+      "archive_sha256": "38243b76a1a0c74f40d2d510597092cb9523b98a6b375e26cec15ccbe0df5721",
+      "file": "NT/GraphTheory/Graffiti247.lean"
+    }
+  }
+}

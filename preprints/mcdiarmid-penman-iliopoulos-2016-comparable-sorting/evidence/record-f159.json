@@ -1,0 +1,12 @@
+{
+  "kind": "Archived mathematical report excerpt",
+  "record": "f159",
+  "source": "f159-origin.json",
+  "source_sha256": "8ee72efba44ff3b80f0b8e01fceb2a3ba307a0cd630b704e3dedf2e5d3ae2233",
+  "field": "facts[0].description",
+  "line_range": [
+    13,
+    17
+  ],
+  "excerpt": "Sorting bound. Call the six prefixes and suffixes blocks. Form a zero-one matrix M on the N positions, with M_xy=1 when x=y or the two positions are comparable. Its allowed pairs are exactly positions in the same block or in an incident prefix and suffix: prefix i is incident to suffixes i and i+1. Indeed each such pair of blocks is completely ordered in the indicated direction, and no path leaves a suffix for another block. In particular the comparable-pair count is c=Σᵢ binom(lᵢ+hᵢ,2)+Σᵢ lᵢh_(i+1); at the proposed start it is 2a²+2b²+a+b.\n\nStart with any bijective assignment of ranks 1,…,N. Ignore order within blocks for now. Whenever an incident prefix and suffix have ranks A>B in the wrong order, choose such a pair maximizing A−B and swap it. Every rank in a prefix incident to the receiving suffix was at most A, or it would have made a larger inversion with B. All prefix positions can only decrease during these swaps. Hence A, now in that suffix, will never be swapped again. Likewise every suffix rank incident to the sending prefix was at least B, and suffix positions can only increase, so B will never be swapped again. The procedure therefore terminates, with every cross-block comparison satisfied. Sorting within each block finishes a linear extension without changing any cross-block inequality.\n\nEach rank has ended either in its original block or in a block incident to its original one. Fix tie-breaking in the procedure. For any fixed final extension, an initial assignment is determined by the bijection sending each original position to the final position of its rank. That bijection uses only ones of M. Thus N!≤e·per(M)."
+}

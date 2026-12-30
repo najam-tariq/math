@@ -1,0 +1,102 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\usepackage{longtable,booktabs,array,calc}
+\usepackage{graphicx,fvextra}
+\usepackage{xurl}
+\newsavebox{\ArchiveBox}
+\newcommand{\ArchiveFit}[1]{%
+  \sbox{\ArchiveBox}{$\displaystyle #1$}%
+  \ifdim\wd\ArchiveBox>\linewidth
+    \resizebox{0.98\linewidth}{!}{\usebox{\ArchiveBox}}%
+  \else\usebox{\ArchiveBox}\fi}
+\providecommand{\passthrough}[1]{#1}
+\makeatletter
+\providecommand*\pandocbounded[1]{#1}
+\makeatother
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\hypersetup{unicode=true,
+  pdftitle={An additive bound for covering numbers of coprime products},
+  pdfauthor={Najam Tariq},
+  pdfsubject={An additive inequality implies the conjectured product bound.},
+  pdfkeywords={Number theory, mathematics, Lean 4}}
+\title{An additive bound for covering numbers of coprime products}
+\author{Najam Tariq}
+\date{December 3, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We prove an additive inequality for the normalized covering function of McNew
+and Setty. For coprime factors the value at the product is at most the sum of
+the two values minus one. After normalizing the prime-power classes, the Chinese
+remainder theorem turns the remaining mixed moduli into rectangles in the
+uncovered set. Bounding their total contribution proves the conjectured
+multiplicative inequality and improves it for nontrivial factors.
+\end{abstract}
+
+\paragraph{Question.}
+Is the normalized covering function submultiplicative on coprime integers?
+
+\section{Coverings by divisor moduli}
+For a positive integer $n$, let $r(n)$ be the maximum number of residues
+modulo $n$ covered by selecting at most one class modulo each divisor
+$d>1$ of $n$. Put $c(n)=1+r(n)/n$. We show that when $(m,n)=1$,
+\[
+ r(mn)\leq n r(m)+m r(n),\qquad
+ c(mn)\leq c(m)+c(n)-1.
+\]
+Since $c(m),c(n)\geq1$, this implies the product bound of McNew and
+Setty, strictly improving it if both factors exceed one.
+
+\paragraph{Normalizing the pure prime powers.}
+Fill any omitted divisor moduli; this cannot reduce coverage.
+For a fixed prime $p$, consider the selected classes modulo
+$p,p^2,\ldots,p^a$ in order. If the class at level $j$ meets one
+already selected at a lower level, it is contained in that earlier
+class. We can therefore move it without losing coverage. Fewer than
+$p^j$ classes at level $j$ are occupied by the earlier choices, since
+$\sum_{i=1}^{j-1}p^{j-i}<p^j$. Choose a fresh one. Applying this
+argument for each prime makes its pure prime-power classes disjoint.
+
+\paragraph{The unused part of one factor.}
+Let $U$ be the residues modulo $m$ missed by the $m$-only classes,
+and set $R=m-|U|$. For $d\mid m$, let $M_d$ be the largest size of
+the intersection of $U$ with a class modulo $d$. If $p^a\Vert m$,
+the normalized prime-power classes leave
+$h_p=p^a-\sum_{j=1}^a p^{a-j}$ available residues in that coordinate.
+A class modulo $d$ therefore allows at most $h_p$ choices if $p\nmid d$,
+and at most $p^{a-j}$ choices if $p^j\Vert d$ with $j>0$. Summing the
+product of these coordinate bounds gives
+\[
+ \sum_{d\mid m}M_d\leq
+ \prod_{p^a\Vert m}\left(h_p+\sum_{j=1}^a p^{a-j}\right)=m.
+\]
+Since $M_1=|U|$, the remaining sum is at most $R$.
+Define $V,S,N_e$ analogously for $n$.
+
+\paragraph{Mixed classes.}
+The Chinese remainder theorem identifies the uncovered part after
+the pure choices with $U\times V$. For each $d\mid m$, $e\mid n$
+with $d,e>1$, a class modulo $de$ contributes at most $M_dN_e$
+new pairs. Their sum is at most $RS$. Including the pairs already
+covered gives
+\[
+ mn-|U||V|+RS=nR+mS\leq n r(m)+m r(n).
+\]
+The same formula holds for a unit factor because $r(1)=0$.
+
+\paragraph{Source.} \href{https://arxiv.org/html/2507.23041v2}{McNew and Setty (2025), Conjecture 4.4}.
+\href{../../reasoning_traces/coprime-coverings.pdf}{One-page proof summary.}
+
+\end{document}

@@ -1,0 +1,62 @@
+{
+  "number": "015",
+  "declaration": "KruskalLength.printedConjecture_false",
+  "toolchain": "leanprover/lean4:v4.29.1",
+  "archive_build_sha256": "e6bcc49e46c4c654e1b05f3123cfdd18c218945ac5d8af0917db40a0cf4c61b5",
+  "archive_statement_note_sha256": "610fa3093fd172f40db9f21c3ec6e220dea181ba55df25806ece34d2014e910d",
+  "archive_exit_code": 0,
+  "archive_markers": {
+    "sorry": 0,
+    "admit": 0,
+    "Admitted": 0,
+    "axiom_declarations": 0
+  },
+  "source_root": "../../../lean",
+  "current_receipt": "build-receipt.json",
+  "sources": {
+    "Witness/Circuit.lean": {
+      "archive_sha256": "e31b43483d4c6350e00743f7395f2d5b1af904c68a36c3c979825cd4d3e3c677",
+      "file": "NT/AlgebraicComplexity/MultiplicationLength/Circuit.lean"
+    },
+    "Witness/EffectiveDimension.lean": {
+      "archive_sha256": "03766af09ec26466cb0d89293483b9410c732dd060bef2e00d0aa8fdc2f17885",
+      "file": "NT/AlgebraicComplexity/MultiplicationLength/EffectiveDimension.lean"
+    },
+    "Witness/Factorization.lean": {
+      "archive_sha256": "c818e3758b8b6f9bf1158937e800b64199ee4015f625f8b99ff6d58ca1a37e3b",
+      "file": "NT/AlgebraicComplexity/MultiplicationLength/Factorization.lean"
+    },
+    "Witness/Fixed.lean": {
+      "archive_sha256": "6d81c77aed5115eb624722016d0ee1babb4d9e8358000297ef672566ee138beb",
+      "file": "NT/AlgebraicComplexity/MultiplicationLength/Fixed.lean"
+    },
+    "Witness/LinearReduction.lean": {
+      "archive_sha256": "f01851850fd970274342ee661305f3ac3e97d5a82b0668c37856d044dcd29a73",
+      "file": "NT/AlgebraicComplexity/MultiplicationLength/LinearReduction.lean"
+    },
+    "Witness/OtherFlattenings.lean": {
+      "archive_sha256": "48f98aa84b3e5bd3fd4a56712a62b9080d4ff636d659af158d459748e84009e4",
+      "file": "NT/AlgebraicComplexity/MultiplicationLength/OtherFlattenings.lean"
+    },
+    "Witness/ParameterClass.lean": {
+      "archive_sha256": "0efc25809797588a2ca2166ecb29cfa9bf12cae4e1cb70d36a01f4bfed93b7fb",
+      "file": "NT/AlgebraicComplexity/MultiplicationLength/ParameterClass.lean"
+    },
+    "Witness/RestrictionGeometry.lean": {
+      "archive_sha256": "ae43fa04288cdde6082108138a0fae5abc187c8ccd336fb84acc08df6db18fad",
+      "file": "NT/AlgebraicComplexity/MultiplicationLength/RestrictionGeometry.lean"
+    },
+    "Witness/Statement.lean": {
+      "archive_sha256": "8b9cd244abc7affe9a38683d30a7ef0d0eaef9ef9a3c8d9c5b829a49ea5fc2fc",
+      "file": "NT/AlgebraicComplexity/MultiplicationLength/Statement.lean"
+    },
+    "Witness/VandermondeFamily.lean": {
+      "archive_sha256": "59b8b7587a9027ae9cb1344b16cc17edd6ee7698119a218e3ec6b17dd18e2cff",
+      "file": "NT/AlgebraicComplexity/MultiplicationLength/VandermondeFamily.lean"
+    },
+    "Witness.lean": {
+      "archive_sha256": "bd48a4e3da6e372b59d5a0f06d50f1ebe2fcfed3d089bfeadc9c8c16afa3281b",
+      "file": "NT/AlgebraicComplexity/MultiplicationLength.lean"
+    }
+  }
+}

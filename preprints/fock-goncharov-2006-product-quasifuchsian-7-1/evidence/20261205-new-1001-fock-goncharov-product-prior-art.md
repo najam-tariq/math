@@ -1,0 +1,9 @@
+# Exact-claim prior-art screen: Fock–Goncharov 7.1 / (7.14)
+
+December 5, 2026 (America/Los_Angeles). Exact target: the [closed-surface isomorphism (7.14) in Conjecture 7.1](https://www.numdam.org/article/PMIHES_2006__103__1_0.pdf#page=106), with the semisimple group class and the discrete-faithful component definition on that page.
+
+- Searched both author names with the conjecture number and equation, “higher rank Bers”, “quasifuchsian”, “discrete faithful”, “product group”, “character variety”, “retract”, and “counterexample”. Exact-number searches chiefly returned the original, unrelated conjectures with the same number, and later higher-rank uniformization under different definitions. I did not find the product retraction or an earlier exact disproof in the screened material.
+- [Dumas–Sanders' local higher-rank Bers analogue](https://doi.org/10.1007/s00039-021-00572-6) studies Anosov homomorphisms and is local. Such a theorem does not identify the component defined only by faithfulness and discreteness in the printed (7.14). The [earlier generalized quasifuchsian geometry paper](https://msp.org/gt/2020/24-4/gt-v24-n4-p01-s.pdf) uses complex simple adjoint groups in the relevant theorem. Neither supplies a product-group rigidity hypothesis missing from the original conjecture.
+- [DeBlois–Kent](https://arxiv.org/abs/math/0411270) and [Mauri](https://arxiv.org/abs/2101.04628) establish the character-variety connectedness and Higgs-space topology used here. These standard ingredients are not claimed new; the explicit deduction is the retract of the conjectured discrete-faithful interior onto the liftable component, which forces noncontractibility.
+
+No earlier disproof of the exact statement under its printed group class and component definition was located. This was a focused literature screen, not independent verification or a priority determination.

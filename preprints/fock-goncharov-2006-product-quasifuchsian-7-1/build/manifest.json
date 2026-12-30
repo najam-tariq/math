@@ -1,0 +1,65 @@
+{
+  "number": "018",
+  "title": "A noncontractible quasifuchsian domain for a product group",
+  "source": "source/main.tex",
+  "pdf": "../paper.pdf",
+  "source_sha256": "757f3383cfb6de19de7449028890f6f5ddfd0b3846c6fc0b127ece8411c87a0a",
+  "pdf_sha256": "8ef551e1efd0c6458e8dd87db84888247f996cc159b258509b01a94eb446ffb0",
+  "compiler": "Tectonic 0.17.0",
+  "source_reference": "https://www.numdam.org/article/PMIHES_2006__103__1_0.pdf#page=106",
+  "locator": "p. 106, Definition 7.3 and Conjecture 7.1, closed-surface equation (7.14)",
+  "evidence": [
+    {
+      "file": "20261205-new-1001-fock-goncharov-product-counterexample.md",
+      "sha256": "afe7855448d877f0baef0eab9495b659e263c6b08eb2442d0b3cbf1ed9c03338"
+    },
+    {
+      "file": "20261205-new-1001-fock-goncharov-product-source.md",
+      "sha256": "cfbbd79c4f23dc0b0b59ea1198e044b81ec514a393f8b27c5ada029a35aad35f"
+    },
+    {
+      "file": "20261205-new-1001-fock-goncharov-product-prior-art.md",
+      "sha256": "4e35ea416d9e58d06d38ce5f67828faccd8ec1edfc72fe9ee670d959e7b9173e"
+    }
+  ],
+  "pages": 2,
+  "archive_source_sha256": "b03fb0897b5b559518e8f72e535e54e806221bb4b9ab1ecb9d0d566a1f5cb2c3",
+  "archive_pdf_sha256": "d1560036223e484c0d19b9228603603e066ce2f395fa48d9600956cc27cace45",
+  "proof_summary": {
+    "source": "../../../reasoning_traces/product-domain.tex",
+    "source_sha256": "22688acf449df61af482f5a17ccfdb06efc42718ba51cce70bf49738f49428d4",
+    "pdf": "../../../reasoning_traces/product-domain.pdf",
+    "pdf_sha256": "2037f4b849d050bcdced088f25815567e0fa97924ccddb2a87e965384253f2f0",
+    "research_record": "../evidence/20261205-new-1001-fock-goncharov-product-counterexample.md",
+    "declaration": "FGProduct.not_Fock_Goncharov_7_14"
+  },
+  "proof_sources": {
+    "file": "proof-sources.json",
+    "sha256": "2293daf9a48099c5404f4eae0b94c25273e5781bfba5ce632681fc4da4bf6b07",
+    "count": 7
+  },
+  "authors": [
+    "Najam Tariq"
+  ],
+  "subject": "Geometry and topology",
+  "abstract": "For a closed genus-two surface and the product of two projective linear groups of rank one, the proposed product description of the quasifuchsian domain fails. One factor supplies a discrete faithful representation while the other varies over a full character component. A retraction onto that component preserves nonzero rational homology in positive degree and obstructs contractibility.",
+  "question": "Does the proposed product description make the quasifuchsian deformation domain contractible for every split semisimple centerless group?",
+  "outcome": "The product domain has nonzero homology in positive degree.",
+  "result_type": "Counterexample",
+  "source_name": "Fock and Goncharov (2006), Conjecture 7.1",
+  "citations": {
+    "citation.bib": "3c0de235f05d0d0259c931e41e99f718e8b9b57b1628498b6edbe476ae3e6075",
+    "citation.ris": "780d8600555cac0e5bccdc1df3d8c147ce4f37a4bf3d4b7408765508b9d5ddcd"
+  },
+  "proof_date": "2026-12-05",
+  "date_record": {
+    "date": "2026-12-05",
+    "basis": "recorded proof edit",
+    "source": "../evidence/20261205-new-1001-fock-goncharov-product-counterexample.md",
+    "note": "Dated proof manuscript.",
+    "record_timestamp": "2026-12-05T00:13:51-08:00",
+    "scope": "Historical record of the argument, not a publication date or an independent timestamp certification."
+  },
+  "external_hypotheses": "The rank-one model, Kempf–Ness comparison, nonabelian Hodge identifications and positive-coordinate model, including nonzero core homology.",
+  "coverage": "conditional"
+}

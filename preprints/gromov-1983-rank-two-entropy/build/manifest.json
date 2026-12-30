@@ -1,0 +1,69 @@
+{
+  "number": "003",
+  "title": "Vanishing rank-two entropy at fixed volume in Gromov’s conjecture",
+  "source": "source/main.tex",
+  "pdf": "../paper.pdf",
+  "source_sha256": "d991ff215710bdcb83675b0d8ec5b4dda48699ccd0267ef187c4bb192c9506cb",
+  "pdf_sha256": "4f704e5db91e500a0f9364a244b867be7cb8efde96b6c2b847a7e298389efac0",
+  "compiler": "Tectonic 0.17.0",
+  "source_reference": "https://doi.org/10.4310/jdg/1214509283",
+  "locator": "§7.4, Conjecture",
+  "evidence": [
+    {
+      "file": "20261204-gromov-flat-entropy-counterexample.md",
+      "sha256": "8d37433603f8c4c5a305d239642b504ab2f1313570f8aabba4b4179e5796248f"
+    },
+    {
+      "file": "20261204-gromov-flat-entropy-source.md",
+      "sha256": "44e8ab2c7ab13d8a86a837c82c548954d80086c7b8e99792f90017433f99cd60"
+    },
+    {
+      "file": "20261204-gromov-flat-entropy-prior-art.md",
+      "sha256": "0f3076841da13b9050cbd73c29e6b782162a87f997b97db97a54340f0fb27b9d"
+    },
+    {
+      "file": "20261204-gromov-flat-entropy-citation.json",
+      "sha256": "07ba6dbadce0bda1008ea3a669999bead3ba944da5cacd83cc58c55ffd22ffc0"
+    }
+  ],
+  "pages": 2,
+  "archive_source_sha256": "5170089284b97862104d0253e9789dcb2168cff040040f5330d2dfdfddb8dc10",
+  "archive_pdf_sha256": "242546e7ee0e1437de69e06b1d36fd3c1aede622621d54911898adf541d15828",
+  "proof_summary": {
+    "source": "../../../reasoning_traces/rank-two-entropy.tex",
+    "source_sha256": "624b639dd076ea2b526b8eaaf2fe69b4b279a3cd77458a94eb28095fdc514e67",
+    "pdf": "../../../reasoning_traces/rank-two-entropy.pdf",
+    "pdf_sha256": "2bb4d9b946e3b54381f8f3196d3652f8a9a274a3cfad008f9fd15c992f0126f6",
+    "research_record": "../evidence/20261204-gromov-flat-entropy-counterexample.md",
+    "declaration": "GromovEntropy.gromov_1983_rank_two_false"
+  },
+  "proof_sources": {
+    "file": "proof-sources.json",
+    "sha256": "fcad5c2d6431fd83dea34cedc4f55162a1544067f6913856a9923cbaa8fabb68",
+    "count": 7
+  },
+  "authors": [
+    "Najam Tariq"
+  ],
+  "subject": "Geometry",
+  "abstract": "Gromov proposed a positive lower bound for volume-normalized higher-rank entropy. We rescale the two factors of a fixed product of a hyperbolic surface and a closed hyperbolic three-manifold in opposite directions. The volume stays constant, but the cost of each product of closed geodesics increases. Counting their geometric images gives rank-two entropy tending to zero along degree-one maps to a fixed target.",
+  "question": "Does fixed ambient volume force a positive lower bound on rank-two entropy for degree-one maps to a fixed target?",
+  "outcome": "Rank-two entropy can tend to zero at fixed volume.",
+  "result_type": "Counterexample",
+  "source_name": "Mikhail Gromov (1983), Section 7.4",
+  "citations": {
+    "citation.bib": "db56c4e80e7abad668e579e7e9cd096b6ceae45276b283b040610f1ee96735f2",
+    "citation.ris": "dc26cdab60309c66852bd6a72849c62a16b75c9043676beb260840d46419a37c"
+  },
+  "proof_date": "2026-12-04",
+  "date_record": {
+    "date": "2026-12-04",
+    "basis": "recorded proof edit",
+    "source": "../evidence/20261204-gromov-flat-entropy-counterexample.md",
+    "note": "Dated proof manuscript.",
+    "record_timestamp": "2026-12-04T16:09:40-08:00",
+    "scope": "Historical record of the argument, not a publication date or an independent timestamp certification."
+  },
+  "external_hypotheses": "The hyperbolic factor data and product model, including the covering, first-variation, volume and geodesic-count identifications.",
+  "coverage": "conditional"
+}

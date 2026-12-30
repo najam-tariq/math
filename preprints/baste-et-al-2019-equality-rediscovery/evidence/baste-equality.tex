@@ -1,0 +1,45 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1.12in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\title{A degree-four counterexample to the equality clause\\for the smallest maximal matching}
+\author{}
+\date{}
+\begin{document}
+\maketitle
+
+\begin{theorem}
+A connected simple \(4\)-regular graph on \(24\) vertices has a spanning
+union of three copies of \(K_{4,4}\) with one edge deleted from each, but
+it has a maximal matching of size \(10<11\). Thus that spanning
+condition does not imply equality in the conjectured bound.
+\end{theorem}
+
+\begin{proof}
+In each block \(i\in\{1,2,3\}\), label the two parts \(A_{i,j}\)
+and \(B_{i,j}\) for \(0\le j\le3\). Delete \(A_{i,0}B_{i,0}\)
+and add \(B_{i,0}A_{i+1,0}\), with block indices read cyclically.
+The three deleted-edge blocks remain connected, and the three added
+edges connect them and restore degree four. Omitting the added edges
+exhibits the required spanning subgraph.
+
+Use the six edges \(A_{i,j}B_{i,j}\) with \(j\in\{2,3\}\) and also
+\[
+ B_{1,0}A_{2,0},\qquad A_{1,0}B_{1,1},\qquad
+ A_{2,1}B_{2,0},\qquad A_{3,1}B_{3,1}.
+\]
+These are disjoint edges. The unmatched vertices are \(A_{1,1}\),
+\(B_{2,1}\), \(A_{3,0}\), and \(B_{3,0}\). The only pair in the same
+block is the deleted pair in block three. The two marked unmatched
+vertices have their across-block neighbors matched, and the other two
+unmatched vertices have no across-block neighbors. The unmatched set
+is independent, so the matching is maximal. The conjectured equality
+value is \((7\cdot24)/16+1/2=11\), but the minimum is at most \(10\).
+\end{proof}
+
+\paragraph{Prior art.}
+\href{https://arxiv.org/html/2008.01863v3\#S1}{Cames van Batenburg}
+had already refuted this equality implication for cubic graphs. The
+degree-four example is a separate witness to the same failure.
+\end{document}

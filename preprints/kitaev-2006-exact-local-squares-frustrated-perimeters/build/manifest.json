@@ -1,0 +1,64 @@
+{
+  "number": "039",
+  "title": "A gapped lattice Hamiltonian without an exact local sum of squares",
+  "source": "source/main.tex",
+  "pdf": "../paper.pdf",
+  "source_sha256": "d14fd766924986e517a9d6cb89ddb461507edfb13186424f8638910a6efe6d6d",
+  "pdf_sha256": "d89816fcdfb57382a04f5987dded1c485b9ea8edfa12ba571ff441167b321386",
+  "compiler": "Tectonic 0.17.0",
+  "source_reference": "https://doi.org/10.1016/j.aop.2005.10.005",
+  "locator": "Appendix D.1.2, printed p. 60, stronger exact-representation conjecture; locality Eq. (151), printed p. 59",
+  "evidence": [
+    {
+      "file": "20261205-phase-c-harder-ten-kitaev-exact-squares-disproof.md",
+      "sha256": "65dc522f9979d18dc30946f3826bd0526a456daabe4a2a94ff756b02c1b0434a"
+    },
+    {
+      "file": "20261205-phase-c-harder-ten-kitaev-exact-squares-audit.md",
+      "sha256": "565e84493a5b86b6c35b4c347c90b95856e0a4bd513c5921f6535b0865509bcb"
+    },
+    {
+      "file": "20261205-phase-c-harder-ten-kitaev-exact-squares-admission.md",
+      "sha256": "a8d446568f08f9dd28565756d0be6f6634d95ab617ba05a05fa1aa339658b30a"
+    }
+  ],
+  "pages": 4,
+  "archive_source_sha256": "0debb20ffe53378f28b7db52b6f9f0271186d01558b7b05ae4c43f05b8e112c6",
+  "archive_pdf_sha256": "caf7f0698351dfdd4ac5237d70018ffe190eaa91b4759b1243e9d0e2a2b2f012",
+  "proof_summary": {
+    "source": "../../../reasoning_traces/local-squares.tex",
+    "source_sha256": "1e77bded9da250e8279433fe536a2d13915334d716a6806bcc7efdb068d88069",
+    "pdf": "../../../reasoning_traces/local-squares.pdf",
+    "pdf_sha256": "1c491a197caeb9882f9cff06676baa98a86e229a202c52c783787483904ba6a1",
+    "research_record": "../evidence/20261205-phase-c-harder-ten-kitaev-exact-squares-disproof.md",
+    "declaration": "LocalSquares.exact_local_squares_false"
+  },
+  "proof_sources": {
+    "file": "proof-sources.json",
+    "sha256": "10f32f5c5a6d8e1cb412f83907715072912498b795eb116fdb211782b8864bbf",
+    "count": 19
+  },
+  "authors": [
+    "Najam Tariq"
+  ],
+  "subject": "Mathematical physics",
+  "abstract": "We construct a nearest-neighbor qubit Hamiltonian on the square lattice with an all-up product ground state and spectral gap one. A signed functional on frustrated perimeters is positive on short arcs but takes a negative value on the shifted energy. Rapidly decaying tails cannot account for this discrepancy. The obstruction rules out the proposed exact decomposition into local squares annihilating the ground state.",
+  "question": "Does every gapped Hamiltonian of the specified kind admit an exact sum of rapidly local positive squares that annihilate its ground state?",
+  "outcome": "A gapped model need not be an exact sum of local squares.",
+  "result_type": "Counterexample",
+  "source_name": "Alexei Kitaev (2006), Appendix D.1.2",
+  "citations": {
+    "citation.bib": "8452cae1d13cf85aaceb653543cf8ba9f15213ae56cdfe695d5be4b3752cbb7a",
+    "citation.ris": "ec52067944d1d6c65373a700c06fc25403afefcd31ce3421b7b83d177f3c49f3"
+  },
+  "proof_date": "2026-12-05",
+  "date_record": {
+    "date": "2026-12-05",
+    "basis": "recorded proof edit",
+    "source": "../evidence/20261205-phase-c-harder-ten-kitaev-exact-squares-disproof.md",
+    "note": "Dated proof manuscript.",
+    "record_timestamp": "2026-12-05T13:28:57-08:00",
+    "scope": "Historical record of the argument, not a publication date or an independent timestamp certification."
+  },
+  "coverage": "full-result"
+}

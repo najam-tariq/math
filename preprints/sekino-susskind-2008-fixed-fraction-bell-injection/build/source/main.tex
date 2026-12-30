@@ -1,0 +1,72 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\newtheorem{proposition}{Proposition}
+\hypersetup{unicode=true,
+  pdftitle={Fixed-fraction cut estimates do not control the largest cut below half},
+  pdfauthor={Najam Tariq},
+  pdfsubject={Fixed fractions miss the largest cut below half.},
+  pdfkeywords={Quantum information, mathematics, Lean 4}}
+\title{Fixed-fraction cut estimates do not control the largest cut below half}
+\author{Najam Tariq}
+\date{December 9, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+For every fixed fraction strictly below one half, a monotone error profile can
+eventually vanish on all smaller cuts and still equal one on the largest
+permitted cut at every size. A threshold at one site below half gives an
+explicit example. This separates two quantifier orders used in scrambling
+estimates. The construction concerns error profiles and does not by itself
+assert a physical scrambling law.
+\end{abstract}
+
+\paragraph{Question.}
+Does control at every fixed fraction below half imply control on every strictly sub-half cut?
+
+\begin{proposition}
+Let $N_k=2k+2$ for integers $k\geq0$. There are monotone functions
+$e_k:2^{\{1,\ldots,N_k\}}\to\{0,1\}$ such that, for every real
+$\alpha<1/2$, all sufficiently large $k$ satisfy
+\[
+ e_k(S)=0 \qquad\text{whenever } |S|\leq\alpha N_k.
+\]
+Nevertheless for every $k$ there is a set $S$ with $2|S|<N_k$ and
+$e_k(S)=1$.
+\end{proposition}
+
+\begin{proof}
+Set $e_k(S)=\mathbf{1}_{\{|S|\geq k\}}$. Inclusion of sets preserves
+the inequality defining the indicator, so the profile is monotone.
+Fix $\alpha<1/2$. Since $1-2\alpha>0$, choose an integer
+$K>2\alpha/(1-2\alpha)$. For $k\geq K$,
+\[
+ \alpha N_k=2\alpha k+2\alpha<k.
+\]
+Thus every cut of size at most $\alpha N_k$ has error zero.
+
+For the second assertion, take the first $k$ elements. Their number
+is $k$, so the error is one and $2k<2k+2=N_k$. In fact, this is the
+largest possible cardinality of a strictly sub-half cut.
+\end{proof}
+
+\paragraph{Scope.}
+The threshold $K$ is allowed to depend on $\alpha$. The example
+shows that monotonicity cannot replace the missing uniform bound as
+$\alpha$ approaches one half.
+
+\paragraph{Source.} \href{https://doi.org/10.1088/1126-6708/2008/10/065}{Sekino and Susskind (2008), subsystem size in the scrambling criterion}.
+\href{../../reasoning_traces/sub-half-cuts.pdf}{One-page proof summary.}
+
+\end{document}

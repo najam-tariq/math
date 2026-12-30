@@ -1,0 +1,49 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\hypersetup{unicode=true,
+  pdftitle={Proof summary: Independent domination and maximum degree: Graffiti.pc 422a},
+  pdfsubject={Four vertices are needed where the bound predicts three.},
+  pdfkeywords={Graph theory, mathematics, Lean 4}}
+\title{An extra vertex forced by three choices}
+\author{}
+\date{Proof summary for manuscript 055}
+\begin{document}
+\maketitle
+
+Take three disjoint cliques of order eight. Split each into two
+classes of size four. Add eight independent vertices labeled by
+binary triples. A triple is adjacent in each clique precisely to
+the class different from its corresponding coordinate.
+
+\paragraph{The maximum-degree set.}
+Each triple has degree twelve. A clique vertex has seven neighbors
+in its clique and four among the triples. Thus the maximum-degree
+set $M$ consists of the eight triples. It spans no edges, and
+removing it leaves independence number three.
+
+\paragraph{Why three vertices cannot suffice.}
+An independent dominating set can meet at most one vertex per
+clique. If it meets $j$ cliques, every triple agreeing on those
+$j$ choices has no selected neighbor and must itself be selected.
+The size is at least
+\[
+ j+2^{3-j}\geq4 .
+\]
+Choosing one vertex from each clique and their matching triple
+attains four. The proposed upper bound is only three.
+
+\medskip
+\noindent\emph{Source.} \href{../preprints/delavina-2010-graffiti-422a/paper.pdf}{Independent domination and maximum degree: Graffiti.pc 422a}.
+\end{document}

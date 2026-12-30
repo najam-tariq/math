@@ -1,0 +1,9 @@
+TY  - UNPB
+AU  - Tariq, Najam
+TI  - An exterior zero in Fisk’s unit-disk nonvanishing conjecture
+PY  - 2026
+DA  - 2026/12/04
+AB  - A strictly increasing list of positive coefficients need not give the asserted nonvanishing outside two unit disks. The list 18, 36, 145 produces an exact zero at reciprocal conjugate arguments whose squared moduli are both 18/17. Reversing the two univariate factors reduces the cancellation to a single real identity and shows that neither coordinate lies on the boundary.
+KW  - Polynomial theory
+N1  - Manuscript 009 in najam-tariq/math
+ER  -

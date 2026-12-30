@@ -1,0 +1,115 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\usepackage{longtable,booktabs,array,calc}
+\usepackage{graphicx,fvextra}
+\usepackage{xurl}
+\newsavebox{\ArchiveBox}
+\newcommand{\ArchiveFit}[1]{%
+  \sbox{\ArchiveBox}{$\displaystyle #1$}%
+  \ifdim\wd\ArchiveBox>\linewidth
+    \resizebox{0.98\linewidth}{!}{\usebox{\ArchiveBox}}%
+  \else\usebox{\ArchiveBox}\fi}
+\providecommand{\passthrough}[1]{#1}
+\makeatletter
+\providecommand*\pandocbounded[1]{#1}
+\makeatother
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\hypersetup{unicode=true,
+  pdftitle={A Bézout matrix entry that fails Hurwitz stability},
+  pdfauthor={Najam Tariq},
+  pdfsubject={A Bézout entry can have a zero with positive real part.},
+  pdfkeywords={Polynomial theory, mathematics, Lean 4}}
+\title{A Bézout matrix entry that fails Hurwitz stability}
+\author{Najam Tariq}
+\date{December 4, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We give two positive-coefficient bivariate quadratics satisfying the required
+real-slice and upper-half-plane conditions. The constant entry of their Bézout
+matrix has two zeros with real part 1/15. The construction separates stability
+of the input polynomials from Hurwitz stability of individual matrix entries and
+answers Fisk's question in the negative.
+\end{abstract}
+
+\paragraph{Question.}
+Is every entry of the Bézout matrix of two admissible positive bivariate polynomials Hurwitz stable?
+
+Fisk asks whether every entry of the Bézout matrix of
+\(f,g\in\mathcal P_2^{\mathrm{pos}}\) is Hurwitz stable in \(y\), using
+the coefficient matrix in \(u,v\) of \[
+ \frac{f(v,y)g(u,y)-f(u,y)g(v,y)}{u-v}.
+\] Here the input class requires upper-half-plane nonvanishing (real
+bivariate polynomials) and strictly positive coefficients of every
+monomial through the total degree. Hurwitz stability of an entry
+requires nonvanishing when \(\Re y>0\). These are different half-planes
+on purpose.
+
+Let \[\ArchiveFit{
+ \begin{aligned}
+ f(x,y)&=x^2+(6+10y)x+5+30y+9y^2,\\
+ g(x,y)&=x^2+(11+10y)x+14+39y+9y^2.
+ \end{aligned}
+}\] Both have total degree two, and the coefficients of
+\(1,x,y,x^2,xy,y^2\) in each are positive. To check their
+upper-half-plane property, write \[\ArchiveFit{
+ A=\begin{pmatrix}1&0\\0&5\end{pmatrix},\quad
+ B=\begin{pmatrix}5&-4\\-4&5\end{pmatrix},\quad
+ C=\begin{pmatrix}1&-2\\-2&4\end{pmatrix},\quad M=xI+A+yB.
+}\] Expanding gives \(f=\det M\) and \(g=\det(M+C)\). For
+\(v\in\mathbb C^2\) nonzero, \[\ArchiveFit{
+ \Im(v^*(M+E)v)=\Im(x)\|v\|^2+\Im(y)\bigl(\|v\|^2+4|v_1-v_2|^2\bigr)>0
+ \qquad(E=0,C)
+}\] when both imaginary parts are positive. Neither matrix can
+annihilate \(v\), so both determinants are nonzero. These inputs also
+meet the one-variable slice description: fixing \(y\) real gives a monic
+characteristic polynomial of a real symmetric matrix up to the sign of
+the argument; fixing \(x\) real uses the congruence by \(B^{-1/2}\) and
+gives a constant \(9>0\) times such a characteristic polynomial. The
+degrees of both slices are two for every real specialization.
+
+Put \(b=6+10y\), \(c=5+30y+9y^2\), \(d=9+9y\). Then \(f=x^2+bx+c\) and
+\(g=f+5x+d\). The numerator of the Bézoutian equals
+\(f(v)(5u+d)-f(u)(5v+d)\), with \(y\) fixed. Expanding and dividing by
+\(u-v\) gives \[
+ (5c-bd)-d(u+v)-5uv.
+\] The constant coefficient in \(u,v\) is therefore the \((1,1)\) entry.
+It is \[
+ 5c-bd=-29+6y-45y^2.
+\] Its roots are \((1\pm 12i)/15\); both have real part \(1/15>0\). This
+one nonzero entry fails Hurwitz stability and disproves the stated
+claim.
+
+The counterexample survives a stronger joint condition: \(f+zg\) is
+upper-half-plane nonvanishing in three variables. Indeed \(C\) has rank
+one, so \(\det(M+\lambda C)=f+\lambda(g-f)\). Hence
+\(f+zg=(1+z)\det(M+\frac{z}{1+z}C)\). For \(\Im z>0\), one has
+\(\Im(z/(1+z))=\Im z/|1+z|^2>0\); \(v^*Cv=|v_1-2v_2|^2\ge0\). The
+previous imaginary-part argument still applies. The stronger property is
+not needed for the printed claim.
+
+The \href{evidence/FiskBezout.lean}{Lean witness check} uses the
+explicit polynomials and checks upper-half-plane nonvanishing, strict
+positivity of the six listed coefficients of each input, the full Bézout
+numerator identity, and the specified right-half-plane zero of its
+constant entry. It compiled with exit code 0, no unfinished proofs and
+no added axioms; see the \href{evidence/lean-verification.json}{compiler
+receipt}. The joint-condition observation is checked by the
+pen-and-paper argument above.
+
+\paragraph{Source.} \href{https://arxiv.org/abs/math/0612833}{Steve Fisk, Question 210 (2006) and Question 190 (2008)}.
+\href{../../reasoning_traces/bezout-entry.pdf}{One-page proof summary.}
+
+\end{document}

@@ -1,0 +1,14 @@
+{
+  "challenge_module": "ComparatorChallenges.ClosedBasis",
+  "solution_module": "NT.GeometryAndTopology.ClosedBasis.Uniqueness",
+  "theorem_names": [
+    "FGBasis.closed_basis_not_uniquely_determined"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

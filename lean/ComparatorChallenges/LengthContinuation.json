@@ -1,0 +1,14 @@
+{
+  "challenge_module": "ComparatorChallenges.LengthContinuation",
+  "solution_module": "NT.GeometryAndTopology.LengthContinuation.PublishedClaim",
+  "theorem_names": [
+    "FGLength.not_published_exclusion"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

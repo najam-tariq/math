@@ -1,0 +1,50 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\hypersetup{unicode=true,
+  pdftitle={Proof summary: Sixteen consecutive integers and the Erdős–Selfridge small-prime product problem},
+  pdfsubject={Two different blocks each give 136 distinct unordered products, including squares.},
+  pdfkeywords={Number theory, mathematics, Lean 4}}
+\title{Marking six positions by their valuations}
+\author{}
+\date{Proof summary for manuscript 059}
+\begin{document}
+\maketitle
+
+For sixteen consecutive integers $n+i$ let $a_i$ be the largest
+divisor supported on primes below sixteen. Assign the positions
+$3,4,2,8,5,1$ to $2,3,5,7,11,13$ in that order. Impose
+\[
+ n\equiv p^8-j_p\pmod{p^9}
+\]
+for each assigned pair. These conditions are compatible. At the
+marked position the exponent of $p$ is eight. At any other position
+it is the exponent in $i-j_p$, at most three.
+
+\paragraph{Reading a product.}
+The exponent of $p$ in $a_i a_j$ is at most six if neither index is
+$j_p$, between eight and eleven if exactly one is, and sixteen if
+both are. This recovers the marked indices with multiplicity.
+
+After cancellation only the ten values
+$1,2,3,5,8,13,18,28,33,60$ remain. Their unordered pair products,
+including squares, are distinct by the short table in the paper.
+Thus all $\binom{17}{2}=136$ products are different.
+
+The Lean proof checks a different block, with $n=22126933373$.
+It verifies maximality and all 136 distinct products for that block.
+
+\medskip
+\noindent\emph{Source.} \href{../preprints/erdos-selfridge-1975-small-prime-parts/paper.pdf}{Sixteen consecutive integers and the Erdős–Selfridge small-prime product problem}.
+\end{document}

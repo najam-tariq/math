@@ -1,0 +1,21 @@
+{
+  "retrieved_date": "2026-12-04",
+  "index": "OpenAlex",
+  "work_id": "W2950850272",
+  "cited_by_count": 910,
+  "title": "The phase transition in inhomogeneous random graphs",
+  "authors": ["Béla Bollobás", "Svante Janson", "Oliver Riordan"],
+  "doi": "10.1002/rsa.20168",
+  "publication_type": "peer-reviewed original research article",
+  "journal": "Random Structures & Algorithms",
+  "volume_issue": "31(1)",
+  "published_online": "2007-06-01",
+  "journal_pages": "3–122",
+  "publisher": "https://onlinelibrary.wiley.com/doi/10.1002/rsa.20168",
+  "publisher_peer_review": "https://onlinelibrary.wiley.com/page/journal/10982418/homepage/forauthors.html",
+  "article_record": "https://api.openalex.org/works/https://doi.org/10.1002/rsa.20168?select=id,display_name,doi,cited_by_count,type",
+  "conjecture_number": "15.6",
+  "author_copy_page": 112,
+  "author_copy": "https://www2.math.uu.se/~svantejs/papers/sj178.pdf#page=112",
+  "source": "20261204-bjr-analyticity-source.md"
+}

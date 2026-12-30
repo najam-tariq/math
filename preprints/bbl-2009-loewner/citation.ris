@@ -1,0 +1,9 @@
+TY  - UNPB
+AU  - Tariq, Najam
+TI  - Determinantal order does not imply Loewner order
+PY  - 2026
+DA  - 2026/12/04
+AB  - Two positive definite matrices of order two give distinct strongly Rayleigh measures in the required determinantal order, although their difference is indefinite. Conjugating one matrix by a diagonal sign change leaves its generating polynomial fixed and turns the comparison into a positive rank-one update. The ordering follows in a single proper-position step. This disproves the converse in Question 4.1 of Borcea, Brändén and Liggett.
+KW  - Polynomial theory
+N1  - Manuscript 011 in najam-tariq/math
+ER  -

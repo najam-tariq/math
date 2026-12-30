@@ -1,0 +1,23 @@
+import Witness.LanfordBulkPrefix056To068Cut10Cell056Complete
+import Witness.LanfordBulkPrefix056To068Cut10Cell057Complete
+import Witness.LanfordBulkPrefix056To068Cut10Cell058Complete
+import Witness.LanfordBulkPrefix056To068Cut10Cell059Complete
+import Witness.LanfordBulkPrefix056To068Cut10Cell060Complete
+import Witness.LanfordBulkPrefix056To068Cut10Cell061Complete
+import Witness.LanfordBulkPrefix056To068Cut10Cell062Complete
+import Witness.LanfordBulkPrefix056To068Cut10Cell063Complete
+import Witness.LanfordBulkPrefix056To068Cut10Cell064Complete
+import Witness.LanfordBulkPrefix056To068Cut10Cell065Complete
+import Witness.LanfordBulkPrefix056To068Cut10Cell066Complete
+import Witness.LanfordBulkPrefix056To068Cut10Cell067Complete
+import Witness.LanfordBulkPrefix056To068Cut10Cell068Complete
+
+namespace FeigenbaumTangency.LanfordGrid.BulkPrefix056To068Cut10
+open Set
+
+theorem reference : LanfordShellReference (Icc ((14486558:ℝ)/10^8) ((17997243:ℝ)/10^8)) :=
+  BulkPrefix056To068Cut10Cell056.reference.join_closed (BulkPrefix056To068Cut10Cell057.reference.join_closed (BulkPrefix056To068Cut10Cell058.reference.join_closed (BulkPrefix056To068Cut10Cell059.reference.join_closed (BulkPrefix056To068Cut10Cell060.reference.join_closed (BulkPrefix056To068Cut10Cell061.reference.join_closed (BulkPrefix056To068Cut10Cell062.reference.join_closed (BulkPrefix056To068Cut10Cell063.reference.join_closed (BulkPrefix056To068Cut10Cell064.reference.join_closed (BulkPrefix056To068Cut10Cell065.reference.join_closed (BulkPrefix056To068Cut10Cell066.reference.join_closed (BulkPrefix056To068Cut10Cell067.reference.join_closed (BulkPrefix056To068Cut10Cell068.reference))))))))))))
+
+#print axioms reference
+
+end FeigenbaumTangency.LanfordGrid.BulkPrefix056To068Cut10

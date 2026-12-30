@@ -1,0 +1,14 @@
+{
+  "challenge_module": "ComparatorChallenges.ExternalPotentials",
+  "solution_module": "NT.MathematicalPhysics.ExternalPotentials.PureWitness",
+  "theorem_names": [
+    "KontsevichExternal.kontsevich31_pure_quintic_refutation"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

@@ -1,0 +1,50 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\hypersetup{unicode=true,
+  pdftitle={Proof summary: A noncontractible quasifuchsian domain for a product group},
+  pdfsubject={The product domain has nonzero homology in positive degree.},
+  pdfkeywords={Geometry and topology, mathematics, Lean 4}}
+\title{A retract inside a deformation domain}
+\author{}
+\date{Proof summary for manuscript 018}
+\begin{document}
+\maketitle
+
+Fix a uniformizing representation $\rho$ of a closed genus-two surface.
+In a small open neighborhood $U$ of its character the representations
+remain discrete and faithful. Let $X_0$ be the liftable component of
+the projective character variety.
+
+\paragraph{Separating the two factors.}
+For $(\rho',\psi)\in U\times X_0$, the first projection alone gives
+faithfulness. A sequence approaching the identity in the product is
+eventually the identity in the first projection, so faithfulness makes
+it eventually the identity in both. Thus this product lies in the
+required interior. Its connectedness places it in the component of
+the diagonal representation.
+
+Projection onto the second factor now has the section
+$\psi\mapsto(\rho,\psi)$. The resulting retract carries the nonzero
+positive-degree rational homology of $X_0$, detected by a top-dimensional
+component of its compact core under the stated geometric identifications.
+The proposed contractible description cannot have this property.
+
+\paragraph{Formal scope.}
+The Lean proof is conditional. It assumes the rank-one and comparison data,
+core homology and positive-coordinate model.
+
+\medskip
+\noindent\emph{Source.} \href{../preprints/fock-goncharov-2006-product-quasifuchsian-7-1/paper.pdf}{A noncontractible quasifuchsian domain for a product group}.
+\end{document}

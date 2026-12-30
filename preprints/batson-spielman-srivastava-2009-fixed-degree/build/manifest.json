@@ -1,0 +1,69 @@
+{
+  "number": "005",
+  "title": "Weighted clique sparsifiers below the fixed-degree Ramanujan ratio",
+  "source": "source/main.tex",
+  "pdf": "../paper.pdf",
+  "source_sha256": "ff6afc02d32af97cf2d13b7fbcc5fb3b6d16f5dd7feffae47ef6a63e4928dae2",
+  "pdf_sha256": "4e2006a0683346fee20b03bcb778adbdef19784af49b6d3262a984df772ad272",
+  "compiler": "Tectonic 0.17.0",
+  "source_reference": "https://doi.org/10.1145/1536414.1536451",
+  "locator": "Explicit conjecture referring to Eq. (2), immediately before Proposition 4.2",
+  "evidence": [
+    {
+      "file": "20261204-batson-spielman-srivastava-subdivision-counterexample.md",
+      "sha256": "9a2f91815326c03c65452f21bceb2713777e2e59c6bec910f820ff82f6f74177"
+    },
+    {
+      "file": "20261204-batson-spielman-srivastava-original-source.md",
+      "sha256": "5d426df4ef585c13293aa117f15de0cd5c2831f5befa57ec8fdddd607cddb06c"
+    },
+    {
+      "file": "20261204-batson-spielman-srivastava-subdivision-prior-art.md",
+      "sha256": "ab673462664e86016bce7afaa904cb790ca00ec994ee648e6d6403768a87580c"
+    },
+    {
+      "file": "20261204-batson-spielman-srivastava-citation.json",
+      "sha256": "cff33ff548fe83bfac893b822581afa458499f01dabe2a9cad8dcc40815d7497"
+    }
+  ],
+  "pages": 2,
+  "archive_source_sha256": "bde82ab276390a3372040a1517731d927f7a5130a7cfbb48f0f268bb2fc82925",
+  "archive_pdf_sha256": "65f9eceb68aeecb4e429a5d22ed2144fe09a9b0ab564d9e4b695b28bc744eb1e",
+  "proof_summary": {
+    "source": "../../../reasoning_traces/weighted-subdivisions.tex",
+    "source_sha256": "1292f4a7ff47fc6b87910595578e20fb7d2f3b7feaa9504b8b2ae179ab1a9c28",
+    "pdf": "../../../reasoning_traces/weighted-subdivisions.pdf",
+    "pdf_sha256": "321726a382aea2f5c147014bb0e43492e5ec3b5e23ccc1816f566cb010613fe0",
+    "research_record": "../evidence/20261204-batson-spielman-srivastava-subdivision-counterexample.md",
+    "declaration": "FixedDegree.fixed_degree_false"
+  },
+  "proof_sources": {
+    "file": "proof-sources.json",
+    "sha256": "3ec6c9ca93c30fc4c37ceb750904ef1c9344fbeeaff31f902df4e0bb65ba5511",
+    "count": 12
+  },
+  "authors": [
+    "Najam Tariq"
+  ],
+  "subject": "Graph algorithms",
+  "abstract": "The proposed fixed-degree lower bound for weighted sparsification fails at average degree 6000/2999. We subdivide every edge of a cubic expander and reduce the weights at the two ends of each path. A comparison of the path energy with the spectral gap of the base graph gives a uniform approximation factor below the predicted ratio, for connected simple graphs of arbitrarily large order.",
+  "question": "Must every weighted clique sparsifier of a fixed average degree obey the proposed Ramanujan lower bound?",
+  "outcome": "Weighted subdivisions beat the proposed fixed-degree ratio.",
+  "result_type": "Counterexample",
+  "source_name": "Batson, Spielman and Srivastava (2009)",
+  "citations": {
+    "citation.bib": "ec82121386d59f7944a342c54fdf7df112789220092bbc6ad1f30d84eb05013f",
+    "citation.ris": "a5a1b1a1dfbc43a4faaa52cc0804d196bc77f99085866ea79dccc0ebd2612f4f"
+  },
+  "proof_date": "2026-12-04",
+  "date_record": {
+    "date": "2026-12-04",
+    "basis": "recorded proof edit",
+    "source": "../evidence/20261204-batson-spielman-srivastava-subdivision-counterexample.md",
+    "note": "Dated proof manuscript.",
+    "record_timestamp": "2026-12-04T20:00:52-08:00",
+    "scope": "Historical record of the argument, not a publication date or an independent timestamp certification."
+  },
+  "external_hypotheses": "The Marcus–Spielman–Srivastava good-signing theorem for finite connected cubic graphs.",
+  "coverage": "conditional"
+}

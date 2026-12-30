@@ -1,0 +1,64 @@
+{
+  "number": "022",
+  "title": "Superexponential decay of separable-state volume in balanced dimensions",
+  "source": "source/main.tex",
+  "pdf": "../paper.pdf",
+  "source_sha256": "230e0b2d186364b3607e84496e52985cf169325f49ca6c1c1ac837597b4a0a7a",
+  "pdf_sha256": "2db2643fe7e317efc13806cfff3434155dad9295cff6c1772c22aebc6563b30f",
+  "compiler": "Tectonic 0.17.0",
+  "source_reference": "https://chaos.if.uj.edu.pl/~karol/pdf/ZHSL98.pdf#page=2",
+  "locator": "p. 884 explicit conjecture and §II measure; p. 889 §VI exponential-law context",
+  "evidence": [
+    {
+      "file": "20261205-new-1001-zyczkowski-separable-rate-proof.md",
+      "sha256": "6ee13a4fea065701bf94f9e2460e7e32539a37cc576e704b301afa336c114ca1"
+    },
+    {
+      "file": "20261205-new-1001-zyczkowski-separable-rate-source.md",
+      "sha256": "09ab27395e2f9041b056af67aec534e500789bb497d3b0a9beb1fa6a3da7ea9a"
+    },
+    {
+      "file": "20261205-new-1001-zyczkowski-separable-rate-prior-art.md",
+      "sha256": "24069fe6e3191bceb004277a0d16c345668a4472269c3ec6220f866eaf81c85a"
+    }
+  ],
+  "pages": 3,
+  "archive_source_sha256": "930587ad004f961d8c8d636323bd76a39e2c2fd4f1f48064f548d5d4d273d478",
+  "archive_pdf_sha256": "524e2d646e6af17498707107680f4048d6e597b370095ecc2afdde11f775c034",
+  "proof_summary": {
+    "source": "../../../reasoning_traces/separable-states.tex",
+    "source_sha256": "98a41a4fb70337e6d00bc30c1102e644e7386a0a45e34be545ca7d50cac04895",
+    "pdf": "../../../reasoning_traces/separable-states.pdf",
+    "pdf_sha256": "35fb3255a6fce449200faf736d5cddbde0d9692c06911f98a537496931a61b92",
+    "research_record": "../evidence/20261205-new-1001-zyczkowski-separable-rate-proof.md",
+    "declaration": "SeparableVolume.complete_result"
+  },
+  "proof_sources": {
+    "file": "proof-sources.json",
+    "sha256": "709799a18010c5b9a10bdd0a17a18d5d8c9cf478022d3a23c64e3655bcc43b24",
+    "count": 67
+  },
+  "authors": [
+    "Najam Tariq"
+  ],
+  "subject": "Quantum information",
+  "abstract": "For a uniform simplex spectrum and an independent Haar eigenbasis, we bound the probability that a bipartite quantum state is separable. In balanced dimensions its negative logarithm grows at least on the order of the total dimension times its logarithm. We split the spectrum according to the flatness of its tail and use a separating observable in the nonflat case. This rules out a finite exponential rate under the specified sampling law.",
+  "question": "Does the separable-state probability have a finite exponential decay rate in the total dimension under uniform simplex and Haar sampling?",
+  "outcome": "Balanced separability probability decays faster than exponentially.",
+  "result_type": "Counterexample",
+  "source_name": "Życzkowski and collaborators (1998), separable-state volume",
+  "citations": {
+    "citation.bib": "2955c2ad16e05802196997b1654763f4248f21736d6707b63e03b848acce4325",
+    "citation.ris": "eccd6bf876cce03e8303591931933d34d5db34626c0475f37477eefb5daec79e"
+  },
+  "proof_date": "2026-12-05",
+  "date_record": {
+    "date": "2026-12-05",
+    "basis": "recorded proof edit",
+    "source": "../evidence/20261205-new-1001-zyczkowski-separable-rate-proof.md",
+    "note": "Dated proof manuscript.",
+    "record_timestamp": "2026-12-05T00:55:25-08:00",
+    "scope": "Historical record of the argument, not a publication date or an independent timestamp certification."
+  },
+  "coverage": "full-result"
+}

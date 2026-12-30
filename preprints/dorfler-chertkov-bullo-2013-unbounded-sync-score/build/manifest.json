@@ -1,0 +1,64 @@
+{
+  "number": "032",
+  "title": "Stable synchronization with unbounded linear stress on degree-three graphs",
+  "source": "source/main.tex",
+  "pdf": "../paper.pdf",
+  "source_sha256": "17ab3ea8bc0b761fe4733b64a4737c50bdd427e7cd15bc6f558beb7f8018772b",
+  "pdf_sha256": "9e2a9342d288f31f14e559f15cb3a40d4490c0726866e6202383475d2fef7282",
+  "compiler": "Tectonic 0.17.0",
+  "source_reference": "https://cdanfort.w3.uvm.edu/csc-reading-group/dorfler-pnas-2013.pdf#page=6",
+  "locator": "Discussion and Conclusions, printed p. 2010, second explicit conjecture",
+  "evidence": [
+    {
+      "file": "20261205-ten-distinct-papers-dcb-sync-disproof.md",
+      "sha256": "2486bfc750923c9a35303075ea75bfe1423569f1131ed706195890aa0894a5ee"
+    },
+    {
+      "file": "20261205-ten-distinct-papers-dcb-sync-admission.md",
+      "sha256": "cee1b3773b03eed3f33f4a6c2a31bbd37a92ec797186fb4e8cebb6d87aa57049"
+    },
+    {
+      "file": "20261205-ten-distinct-papers-dcb-sync-audit.md",
+      "sha256": "7ad431106a8efb620a326af433f9b81bb2d94d9ed43bafdf851bf6086271fd36"
+    }
+  ],
+  "pages": 3,
+  "archive_source_sha256": "c715e08801d021c0d44b196493c26633276b8704132f089ea853c7ff44c02eb3",
+  "archive_pdf_sha256": "c75e2c0dc3122078c5af7d657f5055a8e80d3f1faae93102c01b8e51ae831312",
+  "proof_summary": {
+    "source": "../../../reasoning_traces/synchronization-score.tex",
+    "source_sha256": "4d519654185b7675b000ad4a777a073e00d48f1fa8dcb30dd62e0df1fa7cb2ab",
+    "pdf": "../../../reasoning_traces/synchronization-score.pdf",
+    "pdf_sha256": "01cb0ca22da24d3b491cc63ee6f7f45c0c5637cbbca4b31e482670419455eb3c",
+    "research_record": "../evidence/20261205-ten-distinct-papers-dcb-sync-disproof.md",
+    "declaration": "DCB.source_threshold_false"
+  },
+  "proof_sources": {
+    "file": "proof-sources.json",
+    "sha256": "f6e33b5e5f599f03861303f46f66f248cb0e5a2112a5677be8b05efc3472b6b3",
+    "count": 20
+  },
+  "authors": [
+    "Najam Tariq"
+  ],
+  "subject": "Network science",
+  "abstract": "We construct unweighted networks of maximum degree three with bounded frequencies and stable cohesive synchronized states whose linear stress grows as the square root of the network size. Repeated phase drops cancel while their sine flows accumulate. On the same graph another frequency vector has exactly the same linear score but no synchronized state. The score alone cannot supply an exact threshold.",
+  "question": "Can a bounded scalar threshold on the linear stress characterize synchronization for arbitrary networks?",
+  "outcome": "Equal linear scores can give opposite synchronization outcomes.",
+  "result_type": "Counterexample",
+  "source_name": "Dörfler, Chertkov and Bullo (2013), synchronization threshold",
+  "citations": {
+    "citation.bib": "3957b9d4e6ab06916e33dbf9e1511e8a62850c859b8cd8871a0f5c50a992edbc",
+    "citation.ris": "4241c30a2ee58924febc4825e13861634eb6c389c921699376f0ad3b48bdc5cd"
+  },
+  "proof_date": "2026-12-05",
+  "date_record": {
+    "date": "2026-12-05",
+    "basis": "recorded proof edit",
+    "source": "../evidence/20261205-ten-distinct-papers-dcb-sync-disproof.md",
+    "note": "Dated proof manuscript.",
+    "record_timestamp": "2026-12-05T08:36:55-08:00",
+    "scope": "Historical record of the argument, not a publication date or an independent timestamp certification."
+  },
+  "coverage": "full-result"
+}

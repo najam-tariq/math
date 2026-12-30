@@ -1,0 +1,213 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\hypersetup{unicode=true,
+  pdftitle={Mathematical Manuscripts and Formal Proofs},
+  pdfsubject={A catalogue of 66 mathematical manuscripts and their Lean formalizations}}
+\title{Mathematical Manuscripts and Formal Proofs}
+\author{}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+The 66 manuscripts span 24 subjects. Each entry gives a result, a paper
+and a one-page explanation. The accompanying Lean statement specifies
+exactly what is proved.
+\end{abstract}
+\section*{Reading the catalogue}
+Keep the files together. Select a title for the paper or its number
+for the summary. Browse by subject in \texttt{CONTENTS.md}. For the
+formal statement use the number, as in \texttt{lean/docs/050.md}.
+This edition omits 035 and 038.
+
+Twelve Lean proofs assume external mathematical inputs:
+002--006, 016--018, 021, 023--024 and 029.
+Their scope notes identify the hypotheses.
+
+\paragraph{A special case and an obstruction (061, 062).}
+For a finite nonabelian simple group $S$ and
+$\operatorname{Inn}(S)\leq G\leq\operatorname{Aut}(S)$, every nontrivial
+coset partition of $G$ repeats a subgroup index. The proof uses the
+classification of finite simple groups. Manuscript 062 explains why
+quotient counts alone cannot settle the unrestricted conjecture.
+
+\paragraph{Two tests for quantum information (050, 051).}
+A qubit channel can send both computational basis states to the same
+output while preserving two orthogonal phase states. Separately, a
+monotone error profile can vanish eventually below every fixed fraction
+less than one half, yet equal one on the largest cut below half.
+
+\paragraph{A finite minimum (066).}
+For nonnegative integer matrices of order nine with all row and column
+sums equal to three, the minimum permanent is 42. A binary matrix attains it.
+
+\tableofcontents
+
+\clearpage
+\section{Manuscripts 001--014}
+\begin{description}
+\item[\href{reasoning_traces/real-eigenvectors.pdf}{001.}] \href{preprints/qi-2005-real-h-eigenvectors/paper.pdf}{Coplanar real H-eigenvectors of symmetric tensors: Qi’s Conjecture 5}.\\
+{\emph{Multilinear algebra}. For all sufficiently large even orders, three real eigenlines span only a plane.}
+\item[\href{reasoning_traces/symplectic-saturation.pdf}{002.}] \href{preprints/knutson-tao-1999-symplectic-saturation/paper.pdf}{A symplectic counterexample to Knutson–Tao saturation}.\\
+{\emph{Representation theory}. Doubling the weights changes the invariant dimension from zero to one.}
+\item[\href{reasoning_traces/rank-two-entropy.pdf}{003.}] \href{preprints/gromov-1983-rank-two-entropy/paper.pdf}{Vanishing rank-two entropy at fixed volume in Gromov’s conjecture}.\\
+{\emph{Geometry}. A volume-preserving rescaling makes the entropy tend to zero.}
+\item[\href{reasoning_traces/visual-density.pdf}{004.}] \href{preprints/gromov-1983-visual-density/paper.pdf}{Local density can exceed visual length in hyperbolic three-space}.\\
+{\emph{Geometry}. Local density can exceed the normalized visual length.}
+\item[\href{reasoning_traces/weighted-subdivisions.pdf}{005.}] \href{preprints/batson-spielman-srivastava-2009-fixed-degree/paper.pdf}{Weighted clique sparsifiers below the fixed-degree Ramanujan ratio}.\\
+{\emph{Graph algorithms}. The construction has average degree $6000/2999$.}
+\item[\href{reasoning_traces/asymptotic-area.pdf}{006.}] \href{preprints/gromov-1983-asymptotic-area/paper.pdf}{Failure of asymptotic area minimization in hyperbolic three-space}.\\
+{\emph{Geometry}. The area ratio tends to three for competitors with all six boundary circles.}
+\item[\href{reasoning_traces/complex-eigenvectors.pdf}{007.}] \href{preprints/qi-2005-complex-eigenvectors/paper.pdf}{A real cubic with only two complex eigenlines: Qi’s Conjecture 4}.\\
+{\emph{Multilinear algebra}. A real cubic has only two complex eigenlines in three dimensions.}
+\item[\href{reasoning_traces/polynomial-composition.pdf}{008.}] \href{preprints/fisk-2008-composition-10-100/paper.pdf}{Nonreal roots after composition in Fisk’s Conjecture 10.100}.\\
+{\emph{Polynomial theory}. The quadratic coefficient has discriminant $-320519$ in the shifted variable.}
+\item[\href{reasoning_traces/exterior-zero.pdf}{009.}] \href{preprints/fisk-2008-exterior-disk-19-75/paper.pdf}{An exterior zero in Fisk’s unit-disk nonvanishing conjecture}.\\
+{\emph{Polynomial theory}. Both squared moduli equal $18/17$.}
+\item[\href{reasoning_traces/bezout-entry.pdf}{010.}] \href{preprints/fisk-2006-bezout/paper.pdf}{A Bézout matrix entry that fails Hurwitz stability}.\\
+{\emph{Polynomial theory}. The constant entry has zeros with real part $1/15$.}
+\item[\href{reasoning_traces/determinantal-order.pdf}{011.}] \href{preprints/bbl-2009-loewner/paper.pdf}{Determinantal order does not imply Loewner order}.\\
+{\emph{Polynomial theory}. A diagonal sign change preserves the law but changes the matrix comparison.}
+\item[\href{reasoning_traces/matrix-polynomial.pdf}{012.}] \href{preprints/fisk-2006-matrix-sum/paper.pdf}{Positive definite matrix coefficients and a Hurwitz-unstable determinant}.\\
+{\emph{Polynomial theory}. Two noncommuting matrices and two cubics give a zero with real part one.}
+\item[\href{reasoning_traces/survival-probability.pdf}{013.}] \href{preprints/bjr-2007-analyticity/paper.pdf}{A nonanalytic giant-component fraction above the percolation threshold}.\\
+{\emph{Random graphs}. The centered second difference quotient diverges at one.}
+\item[\href{reasoning_traces/fourier-tail.pdf}{014.}] \href{preprints/cohn-elkies-2003-lifting/paper.pdf}{A Fourier-tail correction in the Cohn–Elkies lifting problem}.\\
+{\emph{Discrete geometry}. The omitted Fourier term cancels the proposed contradiction.}
+\end{description}
+
+\clearpage
+\section{Manuscripts 015--028}
+\begin{description}
+\item[\href{reasoning_traces/multiplication-length.pdf}{015.}] \href{preprints/kruskal-1977-multiplication-length-p110/paper.pdf}{A Vandermonde counterexample to Kruskal’s multiplication-length bound}.\\
+{\emph{Algebraic complexity}. The proposed lower bound can be twice the actual multiplication length.}
+\item[\href{reasoning_traces/lamination-length.pdf}{016.}] \href{preprints/fock-goncharov-2006-length-continuation-12-1/paper.pdf}{Lamination length beyond the quasifuchsian domain}.\\
+{\emph{Geometry and topology}. The continued length is regular even when a generator acquires finite order.}
+\item[\href{reasoning_traces/monodromy-trace.pdf}{017.}] \href{preprints/fock-goncharov-2006-trace-indecomposability-9-1/paper.pdf}{A decomposable monodromy trace in the Fock–Goncharov positive semiring}.\\
+{\emph{Geometry and topology}. A nonsimple loop gives a trace that splits into two positive terms.}
+\item[\href{reasoning_traces/product-domain.pdf}{018.}] \href{preprints/fock-goncharov-2006-product-quasifuchsian-7-1/paper.pdf}{A noncontractible quasifuchsian domain for a product group}.\\
+{\emph{Geometry and topology}. The product domain has nonzero homology in positive degree.}
+\item[\href{reasoning_traces/potential-times.pdf}{019.}] \href{preprints/kontsevich-1992-potential-times-kdv-3-2/paper.pdf}{A Gaussian obstruction to the KdV identity in Kontsevich’s potential times}.\\
+{\emph{Mathematical physics}. A Gaussian coefficient violates the first KdV identity.}
+\item[\href{reasoning_traces/external-times.pdf}{020.}] \href{preprints/kontsevich-1992-external-times-kdv-3-1/paper.pdf}{A quintic counterexample to Kontsevich’s external-time KdV conjecture}.\\
+{\emph{Mathematical physics}. A purely quintic potential violates the external-time identity.}
+\item[\href{reasoning_traces/pinching-restrictions.pdf}{021.}] \href{preprints/fock-goncharov-2006-closed-basis-boundary-uniqueness/paper.pdf}{Conditional nonuniqueness of a closed-surface basis from pinching data}.\\
+{\emph{Geometry and topology}. Each compatible basis gives another with the same restrictions.}
+\item[\href{reasoning_traces/separable-states.pdf}{022.}] \href{preprints/zyczkowski-horodecki-sanpera-lewenstein-1998-separable-volume-rate/paper.pdf}{Superexponential decay of separable-state volume in balanced dimensions}.\\
+{\emph{Quantum information}. The negative logarithm grows at least as fast as $cN\log N$.}
+\item[\href{reasoning_traces/end-restriction.pdf}{023.}] \href{preprints/fock-goncharov-2006-conjecture-7-3-end-restriction-injectivity/paper.pdf}{Four equal end restrictions from distinct Kleinian local systems}.\\
+{\emph{Geometry and topology}. Distinct global classes can agree on all four ends.}
+\item[\href{reasoning_traces/singular-image.pdf}{024.}] \href{preprints/fock-goncharov-2006-conjecture-7-3-lagrangian-submanifold/paper.pdf}{A quadratic obstruction to smoothness of the end-restriction image}.\\
+{\emph{Geometry and topology}. A squared-trace difference obstructs a smooth embedded image.}
+\item[\href{reasoning_traces/crack-support.pdf}{025.}] \href{preprints/mumford-shah-1989-crack-support-p641/paper.pdf}{A counterexample to the Mumford–Shah gradient threshold for cracks}.\\
+{\emph{Analysis}. A single smooth datum gives a strict energy gap at successive fidelity scales.}
+\item[\href{reasoning_traces/deletion-order.pdf}{026.}] \href{preprints/newman-2003-deletion-ordering/paper.pdf}{Targeted and random deletion reverse network robustness rankings}.\\
+{\emph{Network science}. The comparison reverses even with the same degree distribution.}
+\item[\href{reasoning_traces/sparse-branching.pdf}{027.}] \href{preprints/cheeger-1999-conjecture-4-65-sparse-branching/paper.pdf}{Sparse branching and the failure of Cheeger’s Conjecture 4.65}.\\
+{\emph{Metric geometry}. Sparse branching defeats both conclusions in dimension one.}
+\item[\href{reasoning_traces/cascade-windows.pdf}{028.}] \href{preprints/watts-2002-disconnected-cascade-windows/paper.pdf}{Arbitrarily many cascade windows in Watts’s threshold model}.\\
+{\emph{Network science}. For every $r\geq1$ a smooth law gives exactly $2r$ transition points.}
+\end{description}
+
+\clearpage
+\section{Manuscripts 029--042}
+\begin{description}
+\item[\href{reasoning_traces/cech-cover.pdf}{029.}] \href{preprints/serre-1955-fac-cech-b-prime/paper.pdf}{Local vanishing without global Čech comparison in Serre’s FAC}.\\
+{\emph{Algebraic geometry}. Local vanishing can miss a global class in degree three.}
+\item[\href{reasoning_traces/oscillating-vote.pdf}{030.}] \href{preprints/breiman-2001-optimal-ada-oscillating-vote/paper.pdf}{A nonconvergent AdaBoost vote with weight-dependent tie breaking}.\\
+{\emph{Statistics and learning}. With weight-dependent tie breaking the vote can oscillate between $1/3$ and $2/3$.}
+\item[\href{reasoning_traces/decorated-lattice.pdf}{031.}] \href{preprints/aklt-1988-high-degree-no-neel-order/paper.pdf}{Absence of Néel order in AKLT lattices of high degree and dimension}.\\
+{\emph{Mathematical physics}. Weakly coupled cells prevent order even at degree $2d$ in dimension $d$.}
+\item[\href{reasoning_traces/synchronization-score.pdf}{032.}] \href{preprints/dorfler-chertkov-bullo-2013-unbounded-sync-score/paper.pdf}{Stable synchronization with unbounded linear stress on degree-three graphs}.\\
+{\emph{Network science}. Two frequency vectors on the same graph have equal scores but different outcomes.}
+\item[\href{reasoning_traces/effective-complexity.pdf}{033.}] \href{preprints/nakkiran-et-al-2020-overparameterized-emc-reversal/paper.pdf}{Wider ReLU networks can increase both effective model complexity and test error}.\\
+{\emph{Statistics and learning}. The risk increases even far above the interpolation threshold.}
+\item[\href{reasoning_traces/interaction-blocks.pdf}{034.}] \href{preprints/may-1972-centered-equal-block-stability-reversal/paper.pdf}{Equal interaction blocks can reverse May’s stability prediction}.\\
+{\emph{Network science}. The same centered Gaussian law gives opposite limiting stability probabilities.}
+\item[\href{reasoning_traces/path-variance.pdf}{036.}] \href{preprints/andrieu-doucet-holenstein-2010-bootstrap-gibbs-linear-path-variance/paper.pdf}{Linear growth of normalized asymptotic variance in a bootstrap particle filter}.\\
+{\emph{Statistics and learning}. The worst normalized asymptotic variance grows linearly.}
+\item[\href{reasoning_traces/pulse-synchronization.pdf}{037.}] \href{preprints/mirollo-strogatz-1990-clique-hub/paper.pdf}{Two cliques and a hub prevent almost-sure pulse synchronization}.\\
+{\emph{Dynamical systems}. The 14 oscillators stay out of synchrony on an open set of initial phases.}
+\item[\href{reasoning_traces/local-squares.pdf}{039.}] \href{preprints/kitaev-2006-exact-local-squares-frustrated-perimeters/paper.pdf}{A gapped lattice Hamiltonian without an exact local sum of squares}.\\
+{\emph{Mathematical physics}. A gapped model need not be an exact sum of local squares.}
+\item[\href{reasoning_traces/planar-shadow.pdf}{040.}] \href{preprints/kauffman-1999-planar-shadow-eight-crossing-virtual-knot/paper.pdf}{A virtual knot with planar shadow, cyclic group and Jones polynomial one}.\\
+{\emph{Knot theory}. The flat arrow polynomial $2t^2-t^4$ detects nontriviality.}
+\item[\href{reasoning_traces/disconnected-flock.pdf}{041.}] \href{preprints/olfati-saber-2006-ring-isolated-center/paper.pdf}{A disconnected local minimum of Olfati-Saber’s flocking potential}.\\
+{\emph{Network science}. A ring of thirty agents leaves the central agent isolated.}
+\item[\href{reasoning_traces/random-stack.pdf}{042.}] \href{preprints/torquato-stillinger-2003-mixed-four-dimensional-stack/paper.pdf}{Saturation, number variance and periodic rigidity in a four-dimensional packing}.\\
+{\emph{Discrete geometry}. A saturated stack has number variance at least $cR^7$ and local periodic rigidity.}
+\end{description}
+
+\clearpage
+\section{Manuscripts 043--055}
+\begin{description}
+\item[\href{reasoning_traces/aperiodic-crisis.pdf}{043.}] \href{preprints/grebogi-ott-yorke-1982-fully-coupled-aperiodic-basin-loss/paper.pdf}{An aperiodic basin crisis with no autonomous proper coordinate subsystem}.\\
+{\emph{Dynamical systems}. The critical upper core also has no irrational rotation factor.}
+\item[\href{reasoning_traces/strange-nonchaos.pdf}{044.}] \href{preprints/grebogi-ott-pelikan-yorke-1984-autonomous-weakly-mixing-attractor/paper.pdf}{Strange nonchaotic attractors in weakly mixing autonomous flows}.\\
+{\emph{Dynamical systems}. Strange nonchaos occurs on a positive-measure parameter set.}
+\item[\href{reasoning_traces/gaussian-window.pdf}{045.}] \href{preprints/farmer-ott-yorke-1983-fixed-grid-gaussian-window/paper.pdf}{Failure of a Gaussian information window for generalized baker maps}.\\
+{\emph{Dynamical systems}. The bin probability can exceed the prediction by an unbounded factor.}
+\item[\href{reasoning_traces/last-lasso-knot.pdf}{046.}] \href{preprints/efron-hastie-johnstone-tibshirani-2004-last-lasso-unbounded-degrees-of-freedom/paper.pdf}{Unbounded degrees of freedom at the last two-variable Lasso fit}.\\
+{\emph{Statistics and learning}. The covariance degrees of freedom can exceed $25\,000$.}
+\item[\href{reasoning_traces/parameter-scaling.pdf}{047.}] \href{preprints/feigenbaum-1978-multiplicative-parameter-quadratic-tangency/paper.pdf}{Quadratic tangency changes the Feigenbaum parameter-gap ratio}.\\
+{\emph{Dynamical systems}. Quadratic contact gives a limiting parameter-gap ratio below three.}
+\item[\href{reasoning_traces/endless-reflections.pdf}{048.}] \href{preprints/gao-han-2012-infinite-strict-nelder-mead-reflections/paper.pdf}{Endless Nelder–Mead reflections on a smooth strongly convex function}.\\
+{\emph{Optimization}. The regular tetrahedron retains diameter one and its best vertex is not stationary.}
+\item[\href{reasoning_traces/largest-cut.pdf}{049.}] \href{preprints/sekino-susskind-2008-bell-injection-sustained-dephasing/paper.pdf}{Three-body Bell dephasing and the Sekino–Susskind scrambling-time bound}.\\
+{\emph{Quantum information}. The estimate includes the largest cut strictly below half.}
+\item[\href{reasoning_traces/basis-labels.pdf}{050.}] \href{preprints/sekino-susskind-2008-magnetization-pulse/paper.pdf}{Erasing two computational basis states does not certify quantum erasure}.\\
+{\emph{Quantum information}. A bit flip averaged with the identity preserves both phase projections.}
+\item[\href{reasoning_traces/sub-half-cuts.pdf}{051.}] \href{preprints/sekino-susskind-2008-fixed-fraction-bell-injection/paper.pdf}{Fixed-fraction cut estimates do not control the largest cut below half}.\\
+{\emph{Quantum information}. Fixed fractions miss the largest cut below half.}
+\item[\href{reasoning_traces/stationary-preimage.pdf}{052.}] \href{preprints/feigenbaum-1978-spatial-universality/paper.pdf}{A stationary preimage obstructs a proposed Feigenbaum scaling example}.\\
+{\emph{Dynamical systems}. The forward derivative vanishes at the right preimage.}
+\item[\href{reasoning_traces/permutation-degree.pdf}{053.}] \href{preprints/baumeister-haase-nill-paffenholz-2007-permutation-polytopes/paper.pdf}{A counterexample to the stable degree bound for permutation polytopes}.\\
+{\emph{Representation theory}. A polytope of dimension 29 requires at least 60 points.}
+\item[\href{reasoning_traces/total-domination.pdf}{054.}] \href{preprints/delavina-2007-graffiti-247/paper.pdf}{Total domination and path covers: a counterexample to Graffiti.pc 247}.\\
+{\emph{Graph theory}. Total domination number 5 is less than twice the path-cover number 3.}
+\item[\href{reasoning_traces/maximum-degree-cliques.pdf}{055.}] \href{preprints/delavina-2010-graffiti-422a/paper.pdf}{Independent domination and maximum degree: Graffiti.pc 422a}.\\
+{\emph{Graph theory}. Four vertices are needed where the bound predicts three.}
+\end{description}
+
+\clearpage
+\section{Manuscripts 056--068}
+\begin{description}
+\item[\href{reasoning_traces/high-degree-cliques.pdf}{056.}] \href{preprints/delavina-2010-graffiti-422c/paper.pdf}{Independent domination above half degree: Graffiti.pc 422c}.\\
+{\emph{Graph theory}. Three vertices are needed where the bound predicts two.}
+\item[\href{reasoning_traces/matching-bound.pdf}{057.}] \href{preprints/baste-et-al-2019-minimum-maximal-matching/paper.pdf}{A 24-regular counterexample to the minimum maximal matching bound}.\\
+{\emph{Graph theory}. Every maximal matching has at least 3479 edges on the 7105-vertex example.}
+\item[\href{reasoning_traces/restricted-sumset.pdf}{058.}] \href{preprints/ouyang-2025-restricted-sumsets/paper.pdf}{A restricted sumset of size 23 contradicting Ouyang’s Conjecture 1.10}.\\
+{\emph{Additive combinatorics}. With at most three deletions per column, the proposed lower bound is 24.}
+\item[\href{reasoning_traces/small-prime-parts.pdf}{059.}] \href{preprints/erdos-selfridge-1975-small-prime-parts/paper.pdf}{Sixteen consecutive integers and the Erdős–Selfridge small-prime product problem}.\\
+{\emph{Number theory}. Two different blocks give the same conclusion: all 136 products are distinct.}
+\item[\href{reasoning_traces/loopy-polynomial.pdf}{060.}] \href{preprints/knsv-2026-loopy-vs-u/paper.pdf}{Equal U-polynomials and different loopy polynomials on thirteen vertices}.\\
+{\emph{Graph theory}. The distinguishing coefficient is 6471 in one graph and 6472 in the other.}
+\item[\href{reasoning_traces/coset-partitions.pdf}{061.}] \href{preprints/herzog-schonheim-almost-simple/paper.pdf}{The Herzog–Schönheim conjecture for finite almost simple groups}.\\
+{\emph{Group theory}. Every nontrivial coset partition in this class repeats a subgroup index.}
+\item[\href{reasoning_traces/quotient-counts.pdf}{062.}] \href{preprints/herzog-schonheim-full/paper.pdf}{Why quotient counts do not suffice in the Herzog–Schönheim problem}.\\
+{\emph{Group theory}. All the specified counts hold even though every placement overlaps.}
+\item[\href{reasoning_traces/branching-histories.pdf}{063.}] \href{preprints/dickey-rosenberg-2025-conjecture-14/paper.pdf}{Binary trees maximizing histories with simultaneous branching}.\\
+{\emph{Combinatorics}. One tree shape maximizes every slot count and uniquely maximizes the total.}
+\item[\href{reasoning_traces/coprime-coverings.pdf}{064.}] \href{preprints/mcnew-setty-2025-conjecture-4-4/paper.pdf}{An additive bound for covering numbers of coprime products}.\\
+{\emph{Number theory}. An additive inequality implies the conjectured product bound.}
+\item[\href{reasoning_traces/sorting-posets.pdf}{065.}] \href{preprints/mcdiarmid-penman-iliopoulos-2016-comparable-sorting/paper.pdf}{Linear extensions and comparable pairs: a sorting proof for balanced chains}.\\
+{\emph{Combinatorics}. The balanced union minimizes the count uniquely up to isomorphism.}
+\item[\href{reasoning_traces/permanent-nine.pdf}{066.}] \href{preprints/minc-1983-order-nine/paper.pdf}{The minimum permanent of nonnegative integer matrices of order nine with line sum three}.\\
+{\emph{Combinatorics}. A binary matrix attains the minimum of 42 in this nonnegative class.}
+\item[\href{reasoning_traces/matching-equality.pdf}{067.}] \href{preprints/baste-et-al-2019-equality-rediscovery/paper.pdf}{A degree-four counterexample to equality for minimum maximal matchings}.\\
+{\emph{Graph theory}. A maximal matching has ten edges where equality would require eleven.}
+\item[\href{reasoning_traces/high-degree-cut.pdf}{068.}] \href{preprints/delavina-2012-graffiti-449/paper.pdf}{Two-independence and cuts in the high-degree core: Graffiti.pc 449}.\\
+{\emph{Graph theory}. The earlier edge-counting proof also gives a maximum-cut refinement.}
+\end{description}
+\end{document}

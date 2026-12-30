@@ -1,0 +1,9 @@
+TY  - UNPB
+AU  - Tariq, Najam
+TI  - Superexponential decay of separable-state volume in balanced dimensions
+PY  - 2026
+DA  - 2026/12/05
+AB  - For a uniform simplex spectrum and an independent Haar eigenbasis, we bound the probability that a bipartite quantum state is separable. In balanced dimensions its negative logarithm grows at least on the order of the total dimension times its logarithm. We split the spectrum according to the flatness of its tail and use a separating observable in the nonflat case. This rules out a finite exponential rate under the specified sampling law.
+KW  - Quantum information
+N1  - Manuscript 022 in najam-tariq/math
+ER  -

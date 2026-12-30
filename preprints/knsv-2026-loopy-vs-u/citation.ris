@@ -1,0 +1,9 @@
+TY  - UNPB
+AU  - Tariq, Najam
+TI  - Equal U-polynomials and different loopy polynomials on thirteen vertices
+PY  - 2026
+DA  - 2026/11/25
+AB  - We exhibit two connected simple graphs on thirteen vertices with the same U-polynomial but different loopy polynomials. All 584 entries of the first coefficient table agree. One coefficient of the second polynomial is 6,471 for one graph and 6,472 for the other. An independent count over vertex partitions reproduces the difference. This separates the two graph invariants without making a minimality claim.
+KW  - Graph theory
+N1  - Manuscript 060 in najam-tariq/math
+ER  -

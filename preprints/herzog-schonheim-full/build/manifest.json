@@ -1,0 +1,80 @@
+{
+  "number": "062",
+  "title": "Why quotient counts do not suffice in the Herzog–Schönheim problem",
+  "source": "source/main.tex",
+  "pdf": "../paper.pdf",
+  "source_sha256": "d964bf78c97e7a1c7a7cff7addcc28091f24a9b654968605c16b8105471b8c06",
+  "pdf_sha256": "28abef4e81c7879dfec91a9e11d6dad146391f50838fec483979f0cd4787ac9d",
+  "compiler": "Tectonic 0.17.0",
+  "source_reference": "https://www.erdosproblems.com/274",
+  "locator": "Erdős Problem 274, paragraph giving the arbitrary-group Herzog–Schönheim formulation",
+  "evidence": [
+    {
+      "file": "valuation-and-displacement.md",
+      "sha256": "f4127257ad882f25cc5945b6e0b82bc5ee6584e60723bbff2a8d19c6e497a6f1",
+      "archive_digest": "e9b95268e772f80567770061235979d8b372cd4241fde32a6dd2a5edbbf8579e"
+    },
+    {
+      "file": "IMPLICATIONS.txt",
+      "sha256": "548f75175835d891a2677b749f78c95c3649249f98f7cf9a0e4b474d5a538e7f",
+      "archive_digest": "a9933e92c9f59bfe4091a2aeb04c3162788cc1d609abc780ee064b1ed3cde024"
+    },
+    {
+      "file": "compile-receipt.txt",
+      "sha256": "d75c63cf58506702afc2158cc16494e388e3c67dd0ab36ba961c99247af354d5",
+      "archive_digest": "3bc0cd7f49bbcf8871d0f942b9499345486398f0a3372c284dce801eecc0cc7b"
+    },
+    {
+      "file": "DisplacementFour.v",
+      "sha256": "c599b9e106a82b6908f754f55316fbcfc6a30196e58d198225228a6c8e6300ec"
+    },
+    {
+      "file": "valuation-supply.py",
+      "sha256": "0653fe23391724a528b6f38b67f0dfb2931202fb52289786a315b065b5013f87"
+    },
+    {
+      "file": "PartitionSum.lean",
+      "sha256": "97ae9ff4e22587443ce9a47d82f25c32a28ca3315e4e49c527310adea7c7eb50",
+      "description": "Original partition-sum and norm lemmas"
+    }
+  ],
+  "pages": 4,
+  "archive_source_sha256": "4844d26a6bc8230c450197f89624c77b2fc2933e51a2557f448ce771c553c16d",
+  "archive_pdf_sha256": "eaad30c7e15875b5db9e8b1fd7d61df0a84a888134b960a84630c3de0d910de6",
+  "proof_summary": {
+    "source": "../../../reasoning_traces/quotient-counts.tex",
+    "source_sha256": "8521a4af36b1c999462e810e115a50cbdef22487f0ec3e9d2957ad88d6b1f56f",
+    "pdf": "../../../reasoning_traces/quotient-counts.pdf",
+    "pdf_sha256": "af0795e1cdd455fb5c26b67b608be8a675ccba5712b0da998eeb8e86b17aa11f",
+    "research_record": "../evidence/valuation-and-displacement.md",
+    "declaration": "HS.Packets.manuscript_quotient_nonconverse"
+  },
+  "proof_sources": {
+    "file": "proof-sources.json",
+    "sha256": "bc0b9b7530e7761864f51cf08902db49b8508ad5b7a9158caa8bec65512c9850",
+    "count": 35
+  },
+  "authors": [
+    "Najam Tariq"
+  ],
+  "subject": "Group theory",
+  "abstract": "We construct subgroups of pairwise distinct indices whose cosets can satisfy exact fiber counts in every quotient under the specified valuation bounds. No choice of translates partitions the group. The example uses a product of alternating groups in which the quotients discard coordinates that force an overlap. It identifies a limitation of quotient tests, leaving the unrestricted Herzog–Schönheim conjecture open.",
+  "question": "Do exact counts in the specified quotients suffice for a genuine coset partition?",
+  "outcome": "Exact quotient counts do not guarantee a coset partition.",
+  "result_type": "Obstruction",
+  "source_name": "Herzog and Schönheim (1974), Erdős problem 274",
+  "citations": {
+    "citation.bib": "aff9ee4b4191195be8bf8bb96340c8532f7b466638e1cf0d390de4d23dba5889",
+    "citation.ris": "d6c294e9fbc6fc902e6488180bba690fbdd4d4865613ecb4664c9e4ee24aba4b"
+  },
+  "proof_date": "2026-12-03",
+  "date_record": {
+    "date": "2026-12-03",
+    "basis": "original research note",
+    "source": "../evidence/valuation-and-displacement.md",
+    "note": "Dated proof manuscript.",
+    "record_timestamp": "2026-12-03T19:50:42-08:00",
+    "scope": "Historical record of the argument, not a publication date or an independent timestamp certification."
+  },
+  "coverage": "full-result"
+}

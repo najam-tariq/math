@@ -1,0 +1,48 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\hypersetup{unicode=true,
+  pdftitle={Proof summary: A stationary preimage obstructs a proposed Feigenbaum scaling example},
+  pdfsubject={The forward derivative vanishes at a preimage of the critical point.},
+  pdfkeywords={Dynamical systems, mathematics, Lean 4}}
+\title{A quadratic tip with a flat preimage}
+\author{}
+\date{Proof summary for manuscript 052}
+\begin{document}
+\maketitle
+
+A quadratic maximum does not by itself ensure quadratic behavior
+after composing with another branch. Suppose $F$ has a quadratic
+maximum at $c$ and $G(z)=c$. If $G'(z)=0$, then
+$G(z+h)-c=o(h)$, so
+\[
+ \frac{F(c)-F(G(z+h))}{h^2}\longrightarrow 0.
+\]
+The quadratic coefficient has disappeared.
+
+\paragraph{Where the construction fails.}
+The self-similar family has an exactly quadratic central tip. Its
+other branch implements the desired return relation. For every
+$249/1000\leq a\leq1/4$ the constructed map has a stationary
+preimage of the critical point. The proof follows the flatness
+through the scaled first hits and checks the two proposed changes
+of coordinates.
+
+Different formal return scales do not repair this missing derivative.
+The result excludes the stated route to a counterexample; it does
+not decide spatial universality.
+
+\medskip
+\noindent\emph{Source.} \href{../preprints/feigenbaum-1978-spatial-universality/paper.pdf}{A stationary preimage obstructs a proposed Feigenbaum scaling example}.
+\end{document}

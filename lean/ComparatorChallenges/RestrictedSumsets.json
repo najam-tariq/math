@@ -1,0 +1,14 @@
+{
+  "challenge_module": "ComparatorChallenges.RestrictedSumsets",
+  "solution_module": "NT.AdditiveCombinatorics.RestrictedSumsets",
+  "theorem_names": [
+    "Ouyang.ouyang_conjecture_1_10_false"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

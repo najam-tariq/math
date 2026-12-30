@@ -1,0 +1,80 @@
+{
+  "number": "011",
+  "title": "Determinantal order does not imply Loewner order",
+  "source": "source/main.tex",
+  "pdf": "../paper.pdf",
+  "source_sha256": "731f5285743248623c50cba17465d22164db8c9656601b811cd9e89fc89b1e97",
+  "pdf_sha256": "0dcdfe94ba02eef07767d1c543e75bedac7ea0c2f0804bdc9a924decb7ab1700",
+  "compiler": "Tectonic 0.17.0",
+  "source_reference": "https://arxiv.org/abs/0707.2340",
+  "locator": "Original preprint v1, Question 4.1, p. 26",
+  "evidence": [
+    {
+      "file": "counterexample.md",
+      "sha256": "8afef17bb4e5e2e9be7fc9ec4f1602cab7ec8a6fe639e3c6906dcba8a14894eb",
+      "archive_digest": "3180a5f6c83ca4a7f8ad489f14dddb45c962a1e099d9913b6349649ba700d097"
+    },
+    {
+      "file": "source-and-prior-art.md",
+      "sha256": "ca94308efa4fd0688790679fa852627b6166bd46ad75557918acfaf8b5bba884",
+      "archive_digest": "45ef896cd965e9ff8fa7f5b0ed27f3a37ee957f3e019990180bd2d36af0ea6fb"
+    },
+    {
+      "file": "lean-verification.json",
+      "sha256": "2ab86a908078f0d457022cf38212bcb784fc155baa344ab30649ffbf90597d7d",
+      "archive_digest": "d060802493cc56303691d53342627a8191187dfcfc2d1b0eb6b5f52bd1c241de"
+    },
+    {
+      "file": "citation-receipt.json",
+      "sha256": "bf1eadf13873525ad58a4799ac48c9529c25fbc7de1f507ecd1eb0d6f1929110"
+    },
+    {
+      "file": "BBLLoewner.lean",
+      "sha256": "51d2613b43fbefa69cf26eb2c835e6dcb0a791cc0053104ffbbb6cf46e94c0d1"
+    },
+    {
+      "file": "source-edition.json",
+      "sha256": "7652250756a5c69f01628701268546673973495db6c2d3ceb4f88e40c7901926",
+      "description": "Edition and page of the original work"
+    }
+  ],
+  "pages": 2,
+  "archive_source_sha256": "9b516f8248c975697020d0e2178e0a5a84f5efd08900a6dd704d717bfb740d7d",
+  "archive_pdf_sha256": "73c87901a315a182b680a5cdc68d88a0cb369fbe023addf9fe2614c847475782",
+  "proof_summary": {
+    "source": "../../../reasoning_traces/determinantal-order.tex",
+    "source_sha256": "26f387e3bdba4a6c16748e18ff46fbe8d3887c844abbca1ad9ff9820ca529e12",
+    "pdf": "../../../reasoning_traces/determinantal-order.pdf",
+    "pdf_sha256": "ef78b0a9ca77b79e897cc05d7ced83533edf4256292141f69585045bfd2ce334",
+    "research_record": "../evidence/counterexample.md",
+    "declaration": "BBLLoewner.question41_false"
+  },
+  "proof_sources": {
+    "file": "proof-sources.json",
+    "sha256": "ae66b7c17f3811bf5b560bfc01156cfeb412107f959762a8872a7ba02a27919c",
+    "count": 3
+  },
+  "authors": [
+    "Najam Tariq"
+  ],
+  "subject": "Polynomial theory",
+  "abstract": "Two positive definite matrices of order two give distinct strongly Rayleigh measures in the required determinantal order, although their difference is indefinite. Conjugating one matrix by a diagonal sign change leaves its generating polynomial fixed and turns the comparison into a positive rank-one update. The ordering follows in a single proper-position step. This disproves the converse in Question 4.1 of Borcea, Brändén and Liggett.",
+  "question": "If the determinantal laws are ordered in the sense of Borcea, Brändén and Liggett, must the generating matrices be in Loewner order?",
+  "outcome": "Determinantal comparison need not imply Loewner order.",
+  "result_type": "Counterexample",
+  "source_name": "Borcea, Brändén and Liggett, Question 4.1",
+  "citations": {
+    "citation.bib": "fd12570f2f834ca55fc77e70e270fdd644ab5d66cdb9be71688a72be7be836c8",
+    "citation.ris": "a5feb043b2eedbb7c7406d31c51c92f89e03c882cffee5c03014aad9a8e919f4"
+  },
+  "proof_date": "2026-12-04",
+  "date_record": {
+    "date": "2026-12-04",
+    "basis": "recorded proof edit",
+    "source": "../evidence/counterexample.md",
+    "note": "Dated proof manuscript.",
+    "record_timestamp": "2026-12-04T05:15:25-08:00",
+    "scope": "Historical record of the argument, not a publication date or an independent timestamp certification."
+  },
+  "coverage": "full-result"
+}

@@ -1,0 +1,63 @@
+{
+  "checked_utc": "2026-12-08",
+  "index": "OpenAlex",
+  "request": "https://api.openalex.org/works/W3037318174?select=id,doi,display_name,cited_by_count,publication_year,type,primary_location",
+  "response": {
+    "id": "https://openalex.org/W3037318174",
+    "doi": "https://doi.org/10.1088/1126-6708/2008/10/065",
+    "display_name": "Fast scramblers",
+    "cited_by_count": 1611,
+    "publication_year": 2008,
+    "type": "article",
+    "primary_location": {
+      "id": "doi:10.1088/1126-6708/2008/10/065",
+      "doi": "https://doi.org/10.1088/1126-6708/2008/10/065",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.1088/1126-6708/2008/10/065",
+      "pdf_url": "https://iopscience.iop.org/article/10.1088/1126-6708/2008/10/065/pdf",
+      "source": {
+        "id": "https://openalex.org/S187585107",
+        "display_name": "Journal of High Energy Physics",
+        "issn_l": "1029-8479",
+        "issn": [
+          "1029-8479",
+          "1126-6708",
+          "1127-2236"
+        ],
+        "is_oa": false,
+        "is_in_doaj": true,
+        "is_core": true,
+        "is_suspected_hijacked": false,
+        "listed_in": [
+          "cwts-core",
+          "ddh",
+          "doaj",
+          "dongbi-a",
+          "jufo-3",
+          "ki-jl-2",
+          "norway-2",
+          "oarl",
+          "poland-140",
+          "russia-white-list-1",
+          "vabb-shw"
+        ],
+        "host_organization": "https://openalex.org/P4310319965",
+        "host_organization_name": "Springer Nature",
+        "host_organization_lineage": [
+          "https://openalex.org/P4310319965"
+        ],
+        "host_organization_lineage_names": [
+          "Springer Nature"
+        ],
+        "type": "journal"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Journal of High Energy Physics",
+      "raw_type": "journal-article"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\hypersetup{unicode=true,
+  pdftitle={Proof summary: A Gaussian obstruction to the KdV identity in Kontsevich’s potential times},
+  pdfsubject={A Gaussian coefficient violates the first KdV identity.},
+  pdfkeywords={Mathematical physics, mathematics, Lean 4}}
+\title{A Gaussian test in the potential variables}
+\author{}
+\date{Proof summary for manuscript 019}
+\begin{document}
+\maketitle
+
+Set $F=\log Z$. The first bilinear KdV identity would imply
+\[
+ F_{1111}+6F_{11}^2-4F_{13}=0.
+\]
+In the scalar specialization, with $X$ a centered Gaussian of variance
+$v>0$, the potential variables give
+$Z=\mathbb E\exp(ixX-iyX^3/2)$. Subscripts $1,3$ denote the times
+$x,y$ respectively.
+
+\paragraph{Retaining the first variation.}
+Along $y=0$ the logarithm is $-vx^2/2$. Differentiation with respect
+to $y$ inserts a cubic. Completing the square formally gives a
+Gaussian of mean $ivx$ and variance $v$, so that
+\[
+ F_3(x,0)=\tfrac32v^2x-\tfrac12v^3x^3.
+\]
+The constant terms in the identity cancel, but the residual is
+$6v^3x^2$. Evaluation only at the origin would miss the defect.
+For positive diagonal precision $\Lambda$ the matrix calculation
+gives $6\operatorname{tr}(\Lambda^{-3})$ as the corresponding
+coefficient, again strictly positive.
+
+\medskip
+\noindent\emph{Source.} \href{../preprints/kontsevich-1992-potential-times-kdv-3-2/paper.pdf}{A Gaussian obstruction to the KdV identity in Kontsevich’s potential times}.
+\end{document}

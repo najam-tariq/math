@@ -1,0 +1,152 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\usepackage{longtable,booktabs,array,calc}
+\usepackage{graphicx,fvextra}
+\usepackage{xurl}
+\newsavebox{\ArchiveBox}
+\newcommand{\ArchiveFit}[1]{%
+  \sbox{\ArchiveBox}{$\displaystyle #1$}%
+  \ifdim\wd\ArchiveBox>\linewidth
+    \resizebox{0.98\linewidth}{!}{\usebox{\ArchiveBox}}%
+  \else\usebox{\ArchiveBox}\fi}
+\providecommand{\passthrough}[1]{#1}
+\makeatletter
+\providecommand*\pandocbounded[1]{#1}
+\makeatother
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\hypersetup{unicode=true,
+  pdftitle={A noncontractible quasifuchsian domain for a product group},
+  pdfauthor={Najam Tariq},
+  pdfsubject={The product domain has nonzero homology in positive degree.},
+  pdfkeywords={Geometry and topology, mathematics, Lean 4}}
+\title{A noncontractible quasifuchsian domain for a product group}
+\author{Najam Tariq}
+\date{December 5, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+For a closed genus-two surface and the product of two projective linear groups
+of rank one, the proposed product description of the quasifuchsian domain fails.
+One factor supplies a discrete faithful representation while the other varies
+over a full character component. A retraction onto that component preserves
+nonzero rational homology in positive degree and obstructs contractibility.
+\end{abstract}
+
+\paragraph{Question.}
+Does the proposed product description make the quasifuchsian deformation domain contractible for every split semisimple centerless group?
+
+\section{The product quasifuchsian space}
+
+For a closed oriented surface \(S\),
+\href{https://www.numdam.org/article/PMIHES_2006__103__1_0.pdf#page=106}{Fock--Goncharov,
+Conjecture 7.1, Eq.~(7.14)} asserts an isomorphism
+\[
+ \mathcal Q_{G(\mathbb C),S}\cong
+ \mathcal L^+_{G,S}\times\mathcal L^+_{G,\overline S}.
+\]
+Definition 7.3 takes the interior of the connected component of
+discrete-faithful monodromies containing the positive locus.
+Faithfulness and discreteness refer to the full group.
+Take \(S\) of genus two and \(G=PGL_2\times PGL_2\).
+We show that the two spaces are not homeomorphic.
+
+Let \(X\) be the rank-one conjugacy orbit space for
+\(PSL_2(\mathbb C)=PGL_2(\mathbb C)\), and let \(X_0\subset X\) be the
+liftable locus. In the marked surface presentation
+\(\langle a,b,c,d\mid[a,b][c,d]=1\rangle\), choose determinant-one
+lifts of the four images. The product of their commutators is
+\(I\) or \(-I\), independent of the choice of central signs.
+The representation lifts exactly when the product is \(I\).
+The product of the four quotient maps from \(SL_2\) to \(PSL_2\)
+is open. Thus the two signs, separated upstairs by the sign of
+the real trace, define open sets on the representation variety
+and on its orbit quotient. In particular \(X_0\) is open and closed.
+It is connected: the determinant-one surface representation
+variety is irreducible, hence connected in the complex topology,
+and maps onto \(X_0\). See
+\href{https://sites.pitt.edu/~jdeblois/surfaces.pdf#page=2}{DeBlois--Kent, \S1}
+for the surface-group component theorem. A genus-two uniformizing
+Fuchsian point \(\rho\) lies in \(X_0\) since its Euler number is even.
+
+\newpage
+\section{The retraction is inside the correct component}
+
+The product orbit space is \(X\times X\): the representations and
+their conjugations split, and the two orbit quotient maps are open.
+Let \(U\) be a connected open ordinary quasifuchsian neighborhood
+of \(\rho\). For any \(x\in U\) and \(y\in X_0\), the representation
+\((x,y)\) is faithful because its first projection is faithful.
+Its range is discrete because the first projection restricts
+to a continuous injection of the range into a discrete space.
+Thus \(U\times X_0\) is an open connected subset of the
+discrete-faithful locus containing \((\rho,\rho)\).
+It lies in the specified component's interior.
+Conversely the second projection of the whole component stays in
+\(X_0\): its connected image meets that open and closed subset.
+Hence
+\[
+  X_0\xrightarrow{\ y\mapsto(\rho,y)\ }
+  \mathcal Q_{G(\mathbb C),S}
+  \xrightarrow{\ \operatorname{pr}_2\ } X_0
+\]
+is a continuous retraction.
+
+The categorical quotient gives the same obstruction, without
+identifying it with the raw orbit space. Semisimplification remains
+in the closure of the original orbit, so it preserves the lifting
+sign. Ordinary quasifuchsian orbits are already closed, so the same
+open rectangle and retraction work with liftable characters in
+place of liftable orbits. For the ordinary orbit space,
+\href{https://www.emis.de/ft/48986#page=3}{the Kempf--Ness theorem}
+gives a continuous section of semisimplification: the compact orbit
+quotient of the minimum set maps to the ordinary orbit space and
+is homeomorphic to the categorical quotient. The composite with
+semisimplification is that homeomorphism. Thus the liftable
+character space also retracts from the liftable ordinary orbit space.
+
+\section{Positive-degree homology}
+
+By nonabelian Hodge theory the liftable character space is homeomorphic
+to the trivial-topological-type \(PGL_2\) Higgs moduli space.
+For this semiprojective space the compact core is the nilpotent
+Hitchin fiber, and its inclusion is a homotopy equivalence; see
+\href{https://arxiv.org/pdf/2101.04628#page=14}{Mauri, Proposition 2.3
+and the Hitchin-map discussion}.
+The core has positive complex dimension: it contains the zero-Higgs
+projectivizations of \(L\oplus L^{-1}\) as the degree-zero line bundle
+\(L\) varies in the genus-two Jacobian, with only finite identifications.
+A maximal-dimensional irreducible component gives a nonzero rational
+top homology class, detected at a smooth point away from the other
+components. Compactness identifies its fundamental cycle in
+Borel--Moore homology with a class in ordinary homology.
+The core therefore has nonzero rational singular homology in a
+positive degree. This survives the homotopy equivalence and the
+retractions to the quasifuchsian space.
+
+On the proposed right-hand side, positivity is componentwise.
+Each rank-one positive space is a Teichm\"uller space with six
+real Fenchel--Nielsen coordinates, so the two product positive spaces
+and their product are contractible. They cannot be homeomorphic
+to the quasifuchsian space with the nonzero homology just exhibited.
+
+\paragraph{Formal scope.}
+The Lean proof is conditional. It assumes the rank-one and comparison data,
+core homology and positive-coordinate model. It checks the lifting sign, both quotient retractions and transfer of
+rational singular homology.
+
+\paragraph{Source.} \href{https://www.numdam.org/article/PMIHES_2006__103__1_0.pdf\#page=106}{Fock and Goncharov (2006), Conjecture 7.1}.
+\href{../../reasoning_traces/product-domain.pdf}{One-page proof summary.}
+
+\end{document}

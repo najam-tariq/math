@@ -1,0 +1,72 @@
+{
+  "number": "013",
+  "title": "A nonanalytic giant-component fraction above the percolation threshold",
+  "source": "source/main.tex",
+  "pdf": "../paper.pdf",
+  "source_sha256": "2ae46eafc95366b3be70e9f85061cc6a942089ee351150aa4db7035d775a57b9",
+  "pdf_sha256": "397618aa2817636fe7396fd41bcb8867145baabbe41f47d4b3308695d8169d0e",
+  "compiler": "Tectonic 0.17.0",
+  "source_reference": "https://doi.org/10.1002/rsa.20168",
+  "locator": "Conjecture 15.6",
+  "evidence": [
+    {
+      "file": "20261204-bjr-analyticity-counterexample.md",
+      "sha256": "6f483dfb75d0a46b7fd75dac90163b6815bcb69dfde4ac38f7419c45a251d29d"
+    },
+    {
+      "file": "20261204-bjr-analyticity-source.md",
+      "sha256": "aee34d13e0742af23170edd6f87e0954e3dd9b122074d64bd04163f38738b630"
+    },
+    {
+      "file": "20261204-bjr-analyticity-prior-art.md",
+      "sha256": "e4aac2b00820c969b107bace6bdf2a7b11c7761bd8f10ccce50a9d045ce8fcf4"
+    },
+    {
+      "file": "20261204-bjr-version-of-record-check.md",
+      "sha256": "31702f0cc493804f8607d1b3cc8e908420ca9f402455a10399424b699d13b0e6"
+    },
+    {
+      "file": "20261204-bjr-analyticity-citation.json",
+      "sha256": "04fa3983e5876ac02406ff25c08821a299ead1dec4667db39a4551ad05e65e43"
+    }
+  ],
+  "pages": 3,
+  "archive_source_sha256": "cbaab0c668264e78698348865d65416ff315f222527a1b2cf8c462ff981b18e7",
+  "archive_pdf_sha256": "91c6bc82efd115b115a1e497dc6bc86de196a3288e32779662a97711e6d42b26",
+  "proof_summary": {
+    "source": "../../../reasoning_traces/survival-probability.tex",
+    "source_sha256": "e44740383127694aad48a8d3dc1a468de8cb392f8529dabc84f18af5b54091eb",
+    "pdf": "../../../reasoning_traces/survival-probability.pdf",
+    "pdf_sha256": "91233fe17b076a2ae02de7f65052e20862158305eec25efacd0f029504af0693",
+    "research_record": "../evidence/20261204-bjr-analyticity-counterexample.md",
+    "declaration": "BJR.author_copy_counterexample"
+  },
+  "proof_sources": {
+    "file": "proof-sources.json",
+    "sha256": "18250d07439842b25e302a882299dd9c3f70580437a1b1e6d1b056c8f6829892",
+    "count": 17
+  },
+  "authors": [
+    "Najam Tariq"
+  ],
+  "subject": "Random graphs",
+  "abstract": "We construct an irreducible countable-type kernel with positive survival probability at parameter 3/4 but a divergent centered second difference quotient at one. A supercritical type connects infinitely many near-critical types through weak interactions. The contributions to curvature grow faster than the type weights decay. This violates the analyticity assertion in the authors’ version of Conjecture 15.6.",
+  "question": "Must the limiting giant-component fraction of an irreducible kernel be analytic everywhere above the survival threshold?",
+  "outcome": "The centered second difference quotient at one diverges despite survival at 3/4.",
+  "result_type": "Restricted theorem",
+  "source_name": "Bollobás, Janson and Riordan (2007), Conjecture 15.6",
+  "citations": {
+    "citation.bib": "dd17efb67f265c7fd5f4929e0ac7ad982560e2ce93b912206d1633ed53d8c983",
+    "citation.ris": "2522fba000be30b11519750b1756ca9c014c8ea96538366da1ab9cf521ddf156"
+  },
+  "proof_date": "2026-12-04",
+  "date_record": {
+    "date": "2026-12-04",
+    "basis": "recorded proof edit",
+    "source": "../evidence/20261204-bjr-analyticity-counterexample.md",
+    "note": "Dated proof manuscript.",
+    "record_timestamp": "2026-12-04T16:27:31-08:00",
+    "scope": "Historical record of the argument, not a publication date or an independent timestamp certification."
+  },
+  "coverage": "full-result"
+}

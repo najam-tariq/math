@@ -1,0 +1,47 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\hypersetup{unicode=true,
+  pdftitle={Proof summary: Coplanar real H-eigenvectors of symmetric tensors: Qi’s Conjecture 5},
+  pdfsubject={Three real H-eigenlines can be coplanar and exhaust the possibilities.},
+  pdfkeywords={Multilinear algebra, mathematics, Lean 4}}
+\title{Three eigenlines in one plane}
+\author{}
+\date{Proof summary for manuscript 001}
+\begin{document}
+\maketitle
+
+For a symmetric tensor of even order $m$, write $f_m$ for its form and put
+$D_m(x)=\sum_{i=1}^3 x_i^m$. The quotient $f_m/D_m$ is homogeneous of degree
+zero. Its critical points on the unit sphere are exactly the real
+H-eigenvectors on that sphere. The radial derivative vanishes automatically,
+and the quotient rule gives the eigenvalue $f_m(x)/D_m(x)$.
+
+\paragraph{Prescribing the directions.}
+Start with a quadratic function with three distinct eigenvalues. An odd
+rotation of the sphere, through an angle depending on the latitude, takes
+the three coordinate axes to three prescribed lines in a single plane.
+Transporting the function preserves the nondegeneracy of its critical points.
+
+\paragraph{Why approximation alone is insufficient.}
+Even a small motion of one critical line could make the three span space.
+Approximate the transported function in $C^2$ by quotients with denominator
+$D_m$, then correct the first derivatives at the prescribed directions
+exactly. Nondegeneracy gives local uniqueness, and a positive lower bound
+for the gradient away from those neighborhoods excludes other directions.
+For all sufficiently large even $m$ the three lines therefore span only a plane.
+
+\medskip
+\noindent\emph{Source.} \href{../preprints/qi-2005-real-h-eigenvectors/paper.pdf}{Coplanar real H-eigenvectors of symmetric tensors: Qi’s Conjecture 5}.
+\end{document}

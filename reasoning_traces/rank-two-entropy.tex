@@ -1,0 +1,54 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\hypersetup{unicode=true,
+  pdftitle={Proof summary: Vanishing rank-two entropy at fixed volume in Gromov’s conjecture},
+  pdfsubject={Rank-two entropy can tend to zero at fixed volume.},
+  pdfkeywords={Geometry, mathematics, Lean 4}}
+\title{Changing the cost of a flat torus}
+\author{}
+\date{Proof summary for manuscript 003}
+\begin{document}
+\maketitle
+
+Take a closed hyperbolic surface $S$ and a closed hyperbolic
+three-manifold $M$. On their product use the metrics
+\[
+ g_j=j^6g_S\oplus j^{-4}g_M.
+\]
+Lengths in the two factors are multiplied by $j^3$ and $j^{-2}$. The
+volume multiplier is $(j^3)^2(j^{-2})^3=1$, while the multiplier for the
+area of a product of geodesics is $j$. The identity to the original
+product has degree one.
+
+\paragraph{Counting images.}
+In either factor a nontrivial abelian projection of a rank-two subgroup
+is cyclic. The flat associated with the two axes projects onto a product
+of closed geodesics. Passing to a sublattice can add covering degree but
+does not create a new geometric image. The stationarity argument in the
+paper justifies counting these images.
+
+\paragraph{The rate.}
+A bound $t$ for area gives a bound $t/j$ for the product of the two
+unscaled lengths. Each factor has positive systole. Combining the two
+exponential orbit counts therefore gives at most $C\exp(C't/j)$ images.
+The entropy tends to zero while the volume stays fixed.
+
+\paragraph{Formal scope.}
+The Lean proof is conditional. It assumes the geometric factor and product
+data for the hyperbolic manifolds.
+
+\medskip
+\noindent\emph{Source.} \href{../preprints/gromov-1983-rank-two-entropy/paper.pdf}{Vanishing rank-two entropy at fixed volume in Gromov’s conjecture}.
+\end{document}

@@ -1,0 +1,14 @@
+{
+  "challenge_module": "ComparatorChallenges.KitaevSquares",
+  "solution_module": "NT.MathematicalPhysics.KitaevSquares.Result",
+  "theorem_names": [
+    "LocalSquares.exact_local_squares_false"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

@@ -1,0 +1,132 @@
+{
+  "number": "033",
+  "declaration": "EMC.large_sample_overparameterized_reversal",
+  "toolchain": "leanprover/lean4:v4.29.1",
+  "archive_build_sha256": "87369943c862130050c5d5a25da0f9c39a8aeb5aafe0a0ec6d44be81eb6cbb1e",
+  "archive_statement_note_sha256": "b8d1456cf36faf00f37b38a6971542cf137eba1daefdb58a6beacb7b72032bc9",
+  "archive_exit_code": 0,
+  "archive_markers": {
+    "sorry": 0,
+    "admit": 0,
+    "Admitted": 0,
+    "axiom_declarations": 0
+  },
+  "source_root": "../../../lean",
+  "current_receipt": "build-receipt.json",
+  "sources": {
+    "Witness/Calibration.lean": {
+      "archive_sha256": "d000f0007a06b45089ddb8c1ad4232d943cab5968b93a2a12c0b47a44b7a0109",
+      "file": "NT/StatisticsAndLearning/Interpolation/Calibration.lean",
+      "note_lines": [
+        8
+      ]
+    },
+    "Witness/Cells.lean": {
+      "archive_sha256": "bed794ce7f16188c0508dded5d0e53636b3db0a3f614a5d2e1022ea7136de4d0",
+      "file": "NT/StatisticsAndLearning/Interpolation/Cells.lean"
+    },
+    "Witness/Curve.lean": {
+      "archive_sha256": "8746c37b58c37fd744f056fb25da1218162ad636a28c8ad844feb78374f59ce2",
+      "file": "NT/StatisticsAndLearning/Interpolation/Curve.lean"
+    },
+    "Witness/DataLaw.lean": {
+      "archive_sha256": "f7c27881774625604f893765ec6314f768bdf584778c250e9d943e90076061ae",
+      "file": "NT/StatisticsAndLearning/Interpolation/DataLaw.lean",
+      "note_lines": [
+        5
+      ]
+    },
+    "Witness/Experiment.lean": {
+      "archive_sha256": "25dd62f288866ab6a4571c736fff4ee960f2c449d1c16d0425e04a9bf3a8afd1",
+      "file": "NT/StatisticsAndLearning/Interpolation/Experiment.lean",
+      "note_lines": [
+        7
+      ]
+    },
+    "Witness/FiniteMean.lean": {
+      "archive_sha256": "6c50d661465e76afbb86ec67d35039d9e639d74843bbeb5811afdd5f00b7f46e",
+      "file": "NT/StatisticsAndLearning/Interpolation/FiniteMean.lean"
+    },
+    "Witness/Fractional.lean": {
+      "archive_sha256": "c2cc97f35f5f3601e3d2abba8735ac6c34aabd657105979737148f0a2f0a76bf",
+      "file": "NT/StatisticsAndLearning/Interpolation/Fractional.lean",
+      "note_lines": [
+        8
+      ]
+    },
+    "Witness/Geometry.lean": {
+      "archive_sha256": "df274b329f49ad59c448ede58a185b7db6d22e155f714de970a0d76edfb739b4",
+      "file": "NT/StatisticsAndLearning/Interpolation/Geometry.lean",
+      "note_lines": [
+        6
+      ]
+    },
+    "Witness/MainReversal.lean": {
+      "archive_sha256": "bf1e7a3f58676d444203723fc0d71e25b6faea5a5de6c5093d37ebdbc800a6e3",
+      "file": "NT/StatisticsAndLearning/Interpolation/MainReversal.lean",
+      "note_lines": [
+        8
+      ]
+    },
+    "Witness/Majority.lean": {
+      "archive_sha256": "c7fb27e5ae16777a8515c59a31334ed3ab28b2de0948b2902e26e6061b55a906",
+      "file": "NT/StatisticsAndLearning/Interpolation/Majority.lean"
+    },
+    "Witness/MarkMeasure.lean": {
+      "archive_sha256": "037bb4b6f9c596454cb716d8dc8ca97f391912f038f7487df73c5035d6012904",
+      "file": "NT/StatisticsAndLearning/Interpolation/MarkMeasure.lean"
+    },
+    "Witness/Minority.lean": {
+      "archive_sha256": "3ced5c4e2148b8d7421a37a12b5027559cb9950ea58875fb831792eea7b293df",
+      "file": "NT/StatisticsAndLearning/Interpolation/Minority.lean"
+    },
+    "Witness/Occupancy.lean": {
+      "archive_sha256": "1099547768912dae4e995b1effc8aa297ffba22dc145f1a7aca57b82a64ef0f1",
+      "file": "NT/StatisticsAndLearning/Interpolation/Occupancy.lean"
+    },
+    "Witness/Plateau.lean": {
+      "archive_sha256": "b08d961bc339c6247a9fcdb54448a5138b0fa006e4bf61b5ee2e5082c1689471",
+      "file": "NT/StatisticsAndLearning/Interpolation/Plateau.lean"
+    },
+    "Witness/PoissonLimit.lean": {
+      "archive_sha256": "5907815a7b1f31ce461e9b69417b4085002996d9cda9d4fac2abf6707f8b0f88",
+      "file": "NT/StatisticsAndLearning/Interpolation/PoissonLimit.lean"
+    },
+    "Witness/Precision.lean": {
+      "archive_sha256": "f47b3f043257a83934b19f62fa1dfbdf72ca16b3531d41f004c4f9630ab9e10f",
+      "file": "NT/StatisticsAndLearning/Interpolation/Precision.lean"
+    },
+    "Witness/Realization.lean": {
+      "archive_sha256": "4f55434088c79ac4f51026edfd8b41c9575d81c1e40e8440f4a5b9e8d723e0a5",
+      "file": "NT/StatisticsAndLearning/Interpolation/Realization.lean",
+      "note_lines": [
+        6
+      ]
+    },
+    "Witness/Ridge.lean": {
+      "archive_sha256": "26de874bd315381ef5ebb8384c525bddfd47ec5f09fec128cd5c9944d66ccb11",
+      "file": "NT/StatisticsAndLearning/Interpolation/Ridge.lean",
+      "note_lines": [
+        6
+      ]
+    },
+    "Witness/Test.lean": {
+      "archive_sha256": "f5ca54863d5bf532a03eaa450ee1865e3fcf0e47dcd51171dba40cb4dba10ccd",
+      "file": "NT/StatisticsAndLearning/Interpolation/Test.lean",
+      "note_lines": [
+        7
+      ]
+    },
+    "Witness/Training.lean": {
+      "archive_sha256": "24338a8907f4f7e3380c430b154ee73b6dbf084ab7feb3d13febfc70e2e3ac81",
+      "file": "NT/StatisticsAndLearning/Interpolation/Training.lean",
+      "note_lines": [
+        7
+      ]
+    },
+    "Witness.lean": {
+      "archive_sha256": "929ca77c1016ba3767b2c38ad54fa3fc5629a67d40436b4ace5154844d8db5d3",
+      "file": "NT/StatisticsAndLearning/Interpolation.lean"
+    }
+  }
+}

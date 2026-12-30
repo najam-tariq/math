@@ -1,0 +1,38 @@
+{
+  "number": "057",
+  "declaration": "BasteMatching.conjecture1_numerical_false",
+  "toolchain": "leanprover/lean4:v4.29.1",
+  "archive_build_sha256": "b47188614a2db9ae13bae9a92fd79bb015f1c0ff89b7883cd8dca893ffb08db6",
+  "archive_statement_note_sha256": "a30b907b626f1ae9efc91697266c7ec13b2e2259747dcd212bf5fc778b295374",
+  "archive_exit_code": 0,
+  "archive_markers": {
+    "sorry": 0,
+    "admit": 0,
+    "Admitted": 0,
+    "axiom_declarations": 0
+  },
+  "source_root": "../../../lean",
+  "current_receipt": "build-receipt.json",
+  "sources": {
+    "Witness/Accounting.lean": {
+      "archive_sha256": "0f294ce3d7e9b04550431b9cbc87c8a92a7bbea5859fcba0721a581d7b2e1e91",
+      "file": "NT/GraphTheory/MaximalMatching/Accounting.lean"
+    },
+    "Witness/Graph.lean": {
+      "archive_sha256": "0c198c4709efd7f9d6c1f70b8e5b570be5529b3c64a27ba73ad6bff323df3988",
+      "file": "NT/GraphTheory/MaximalMatching/Graph.lean"
+    },
+    "Witness/Local.lean": {
+      "archive_sha256": "25d50da138a601e8751cadeb37bc946652f3b7f7a351301bca7414a585f43826",
+      "file": "NT/GraphTheory/MaximalMatching/Local.lean"
+    },
+    "Witness/Statement.lean": {
+      "archive_sha256": "9e6719e17d28c21732fa0e8a576633b947065b4ff5051348e17a60be86a0c2be",
+      "file": "NT/GraphTheory/MaximalMatching/Statement.lean"
+    },
+    "Witness.lean": {
+      "archive_sha256": "7d6cd960708230eaaee5c28f1590cf9172e9757b46f0cd9834008829ec296f4b",
+      "file": "NT/GraphTheory/MaximalMatching.lean"
+    }
+  }
+}

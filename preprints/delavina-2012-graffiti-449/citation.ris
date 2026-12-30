@@ -1,0 +1,9 @@
+TY  - UNPB
+AU  - Tariq, Najam
+TI  - Two-independence and cuts in the high-degree core: Graffiti.pc 449
+PY  - 2026
+DA  - 2026/12/03
+AB  - For a vertex set inducing maximum degree at most one, we bound its size by counting edges from selected high-degree vertices to the rest of the graph. The resulting inequality uses the maximum cut of the high-degree core and implies the stated bound in terms of the number of induced edges. We give a formalization of the previously published counting argument and record its attribution.
+KW  - Graph theory
+N1  - Manuscript 068 in najam-tariq/math
+ER  -

@@ -1,0 +1,47 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\hypersetup{unicode=true,
+  pdftitle={Proof summary: The minimum permanent of nonnegative integer matrices of order nine with line sum three},
+  pdfsubject={For nonnegative integer matrices of order nine with line sum three, the minimum permanent is 42.},
+  pdfkeywords={Combinatorics, mathematics, Lean 4}}
+\title{The minimum permanent at order nine}
+\author{}
+\date{Proof summary for manuscript 066}
+\begin{document}
+\maketitle
+
+For a $9\times9$ nonnegative integer matrix with every line sum
+three, an entry counts parallel edges between a row and a column.
+A permutation contributes the product of the chosen edge
+multiplicities. The permanent thus counts perfect matchings with
+multiplicity.
+
+\paragraph{A lower bound must include repeated edges.}
+A search over binary matrices alone cannot establish the minimum
+for nonnegative integer matrices. Row and column symmetries reduce the comparison, and the
+formal proof connects the remaining finite cases to an exact
+permanent calculation. It checks consecutive ranges separately and
+joins them into one interval covering all 302 remaining cases.
+
+\paragraph{Attainment is a separate check.}
+The complete lower bound is $42$. An explicit binary matrix
+satisfies the same row and column constraints and has permanent
+exactly $42$. This proves equality of the two minima in this
+order and line sum. It does not require uniqueness of the minimizing
+matrix or a conclusion at other orders.
+
+\medskip
+\noindent\emph{Source.} \href{../preprints/minc-1983-order-nine/paper.pdf}{The minimum permanent of nonnegative integer matrices of order nine with line sum three}.
+\end{document}

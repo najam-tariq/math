@@ -1,0 +1,64 @@
+{
+  "number": "031",
+  "title": "Absence of Néel order in AKLT lattices of high degree and dimension",
+  "source": "source/main.tex",
+  "pdf": "../paper.pdf",
+  "source_sha256": "2f83ae39dfd768ac06c8ea46807b3fef26d7bdc28261ece684f997c65ca7460d",
+  "pdf_sha256": "d73721c3ca5819324bdd47ea909cd95bb8c3db5746fe025cdaab0f1ac21876a9",
+  "compiler": "Tectonic 0.17.0",
+  "source_reference": "https://projecteuclid.org/journals/communications-in-mathematical-physics/volume-115/issue-3/Valence-bond-ground-states-in-isotropic-quantum-antiferromagnets/cmp/1104161001.pdf#page=29",
+  "locator": "§4.1, printed p. 505, second sentence of the labelled Conjecture after Eq. (4.4)",
+  "evidence": [
+    {
+      "file": "20261205-ten-distinct-papers-aklt-high-degree-disproof.md",
+      "sha256": "b1bc5d034b4d91c235b95652e1e0d428e7580f959c2c84b331fd92fa0b4654a6"
+    },
+    {
+      "file": "20261205-ten-distinct-papers-aklt-admission.md",
+      "sha256": "82fa7a251745960521e59cb3428008a05bbd3235553dc519a6b1bcff3e231398"
+    },
+    {
+      "file": "20261205-ten-distinct-papers-aklt-high-degree-audit.md",
+      "sha256": "1e8df9e7a769ab215123eca41761cc03f28e3c5cc0b5bc934b5d660798541752"
+    }
+  ],
+  "pages": 4,
+  "archive_source_sha256": "5b01a00f0bd4e61d8f88f6b066388b1bf88d169db3c0160c999ef859faa923ff",
+  "archive_pdf_sha256": "e7e572899036b8e688ef2f47821cf5bcb6901aef0b3368992c44a5fed8c6945c",
+  "proof_summary": {
+    "source": "../../../reasoning_traces/decorated-lattice.tex",
+    "source_sha256": "cede3e31487dd7033307aa420a6e1d2ba6499d804f48394d66420f08f923c13d",
+    "pdf": "../../../reasoning_traces/decorated-lattice.pdf",
+    "pdf_sha256": "8d793575c804e3c256951ac3aa6ea28881b016ef211c6289ccef648b1bf3eb25",
+    "research_record": "../evidence/20261205-ten-distinct-papers-aklt-high-degree-disproof.md",
+    "declaration": "AKLT.aklt_high_degree_no_neel_counterexamples"
+  },
+  "proof_sources": {
+    "file": "proof-sources.json",
+    "sha256": "68d6ee40626941fa029aa57547e26f7aa373e869364af70880039bc97b8bc2ce",
+    "count": 105
+  },
+  "authors": [
+    "Najam Tariq"
+  ],
+  "subject": "Mathematical physics",
+  "abstract": "We construct connected periodic bipartite lattices with arbitrarily high dimension and coordination number on which the stated AKLT model lacks Néel order. Replacing each coarse bond by a chain of regular pieces weakens transmission between cells without lowering the common degree. A coherent-state calculation controls correlations for frustration-free states. A separate estimate excludes squared macroscopic order for general algebraic ground states.",
+  "question": "Does sufficiently large lattice dimension and coordination number force Néel order in the stated AKLT model?",
+  "outcome": "Néel order can fail at arbitrarily large dimension and degree.",
+  "result_type": "Counterexample",
+  "source_name": "Affleck, Kennedy, Lieb and Tasaki (1988), Section 4.1",
+  "citations": {
+    "citation.bib": "5f86e28317588f74edd71ff5c4531ef796a4ef89dc8796892e73ff0a2b94bdb1",
+    "citation.ris": "34b325ed7472c4154c8937ea6d5f55fadf34a3eb2dd0900721f07057ca75ac5f"
+  },
+  "proof_date": "2026-12-05",
+  "date_record": {
+    "date": "2026-12-05",
+    "basis": "recorded proof edit",
+    "source": "../evidence/20261205-ten-distinct-papers-aklt-high-degree-disproof.md",
+    "note": "Dated proof manuscript.",
+    "record_timestamp": "2026-12-05T08:31:22-08:00",
+    "scope": "Historical record of the argument, not a publication date or an independent timestamp certification."
+  },
+  "coverage": "full-result"
+}

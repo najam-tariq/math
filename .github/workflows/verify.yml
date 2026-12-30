@@ -1,0 +1,22 @@
+name: Check manuscript collection
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  integrity:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Check files, links, manifests and proof inventory
+        run: python3 -B lean/verify.py
+      - name: Reproduce the almost simple group tables
+        working-directory: lean/Classified
+        run: |
+          python3 -B generate_projective_residual.py
+          python3 -B generate_unitary_residual.py
+          python3 -B generate_quadratic_residual.py

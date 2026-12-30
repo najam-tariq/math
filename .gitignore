@@ -1,0 +1,13 @@
+# Reproducible inputs and lightweight build receipts belong in Git.
+.DS_Store
+**/.lake/
+__pycache__/
+*.pyc
+.venv/
+*.olean
+*.ilean
+*.log
+*.aux
+*.synctex.gz
+*.fls
+*.fdb_latexmk

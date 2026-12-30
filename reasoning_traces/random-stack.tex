@@ -1,0 +1,48 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\hypersetup{unicode=true,
+  pdftitle={Proof summary: Saturation, number variance and periodic rigidity in a four-dimensional packing},
+  pdfsubject={Local strict jamming holds in every periodic supercell of the stack.},
+  pdfkeywords={Discrete geometry, mathematics, Lean 4}}
+\title{Rigid layers with random spacing}
+\author{}
+\date{Proof summary for manuscript 042}
+\begin{document}
+\maketitle
+
+At each height place a translate of the even-coordinate-sum lattice
+$D_3$ in $\mathbb R^3$. Two interlocks are possible. Shifting by
+$(1,0,0)$ permits vertical gap one, and shifting by
+$(1/2,1/2,1/2)$ permits gap $\sqrt5/2$. Both choices preserve the
+required contacts for balls of diameter $\sqrt2$.
+
+\paragraph{Local constraints.}
+The contact inequalities control motions within a layer, relative
+motion between layers, and changes of the periodic cell. Saturation
+is checked geometrically. The rigidity statement applies to every
+periodic word and every finite-index repeat. It does not establish
+global strict jamming for an infinite aperiodic realization.
+
+\paragraph{Counting centers.}
+Use the equilibrium renewal law on the two gaps. Changing a single
+gap near the middle of a ball of radius $R$ translates all subsequent
+layers. The resulting change in the conditional expected count is
+of order $R^3$. There are order $R$ independent such gaps. The
+orthogonality of their centered conditional expectations gives the
+variance lower bound $cR^7$.
+
+\medskip
+\noindent\emph{Source.} \href{../preprints/torquato-stillinger-2003-mixed-four-dimensional-stack/paper.pdf}{Saturation, number variance and periodic rigidity in a four-dimensional packing}.
+\end{document}

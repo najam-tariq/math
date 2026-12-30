@@ -1,0 +1,80 @@
+{
+  "number": "012",
+  "title": "Positive definite matrix coefficients and a Hurwitz-unstable determinant",
+  "source": "source/main.tex",
+  "pdf": "../paper.pdf",
+  "source_sha256": "dfbb6b5cb381fe93c0a21e923e1c90ac26ae92ebbfd2c34c30a84b296b048913",
+  "pdf_sha256": "d6a1cf35c102801ed2636762201f3c7812246a477ecf74dcdc0a5bf02788597d",
+  "compiler": "Tectonic 0.17.0",
+  "source_reference": "https://arxiv.org/abs/math/0612833",
+  "locator": "arXiv v1, Question 213; v2, Question 193, printed p. 742",
+  "evidence": [
+    {
+      "file": "counterexample.md",
+      "sha256": "b6eed38d553d7af172dffde612f1f40bdc722fe6ccc2f4e962fc060ff5d86348",
+      "archive_digest": "aaa6a533c67cc8820d0ff23ad31bcde82c8c2c6e20a18657e55bdbc0c28dffd0"
+    },
+    {
+      "file": "source-and-prior-art.md",
+      "sha256": "ef9b4e765b71292c0f76a793201de1c7a80e1a8a7513d8260de7ea9484be6975",
+      "archive_digest": "193893295bd0737222c0e533ecd80348e4242efa4f116261a08dec1380397081"
+    },
+    {
+      "file": "lean-verification.json",
+      "sha256": "0f83599ac421e02d1a0d714b13f4db9f968e405ea93e45ac11edf4f71cfc1781",
+      "archive_digest": "c68f444d139a90efc0e3c8cd9e183594c3d27d2f01189c69480f260aa61f2b63"
+    },
+    {
+      "file": "citation-receipt.json",
+      "sha256": "504befa3883353825414c151013e63dd0596d0f13286bc20cd99f396a64def5c"
+    },
+    {
+      "file": "FiskMatrixSum.lean",
+      "sha256": "9d68c710b9d8236ef5b12d7ec2a43ae61793f6faea65147968c247a514d5523d"
+    },
+    {
+      "file": "source-edition.json",
+      "sha256": "7754edcccf056991519de6ef0916f2970d5ef68914331b7796dd8f17bf146407",
+      "description": "Edition and page of the original work"
+    }
+  ],
+  "pages": 2,
+  "archive_source_sha256": "9d001f7b5fa2f952bfce6d1ba2f0fff0d964106998f48c6d0df919dd3386b5bf",
+  "archive_pdf_sha256": "ba71be2afcd0f3afa982c90069c37d99c90c3a45d127f2ede3336ddcac60133a",
+  "proof_summary": {
+    "source": "../../../reasoning_traces/matrix-polynomial.tex",
+    "source_sha256": "ec6b92891efbfe266c3b6f86adfda97d744c3279ac3709d11c7881f414b7c67d",
+    "pdf": "../../../reasoning_traces/matrix-polynomial.pdf",
+    "pdf_sha256": "00fdda69f2497db7705ca20aa0546f33bf8fb4050296cdaa668c7dfb92f4300a",
+    "research_record": "../evidence/counterexample.md",
+    "declaration": "FiskMatrixSum.question213_false"
+  },
+  "proof_sources": {
+    "file": "proof-sources.json",
+    "sha256": "c82ffa3da37f7b1a40e610cc543b5736c058d22aa092ddc28577a91b558a6432",
+    "count": 3
+  },
+  "authors": [
+    "Najam Tariq"
+  ],
+  "subject": "Polynomial theory",
+  "abstract": "We form a matrix polynomial from two noncommuting positive definite matrices and two real-rooted cubics with positive coefficients. Its determinant factors into two explicit scalar cubics. One factor contains a quadratic with both roots of real part one. Thus the input hypotheses in Fisk’s matrix-polynomial question do not prevent a zero in the open right half-plane.",
+  "question": "Is the determinant of a sum of positive definite matrices weighted by real-rooted polynomials with positive coefficients Hurwitz stable?",
+  "outcome": "The determinant can vanish in the right half-plane.",
+  "result_type": "Counterexample",
+  "source_name": "Steve Fisk, Question 213 (2006) and Question 193 (2008)",
+  "citations": {
+    "citation.bib": "c5c1815b6529ec298fd966b68a292d1b2907d89763bd4852ad6ac225d13a4e7f",
+    "citation.ris": "d5d572ef4a53f32bf07f7593ce63e3a959a4a50012ac06aa5b096a77ed62c515"
+  },
+  "proof_date": "2026-12-04",
+  "date_record": {
+    "date": "2026-12-04",
+    "basis": "recorded proof edit",
+    "source": "../evidence/counterexample.md",
+    "note": "Dated proof manuscript.",
+    "record_timestamp": "2026-12-04T05:21:33-08:00",
+    "scope": "Historical record of the argument, not a publication date or an independent timestamp certification."
+  },
+  "coverage": "full-result"
+}

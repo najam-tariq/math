@@ -1,0 +1,70 @@
+{
+  "number": "025",
+  "title": "A counterexample to the Mumford–Shah gradient threshold for cracks",
+  "source": "source/main.tex",
+  "pdf": "../paper.pdf",
+  "source_sha256": "2793b344171412a02706b8e468edd8fcd5bd1f5e141fe196410935902e1fce4d",
+  "pdf_sha256": "176a31d4c23bd58a31e70e9e95b75a3ed15071095f06dfacf88a175b00615410",
+  "compiler": "Tectonic 0.17.0",
+  "source_reference": "https://www.dam.brown.edu/people/mumford/vision/papers/1989c--Mumford-Shah-Wiley.pdf#page=65",
+  "locator": "§7, p. 641, predictive support clause in the paragraph after Figure 23; ν∞=μν/2 from §6",
+  "evidence": [
+    {
+      "file": "20261205-ten-distinct-papers-mumford-shah-support-disproof.md",
+      "sha256": "4731112f31c62ff634d3b9b06c1936da9a6d463252ac22e9d626d9d81d329df4"
+    },
+    {
+      "file": "20261205-ten-distinct-papers-mumford-shah-admission.md",
+      "sha256": "213ebef302cd70a88f44e80b64bb977527945e735e44f727cfc242d7d0e43903",
+      "archive_digest": "ddd90db4ec2019dbc616a17ffdc1946fbb909374233ad4ba7f246297b15d4277"
+    },
+    {
+      "file": "20261205-ten-distinct-papers-mumford-shah-support-prior-art.md",
+      "sha256": "2e2d0102389ebc317eb06cebf90ec2ed9f4d05ce79de9bc804536ca15918d15a",
+      "archive_digest": "20e2ff8a4187b497b51292d42805432bc4f2dbc1bf97fbe3cdc11e12a0eaad9b"
+    },
+    {
+      "file": "20261205-ten-distinct-papers-mumford-shah-strip-test.md",
+      "sha256": "62d70dfcee4cb86c1f7d38e69c01400a00e2113bb3271e4342f9c94e9fd36165"
+    }
+  ],
+  "pages": 5,
+  "archive_source_sha256": "91ba59c4185d82143699dc4f4e8068f1fccbfef799d4bbbd94100edf68d153dd",
+  "archive_pdf_sha256": "aebb296c95ea461738a8f8b1cbd2fad627055de13b2e93f07004ef20532385b9",
+  "proof_summary": {
+    "source": "../../../reasoning_traces/crack-support.tex",
+    "source_sha256": "e039f301b46a18edafc72d9c87dbad6332977d850f4318fafc263ff0fff4d866",
+    "pdf": "../../../reasoning_traces/crack-support.pdf",
+    "pdf_sha256": "56d10f3b1b39a31a97695e5d2442d2972712e33414ea454b7093dc6fa292141b",
+    "research_record": "../evidence/20261205-ten-distinct-papers-mumford-shah-support-disproof.md",
+    "declaration": "MumfordShah.fixed_smooth_archived_counterexample"
+  },
+  "proof_sources": {
+    "file": "proof-sources.json",
+    "sha256": "0f97ebd125f4f86b8716c599fdacdc678a1617fd3d38d7eb27829d108a255a21",
+    "count": 66
+  },
+  "authors": [
+    "Najam Tariq"
+  ],
+  "subject": "Analysis",
+  "abstract": "One fixed smooth datum on the unit square contradicts the proposed location rule for optimal cracks at large finite fidelity. On a sequence of dyadic scales, constraining cracks to the predicted region raises the energy infimum strictly. Slice estimates detect the cost of avoiding a narrow notch, and a planar replacement realizes the improvement. The comparison does not assume the existence of a minimizing pair.",
+  "question": "Can an optimal crack be confined to the region where the squared gradient of the given datum is above the proposed threshold?",
+  "outcome": "Imposing the gradient threshold can raise the energy infimum.",
+  "result_type": "Counterexample",
+  "source_name": "Mumford and Shah (1989), Section 7",
+  "citations": {
+    "citation.bib": "58d566121384f156e6a19f0f72d79055cd34f3f14b49ea7af6432f061d469d86",
+    "citation.ris": "acb74238100b448dd372a71ac5a1ea113ec234175f51efb722f9dba8fc88ccff"
+  },
+  "proof_date": "2026-12-05",
+  "date_record": {
+    "date": "2026-12-05",
+    "basis": "recorded proof edit",
+    "source": "../evidence/20261205-ten-distinct-papers-mumford-shah-support-disproof.md",
+    "note": "Dated proof manuscript.",
+    "record_timestamp": "2026-12-05T02:46:04-08:00",
+    "scope": "Historical record of the argument, not a publication date or an independent timestamp certification."
+  },
+  "coverage": "full-result"
+}

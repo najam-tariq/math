@@ -1,0 +1,76 @@
+{
+  "number": "045",
+  "title": "Failure of a Gaussian information window for generalized baker maps",
+  "source": "source/main.tex",
+  "pdf": "../paper.pdf",
+  "source_sha256": "be42542d1a6c97b9e4439413c0512f38dc59599c316841aa748993ab220f611e",
+  "pdf_sha256": "6da7bc7b11763ab3013117ab0ba39455a56948ca8acc212c41b19e02740f9d62",
+  "compiler": "Tectonic 0.17.0",
+  "source_reference": "https://doi.org/10.1016/0167-2789(83)90125-2",
+  "locator": "Printed p. 170, Conjecture 4; relative Gaussian approximation of Eqs. (26)–(28), printed p. 169",
+  "evidence": [
+    {
+      "file": "20261205-phase-c-harder-ten-foy-gaussian-window-disproof.md",
+      "sha256": "f90d2102a90bc2781f216293a784501c8507324d74ddcb0a02f11a338914f131"
+    },
+    {
+      "file": "20261205-phase-c-harder-ten-foy-gaussian-window-admission.md",
+      "sha256": "da0be7d45b85673edb467641f1f1252b6093a00938ec6b5c6f4c03e66a808a46"
+    },
+    {
+      "file": "20261205-phase-c-harder-ten-foy-gaussian-window-audit.md",
+      "sha256": "083214791e1f4f2d71e470ad6f493b7b61f0e822a4bea6deee8cbd5246229dac"
+    },
+    {
+      "file": "20261205-phase-c-harder-ten-farmer-ott-yorke-smooth-solenoid.md",
+      "sha256": "d6b2e55a15cfd7dbeda6714fe096e90f626eaadd2e591b0fdc67d095d39e52bf"
+    },
+    {
+      "file": "20261204-new-1001-farmer-ott-yorke-source.md",
+      "sha256": "2b1b7b71139900689e2f8eb272fe9a8c32e8a81a154da88c3b7d62f772eb3c6f"
+    },
+    {
+      "file": "20261204-new-1001-farmer-ott-yorke-renewal-baker.md",
+      "sha256": "0ea58ffe636ffbe515fcdba3ce7ca9fe179189910301bcd86a089651b508357d"
+    }
+  ],
+  "pages": 4,
+  "archive_source_sha256": "c7f43fa5010cf25dd6f16b89225984784177c1dd8796b9656b00de258f3b9861",
+  "archive_pdf_sha256": "561e973aacf7f5c6c466c53b47df7e3f7728d6990d475614ceca26e2a0e8898a",
+  "proof_summary": {
+    "source": "../../../reasoning_traces/gaussian-window.tex",
+    "source_sha256": "7132a053c5cf5bebe7c27c74406c9959bd3728c4a57b404ca84df98f646633c4",
+    "pdf": "../../../reasoning_traces/gaussian-window.pdf",
+    "pdf_sha256": "ecdeaa875d97ea2044e45e0857c0aac2f1f5a91fa1a265cebd4418ed550fc49a",
+    "research_record": "../evidence/20261205-phase-c-harder-ten-foy-gaussian-window-disproof.md",
+    "declaration": "FOY.geometric_conjecture4_counterexample"
+  },
+  "proof_sources": {
+    "file": "proof-sources.json",
+    "sha256": "693e069c986308adad2357520a35a7c5745bebb918b2e604384b619a6eb69c67",
+    "count": 55
+  },
+  "authors": [
+    "Najam Tariq"
+  ],
+  "subject": "Dynamical systems",
+  "abstract": "We compare information in actual square-grid cells with the Gaussian approximation proposed by Farmer, Ott and Yorke. Stopping cylinders control the discretization error for generalized baker maps. A cubic discrepancy in the rate function produces a bin inside the stipulated window whose probability is much larger than the prediction, even using the grid’s actual mean and variance. The result concerns relative error, rather than weak convergence.",
+  "question": "Does a Gaussian with the grid’s measured mean and variance give the predicted relative probabilities throughout the proposed window?",
+  "outcome": "A bin inside the proposed window exceeds the Gaussian estimate.",
+  "result_type": "Counterexample",
+  "source_name": "Farmer, Ott and Yorke (1983), Conjecture 4",
+  "citations": {
+    "citation.bib": "65ef8e36aa75c701e62ae8810cb187c956ec31d6806a243b164dbc3661442f98",
+    "citation.ris": "cdc0bd0f433da50329b4d8695ac3b7b4da9ca3788389ec602ea62148bf42bd9a"
+  },
+  "proof_date": "2026-12-05",
+  "date_record": {
+    "date": "2026-12-05",
+    "basis": "recorded proof edit",
+    "source": "../evidence/20261205-phase-c-harder-ten-foy-gaussian-window-disproof.md",
+    "note": "Dated proof manuscript.",
+    "record_timestamp": "2026-12-05T21:39:39-08:00",
+    "scope": "Historical record of the argument, not a publication date or an independent timestamp certification."
+  },
+  "coverage": "full-result"
+}

@@ -1,0 +1,9 @@
+TY  - UNPB
+AU  - Tariq, Najam
+TI  - Fixed-fraction cut estimates do not control the largest cut below half
+PY  - 2026
+DA  - 2026/12/09
+AB  - For every fixed fraction strictly below one half, a monotone error profile can eventually vanish on all smaller cuts and still equal one on the largest permitted cut at every size. A threshold at one site below half gives an explicit example. This separates two quantifier orders used in scrambling estimates. The construction concerns error profiles and does not by itself assert a physical scrambling law.
+KW  - Quantum information
+N1  - Manuscript 051 in najam-tariq/math
+ER  -

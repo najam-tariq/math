@@ -1,0 +1,74 @@
+{
+  "number": "002",
+  "title": "A symplectic counterexample to Knutson–Tao saturation",
+  "source": "source/main.tex",
+  "pdf": "../paper.pdf",
+  "source_sha256": "853995bdd11bfe21d0992f4a0220d89ad1469a2719a68ad7d4474612ec803b01",
+  "pdf_sha256": "4704b4acf300a712e91185c3aa8ddc08be5897793a86a98139440796f6ddf12b",
+  "compiler": "Tectonic 0.17.0",
+  "source_reference": "https://doi.org/10.1090/S0894-0347-99-00299-4",
+  "locator": "§7, Conjecture",
+  "evidence": [
+    {
+      "file": "20261204-knutson-tao-sp8-counterexample.md",
+      "sha256": "f329aa131e7c21fa1e6e4491244efdce31ffa7900cfa593613155c760d0ba674"
+    },
+    {
+      "file": "20261204-knutson-tao-other-groups-source.md",
+      "sha256": "77f4eba2e32239b4ebc2c2c5eba1583593824ca02757b0be0792f36148f032bf"
+    },
+    {
+      "file": "20261204-knutson-tao-sp8-prior-art.md",
+      "sha256": "1e4cda95c47bcdee034b3e253404bf7ccbab7c5ca71c8055b978eb059954e0be"
+    },
+    {
+      "file": "20261204-knutson-tao-citation.json",
+      "sha256": "1c2a284b96c09f583a844848008629aed367ca41c8c4c59bfee42017507d85f9"
+    },
+    {
+      "file": "20261204-knutson-tao-rank-two-and-symplectic.md",
+      "sha256": "e05112c83866d16732a26c53c55efc546e5d5af8c5d4621cf131de94fcd72155",
+      "description": "Why the smaller examples fail the hypothesis"
+    }
+  ],
+  "pages": 2,
+  "archive_source_sha256": "fcb3c4e3a7e9b73c895bf2a5823b0a5731a85d19ae7af38110a9418773df7f21",
+  "archive_pdf_sha256": "a52450ff78e6f635c68d7b28fd9209959701fd94b61eebeda2d8ae836d8b8dde",
+  "proof_summary": {
+    "source": "../../../reasoning_traces/symplectic-saturation.tex",
+    "source_sha256": "8186d0aefa9070afedf29f026992b71bc84ec7a51080c4027ad9a94ad177cdd0",
+    "pdf": "../../../reasoning_traces/symplectic-saturation.pdf",
+    "pdf_sha256": "bd9d5c0178810a509762b223a2ae5ac93a9dd2a146970a1017f826e36461476c",
+    "research_record": "../evidence/20261204-knutson-tao-sp8-counterexample.md",
+    "declaration": "KTSymplectic.not_source_saturation"
+  },
+  "proof_sources": {
+    "file": "proof-sources.json",
+    "sha256": "a29e6e6db535eec63e72f0f21649ff0a0337d79ca96531a2da6a7914e1eb18d4",
+    "count": 9
+  },
+  "authors": [
+    "Najam Tariq"
+  ],
+  "subject": "Representation theory",
+  "abstract": "We give three dominant weights for the complex symplectic group Sp(8) whose tensor product has no invariant vector before scaling and a one-dimensional invariant space after doubling. The sum of the weights meets the semisimple-centralizer condition in the conjecture of Knutson and Tao. We check this condition on the torus and evaluate the two multiplicities using signed character sums.",
+  "question": "Under the semisimple-centralizer condition, does an invariant at a positive integral scale force an invariant at scale one?",
+  "outcome": "Doubling the weights changes the invariant dimension from zero to one.",
+  "result_type": "Counterexample",
+  "source_name": "Knutson and Tao (1999), Section 7",
+  "citations": {
+    "citation.bib": "0e7fce0ce09609c61dfcad06c36151ab568e39abe76cf46dcbc0c4827a73bb47",
+    "citation.ris": "089cf5533446b316558d58e2b56cf4c4c22d4ec21472805019afe306d49cbb10"
+  },
+  "proof_date": "2026-12-04",
+  "date_record": {
+    "date": "2026-12-04",
+    "basis": "recorded proof edit",
+    "source": "../evidence/20261204-knutson-tao-sp8-counterexample.md",
+    "note": "Dated proof manuscript.",
+    "record_timestamp": "2026-12-04T15:40:12-08:00",
+    "scope": "Historical record of the argument, not a publication date or an independent timestamp certification."
+  },
+  "external_hypotheses": "The semisimple centralizer criterion and the highest-weight multiplicity model, including the Weyl and Kostant formulas and complete reducibility.",
+  "coverage": "conditional"
+}

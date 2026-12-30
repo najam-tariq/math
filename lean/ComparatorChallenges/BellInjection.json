@@ -1,0 +1,14 @@
+{
+  "challenge_module": "ComparatorChallenges.BellInjection",
+  "solution_module": "NT.QuantumInformation.BellInjection.AppendedInputScrambling",
+  "theorem_names": [
+    "FastScramblers.appendedInput_below_log_bound"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

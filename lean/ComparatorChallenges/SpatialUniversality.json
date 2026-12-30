@@ -1,0 +1,14 @@
+{
+  "challenge_module": "ComparatorChallenges.SpatialUniversality",
+  "solution_module": "NT.DynamicalSystems.SpatialUniversality.SpatialObstruction",
+  "theorem_names": [
+    "FeigenbaumSpatial.spatial_obstruction"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

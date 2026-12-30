@@ -1,0 +1,50 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\hypersetup{unicode=true,
+  pdftitle={Proof summary: An aperiodic basin crisis with no autonomous proper coordinate subsystem},
+  pdfsubject={No proper coordinate subsystem is autonomous, and the critical core has no irrational rotation factor.},
+  pdfkeywords={Dynamical systems, mathematics, Lean 4}}
+\title{Contact along an aperiodic circle}
+\author{}
+\date{Proof summary for manuscript 043}
+\begin{document}
+\maketitle
+
+The construction separates three properties of a crisis: the
+precritical set must describe typical orbits, its first contact
+must lie on the basin boundary, and crossing that boundary must
+actually remove the upper attractor from observation.
+
+\paragraph{Before contact.}
+Two branches reach the stable manifold of the same point. Transport
+along long expanding plaques identifies a common physical basin,
+giving the same forward limit for almost every point in an open
+trapping neighborhood. Recurrent dense motion and an expanding
+tangent are both checked there.
+
+\paragraph{At and after contact.}
+The critical support meets the frontier along an aperiodic rotating
+circle. An interior fixed point prevents this motion from extending
+to an irrational rotation factor of the entire critical core.
+Above the contact, almost every point in the physical window
+eventually stays in the low band.
+
+Every nonempty proper coordinate subset depends on an omitted input.
+Neither this coupling nor the absence of a global irrational rotation
+factor excludes symmetry in general.
+
+\medskip
+\noindent\emph{Source.} \href{../preprints/grebogi-ott-yorke-1982-fully-coupled-aperiodic-basin-loss/paper.pdf}{An aperiodic basin crisis with no autonomous proper coordinate subsystem}.
+\end{document}

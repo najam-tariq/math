@@ -1,0 +1,48 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\hypersetup{unicode=true,
+  pdftitle={Proof summary: A counterexample to the stable degree bound for permutation polytopes},
+  pdfsubject={Dimension 29 can require permutation degree 60.},
+  pdfkeywords={Representation theory, mathematics, Lean 4}}
+\title{Counting the orbits forced by character support}
+\author{}
+\date{Proof summary for manuscript 053}
+\begin{document}
+\maketitle
+
+For the smaller example use the abelian group
+$\mathbb F_2^4\times\mathbb F_3^2$. In its dual take
+\[
+ X=\{e_1,e_2,e_3,e_4,e_1+e_2+e_3\}
+\]
+and the two ternary coordinate lines $L_1,L_2$. The support is
+$(\{0\}\cup X)\times(L_1\cup L_2)$. There are thirty characters
+including the trivial one, giving affine dimension $29$.
+
+\paragraph{Why ten orbits are needed.}
+The support of a transitive constituent is a subgroup. Its binary
+projection cannot contain two distinct elements of $X$, since
+their sum is a nonzero vector of even parity. Its ternary projection
+cannot use both lines. A mixed character generates an order-six
+subgroup. Thus every pair $(x,L_j)$ demands a separate orbit
+of size at least six.
+
+Ten such orbits realize the support. Preserving the nontrivial
+characters therefore requires degree at least $60>2\cdot29$.
+The prime-product extension in the paper makes the ratio unbounded.
+
+\medskip
+\noindent\emph{Source.} \href{../preprints/baumeister-haase-nill-paffenholz-2007-permutation-polytopes/paper.pdf}{A counterexample to the stable degree bound for permutation polytopes}.
+\end{document}

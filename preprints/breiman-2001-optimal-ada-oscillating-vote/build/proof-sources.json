@@ -1,0 +1,74 @@
+{
+  "number": "030",
+  "declaration": "Breiman.breiman_counterexample",
+  "toolchain": "leanprover/lean4:v4.29.1",
+  "archive_build_sha256": "83f968106f009499c3002a9bce0312524c8c67f9c38dadfdecfd082b3b7c9f3b",
+  "archive_statement_note_sha256": "60b4e66fccf1116cb3e1edecc37f56cfcf2c6263707c8898cb9e01439d6b192c",
+  "archive_exit_code": 0,
+  "archive_markers": {
+    "sorry": 0,
+    "admit": 0,
+    "Admitted": 0,
+    "axiom_declarations": 0
+  },
+  "source_root": "../../../lean",
+  "current_receipt": "build-receipt.json",
+  "sources": {
+    "Witness/AdaBoost.lean": {
+      "archive_sha256": "53c18201e59ccaf771fc04f80880d91bf6e5d5df20ce09c4b804a1f139770c73",
+      "file": "NT/StatisticsAndLearning/AdaBoost/AdaBoost.lean"
+    },
+    "Witness/Approximation.lean": {
+      "archive_sha256": "93ae0f27b5bb67ed265b9cc7fdd885ab155edcb1c6b62ff594ac2cb65cd4e346",
+      "file": "NT/StatisticsAndLearning/AdaBoost/Approximation.lean"
+    },
+    "Witness/Boundary.lean": {
+      "archive_sha256": "55f97d007b0693a2fa186544fd311039c376b4dd86e32c2d8726f411a87a39aa",
+      "file": "NT/StatisticsAndLearning/AdaBoost/Boundary.lean"
+    },
+    "Witness/Clock.lean": {
+      "archive_sha256": "37d494aea947998a05d43381e38e1b5897c531cbae4e51343cb9301ddad02f83",
+      "file": "NT/StatisticsAndLearning/AdaBoost/Clock.lean"
+    },
+    "Witness/Empirical.lean": {
+      "archive_sha256": "d427d9016a4ecd247b35bf96f028d3336cf509222b54a9098a2296c59d1b36b8",
+      "file": "NT/StatisticsAndLearning/AdaBoost/Empirical.lean"
+    },
+    "Witness/Factor.lean": {
+      "archive_sha256": "1e9ac33e21d23a8ca9a38fc3d0b89ed36aacabe733de3e7cf69f8f0f8bbab91f",
+      "file": "NT/StatisticsAndLearning/AdaBoost/Factor.lean"
+    },
+    "Witness/Frequency.lean": {
+      "archive_sha256": "2aafbfd180fe45bdad90f938650f7090050fd6d89a3d4f7333fc6405a1df6190",
+      "file": "NT/StatisticsAndLearning/AdaBoost/Frequency.lean"
+    },
+    "Witness/LocalOrbit.lean": {
+      "archive_sha256": "686875f1cb4987f756feff425746377cd8a1328e8b40e25e273f5f3dcccadfc6",
+      "file": "NT/StatisticsAndLearning/AdaBoost/LocalOrbit.lean"
+    },
+    "Witness/NoWeakConvergence.lean": {
+      "archive_sha256": "c18372eaa227a37e03611a4a3039eb9fd6c8686900da5b1527180999995c49ff",
+      "file": "NT/StatisticsAndLearning/AdaBoost/NoWeakConvergence.lean"
+    },
+    "Witness/Statement.lean": {
+      "archive_sha256": "ef50d5397d59f0087520cfa9eff6f4ceabd01f9585c8c227eee257797f74cace",
+      "file": "NT/StatisticsAndLearning/AdaBoost/Statement.lean"
+    },
+    "Witness/Stumps.lean": {
+      "archive_sha256": "224763658f083fc739d232b4ca7a5995140d00fb75a6a72728f1a4003b87c157",
+      "file": "NT/StatisticsAndLearning/AdaBoost/Stumps.lean"
+    },
+    "Witness/Vote.lean": {
+      "archive_sha256": "1c23aec99cf70cf8f247ac9319e4d8cc4e540c1b9a49710b71e1b191774eff21",
+      "file": "NT/StatisticsAndLearning/AdaBoost/Vote.lean"
+    },
+    "Witness/WeakLimit.lean": {
+      "archive_sha256": "016c235f350dd2d6ac4ff70f826c218196e30b80aade39511985d8b7845ba349",
+      "file": "NT/StatisticsAndLearning/AdaBoost/WeakLimit.lean"
+    },
+    "Witness.lean": {
+      "archive_sha256": "9451ab97bfa7c807d48bf7a41fa39ff4cd66a18d93ff4bc4a2958337449ffdbf",
+      "file": "NT/StatisticsAndLearning/AdaBoost.lean"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+import Lean.Replay
+
+/- Replay a Lean 4.36 module's complete declarations on exactly its declared
+imports. The driver uses the normal module-system import visibility; unlike
+a transitive private import this fits a modular CFSG installation. Compare
+LeanChecker.lean (Kim Morrison and Sebastian Ullrich, Apache 2.0) and Lean.Replay.
+Run a fresh process for each target; this file is not part of the proof. -/
+open Lean
+
+def main (args : List String) : IO Unit := do
+  initSearchPath (← findSysroot)
+  let [target] := args | throw (.userError "expected one module name")
+  let file ← findOLean target.toName
+  let parts ← readModuleDataParts #[file, OLeanLevel.server.adjustFileName file,
+    OLeanLevel.private.adjustFileName file]
+  let some (body, _) := parts.back? | throw (.userError "no module data")
+  unless parts.size == 3 && body.isModule && body.constants.size == body.constNames.size do
+    throw (.userError "incomplete module")
+  let mut decls : Std.HashMap Name ConstantInfo := {}
+  let mut proofs := 0
+  for ci in body.constants do
+    if ci.isAxiom then throw (.userError s!"axiom in target: {ci.name}")
+    if ci.isTheorem then proofs := proofs + 1
+    decls := decls.insert ci.name ci
+  if decls.size != body.constants.size then throw (.userError "duplicate declaration")
+  if target == "Bridge.Main" then
+    for n in [`HS.AlmostSimple.restricted, `HS.AlmostSimple.finite_almost_simple_partition] do
+      let some (.thmInfo _) := decls[n]? | throw (.userError s!"missing proof: {n}")
+  let some (pub, _) := parts[0]? | throw (.userError "no public interface")
+  let env ← importModules pub.imports {} (trustLevel := 0) (level := .exported)
+  let result ← env.toKernelEnv.replay decls
+  let mut nonlogical := 0
+  for ci in body.constants do
+    if ci.isUnsafe || ci.isPartial then
+      if ci.isTheorem then throw (.userError s!"excluded theorem {ci.name}")
+      nonlogical := nonlogical + 1
+    else
+      unless (result.find? ci.name).isSome do throw (.userError s!"not replayed: {ci.name}")
+  IO.println s!"PASS {target} {decls.size - nonlogical} {proofs} {nonlogical}"

@@ -1,0 +1,14 @@
+{
+  "challenge_module": "ComparatorChallenges.DeletionOrdering",
+  "solution_module": "NT.NetworkScience.DeletionOrdering.SampledExactReversal",
+  "theorem_names": [
+    "Newman.Pairing.sampled_exact_reversal"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

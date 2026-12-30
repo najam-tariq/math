@@ -1,0 +1,9 @@
+TY  - UNPB
+AU  - Tariq, Najam
+TI  - Stable synchronization with unbounded linear stress on degree-three graphs
+PY  - 2026
+DA  - 2026/12/05
+AB  - We construct unweighted networks of maximum degree three with bounded frequencies and stable cohesive synchronized states whose linear stress grows as the square root of the network size. Repeated phase drops cancel while their sine flows accumulate. On the same graph another frequency vector has exactly the same linear score but no synchronized state. The score alone cannot supply an exact threshold.
+KW  - Network science
+N1  - Manuscript 032 in najam-tariq/math
+ER  -

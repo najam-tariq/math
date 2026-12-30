@@ -1,0 +1,9 @@
+TY  - UNPB
+AU  - Tariq, Najam
+TI  - A counterexample to the stable degree bound for permutation polytopes
+PY  - 2026
+DA  - 2026/12/03
+AB  - We construct a permutation polytope of dimension 29 such that every stably equivalent action of the same group has degree at least 60. We determine its character support and count the transitive orbits that any competing action must contain. The construction violates the proposed bound of twice the dimension. A family indexed by products of primes excludes every universal constant multiple.
+KW  - Representation theory
+N1  - Manuscript 053 in najam-tariq/math
+ER  -

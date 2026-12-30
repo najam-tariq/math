@@ -1,0 +1,8923 @@
+{
+ "Erdos274.Step4.herzog_schonheim_of_solvable": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.AtlasRow.all_sporadic": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.AtlasRow.arithmetic": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.AtlasRow.checked_extension": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.AtlasRow.extension": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.AtlasRow.extension_by_order": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.AtlasRow.extension_primitive": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.AtlasRow.gap_pass": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.AtlasRow.on_extension_four": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.AtlasRow.on_numerical": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.AtlasRow.orders_and_largest": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.AtlasRow.primitive_check": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.AtlasRow.sieves_large": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.AtlasRow.strict": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinaryFiveBits.decode_fifteenth": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinaryFiveBits.decode_injective": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinaryFiveBits.decode_mul": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinaryFiveBits.decode_transvection": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinaryFiveBits.vector_surj": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinaryFiveGeneratorRows.generator_relations": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinaryFiveGeneratorRows.state_steps": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinaryFiveGeneratorRows.state_target": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinaryFiveOrbitRows.binaryFive_normalized_pair": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinaryFiveOrbitRows.code_orbit_step": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinaryFiveOrbitRows.code_order_thirtyOne": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinaryFiveOrbitRows.normalized_table": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinaryFiveOrbitRows.orbit_decode": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinaryFour.Lifts.unique": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinaryFour.binary_four_extension": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinaryFour.even_images": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinaryFour.gen_lifts": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinaryFour.label_injective": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinaryFour.lift_exists": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinaryFour.pslEquivAlt": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinaryGeometry.DualFrame.inner": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinaryGeometry.DualFrame.matrix": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinaryGeometry.Edge.comm_orth": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinaryGeometry.Edge.share": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinaryGeometry.Labelling.frame": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinaryGeometry.Labelling.incompatible": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinaryGeometry.Labelling.orient_or_swap": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinaryGeometry.Labelling.row_cases": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinaryGeometry.adjacent_not_commute": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinaryGeometry.binary_11_20": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinaryGeometry.binary_21_30": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinaryGeometry.binary_31_32": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinaryGeometry.binary_bucket_extension": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinaryGeometry.binary_five_to_thirty_two": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinaryGeometry.binary_seven_to_ten": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinaryGeometry.binary_three_to_thirty_two": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinaryGeometry.central_cases": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinaryGeometry.complement_le": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinaryGeometry.corner_image": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinaryGeometry.corner_rank": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinaryGeometry.gen_rank": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinaryGeometry.graph_gen": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinaryGeometry.graph_not_inner": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinaryGeometry.index_ge": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinaryGeometry.inner_or_graph": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinaryGeometry.label_exists": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinaryGeometry.prefix_extension": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinaryGeometry.proper_index": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinaryGeometry.psl_binary_outer_card": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinaryGeometry.quotient_dvd_two": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinaryGeometry.row_conj": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinaryGeometry.shear_conj": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinaryGeometry.upper_two_group": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinaryMass.big_count": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinaryMass.big_log": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinaryMass.binary_all": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinaryMass.euler_bound": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinaryMass.high_extension": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinaryMass.kernel_bound": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinaryMass.size_eq": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinaryMass.small_le": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinaryMass.strict_product": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinaryMass.through64": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinaryMass.unrestricted": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinaryOrbitCount.visibleDual_ncard_lt": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinaryRankOne.T_sq": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinaryRankOne.binary_faithful": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinaryRankOne.binary_iwasawa": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinaryRankOne.binary_perfect": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinaryRankOne.binary_psl_isSimple": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinaryRankOne.binary_two_pretransitive": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinaryRankOne.conj_root_mem": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinaryRankOne.element_basis": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinaryRankOne.rootGroup_commute": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinarySinger.average_ker_invariant": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinarySinger.average_range": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinarySixBits.decode_fifteenth": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinarySixBits.decode_injective": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinarySixBits.decode_mul": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinarySixBits.decode_thirtyFirst": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinarySixBits.decode_transvection": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinarySixBits.decode_twentyFirst": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinarySixBits.vector_surj": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinarySixBlock.binarySix_card": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinarySixBlock.binarySix_extension_of_identification": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinarySixBlock.binarySix_index_ge_fifty": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinarySixBlock.block_conj_unipotent": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinarySixBlock.faithful_degree_ge_fifty": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinarySixBlock.pslBinarySix_cosetIndexRepetition": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinarySixBlock.pslBinarySix_index_ge_fifty": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinarySixBlock.unipotent_injective": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinarySixGeneratorRows.B_conj": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinarySixGeneratorRows.generator_relations": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinarySixGeneratorRows.state_steps": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinarySixGeneratorRows.state_target": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinarySixOrbitRows.binarySix_normalized_pair": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinarySixOrbitRows.code_orbit_step": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinarySixOrbitRows.code_order_thirtyOne": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinarySixOrbitRows.normalized_table": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinarySixOrbitRows.orbit_decode": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinarySixSinger.block_companion_of_order": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinarySixSinger.core_finrank": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinarySixSinger.core_power_orbit": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinarySixSinger.fixed_finrank": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinarySp.all_inner": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinarySp.all_move": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinarySp.blockShear": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinarySp.bound_dvd_size": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinarySp.card_dvd": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinarySp.center_eq_bot": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinarySp.collapse": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinarySp.coordinates": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinarySp.degree_bound": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinarySp.extension": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinarySp.finite_mass": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinarySp.frame_count": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinarySp.frame_move": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinarySp.frames_card": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinarySp.generate": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinarySp.identify": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinarySp.incidence": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinarySp.isotropic_three": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinarySp.large_mass": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinarySp.mass_of_multiple": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinarySp.move": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinarySp.move_pair": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinarySp.outer_one": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinarySp.pair_divisibility": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinarySp.pairs_card": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinarySp.perp_exact": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinarySp.perp_size": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinarySp.projectiveEquiv": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinarySp.proper_index": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinarySp.psp_extension": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinarySp.psp_interval": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinarySp.psp_repetition": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinarySp.psp_simple": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinarySp.rank_bound": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinarySp.repetition": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinarySp.residual": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinarySp.restrict_injective": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinarySp.root_image": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinarySp.shear_conj": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinarySp.shear_mul": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinarySp.short": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinarySp.simple": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinarySp.space_le": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinarySp.stays": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinarySp.tr_comm": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinarySp.tr_inj": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BinaryThreeMatrixOrbit.reach_ncard_ge": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BucketRow.checked_extension": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.BucketRow.extension_of_check": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.CentralPair.avoiding_center": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.CentralPair.centralizer_product": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.CentralPair.index_of_embedding": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.CentralPair.row": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.CentralPair.total": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.ClassicalCase.check_cases": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.ClassicalCase.checked_B": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.ClassicalCase.checked_L": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.ClassicalCase.checked_S": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.ClassicalCase.checked_U": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.ClassicalCase.checked_minus": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.ClassicalCase.checked_plus": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.ClassicalCase.exponent_lt": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.ClassicalCase.extension_small_classical": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.ClassicalCase.firstScreen_of_other_ge32": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.ClassicalCase.logTest_logCeiling": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.ClassicalCase.midfield": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.ClassicalCase.minimum_ge_sq": [
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.ClassicalCase.shortFields_card": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.ClassicalCase.shortFields_complete": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.ClassicalCase.tiny_field": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FieldGeometry.Coeff.form": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FieldGeometry.Coeff.ratios": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FieldGeometry.Coeff.weights": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FieldGeometry.Edge.comm_left": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FieldGeometry.Edge.comm_right": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FieldGeometry.Edge.share": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FieldGeometry.Labelling.frame": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FieldGeometry.Labelling.normalize": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FieldGeometry.Labelling.orient_or_swap": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FieldGeometry.Row.apply": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FieldGeometry.above_cut": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FieldGeometry.above_prime_cut": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FieldGeometry.adjacent": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FieldGeometry.all_projective_socle": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FieldGeometry.alternating_interval": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FieldGeometry.aut_card": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FieldGeometry.automorphism_cases": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FieldGeometry.basis_entry": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FieldGeometry.basis_inner": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FieldGeometry.basis_scalar": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FieldGeometry.below_cut": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FieldGeometry.between_automorphisms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FieldGeometry.cap_six": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FieldGeometry.cap_two": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FieldGeometry.central_corner": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FieldGeometry.comm_lift": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FieldGeometry.component": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FieldGeometry.corner_orbit": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FieldGeometry.cost_bound": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FieldGeometry.cut_checks": [
+  "propext"
+ ],
+ "HS.AlmostSimple.FieldGeometry.derived_inner": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FieldGeometry.derived_semi": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FieldGeometry.det_index": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FieldGeometry.envelope": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FieldGeometry.excess_bound": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FieldGeometry.field_basis": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FieldGeometry.gen_root": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FieldGeometry.graph_not_semi": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FieldGeometry.higher_projective_socle": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FieldGeometry.inner_card": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FieldGeometry.large_socle": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FieldGeometry.lift_eq": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FieldGeometry.outer_exact": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FieldGeometry.outer_le_bits": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FieldGeometry.outer_le_degree": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FieldGeometry.outer_solvable": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FieldGeometry.outer_surj": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FieldGeometry.pgl_all": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FieldGeometry.price32": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FieldGeometry.price96": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FieldGeometry.priced_radical": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FieldGeometry.projective_interval": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FieldGeometry.psl_card": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FieldGeometry.radical_bound": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FieldGeometry.residualRows_valid": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FieldGeometry.row_tiny": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FieldGeometry.sameField": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FieldGeometry.semi_card": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FieldGeometry.small_socle": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FieldGeometry.socle_solvable": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FieldGeometry.table_apply": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FieldGeometry.upper_pgroup": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FieldRankOne.conj_root_mem": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FieldRankOne.det_rankOne": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FieldRankOne.eq_top_of_elementary": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FieldRankOne.eq_top_of_elementary_three": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FieldRankOne.faithful_projective": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FieldRankOne.large_projective_extension": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FieldRankOne.large_projective_repetition": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FieldRankOne.prime_power_rating": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FieldRankOne.projectShear_conj": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FieldRankOne.projectShear_injective": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FieldRankOne.projective_card_dvd": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FieldRankOne.projective_count": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FieldRankOne.projective_field_isSimpleGroup": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FieldRankOne.projective_field_perfect": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FieldRankOne.projective_field_three_isSimpleGroup": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FieldRankOne.projective_index": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FieldRankOne.projective_root_conj": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FieldRankOne.projective_three_perfect": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FieldRankOne.projective_two_pretransitive": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FieldRankOne.repetition_degree_extension": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FieldRankOne.rootGroup_commute": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FieldRankOne.solvable_degree_extension": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FieldRankOne.solvable_projective_extension": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FiniteFieldOrbitCount.visibleDual_ncard_lt": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.FiniteFieldOrbitCount.visibleDual_weight_bound": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.Aligned.norm_eq": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.Low.exhaustive": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.Low.residualRows_valid": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.Row.apply": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.Row.use_check": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.View.bend": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.action_dvd": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.aligned_chart": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.all_degree": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.all_unitary_intervals": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.all_unitary_socles": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.ambient": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.aut_ext": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.axis_shift": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.axis_trace": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.bend_ne": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.binary_degree": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.blockEquiv": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.bound_outer": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.cancel_sign": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.cap": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.center_card": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.center_scalar": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.certificates_valid": [
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.chart_ext": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.chart_phase": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.checks": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.choose_phase": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.conj_root": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.consistent_row": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.cover": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.cube_zero": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.degree": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.det_fiber": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.distinct_stabilizers": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.double_lower": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.estimate": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.estimate_at": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.extend": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.extend_field": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.fiber": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.field_index": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.firstCol": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.five_break": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.fixed_null": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.fixed_subspace": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.flag_group": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.global_rule": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.good_neighbor": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.held_bound": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.held_count": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.held_ortho": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.high_bits": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.high_extension": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.high_interval": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.hyper": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.labels_bound": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.large_extension": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.large_simple": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.layer_lower": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.layer_mass": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.layer_min": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.layer_three": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.lift_unique": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.listed_prime": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.lowPool_valid": [
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.low_budget": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.low_degree": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.low_mass": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.mass": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.matched": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.matching": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.middle_mass": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.minimum_index": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.moved": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.moved_label": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.no_seventy_two": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.norm_card": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.normalize": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.odd_break": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.on_perp": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.orbit_lower": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.orth_count": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.outer_dvd": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.outer_solvable": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.perp_scalar": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.phase_break": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.plane_exists": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.plane_nonempty": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.preserve": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.price128": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.price64": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.prime_count": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.projective_card": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.projective_order": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.push_up": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.quadraticStar": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.ratios": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.realize": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.realize_rot": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.reflect_equal": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.reflect_to": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.residualRows_valid": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.rigid_comparison": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.root": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.root_central": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.root_comm": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.root_image": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.root_inj": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.root_line": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.rotate_held": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.rows_degree": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.rows_extension": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.rows_simple": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.scalar_left": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.scale_point": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.semilinear": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.shear_exists": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.six_degree": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.six_interval": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.socle_six": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.special_card": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.sphere_card": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.sphere_move": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.sphere_step": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.split_zone": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.stable_center": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.star_align": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.step.exch": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.step.exchange": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.step.neg": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.step_prod": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.stretch_three": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.stretch_unit": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.support_bound": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.support_dvd": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.support_room": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.test_iff": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.toggle_sq": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.tr_add": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.trace_card": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.triple": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.twist_root": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.twist_unit": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.unitAction": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.unit_count": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.unit_radical": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.unit_root": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.unitary_card": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.unitary_interval": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.unitary_of_chart": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.unitary_socle": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.value_spec": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Hermitian.weights": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.IndexData.admissible_partition": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.IndexData.admits_index": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.IndexData.extension": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.IndexData.gap_valid": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.NineCoeff.eval_injective": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.NineCoeff.exists_square_neg_one": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.NineMatrix.eval_injective": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.NineMatrix.psl_eq_iff": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.NineMatrix.psl_mul": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.NineSubgroup.sixtySubgroup_card": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.NineSubgroup.sixtySubgroup_core": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.NineSubgroup.table_checked": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.NineSubgroup.table_core_checked": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.NineSubgroup.table_keys_nodup": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.OrderTable.extension_of_check": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.PSL34.BP_square_one": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.PSL34.actualEquiv": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.PSL34.actual_repetition": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.PSL34.center_card": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.PSL34.degree_ge_sixteen": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.PSL34.extension_of_identification": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.PSL34.extension_of_small_quotient": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.PSL34.field_elements": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.PSL34.finite_filter": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.PSL34.from_first_column": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.PSL34.group_card": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.PSL34.involution_has_rank_one_lift": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.PSL34.liftedNormalizer_card": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.PSL34.liftedNormalizer_card_of_rows": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.PSL34.normalizer_five_card": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.PSL34.normalizer_seven_card": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.PSL34.outer_table_filter": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.PSL34.pair_generates": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.PSL34.proj_A₅_order": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.PSL34.proj_A₇_order": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.PSL34.proj_eq_of_raw_scalar": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.PSL34.projective_pair_hom_ext": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.PSL34.projective_three_four_pair_forms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.PSL34.proper_order_mem": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.PSL34.pslThreeFour_almostSimple_extension": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.PSL34.psl_singer_normalized": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.PSL34.psl_singer_power": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.PSL34.psl_three_four_outer_le_twelve": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.PSL34.raw_scalar_of_proj_eq": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.PSL34.rowLift_conj": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.PSL34.rowSubgroup_injective": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.PSL34.row_elements_conjugate": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.PSL34.row_relation": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.PSL34.rows₅": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.PSL34.rows₇": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.PSL34.word_state_step": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.PairSieve.bound": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.PairSieve.endpoints": [
+  "propext"
+ ],
+ "HS.AlmostSimple.PairSieve.extension": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.PairSieve.factor_twenty_five": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.PairSieve.fischer24_extension": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.PairSieve.intersection_58_60": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.PairSieve.moved_by_23": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.PairSieve.noPair_Fi24": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.PairSieve.orbit_twenty_nine": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.PairSieve.partition": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.PairSieve.verifiedCo1": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.PairSieve.verifiedFi22": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.PairSieve.verifiedFi23": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.PairSieve.verifiedFi24": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.PairSieve.verifiedMcL": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.PairSieve.verifiedSuz": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.Coeff.std": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.Row.apply": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.act_perp": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.all_mass": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.along_unique": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.blocks_bound": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.card_sp": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.center_sq": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.central_root": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.chart_coeff": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.chart_exists": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.chart_ext": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.chart_generates": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.collapse": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.collision": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.compare_coeff": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.conj_tr": [
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.coordinates": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.cover": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.evSig": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.ev_bad": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.ev_center": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.ev_central": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.ev_detect": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.ev_image": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.ev_index": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.ev_index_cases": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.ev_inj": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.ev_ker": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.ev_pair": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.ev_recognize": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.ev_simple": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.ev_smul": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.evenRows_valid": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.even_extension": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.even_mass": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.even_outer_dvd": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.even_socle": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.even_solvable": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.extend_chart": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.fixed_perp": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.fixed_vector": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.flat_count": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.flat_or_line": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.flat_unique": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.four_images": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.frame_count": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.frame_move": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.frames_card": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.generate": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.hit_test": [
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.hit_unique": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.kernel_le": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.large": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.mid": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.moved_degree": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.not_thirty": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.not_twentyfour": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.odd_extension": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.odd_interval": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.odd_matrix": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.odd_projective": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.odd_socle": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.orbit_degree": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.orbit_nontrivial": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.outerSignature": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.outer_dvd": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.outer_solvable": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.perp_exact": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.project_surj": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.projectiveChange": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.proper_index": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.quotient_mass": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.quotient_repetition": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.radical_pgroup": [
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.reached_count": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.residual": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.residualRows_valid": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.restrict_injective": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.rho": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.rigid": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.root_comm": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.root_image": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.root_inj": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.shear_inj": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.shear_mul": [
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.size_dvd_linear": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.small_eight": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.small_four": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.sylow_fixed_dvd": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.symplectic_interval": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.symplectic_socle": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.tag_unique": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Polar.tr_add": [
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.ProjectiveFourThree.det_color_card": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.ProjectiveFourThree.determinant_orbit_card_lower": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.ProjectiveFourThree.one_color_card_le": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.ProjectiveFourThree.rank_one_orbit_card_lower": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.ProjectiveFourThree.second_color_nonzero_witness": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.ProjectiveFourThree.singular_nonzero_card": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.ProjectiveFourThreeBlock.faithful_degree_ge_thirtyThree": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.ProjectiveFourThreeBlock.projectiveUnipotent_injective": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.ProjectiveFourThreeBlock.projective_conj_unipotent": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.ProjectiveFull.image": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.ProjectiveFull.pgl_large": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.ProjectiveFull.quotient_le": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.ProjectiveFull.quotient_solvable": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.ProjectiveFull.sl_kernel": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.ProjectiveFull.specialEquiv": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.CutRow.apply": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.Eight.affine_swap": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.Eight.edge_one": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.Eight.extension": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.Eight.groupEquiv": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.Eight.projectiveEquiv": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.Eight.realize": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.Eight.realize_swap": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.Eight.recover": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.Eight.unique_perm": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.ExtRow.apply": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.FitsW.expand": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.H0EquivWsub": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.Mpre_sup_Tpre_top": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.PreG_le_normalizer": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.Q_subgroupOf_Mpre_le_stabM": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.Row.apply": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.Tpre_commute": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.Tpre_inf_Mpre": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.Tpre_normal": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.addLeft_mul_perm": [
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.addLeft_pow_perm": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.adj_travel": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.align_left": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.all_labels": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.altFrom_stabBeta": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.altFrom_val_apply": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.alt_three_radical": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.ambient_size": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.barEquiv": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.bar_inj_of_pgroup": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.bar_injective": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.binary_order": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.bound_form": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.bound_rank": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.boundary_test": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.bracket_onto": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.card_alt_bilin_four": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.card_divisors_le_two_mul_sqrt": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.card_le_mul_card_of_fibers_le": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.card_map_bar_of_pgroup": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.card_pointwiseStabilizer": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.card_subgroupOf_eq": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.card_subgroupOf_inf": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.center_Omega_plane_eq_bot": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.center_ne": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.center_primary": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.central_fixes": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.changeOrth": [
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.change_regular": [
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.chart_extension": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.chart_pair": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.checks": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.checksW": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.class_induced": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.comm_push_scalar": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.compatible_flat": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.coneField": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.cone_factor": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.cone_parameter": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.cone_similitude": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.conjClass": [
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.conjClass_eq_iff": [
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.conjClass_subgroupMapEquiv": [
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.conj_mem_H0_of_mem_Q": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.count_points": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.cover": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.degree": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.degree_transfer": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.derived_transitive": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.detOrthHom_commutator_eq_one": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.detOrthHom_eq_one_of_stabilizes_total": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.det_negI": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.det_reflect": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.det_sq_eq_smul_of_similitude": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.dim2_orbit_ge_minus": [
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.dim2_orbit_ge_minus_six": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.dim2_orbit_ge_plus": [
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.dim2_orbit_ge_plus_six": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.dim2_orbit_ge_ten": [
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.dim2_orbit_ge_ten_six": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.dim3_orbit_ge_minus": [
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.dim3_orbit_ge_minus_six": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.dim3_orbit_ge_plus_of_lt_seven": [
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.dim3_orbit_ge_plus_six": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.dimension_from_pairs": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.divides_order": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.divisor_tail_prefix": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.eq_of_map_bar_eq_of_pgroup": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.eq_two_of_two_eq_zero": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.even_card_finset_of_involution": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.even_card_of_involution_no_fixed": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.exact_order": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.exception_binary_minus_eight": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.exception_binary_plus_eight": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.exception_minus_extension": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.exception_plus_extension": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.exchange": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.exists_axis_t": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.exists_decomp_Mpre_Tpre": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.exists_nonsing_orthogonal_six": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.exists_nonsing_paired_six": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.exists_nonsingular_of_nonCount_pos": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.exists_nonsingular_paired": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.exists_nonsquare_unit": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.exists_of_mem_H0": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.exists_of_mem_Wsub": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.exists_omega_pa_to_pb": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.exists_orbit_nonsquare": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.exists_orbit_nonsquare_with": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.exists_perp_pair": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.exists_polar_pair_one": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.exists_polar_values": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.exists_prime_pow_card": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.exists_separated_max_total_singular_char_two": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.exists_separated_max_total_singular_of_odd": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.exists_separated_plane_char_two": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.exists_separated_plane_of_odd": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.exists_singular_finrank_three": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.exists_singular_form": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.exists_singular_of_singCount_pos": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.exists_singular_off_plane": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.exists_sq_add_not_square": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.exists_sq_add_one_not_square": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.exists_three_of_ncard_eq_five": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.extCover": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.extResidualRows_tpos": [
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.extResidualRows_valid": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.extend_parameters": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.extension_solvable": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.f_le_forty_eight_of_lengthBits_lt": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.f_le_lengthBits": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.fee_fixed": [
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.fieldAut_card_eq": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.fieldAut_card_le_forty_eight_of_lengthBits_lt": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.fieldAut_card_le_lengthBits": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.finrank_ker_polar": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.finrank_ker_tripleMap": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.finrank_le_half_of_polar_zero": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.finrank_perpSub": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.finrank_range_even_of_alt": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.finrank_splitW0": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.finrank_tripleKernel": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.first_label": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.first_mem": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.fix_size": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.fixedSpace_conj_map": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.fixedSpace_translation_eq_span_left": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.fixedSpace_translation_finrank": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.fixed_complement": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.fixed_flat": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.fixed_label": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.fixed_null": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.fixed_orthogonal": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.flat_family": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.follow_axes": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.form_exists_nonsingular": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.form_nondeg": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.form_one_sum_nonsingular": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.form_regular": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.form_two_index_eq_plane": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.form_two_index_le_four_of_odd": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.form_two_index_le_twelve": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.form_two_index_le_two_of_card_two": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.form_two_index_le_two_of_char_two": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.frame_degree": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.from_chart": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.fullFrame": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.full_order": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.gapRows_valid": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.global_mirror": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.group_lift": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.gtLin": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.gtLin_eval": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.gtLin_invol": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.gto": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.gto_mul": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.gto_one": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.high_extension": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.high_simple": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.hits_iff": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.hyper_pair_exists": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.hyperplane_orbit_ncard": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.hyperplane_orbit_ncard_ge_minus": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.hyperplane_orbit_ncard_ge_plus": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.image_flat": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.incidence_rank": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.index_bound": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.index_bound_of_equiv": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.index_eq_subgroupOf_Mpre": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.index_isom_scalars_dvd_of_odd": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.index_isom_scalars_dvd_of_odd_dim": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.index_isom_scalars_le": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.index_isom_scalars_le_of_card_two": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.index_isom_scalars_le_of_char_two": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.induced_of_change": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.isAlt_iff_basis_values": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.isCycle_addLeft_one": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.isSolvable_outer_of_index_three": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.isomSub_commute_scalars": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.isomSub_le_lin": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.isomSub_relIndex": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.ker_shiftHom": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.kleinPSLHom_injective": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.klein_four_extension": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.klein_three_extension": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.label_index": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.large_extension": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.large_repetition": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.lengthBits_ge_hundred": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.level_card": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.liftEquiv": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.liftEquivPre": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.liftEquivPre_coe": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.liftG_le_normalizer": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.liftHom_injective": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.liftInPre": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.liftOmega_conj_push": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.liftOmega_conj_translation": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.liftOmega_injective": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.liftOrthHom": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.liftSub_normalizes_point": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.lift_fixes_right": [
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.lift_restrict_orth": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.linMul_eq_one_of_isom": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.linMul_scalarKer": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.line_image": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.line_kernel": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.line_orbit_ncard": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.lower": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.map_bar_conj": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.map_smul_conjClass": [
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.mass_le_eight": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.match_axis": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.match_perp": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.mem_H0O_iff_translation": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.mem_H0_iff_mem_image": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.mem_Wsub_iff": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.mem_perp_iff": [
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.mem_splitW0": [
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.mem_squaresSub_iff": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.mem_stabilizer_iff_sub": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.mem_sup_of_commute": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.mid_mass": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.mid_mass_weighted": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.mid_mass_weighted_le": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.middle_extension_of_repetition": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.middle_extension_solvable": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.minusRow_valid": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.minus_eight_index": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.minus_non_dvd": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.minus_sing_dvd": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.minus_six_product_bound": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.mk_conj_commutator": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.move_bar": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.move_form": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.mulAut_congr_conj": [
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.natCard_subspace": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.natCard_subspace_two": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.ne_two_of_two_ne_zero": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.near_count": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.no_radical": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.no_three_disjoint_total_singular": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.nonCount": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.nondeg_of_linearEquiv": [
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.nondeg_plane_three_of_finrank_zero": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.nondeg_restrict_perp_of_isCompl": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.nonsingular_ncard_minus": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.nonsingular_ncard_plus": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.normal_axis": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.null_number": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.null_step": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.odd_card_field_of_two_ne_zero": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.omegaCongr_sim": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.omegaSub_eq_map": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.omegaSub_le_isomSub": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.omegaSupScalars_relIndex_dvd": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.omega_index_aniso_le_four": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.omega_index_aniso_plane_le_four": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.omega_index_aniso_plane_le_two_of_char_two": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.omega_index_form_dvd_four_of_odd": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.omega_index_form_le": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.omega_index_form_le_four_of_odd": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.omega_index_form_le_two_of_card_zero": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.omega_index_form_three_le_two_of_card_two": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.omega_index_plane_dvd_four_of_odd": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.omega_index_plane_eq": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.omega_index_plane_le": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.omega_index_plane_le_four_of_odd": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.omega_index_plane_le_of_push": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.omega_index_plane_le_two_of_char_two": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.omega_index_step": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.omega_nonsingular_ncard": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.omega_nonsingular_transitive": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.omega_nonsingular_transitive_form": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.omega_plane_card_eq_orbit_mul_stab": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.omega_singular_ncard": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.omega_singular_transitive_form": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.omega_sub_relIndex_le_two_of_odd": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.opposite_mem": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.orbitPoint_left": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.orbitSet": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.orbitSet_eq_orbit": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.orbitSet_finrank": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.orbitSet_map_cancel": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.orbitSet_map_inv_mem": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.orbitSet_map_mem": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.orbitSet_map_plane_iff": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.orbitSet_mem_self": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.orbitSet_ncard_pos": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.orbitSet_symm": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.orbitSet_total_singular": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.orbitSet_trans": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.orbit_card_eq_singular_of_transNull": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.orbit_card_ge": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.orbit_count_eq": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.orbit_dvd_of_count": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.orbit_ncard_le_three_of_char_two": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.orbit_ncard_le_three_of_odd": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.orbit_ncard_plane": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.orbit_ncard_subgroupMapEquiv": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.orbit_plane_subset": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.orbit_transfer": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.orthProjectCongr": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.orthSemiSimHom_injective": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.orth_transitive_max_total_singular": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.outer_card_dvd_of_char_two": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.outer_card_dvd_of_odd": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.outer_card_dvd_of_odd_four": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.outer_card_dvd_of_odd_s_one": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.outer_card_dvd_split_eight": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.outer_card_le": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.outer_card_le_eight_of_odd": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.outer_card_le_of_index_bounds": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.outer_card_le_residual": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.outer_card_le_two_of_card_two": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.outer_solvable": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.outer_solvable_split_eight": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.pairEquiv": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.pairEquivalence": [
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.pair_count": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.paired_induced": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.paired_induced_all": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.paired_induced_form": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.paired_induced_form_of_pointGroup": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.paired_induced_of_fixed_line": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.paired_induced_of_pointGroup": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.paired_parameters": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.paired_preserves_of_induced": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.paired_ranks": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.paired_recognition": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.paired_recognizes_of_fixed_line": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.paired_simAut_surjective": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.paired_stabilizer_iff_induced": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.peak_bound": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.peak_count": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.peak_dvd": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.perpSub": [
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.perpSub_eq_self_of_total": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.perpSub_map": [
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.perpSub_orbit_ncard": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.perpSub_perp": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.perpSub_spanLine_eq_of_hyperplane": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.perp_line": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.perp_push": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.pgroup_eq_pointwiseStabilizer_plane": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.planeDiagSq_apply": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.planeDiagSq_left": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.planeOrbit_card_ge_of_finrank_two": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.planeScalOrth_not_mem_omega_of_nonsquare_finite": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.planeSwapOrth_apply": [
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.plane_center": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.plane_incidence": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.plane_index_le_four_of_odd": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.plane_index_le_twelve": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.plane_index_le_two_of_card_two": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.plane_index_le_two_of_char_two": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.plane_link": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.plane_orbit_cover": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.plane_orbit_cover_odd": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.plane_orth_transitive": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.plane_regular": [
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.plane_size": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.plane_sum_nonsingular_of_finrank_zero": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.plusRow_valid": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.plus_eight_index": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.plus_non_dvd": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.plus_sing_dvd": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.plus_six_product_bound": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.pointGroup_card_three": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.point_card": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.point_inf_liftSub": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.point_injective": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.point_line": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.point_primary": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.point_self_central": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.point_stab": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.pointwiseStabilizer_bar_not_conj_pointGroup": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.pointwiseStabilizer_map_conj": [
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.pointwiseStabilizer_orbit_iff": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.polar_nondegenerate_form": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.polar_self_zero_all": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.preG_index_bound": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.primary_equal": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.project_index_bound": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.project_order_dvd": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.pslFourFour_extension_of_identification": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.psl_equiv_klein_four": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.psl_equiv_klein_three": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.psl_equiv_of_klein": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.pushHom": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.pushHom_apply": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.pushHom_eq_one_of_mem_lift": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.pushHom_injective": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.push_exchanged": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.push_form_one_mem_Omega": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.push_mem": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.push_mem_of_anisotropic_exact": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.push_mem_of_nonsingular": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.push_right": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.push_rigid": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.push_second": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.push_zero": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.quadCover": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.quadRows_even_t": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.quadRows_odd_t": [
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.quadRows_split_t": [
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.quadRows_valid": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.quadratic_extension": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.quadratic_extension_all": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.quadratic_extension_all_of_split": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.quadratic_extension_all_of_split_index": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.quadratic_extension_char_two": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.quadratic_extension_complete": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.quadratic_extension_no_split": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.quadratic_extension_odd": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.quadratic_extension_split_closed": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.quotientMassBound_le_two_sqrt": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.quotient_card_le_outer": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.quotient_card_le_outer_mul_fieldAut": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.quotient_le_lengthBits_sq": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.quotient_mass_le_eight": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.range_tripleMap_eq_ker": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.raw_count": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.reflect_mul_apply_self": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.reflect_mul_mem_commutator": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.reflect_mul_self": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.regular_of_nondeg": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.relIndex_sup_eq_relIndex": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.relIndex_sup_eq_relIndex_of_normal": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.relIndex_sup_le": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.remaining_mass": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.residualRows_valid": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.residual_index": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.residual_number": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.residual_trans": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.ringAut_card_le_one_of_card_two": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.root_mem": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.row_extension": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.row_extension_quad": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.scalarSim_neg_one_eq_orth": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.scalarSim_neg_one_not_mem_omegaSub": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.scalars_le_lin": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.second_mem": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.self_image": [
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.shearOf": [
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.shear_add": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.shear_conj": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.shiftHom_range_eq_bot_of_odd": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.sign_addLeft": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.sign_addLeft_one": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.sign_mulLeft_eq_neg_one_of_nonsquare": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.sign_sigmaCongrRight": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.sign_units_mulLeft_field": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.simOuter_card_dvd_of_char_two": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.simOuter_card_dvd_of_odd": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.simOuter_card_dvd_of_split_char_two": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.simOuter_card_dvd_of_split_odd": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.simOuter_index_dvd_three_of_char_two": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.simOuter_index_dvd_three_of_odd": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.simOuter_index_dvd_three_split": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.simOuter_index_eq_orbit_ncard": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.simOuter_index_eq_orbit_plane_ncard": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.sim_apply": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.simple_repetition": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.singCount": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.singCount_add_nonCount": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.singCount_pos_of_exists": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.sing_add_non_dim_three": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.sing_add_non_dim_two": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.singular_card": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.singular_criterion": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.singular_generate": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.singular_ncard_minus": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.singular_ncard_plus": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.singular_plane_card": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.small_product_weighted": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.space_finrank": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.spanLine": [
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.spanLine_eq_iff": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.spanLine_map": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.splitParityFun_mul": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.splitParityFun_reflect": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.splitParityHom": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.splitParityHom_eq_one_of_mem_omega": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.splitPointClass": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.splitPointClass_eq_splitPointGroup": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.splitPointClass_outer_stabilizer": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.splitPointClass_stabilizer_iff_similitude": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.splitPointGroup_outer_stabilizer": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.splitPointGroup_stabilizer_iff_similitude": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.splitW0_total_singular": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.split_form_aut_or_pointwise": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.split_pointGroup_stabilizer_iff_similitude": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.split_pointGroup_stabilizer_is_similitude": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.split_six_extension": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.split_six_order": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.split_stabilize_or_pointwise": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.squareHom_ker_card_eq_two_of_odd": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.squareHom_ker_card_le_two": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.squaresSub_index_eq_one_of_card_two": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.squaresSub_index_eq_one_of_char_two": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.squaresSub_index_eq_two_of_odd": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.squaresSub_index_le_two": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.squares_card_eq_of_odd": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.squares_card_ge": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.stabBeta_altFrom": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.stabBeta_isAlt": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.stabM_le_stabilizer": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.stab_card_ge": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.stabilizer_conjClass_splitPointClass": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.stable_conj": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.stable_induced": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.strong_degree": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.strong_index": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.subgroupMapEquiv": [
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.subgroupMapEquiv_map": [
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.subgroupMapEquiv_smul_conjClass": [
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.swapPushOmega_apply": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.swapPushOmega_left": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.table_extension": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.table_extension_quad": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.table_extension_quad_solvable": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.table_extension_solvable": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.tail_onto": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.total_split_identity": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.tr_conj": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.transEquiv": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.transEquivPre": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.transG_commute": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.transG_inf_liftG": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.transitive": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.translation_injective": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.translation_pow": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.translation_val": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.tripleBeta_alt": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.triple_parity_charTwo": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.twoPairs_form": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.two_dvd_omega_index_of_odd": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.two_eq_zero_of_card_eq_four": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.two_eq_zero_of_card_eq_two": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.two_eq_zero_of_card_eq_two_pow": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.two_fix": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.two_ne_zero_of_card_eq_odd_pow": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.unary_order": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.unique_lift": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.value_all": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.value_polar": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.walk_add": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.wcutoff_large": [
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.wcutoff_le": [
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.wide_extension": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.wide_extension_repetition": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.wide_extension_solvable": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Quadratic.wide_simple": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.RankTwo.ProjectivePowerRow.extension_of_scaled_check": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.RankTwo.automorphismPerm_injective": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.RankTwo.characteristicSylow_card": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.RankTwo.characteristicSylow_equiv_line": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.RankTwo.checkedRankTwoTailRows_checked": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.RankTwo.commutator_eq_top_of_square_ne_one": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.RankTwo.eq_top_of_upper_lower": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.RankTwo.exists_move_pair": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.RankTwo.exists_psl_order_nonsplit": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.RankTwo.fieldAut_card_of_card_pow": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.RankTwo.index_ge_projective_line_of_coprime": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.RankTwo.le_stabilizer_of_contains_translations": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.RankTwo.normal_le_center_or_eq_top": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.RankTwo.normalizedFieldEquiv": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.RankTwo.pointPerm_ringLift": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.RankTwo.pointPerm_scaleLift": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.RankTwo.primePowerCombinedScope_below4096": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.RankTwo.primePowerScope_below4096": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.RankTwo.projectivePowerRows_checked": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.RankTwo.projectivePowerRows_extension": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.RankTwo.projectiveResidualRows_checked": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.RankTwo.projectiveResidualRows_extension": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.RankTwo.projectiveTwoCongr": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.RankTwo.projectiveUpperRoot_index_dvd": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.RankTwo.projectiveUpperSylow": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.RankTwo.projective_aut_factorization": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.RankTwo.pslPrime_all_extension": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.RankTwo.pslPrime_aut_card_le": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.RankTwo.pslPrime_field_extension": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.RankTwo.pslPrime_index_ge": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.RankTwo.pslPrime_large_extension": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.RankTwo.pslPrime_outer_card_dvd_two": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.RankTwo.pslPrime_small_extension": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.RankTwo.pslSixtyFour_extension": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.RankTwo.pslSixtyFour_index_ge": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.RankTwo.pslTwo_all_extension_of_card_pow": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.RankTwo.pslTwo_all_finite_field_extension": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.RankTwo.pslTwo_aut_card": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.RankTwo.pslTwo_cosetIndexRepetition": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.RankTwo.pslTwo_extension_of_cube_criterion": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.RankTwo.pslTwo_extension_of_huge_field": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.RankTwo.pslTwo_extension_of_prime_or_small_field": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.RankTwo.pslTwo_extension_of_rational_cube_criterion": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.RankTwo.pslTwo_index_ge_char_two": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.RankTwo.pslTwo_index_half_le": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.RankTwo.pslTwo_index_lower_scaled": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.RankTwo.pslTwo_isSimpleGroup_of_card_gt_three": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.RankTwo.pslTwo_isSimpleGroup_of_square_ne_one": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.RankTwo.pslTwo_nonprime_extension_below4096": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.RankTwo.pslTwo_outer_card_of_card_pow": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.RankTwo.pslTwo_outer_isMulCommutative": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.RankTwo.pslTwo_socle_quotient_repetition": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.RankTwo.rankTwoTailCovered": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.RankTwo.subgroup_order_constraints": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.SmallOrder.covered": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.SmallOrder.g2four": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.SmallOrder.small_checked": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.SmallOrder.suzuki8": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.TernaryRankOne.PSL43Pair.automorphism_B_rankOne": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.TernaryRankOne.PSL43Pair.order_aP": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.TernaryRankOne.PSL43Pair.outer_table_filter": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.TernaryRankOne.PSL43Pair.pair_generates": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.TernaryRankOne.PSL43Pair.pslFourThree_almostSimple_extension": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.TernaryRankOne.PSL43Pair.pslGraph_sq": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.TernaryRankOne.PSL43Pair.psl_four_three_graph_not_inner": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.TernaryRankOne.PSL43Pair.psl_four_three_outer_card_dvd_four": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.TernaryRankOne.PSL43Pair.psl_four_three_pair_forms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.TernaryRankOne.PSL43Pair.psl_pair_hom_ext": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.TernaryRankOne.PSL43Pair.psl_singer_normalized": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.TernaryRankOne.PSL43Pair.psl_singer_power": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.TernaryRankOne.PSL43Pair.state_step": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.TernaryRankOne.PSL43Pair.state_target": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.TernaryRankOne.T_cube": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.TernaryRankOne.conj_root_mem": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.TernaryRankOne.element_basis": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.TernaryRankOne.eq_top_of_elementary": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.TernaryRankOne.faithful_projective": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.TernaryRankOne.projective_four_nontrivial": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.TernaryRankOne.projective_four_perfect": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.TernaryRankOne.projective_root_commute": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.TernaryRankOne.projective_root_conj": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.TernaryRankOne.projective_two_pretransitive": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.TernaryRankOne.pslFourThree_automorphism_topRight_rankOne": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.TernaryRankOne.pslFourThree_card": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.TernaryRankOne.pslFourThree_cosetIndexRepetition": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.TernaryRankOne.pslFourThree_extension_of_identification": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.TernaryRankOne.pslFourThree_index_ge_thirtyThree": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.TernaryRankOne.pslFourThree_isSimpleGroup": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.TernaryRankOne.pslFourThree_sylow_eq_upper": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.TernaryRankOne.pslFourThree_upper_card": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.TernaryRankOne.rootGroup_commute": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.TernaryRankOne.slFourThree_card": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.TernaryRankOne.slFourThree_center_card": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.TernaryRankOne.slFourThree_topRight_center": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.TernaryRankOne.slFourThree_upper_card": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.TernaryRankOne.slFourThree_upper_center_form": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.ThreeThreePairRows.checkedRows": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.ThreeThreePairRows.firstPower_inner": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.ThreeThreePairRows.normalizedPair": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.ThreeThreePairTrace.exists_freeEntries_of_trace": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.ThreeThreePairTrace.trace_zero_of_cube_one": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Weighted.all_exceptional": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Weighted.all_prices": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Weighted.degree_growth": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Weighted.degree_lower": [
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Weighted.exceptional_extension": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Weighted.fieldGrowth": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Weighted.field_criterion": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Weighted.geom_low": [
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Weighted.growth": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Weighted.high_degree": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Weighted.kernel_estimate": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Weighted.large_outer": [
+  "propext"
+ ],
+ "HS.AlmostSimple.Weighted.lowFieldEndPoints": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Weighted.moment24": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Weighted.order_bound": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Weighted.prime_moment": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Weighted.small_fields": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Weighted.small_moment": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Weighted.small_parameters": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Weighted.small_prices": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Weighted.strict_kernel": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.Weighted.twisted_low": [
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.a5Automorphism_card_le": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.a5OuterAut_card": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.a5_generators_generate": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.a6Automorphism_card_le": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.a6Generators_generate": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.a6OuterAut_dvd_four": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.a6_forbidden_orders": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.a7_allowed_orders_sum": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.a7_intransitive_order": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.a7_no_subgroup_orders_70_140": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.a7_transitive_proper_not_nine_dvd": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.a8_no_subgroup_order_1120": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.a8_primitive_proper_not_nine_dvd": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.alternatingEighteen_kernelMass": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.alternatingFive_extension_of_socle": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.alternatingFive_order_cover": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.alternatingOrderEnvelope_covers": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.alternatingOrderEnvelope_large": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.alternatingOrderEnvelope_middle": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.alternatingSeven_cosetIndexRepetition": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.alternatingSeven_extension_of_socle": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.alternatingSix_card_sixty_equiv_A5": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.alternatingSix_extension": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.alternatingSix_extension_of_identification": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.alternatingSix_extension_of_socle": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.alternatingSix_isSimpleGroup": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.alternatingSix_order_cover": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.alternatingSix_score": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.alternatingSix_two_power_extension": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.alternating_and_symmetric_repetition_middle": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.alternating_and_symmetric_repetition_of_orderEnvelope": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.alternating_automorphism_preserves_three_cycles": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.alternating_conjNormal_surjective": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.alternating_cosetIndexRepetition_all": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.alternating_cosetIndexRepetition_eight_through_eighteen": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.alternating_divisor_sum_bound_of_dvd_factorial": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.alternating_extension_of_socle_all": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.alternating_fixed_pair_generates": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.alternating_generator_frame": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.alternating_imprimitive_cubic_index": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.alternating_imprimitive_order_dvd": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.alternating_intransitive_index_cover": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.alternating_large_nonprimitive_order_sum": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.alternating_large_primitive_order_sum": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.alternating_maximal_cubic_dichotomy": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.alternating_outer_order_two": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.alternating_primitive_divisor_count_bound": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.alternating_primitive_index_factorial": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.alternating_socle_eight_through_eighteen": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.alternating_socle_iso_either": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.alternating_socle_repetition_from_two_cases": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.alternating_symmetric_conjugation_injective": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.alternating_three_cycle_centralizer_inequality": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.basis_of_cyclic_orbit": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.binaryFive_automorphism_topRight_conj": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.binaryFive_automorphism_topRight_rankOne": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.binaryFive_companion_of_order": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.binaryFive_cosetIndexRepetition": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.binaryFive_extension_of_identification": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.binaryFive_graph_not_inner": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.binaryFive_hom_ext_of_pair": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.binaryFive_index_ge_31": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.binaryFive_isSimpleGroup": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.binaryFive_normal_card_dvd": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.binaryFive_pair_forms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.binaryFive_pair_generates": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.binaryFive_power_orbit_of_order": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.binaryFive_sylow_eq_upper": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.binaryFive_topRight_center": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.binaryFive_transvection_mem_normal": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.binaryFive_upper_card": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.binaryFive_upper_center_cases": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.binaryPslEquivSL": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.binarySix_automorphism_topRight_conj": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.binarySix_automorphism_topRight_rankOne": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.binarySix_graph_not_inner": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.binarySix_hom_ext_of_pair": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.binarySix_pair_forms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.binarySix_pair_generates": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.binarySix_sylow_eq_upper": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.binarySix_topRight_center": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.binarySix_upper_card": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.binarySix_upper_center_cases": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.binarySl_card": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.binarySl_eq_top_of_transvections": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.card_divisors_le_twice_sqrt": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.card_dvd_index_factorial_of_simple": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.card_le_index_factorial_of_simple": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.card_le_ten_of_normal_five": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.card_mul_cell": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.cell_cutoff": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.center_specialLinearTwo_card": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.citedOrderTables_checked": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.citedOrderTables_extension": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.citedOrderTables_extension_from_cover": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.citedOrderTables_recover_literal": [
+  "propext"
+ ],
+ "HS.AlmostSimple.citedOrderTables_two_power_extension": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.classicalTailRows_card": [],
+ "HS.AlmostSimple.classicalTailRows_checked": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.classicalTailRows_small_quotients_card": [],
+ "HS.AlmostSimple.coatom_divisibility": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.coatom_size": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.common_pair_of_five_triples": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.commute_of_normal_three": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.complementary_divisor": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.conjNormal_injective": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.cosetAction_injective_of_simple": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.cosetIndexRepetition_card_le_twelve": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.cosetIndexRepetition_of_card_dvd_prime_power": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.cosetIndexRepetition_of_card_dvd_twelve": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.cosetIndexRepetition_of_card_dvd_twentyfour": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.cosetIndexRepetition_of_mulEquiv": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.cosetIndexRepetition_of_simple_card_sixty": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.cosetIndexRepetition_of_solvable": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.cosetIndexRepetition_order_six": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.cosetIndexRepetition_order_twelve": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.cosetIndexRepetition_order_twentyfour": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.cosets_intersect_of_coprime_indices": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.degreeEight_order_sums": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.degree_ge_of_conjugate_subgroup": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.degree_ge_of_subgroup_bound": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.degree_ge_sixteen_of_conjugate_subgroup": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.divisorSum_le_mul_bound": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.divisorTail_le_buckets": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.divisorTail_le_split": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.divisor_count_cube_le": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.double_sieve": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.dvd_of_le_prime_power": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.exceptionalBuckets_verified": [
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.extension_classical_tail": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.extension_classical_tail_from_cover": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.extension_classical_tail_of_outer_ne_twentyfour": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.extension_distinct_tail": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.extension_high_dimension": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.extension_large_field_exceptional": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.extension_large_field_linear_two": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.extension_large_field_other_classical": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.extension_middle_dimension": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.extension_of_quotient_dvd_one": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.extension_of_simple_card_168": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.extension_of_simple_sixty": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.extension_small_exceptional": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.extension_suzuki_eight": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.factorDivisors_correct": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.factorDivisors_sum_le": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.finiteAlternatingOrderSet_covers": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.finiteAlternatingOrderSet_strict": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.finite_almost_simple_partition": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.floor_of_maximal": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.fourField_card": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.fourPlane_card": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.high_dimension_power": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.high_dimension_screen": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.imprimitive_cubic_factorial_bound": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.independent_power_prefix_of_cyclic_orbit": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.index_ge_of_order_degree_check": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.index_ge_of_subgroup_bound": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.index_ge_six_of_simple_card_360": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.kernelMass_le_divisor_tail": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.kernelMass_le_maximal_order_union": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.kernelMass_le_order_sum": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.largeField_exceptional": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.largeField_linear_two": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.largeField_numeric_screen": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.largeField_other_classical": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.large_prime_multiple_score": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.log_le_of_integer_screen": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.log_log_le_of_order_screen": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.mass_in_rows": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.mem_image_iff_of_whole": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.middle_endpoint_certificate": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.middle_family_screen": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.middle_log_certificate": [
+  "propext"
+ ],
+ "HS.AlmostSimple.middle_scaled_A_antitone": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.no_excluded_sum": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.no_order_fifteen": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.no_sieved_sum": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.normal_extension": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.normal_extension_of_solvable_outer": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.normal_extension_of_solvable_quotient": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.normalizesFiveEven_count": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.orderSixty_equiv_A5_of_permSix": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.orderTail_antitone": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.orderTail_certificate": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.outerAutCongr": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.partition_repetition_of_order_envelope": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.permFive_equiv_a5Aut": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.permSix_sign_of_card_sixty": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.prefix_exact": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.prime_cycle_divisibility": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.prime_power_cosetIndexRepetition": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.productBlockStabilizer_card": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.productBlockStabilizer_even_card": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.projectiveLine_card": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.projectiveSpecialLinearAction_injective": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.projectiveSpecialLinearTwo_card": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.pslBinaryFive_almostSimple_extension": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.pslBinaryFive_isSimpleGroup": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.pslBinaryFive_outer_card": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.pslBinarySix_almostSimple_extension": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.pslBinarySix_outer_card": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.pslThreeFour_card": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.pslThreeFour_double_transitive": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.pslThreeFour_faithful_plane": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.pslThreeFour_isSimpleGroup": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.pslThreeThree_almostSimple_extension": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.pslThreeThree_almostSimple_of_pair_forms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.pslThreeThree_card": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.pslThreeThree_cosetIndexRepetition": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.pslThreeThree_extension_of_identification": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.pslThreeThree_index_ge_thirteen": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.pslThreeThree_isSimpleGroup": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.pslThreeThree_outer_card": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.pslThreeThree_outer_card_dvd_two": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.pslThreeTwoEquivSL": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.pslThreeTwo_almostSimple_extension": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.pslThreeTwo_card": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.pslThreeTwo_cosetIndexRepetition": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.pslThreeTwo_extension_of_identification": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.pslThreeTwo_isSimpleGroup": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.pslThreeTwo_outer_card_dvd_two": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.pslTwoFive_card": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.pslTwoFive_equiv_A5": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.pslTwoFive_extension_of_socle": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.pslTwoFour_equiv_A5": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.pslTwoFour_extension_of_socle": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.pslTwoNine_card": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.pslTwoNine_equiv_A6": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.pslTwoNine_extension_of_socle": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.pslTwoNine_permTen_injective": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.pslTwo_equiv_alternatingFive_of_card_four": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.quotientMassBound_le_card": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.quotientMassBound_le_twice_natSqrt": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.quotient_card_dvd_outer": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.quotient_solvable_of_outer": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.reachesThree_test": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.repetition_of_index_two_part": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.residual_bound": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.restricted": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.row_mul_index": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.s7_allowed_orders_sum": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.scaled_sum": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.seven_cycle_normalizer_card_le": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.sieved_partition": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.simple_index_ge_five": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.slThreeFour_center_card": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.slThreeThree_graph_not_inner": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.slThreeThree_hom_ext_of_pair": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.slThreeThree_order_thirteen_companion": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.slThreeThree_outer_card_dvd_two_of_pair_forms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.slThreeThree_outer_nontrivial": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.slThreeThree_pair_forms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.slThreeThree_pair_generates": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.slThreeThree_pair_power_relations": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.slThreeThree_thirteen_dvd_card_normal": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.slThreeTwo_automorphism_card_le": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.slThreeTwo_move_pair": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.slThreeTwo_seven_dvd_card_normal": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.slThreeTwo_subgroup_eq_top": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.slTwoEquivDetKer": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.smallClassicalFields_card": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.smallClassicalFields_complete": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.smallExceptional_screen": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.smallSymmetric_cosetIndexRepetition": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.specialLinearProjective_ker": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.specialLinearTwo_card": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.split_order_sum": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.subgroup_le_of_disjoint_index_two": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.subgroup_order_constraint_of_sylow": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.suzuki_eight_tail_screen": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.symmetricFive_cosetIndexRepetition": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.symmetricSeven_cosetIndexRepetition": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.symmetricSix_cosetIndexRepetition": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.symmetric_cosetIndexRepetition_all": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.symmetric_cosetIndexRepetition_eight_through_eighteen": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.tailRowsLinearLarge_checked": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.tailRowsLinearSmall_checked": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.tailRowsOther_checked": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.tail_lt_of_dvd": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.theorem_one": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.theorem_one_right": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.three_cycle_pair_of_involution": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.toMenonCover": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.toOuterAut_ker": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.two_sylow_card_bound": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlmostSimple.verifiesTail_sound": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlternatingFactors.alternating_perfect": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlternatingFactors.alternating_pretransitive": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlternatingFactors.alternating_simple": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.AlternatingFactors.small_support_in_normal": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.Descent.fixed_bound": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.Descent.norm_three": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.Descent.norm_two": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.Descent.restricted_card": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.Descent.transfer_fixed": [
+  "propext"
+ ],
+ "HS.Classified.Descent.transfer_moves": [
+  "propext"
+ ],
+ "HS.Classified.Descent.transfer_mul": [
+  "propext"
+ ],
+ "HS.Classified.Descent.transfer_survives": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.Large.curve_center": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.Large.curve_mem": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.Large.degree": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.Large.index": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.Large.ray": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.Large.two": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.Layers.FormulaSize.transport": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.Layers.Frame.abelian": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.Layers.Frame.abs_eq": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.Layers.Frame.bracket": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.Layers.Frame.central": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.Layers.Frame.central_conjugate": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.Layers.Frame.degree": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.Layers.Frame.directions": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.Layers.Frame.factor_bound": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.Layers.Frame.good": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.Layers.Frame.index": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.Layers.Frame.laced": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.Layers.Frame.magnitude": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.Layers.Frame.row_range": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.Layers.Frame.shear": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.Layers.Frame.uc": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.Layers.Frame.untwisted": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.Layers.Frame.uz": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.Layers.Frame.vc": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.Layers.Frame.with_factors": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.Layers.checkD4": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.Layers.checkE6": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.Layers.checkedD4": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.Layers.checkedE6": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.Layers.checkedE7": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.Layers.checkedE8": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.Layers.checkedF4": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.Layers.checkedG2": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.Layers.checkedLongF4": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.Layers.checkedLongG2": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.Layers.closed_u": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.Layers.f4_test": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.Layers.fixed_le_group": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.Layers.fixed_z": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.Layers.frame": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.Layers.frameD4": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.Layers.frameE6": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.Layers.frameE7": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.Layers.frameE8": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.Layers.frameF4": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.Layers.frameG2": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.Layers.frameLongF4": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.Layers.frameLongG2": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.Layers.g2_test": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.Layers.longF4": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.Layers.longG2": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.Layers.period": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.Layers.root_ab": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.Layers.size_fixed": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.Layers.stable_span": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.Layers.twisted_degree": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.Layers.twisted_index": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.Layers.z_exponent": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.OrbitDifference.Directions.slice": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.OrbitDifference.loss_pos": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.OrbitDifference.mass": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.OrbitDifference.plain": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.OrbitDifference.scaled": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.OrbitDifference.total_loss": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.OrbitDifference.uniform": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.Ree.c_injective": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.Ree.case27": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.Ree.growth": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.Ree.index": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.Ree.repetition": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.Ree.size_bound": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.Ree.slice": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.Ree.transitive_center": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.Suzuki.elementary_center": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.Suzuki.four_bound": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.Suzuki.four_or_bound": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.Suzuki.growth": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.Suzuki.index": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.Suzuki.meet_bound": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.Suzuki.order_le": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.Suzuki.same_square": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.all_sporadic_repetition": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.alternatives": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.b_bound": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.baby_by_order": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.baby_data": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.baby_index": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.catalog": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.catalog_order": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.certE6four": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.certE6three": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.certE7two": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.certF4at16": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.certF4at3": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.certF4at32": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.certF4at4": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.certF4at5": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.certF4at8": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.certLarge128": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.certLarge32": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.certLarge8": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.certified": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.checkEight": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.checkSeven": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.checkSix": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.chev_order": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.classical_repetition": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.classification": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.dTrialcheck": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.dTrialcover": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.dTrialcovered": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.e6_outer": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.e6_repetition": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.e6_twisted_outer": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.e7_outer": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.e7_repetition": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.e8_outer": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.e8_repetition": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.eGraphcheck": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.eGraphcover": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.eGraphcovered": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.eventual": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.every_socle": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.exceptional_cases": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.f42_cert": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.f4_basic": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.f4_check": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.f4_growth": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.f4_large": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.f4_outer": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.f4_repetition": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.f4_two": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.form_minus": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.form_odd": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.form_plus": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.from_test": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.from_trimmed": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.g2_basic": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.g2_high": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.g2_large": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.g2_outer": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.g2_repetition": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.g2_three_growth": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.g2rows_cover": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.gap_bound": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.generic_outer": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.graph_repetition": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.identify_classical": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.j4_trivial": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.large_cofactor_le": [
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.large_growth": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.large_index": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.large_repetition": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.linear": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.listed_sizes": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.m_bound": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.matched": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.monster_by_order": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.monster_data": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.monster_index": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.nonexceptional": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.omegaEquiv": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.on_outer": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.orth_inBasis": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.orth_link": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.outCard_four": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.outCard_two": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.outer_bound": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.parameters": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.prime_power_term": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.ree_outer": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.residual": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.schreier": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.simple_center": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.sl": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.small_exceptional": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.small_outer": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.sp": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.stated_proj": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.strict_tail": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.su": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.suzuki_repetition": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.symplectic_many": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.symplectic_two": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.tits_repetition": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.triality_outer": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.triality_repetition": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.trimmed": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.two_aniso": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.uniform_field": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.unitGL_range": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.via_power": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "HS.Classified.via_tail": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "Lemmata.SmallIndex.Proof.factorial_le_index_of_isPreprimitive": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "_private.Witness.ProjectiveSixtyFour.0.HS.AlmostSimple.RankTwo.rowSixtyFour_score": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "extension_fibre_contradiction": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "extension_row_bound": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ]
+}

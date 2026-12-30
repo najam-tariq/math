@@ -1,0 +1,65 @@
+{
+  "number": "017",
+  "title": "A decomposable monodromy trace in the Fock–Goncharov positive semiring",
+  "source": "source/main.tex",
+  "pdf": "../paper.pdf",
+  "source_sha256": "e7000d1c1c0591aeba5d3aed2e14250d71d573b1c15fbe60f1308a38fa03d535",
+  "pdf_sha256": "9acd346f7386605479e751ff7719d3c14a861536f5e9a6dbdff2191a2f879d3f",
+  "compiler": "Tectonic 0.17.0",
+  "source_reference": "https://www.numdam.org/article/PMIHES_2006__103__1_0.pdf#page=141",
+  "locator": "p. 141, §9, Conjecture 9.1; loop and power in Corollary 9.2(a), p. 140; positive Laurent semiring on p. 51",
+  "evidence": [
+    {
+      "file": "20261205-new-1001-fock-goncharov-trace-counterexample.md",
+      "sha256": "216244b5e043c2770bf27ac4efe94d8dd6b2fd738c38a101037c986cdbd404a7"
+    },
+    {
+      "file": "20261205-new-1001-fock-goncharov-trace-source.md",
+      "sha256": "0ffec208254b96d594fe9dc11e7605c218a444767792a04339d374dadd352695"
+    },
+    {
+      "file": "20261205-new-1001-fock-goncharov-trace-prior-art.md",
+      "sha256": "42a7d238e936d996fe2099d9add694d2eb319f606b908ec89df7d84cbbdc7f2c"
+    }
+  ],
+  "pages": 2,
+  "archive_source_sha256": "bd3a29e73593778fdcfc4038fb0c91539520c13704f88924f7a0bb86111a17fc",
+  "archive_pdf_sha256": "4ccecf9b839fdf919f8c134ef513bb5165ed65289553316942ec46e80b77f706",
+  "proof_summary": {
+    "source": "../../../reasoning_traces/monodromy-trace.tex",
+    "source_sha256": "9f472c0db5900c14fa538aea1add982e0c2cc58dcccaf6403c70c48414d8b54b",
+    "pdf": "../../../reasoning_traces/monodromy-trace.pdf",
+    "pdf_sha256": "988166de8d5be4c30506549088d35cb03e8d40ffbd8fbec6cb2b174609679013",
+    "research_record": "../evidence/20261205-new-1001-fock-goncharov-trace-counterexample.md",
+    "declaration": "FGTrace.not_conjecture9_1"
+  },
+  "proof_sources": {
+    "file": "proof-sources.json",
+    "sha256": "26585f508ce950c25d519eb83ff267f8b0980fded3be8b97a3dce1489f19e470",
+    "count": 8
+  },
+  "authors": [
+    "Najam Tariq"
+  ],
+  "subject": "Geometry and topology",
+  "abstract": "We construct a nonsimple, nonperipheral loop on a once-punctured genus-two surface whose squared monodromy has decomposable trace. Trace identities on an interior pair of pants give two nonzero summands. Both have positive Laurent expressions with integral exponents in every shear chart under consideration. The example concerns the assertion for general loops, leaving a restriction to simple loops untouched.",
+  "question": "Is the trace of each positive power of loop monodromy indecomposable in the semiring of positive Laurent functions?",
+  "outcome": "A nonsimple loop gives a trace that splits into two positive terms.",
+  "result_type": "Counterexample",
+  "source_name": "Fock and Goncharov (2006), Conjecture 9.1",
+  "citations": {
+    "citation.bib": "f160ca9cfd8abc00f29157bd0cf02b7fed14f2e648946312395b8d056368a3b1",
+    "citation.ris": "432c429ad092fa361985a6ca01aeaed43ce04a28b94036a2c2951a9112e16dfb"
+  },
+  "proof_date": "2026-12-05",
+  "date_record": {
+    "date": "2026-12-05",
+    "basis": "recorded proof edit",
+    "source": "../evidence/20261205-new-1001-fock-goncharov-trace-counterexample.md",
+    "note": "Dated proof manuscript.",
+    "record_timestamp": "2026-12-05T00:04:37-08:00",
+    "scope": "Historical record of the argument, not a publication date or an independent timestamp certification."
+  },
+  "external_hypotheses": "The marked shear atlas, the signs of the positive pants lifts and the function-field interpretation of the trace model.",
+  "coverage": "conditional"
+}

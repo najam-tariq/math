@@ -1,0 +1,82 @@
+{
+  "number": "005",
+  "declaration": "FixedDegree.fixed_degree_false",
+  "toolchain": "leanprover/lean4:v4.29.1",
+  "archive_build_sha256": "6b75abf7f28d2648301f52439592a4fda550ca57bcc69220d5c77cdcf83ae0ca",
+  "archive_statement_note_sha256": "9f03e0cf056ba618f394e0d4caf1cf020dd2af614ea2e154308bcc1bd533d72e",
+  "archive_exit_code": 0,
+  "archive_markers": {
+    "sorry": 0,
+    "admit": 0,
+    "Admitted": 0,
+    "axiom_declarations": 0
+  },
+  "source_root": "../../../lean",
+  "current_receipt": "build-receipt.json",
+  "sources": {
+    "Witness/BaseGap.lean": {
+      "archive_sha256": "997d4c280fd60dabcba61ab5d2bc8672f95ab6dc154bd12481b1d6e0791822c9",
+      "file": "NT/GraphAlgorithms/FixedDegree/BaseGap.lean"
+    },
+    "Witness/Clique.lean": {
+      "archive_sha256": "882a1dd26be88abc342858696b9dbd62b082c76de95501f9a437705c74233ead",
+      "file": "NT/GraphAlgorithms/FixedDegree/Clique.lean"
+    },
+    "Witness/Example.lean": {
+      "archive_sha256": "3b5739287754fc91500e478a13b7706ce1c87d2e20f3793a68da7bdd8e7daf1f",
+      "file": "NT/GraphAlgorithms/FixedDegree/Example.lean"
+    },
+    "Witness/Graph.lean": {
+      "archive_sha256": "2016d2d2990bb65ebc0406291eb8c3f6bad766b96a0b2247c35ecaea944f9d81",
+      "file": "NT/GraphAlgorithms/FixedDegree/Graph.lean"
+    },
+    "Witness/Path.lean": {
+      "archive_sha256": "a739e8a0da6e8e51a91cc062baa034a9862792fc45a117762f26d908de089107",
+      "file": "NT/GraphAlgorithms/FixedDegree/Path.lean"
+    },
+    "Witness/Signing.lean": {
+      "archive_sha256": "608e97f1ac934738ea77a014ba2cd7db36411fb2b707cbf44250e12d49ae7f43",
+      "file": "NT/GraphAlgorithms/FixedDegree/Signing.lean",
+      "note_lines": [
+        6
+      ]
+    },
+    "Witness/Spectral.lean": {
+      "archive_sha256": "8c1a195ad7f584e99dba23e0e6cc8e3c4dfbcd44c0af9c4aeb4d178712d8e91b",
+      "file": "NT/GraphAlgorithms/FixedDegree/Spectral.lean",
+      "note_lines": [
+        6
+      ]
+    },
+    "Witness/Statement.lean": {
+      "archive_sha256": "4b52a8e49c252214eacdca45e1c0e00b9fbffdcce4b6999e4d48144299869506",
+      "file": "NT/GraphAlgorithms/FixedDegree/Statement.lean",
+      "note_lines": [
+        5
+      ]
+    },
+    "Witness/Subdivision.lean": {
+      "archive_sha256": "cd3867b876c637afc6b0ac5f09479b63ff8c8f59625bb5c05e764d4a4ba87fef",
+      "file": "NT/GraphAlgorithms/FixedDegree/Subdivision.lean"
+    },
+    "Witness/Tower.lean": {
+      "archive_sha256": "7bc37be20e722d87a430f5e826a983d96ef57e1983a522953328e8463632aae0",
+      "file": "NT/GraphAlgorithms/FixedDegree/Tower.lean",
+      "note_lines": [
+        7,
+        8
+      ]
+    },
+    "Witness/TwoLift.lean": {
+      "archive_sha256": "f9ea358721ae711eef77cf36ff0f33c1f933767c03a48c873ab2ba1006420a91",
+      "file": "NT/GraphAlgorithms/FixedDegree/TwoLift.lean",
+      "note_lines": [
+        7
+      ]
+    },
+    "Witness.lean": {
+      "archive_sha256": "d390ba9d08e98a1fb7fa6a2514b980db138efbd862152b4d801e9c8b66a00a05",
+      "file": "NT/GraphAlgorithms/FixedDegree.lean"
+    }
+  }
+}

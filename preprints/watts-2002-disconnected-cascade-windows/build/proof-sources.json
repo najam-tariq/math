@@ -1,0 +1,308 @@
+{
+  "number": "028",
+  "declaration": "Watts.complete_result",
+  "toolchain": "leanprover/lean4:v4.29.1",
+  "archive_build_sha256": "281d6d28b087b767c67169fa24505f447d3a4b1eebbe8eeddda46d904325d87a",
+  "archive_statement_note_sha256": "252b8d93e434497511517694a9120793742f0eacb02bb0ce4183b4e3aeae52b4",
+  "archive_exit_code": 0,
+  "archive_markers": {
+    "sorry": 0,
+    "admit": 0,
+    "Admitted": 0,
+    "axiom_declarations": 0
+  },
+  "source_root": "../../../lean",
+  "current_receipt": "build-receipt.json",
+  "sources": {
+    "Witness/Activation.lean": {
+      "archive_sha256": "1a65af2f52c6e91ba25064211cf94d5c4c2f82bb3705c570f93c8a4908b7e4ea",
+      "file": "NT/NetworkScience/CascadeWindows/Activation.lean"
+    },
+    "Witness/Bands.lean": {
+      "archive_sha256": "aa39b147845130307a8e94bb6fabd782e43183c8c9036283f6f693d00e04e1b1",
+      "file": "NT/NetworkScience/CascadeWindows/Bands.lean"
+    },
+    "Witness/BranchingPMF.lean": {
+      "archive_sha256": "0f9b98749837ab2cafd728ba1afe86ad21a487a925ec9bad82a48ab903d8f4ef",
+      "file": "NT/NetworkScience/CascadeWindows/BranchingPMF.lean",
+      "note_lines": [
+        11
+      ]
+    },
+    "Witness/BranchingThreshold.lean": {
+      "archive_sha256": "23108df64baf3b73d8b250b7d0b4cb62a1437a396eba80f001ce7f8288d59901",
+      "file": "NT/NetworkScience/CascadeWindows/BranchingThreshold.lean",
+      "note_lines": [
+        11
+      ]
+    },
+    "Witness/CappedReveal.lean": {
+      "archive_sha256": "04d68edd03af76d2a5a715ac978d7bbf09ba5c29826ef1617ab8390131b8e3a1",
+      "file": "NT/NetworkScience/CascadeWindows/CappedReveal.lean",
+      "note_lines": [
+        17
+      ]
+    },
+    "Witness/CascadeMeasurability.lean": {
+      "archive_sha256": "0ae97fbb502804e429b0eabe58562fdfba8dfbef29f000ce4da7ee3c73d1ebf1",
+      "file": "NT/NetworkScience/CascadeWindows/CascadeMeasurability.lean",
+      "note_lines": [
+        20
+      ]
+    },
+    "Witness/DegreeCriterion.lean": {
+      "archive_sha256": "4c202f77157d315bb2a5858db058a6ae7d87b0928facaf99f8dd63e734ea1e6d",
+      "file": "NT/NetworkScience/CascadeWindows/DegreeCriterion.lean"
+    },
+    "Witness/Density.lean": {
+      "archive_sha256": "6fabba146524d8fd2c173dac788f4eb83afda8901092593e6cb1c333296a00d2",
+      "file": "NT/NetworkScience/CascadeWindows/Density.lean"
+    },
+    "Witness/EdgeBlocks.lean": {
+      "archive_sha256": "361a7cced8fbe6a67529f56ade382b183b9e77acc15f60541d4502f5531a0cd0",
+      "file": "NT/NetworkScience/CascadeWindows/EdgeBlocks.lean",
+      "note_lines": [
+        15
+      ]
+    },
+    "Witness/EdgeCounts.lean": {
+      "archive_sha256": "07e32fe15f023902e6137c2d1b6f3958583dddd01d5fe1b1aedc54f1d4aefab0",
+      "file": "NT/NetworkScience/CascadeWindows/EdgeCounts.lean",
+      "note_lines": [
+        13
+      ]
+    },
+    "Witness/EdgeCylinders.lean": {
+      "archive_sha256": "c9b748cfcd13034bad785b75a59f719fa7e15b7fab244ced40ed705c59e5eafb",
+      "file": "NT/NetworkScience/CascadeWindows/EdgeCylinders.lean",
+      "note_lines": [
+        13
+      ]
+    },
+    "Witness/Exact.lean": {
+      "archive_sha256": "754a2a85e95b8e17c266f25a7864d335b60d3dad39069defbacf4636bf216bb6",
+      "file": "NT/NetworkScience/CascadeWindows/Exact.lean"
+    },
+    "Witness/ExteriorLimit.lean": {
+      "archive_sha256": "060b0f2b6b20188ed2913f1905f470808f5f90b9577a132c5e8d17a37546610a",
+      "file": "NT/NetworkScience/CascadeWindows/ExteriorLimit.lean",
+      "note_lines": [
+        15
+      ]
+    },
+    "Witness/FiniteCascadeRegimes.lean": {
+      "archive_sha256": "7de0c4a9ec63dcc5101808749d90ca59b5e4419d2acb99554f7f24316a44bb84",
+      "file": "NT/NetworkScience/CascadeWindows/FiniteCascadeRegimes.lean",
+      "note_lines": [
+        20
+      ]
+    },
+    "Witness/FirstRound.lean": {
+      "archive_sha256": "6d873ed3365cb08e0ec80c2a82a8a1ddc053125a1d45a1d2074419b432fe9321",
+      "file": "NT/NetworkScience/CascadeWindows/FirstRound.lean",
+      "note_lines": [
+        12
+      ]
+    },
+    "Witness/GraphQueue.lean": {
+      "archive_sha256": "d671192de892ce0891dc2f62d1ee6aece32379e2a38458b17902bd4419d48056",
+      "file": "NT/NetworkScience/CascadeWindows/GraphQueue.lean",
+      "note_lines": [
+        18
+      ]
+    },
+    "Witness/ManyWindows.lean": {
+      "archive_sha256": "dab999ff4cca4060e43823a2ffe15d8b4f530ed203a1bc74cb35e6b68e73d56e",
+      "file": "NT/NetworkScience/CascadeWindows/ManyWindows.lean"
+    },
+    "Witness/MarkedGraphLaw.lean": {
+      "archive_sha256": "420108469d9a2eeec39e08cc165a1305360fbf81dec3de222e20fb05f21e46a7",
+      "file": "NT/NetworkScience/CascadeWindows/MarkedGraphLaw.lean",
+      "note_lines": [
+        13
+      ]
+    },
+    "Witness/Mixture.lean": {
+      "archive_sha256": "98e8d091fbc3d45abec29ff6cb97d4793a7c52668133a06360a0d3506db276f4",
+      "file": "NT/NetworkScience/CascadeWindows/Mixture.lean"
+    },
+    "Witness/ModelBridge.lean": {
+      "archive_sha256": "cd2f6d0a94f08b07e4bd571aa6c50d3c43b47480da6138c283d460230b86a269",
+      "file": "NT/NetworkScience/CascadeWindows/ModelBridge.lean"
+    },
+    "Witness/PathExterior.lean": {
+      "archive_sha256": "81c6bcb662a1825d2dddb79264eaa1aad0c1ea4cb6682c0317d071300f04229e",
+      "file": "NT/NetworkScience/CascadeWindows/PathExterior.lean",
+      "note_lines": [
+        15
+      ]
+    },
+    "Witness/PathLabels.lean": {
+      "archive_sha256": "0282ee55ef8bda911ffdd9915965b075fcd7c4f26b727ec274dd6b75cd79ee2d",
+      "file": "NT/NetworkScience/CascadeWindows/PathLabels.lean"
+    },
+    "Witness/PathProbability.lean": {
+      "archive_sha256": "612d7abd62b53afc8881bec8e69bf07ec74d13efe2e36902860ebf72de92cd8f",
+      "file": "NT/NetworkScience/CascadeWindows/PathProbability.lean",
+      "note_lines": [
+        15
+      ]
+    },
+    "Witness/PivotCover.lean": {
+      "archive_sha256": "dca044423544d79fb7f0bd21f7266ea83f0cc0a6db8c87bcb27f39ad88045873",
+      "file": "NT/NetworkScience/CascadeWindows/PivotCover.lean"
+    },
+    "Witness/Poisson.lean": {
+      "archive_sha256": "f153c03967ef948548d3a74302461e3a3838dd8cb66799f2929166842a3dd198",
+      "file": "NT/NetworkScience/CascadeWindows/Poisson.lean"
+    },
+    "Witness/QueueExpectation.lean": {
+      "archive_sha256": "97be3feb993cca7b9d90127b12058db0d4694f327b95ba08d6dbc267367019c2",
+      "file": "NT/NetworkScience/CascadeWindows/QueueExpectation.lean",
+      "note_lines": [
+        19
+      ]
+    },
+    "Witness/QueueHistory.lean": {
+      "archive_sha256": "333303a551b8879928d1caea849d5255e5bfa432973fb4608a0fc85fc8528d8a",
+      "file": "NT/NetworkScience/CascadeWindows/QueueHistory.lean",
+      "note_lines": [
+        18
+      ]
+    },
+    "Witness/QueuePayoff.lean": {
+      "archive_sha256": "336a95dd6c47739fb0ae0adc2a018c19787a00a2c4c580b67673ea494896e195",
+      "file": "NT/NetworkScience/CascadeWindows/QueuePayoff.lean",
+      "note_lines": [
+        19
+      ]
+    },
+    "Witness/QueuePools.lean": {
+      "archive_sha256": "2a9be0c6c20fe6271e9f4f4623fac81ccb3b9b0b8f3a11d8bc2c9adfe9ae1dd5",
+      "file": "NT/NetworkScience/CascadeWindows/QueuePools.lean",
+      "note_lines": [
+        18
+      ]
+    },
+    "Witness/QueueSeed.lean": {
+      "archive_sha256": "8665442c0c4afbf88fd36321d997cc6191c161e0a2f6ad957606e883698b7fa6",
+      "file": "NT/NetworkScience/CascadeWindows/QueueSeed.lean",
+      "note_lines": [
+        19
+      ]
+    },
+    "Witness/ResponseCalc.lean": {
+      "archive_sha256": "ff8f28ee746846f3fcc57df0d9faaa0136bdb575f5cd8b68f9e1c9896aca84e1",
+      "file": "NT/NetworkScience/CascadeWindows/ResponseCalc.lean"
+    },
+    "Witness/RevealMarkedHistory.lean": {
+      "archive_sha256": "4a0d8bd1a54c515633149d6491c3f88edca2c09f36cc0f07b186d1c204b43bac",
+      "file": "NT/NetworkScience/CascadeWindows/RevealMarkedHistory.lean",
+      "note_lines": [
+        17
+      ]
+    },
+    "Witness/RolleSeries.lean": {
+      "archive_sha256": "887438fa4b4396da38eae99bd82b40f290614ad7e7daf8c8a660042f9e9f654c",
+      "file": "NT/NetworkScience/CascadeWindows/RolleSeries.lean"
+    },
+    "Witness/RootBallSize.lean": {
+      "archive_sha256": "ac168a9ced8b597fbdf7893a44c83fa48952ed2cd49265b3358b5658e49878df",
+      "file": "NT/NetworkScience/CascadeWindows/RootBallSize.lean",
+      "note_lines": [
+        16
+      ]
+    },
+    "Witness/RootedPatterns.lean": {
+      "archive_sha256": "c0c72150c53bc4597f06f7f919fc78d8948582b47eaa6d4fb6997d6c4584f4f8",
+      "file": "NT/NetworkScience/CascadeWindows/RootedPatterns.lean",
+      "note_lines": [
+        14
+      ]
+    },
+    "Witness/SampleRoots.lean": {
+      "archive_sha256": "9d34c849472a298616ccd2f77f91b5026e5eff279a8480e24d210d5ae318a4de",
+      "file": "NT/NetworkScience/CascadeWindows/SampleRoots.lean"
+    },
+    "Witness/Samples.lean": {
+      "archive_sha256": "0e98d3c520b95d7228f87da17c5f774af070fa1114c5acc9ead0fd7ac67bebe9",
+      "file": "NT/NetworkScience/CascadeWindows/Samples.lean"
+    },
+    "Witness/Series.lean": {
+      "archive_sha256": "d1a20fe235c495b6b9f48bc36f7546b18ce6f7480758b7ae437d74cb65c5fc09",
+      "file": "NT/NetworkScience/CascadeWindows/Series.lean"
+    },
+    "Witness/ShortPathCollision.lean": {
+      "archive_sha256": "cc2c26158421bc3dd6f4421ba9dc8053c5997fe12225800dbb9a47f7956bf777",
+      "file": "NT/NetworkScience/CascadeWindows/ShortPathCollision.lean",
+      "note_lines": [
+        14,
+        16
+      ]
+    },
+    "Witness/Signs.lean": {
+      "archive_sha256": "8e7861d1785f7f4ef48502fcf4c6b21c96c87808896f30793cf37554f4974da8",
+      "file": "NT/NetworkScience/CascadeWindows/Signs.lean"
+    },
+    "Witness/StoppedQueueLaw.lean": {
+      "archive_sha256": "be8b99b046206c2598aa114a229fd5dc10b7bfff158ff01d56aa72f8c0965985",
+      "file": "NT/NetworkScience/CascadeWindows/StoppedQueueLaw.lean",
+      "note_lines": [
+        17
+      ]
+    },
+    "Witness/SubcriticalCascade.lean": {
+      "archive_sha256": "0d9f854192d14f83102762081351a624546d8d3041801ebf2d05b334fdce6737",
+      "file": "NT/NetworkScience/CascadeWindows/SubcriticalCascade.lean",
+      "note_lines": [
+        16
+      ]
+    },
+    "Witness/SupercriticalCascade.lean": {
+      "archive_sha256": "f0ea0319b02b7cc3a741dbb2dc8157d223c62ebf363eb54aaccfe9b13fefd4c4",
+      "file": "NT/NetworkScience/CascadeWindows/SupercriticalCascade.lean",
+      "note_lines": [
+        19
+      ]
+    },
+    "Witness/SupercriticalDrift.lean": {
+      "archive_sha256": "46b471c8be77d03f89a08c2ad04b500a946e6875be7748c667394e859f2b6a1e",
+      "file": "NT/NetworkScience/CascadeWindows/SupercriticalDrift.lean",
+      "note_lines": [
+        17
+      ]
+    },
+    "Witness/ThresholdBlocks.lean": {
+      "archive_sha256": "c4309205ec03b75fb05bcded253687078e0dba443282036a08f7dc82acb90207",
+      "file": "NT/NetworkScience/CascadeWindows/ThresholdBlocks.lean",
+      "note_lines": [
+        15
+      ]
+    },
+    "Witness/TreeActivation.lean": {
+      "archive_sha256": "e4a76a601e393b50b93b6bddd1ca52e772f19265044a53d1fdb80801340db52c",
+      "file": "NT/NetworkScience/CascadeWindows/TreeActivation.lean",
+      "note_lines": [
+        12
+      ]
+    },
+    "Witness/WattsOffspring.lean": {
+      "archive_sha256": "262b8f905c196bbf71c5ced11305b7878578238070b2d49142d76d9b4d8fd3cf",
+      "file": "NT/NetworkScience/CascadeWindows/WattsOffspring.lean",
+      "note_lines": [
+        11
+      ]
+    },
+    "Witness/Windows.lean": {
+      "archive_sha256": "0579053dff6547de1f09d5f9de3171ba9fc42029872ea7cebc5367b0b3e00547",
+      "file": "NT/NetworkScience/CascadeWindows/Windows.lean"
+    },
+    "Witness.lean": {
+      "archive_sha256": "8f257b299ebd6e3747d028fab13b2762b0cdc9d3d32de1ed6c49c4b22714b3ad",
+      "file": "NT/NetworkScience/CascadeWindows.lean",
+      "note_lines": [
+        20
+      ]
+    }
+  }
+}

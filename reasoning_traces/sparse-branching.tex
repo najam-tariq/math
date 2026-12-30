@@ -1,0 +1,47 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\hypersetup{unicode=true,
+  pdftitle={Proof summary: Sparse branching and the failure of Cheeger’s Conjecture 4.65},
+  pdfsubject={Sparse branching defeats both conclusions in dimension one.},
+  pdfkeywords={Metric geometry, mathematics, Lean 4}}
+\title{Branching on the squares}
+\author{}
+\date{Proof summary for manuscript 027}
+\begin{document}
+\maketitle
+
+Begin with an interval and bisect every edge at every level. Perform
+the sheet doubling and gluing step only at levels $1,4,9,\ldots$.
+By depth $n$ there have been only $\lfloor\sqrt n\rfloor$ such steps.
+Thus the extra sheet count is subexponential in $n$ compared with
+the scale $2^{-n}$, leaving Hausdorff dimension one.
+
+\paragraph{Which limit sees the branching?}
+Rescale at the square levels themselves. Then a branch still has
+size comparable with the observation scale. At every basepoint such
+a sequence produces a measured tangent that cannot be a normed line.
+The horizontal coordinate nevertheless gives a one-dimensional
+differentiability chart, with doubling and the required weak
+Poincar\'e inequality.
+
+\paragraph{Curves.}
+The repeated choices of sheet also imply that each Lipschitz curve
+carries zero reference measure. Countable unions preserve this
+conclusion. Sparse branching changes both tangent geometry and
+rectifiability without increasing the Hausdorff dimension.
+
+\medskip
+\noindent\emph{Source.} \href{../preprints/cheeger-1999-conjecture-4-65-sparse-branching/paper.pdf}{Sparse branching and the failure of Cheeger’s Conjecture 4.65}.
+\end{document}

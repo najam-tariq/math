@@ -1,0 +1,105 @@
+{
+  "number": "048",
+  "declaration": "GaoHan.gao_han_convex_finiteness_false",
+  "toolchain": "leanprover/lean4:v4.29.1",
+  "archive_build_sha256": "edec177db12f8eb0bb1fe5ddc2c06b79e5c9e2fa0f6500237284289df9ad890c",
+  "archive_statement_note_sha256": "fe968c66066bd18d364f1b84ab5a7fde1133761f2364cecdc44f4fdc47ab7e33",
+  "archive_exit_code": 0,
+  "archive_markers": {
+    "sorry": 0,
+    "admit": 0,
+    "Admitted": 0,
+    "axiom_declarations": 0
+  },
+  "source_root": "../../../lean",
+  "current_receipt": "build-receipt.json",
+  "sources": {
+    "Witness/Aperiodic.lean": {
+      "archive_sha256": "de6016934e8a0c138584144f7e7d7d941db90c8605d04c55d64508018f726a67",
+      "file": "NT/Optimization/InfiniteReflections/Aperiodic.lean"
+    },
+    "Witness/BlockWord.lean": {
+      "archive_sha256": "02d11bc230f1871caf47b47f3814e5fdf2bfa19da3069d4d1277eb84d38dba6a",
+      "file": "NT/Optimization/InfiniteReflections/BlockWord.lean"
+    },
+    "Witness/CircleCuts.lean": {
+      "archive_sha256": "a4cf76f72eeede84e9a0a4bff317d0ddbd7dcb2285fa82af5d586680e274cd8f",
+      "file": "NT/Optimization/InfiniteReflections/CircleCuts.lean"
+    },
+    "Witness/ConstructedWord.lean": {
+      "archive_sha256": "569fafa4adf575b6b65c54412c9aac3af06c4738c67ed9d673a0bdfe7ca409d3",
+      "file": "NT/Optimization/InfiniteReflections/ConstructedWord.lean"
+    },
+    "Witness/Counterexample.lean": {
+      "archive_sha256": "0bd4ef955858a5a601100b102a82f731dcf1f378ef9d55110f62bb25622f1c79",
+      "file": "NT/Optimization/InfiniteReflections/Counterexample.lean"
+    },
+    "Witness/Curvature.lean": {
+      "archive_sha256": "5e8a2afd19e169a800cae83c396fed7ee1e8858c2514401f575a7377132d3b98",
+      "file": "NT/Optimization/InfiniteReflections/Curvature.lean"
+    },
+    "Witness/Denominator.lean": {
+      "archive_sha256": "5361ab953f49595561ec088e29824484384f3ede0d987e15c16d3c0a47e7e6be",
+      "file": "NT/Optimization/InfiniteReflections/Denominator.lean"
+    },
+    "Witness/Geometry.lean": {
+      "archive_sha256": "57124e77fbbcd5efd90c3031ab65f3e4ca2580daf64d76b4f4794b9b7a8514be",
+      "file": "NT/Optimization/InfiniteReflections/Geometry.lean"
+    },
+    "Witness/Gram.lean": {
+      "archive_sha256": "c4e5c4bd065cede0451927981bb02b914d6992a716c57201b56c5eb39933cf7e",
+      "file": "NT/Optimization/InfiniteReflections/Gram.lean"
+    },
+    "Witness/Interpolation.lean": {
+      "archive_sha256": "d8601c61eb9e71893e854d2b10a68daf6addec6be3cf58ec6f09f50fd48ca827",
+      "file": "NT/Optimization/InfiniteReflections/Interpolation.lean"
+    },
+    "Witness/IsolatedLimit.lean": {
+      "archive_sha256": "57590ba1a684435a6cb78863817323ace3a84dfdfd0d86fc3b03da5c837b3fad",
+      "file": "NT/Optimization/InfiniteReflections/IsolatedLimit.lean"
+    },
+    "Witness/NearBlocks.lean": {
+      "archive_sha256": "7e7ad47d71e6b7fafe78b62116c48bbe4866bcca1c911612bbca74673ddc20e9",
+      "file": "NT/Optimization/InfiniteReflections/NearBlocks.lean"
+    },
+    "Witness/NestedFrames.lean": {
+      "archive_sha256": "92423b26ab59d47cb1399d188dd7b1a4f03158ab6317d78ca6f93e53e33e264c",
+      "file": "NT/Optimization/InfiniteReflections/NestedFrames.lean"
+    },
+    "Witness/Nonstationary.lean": {
+      "archive_sha256": "aa94b19ded07f6ca0ce7aad4b6b5ab8316c02c38ebf5bb40e14562898177edf3",
+      "file": "NT/Optimization/InfiniteReflections/Nonstationary.lean"
+    },
+    "Witness/Objective.lean": {
+      "archive_sha256": "1f46762b44068e67bf6785ce974a2b42f4cfb8cc82df408fea96161c09ecdadf",
+      "file": "NT/Optimization/InfiniteReflections/Objective.lean"
+    },
+    "Witness/OrthogonalFrames.lean": {
+      "archive_sha256": "8d33d2a78ea72a6ce218b22c3b3eb801266c65545c72f1290c9adbe6440bfca5",
+      "file": "NT/Optimization/InfiniteReflections/OrthogonalFrames.lean"
+    },
+    "Witness/ReflectionFrames.lean": {
+      "archive_sha256": "6be635882d6c7de4365b1813b10bf0d97f6cfedc83d9398714a4dc1b439e487c",
+      "file": "NT/Optimization/InfiniteReflections/ReflectionFrames.lean"
+    },
+    "Witness/ReflectionOrder.lean": {
+      "archive_sha256": "85e55f99d24ada6ca771e774d542a344a4795fcd16887bfd9d24e9c608a050bf",
+      "file": "NT/Optimization/InfiniteReflections/ReflectionOrder.lean"
+    },
+    "Witness/RotationWords.lean": {
+      "archive_sha256": "a010f05aecc0bef01d6f5158518d92ab970b90fca9d6589504241dbbb0242a81",
+      "file": "NT/Optimization/InfiniteReflections/RotationWords.lean"
+    },
+    "Witness/SourceClaim.lean": {
+      "archive_sha256": "60baa92f76f53acc94c58bbede77651f4fe8c0972379b51057b6065678b12f2b",
+      "file": "NT/Optimization/InfiniteReflections/SourceClaim.lean",
+      "note_lines": [
+        5
+      ]
+    },
+    "Witness.lean": {
+      "archive_sha256": "130d500e03f30188c6ab860ec1c94481cbd3182531eaaafb09eed65dc4debe9c",
+      "file": "NT/Optimization/InfiniteReflections.lean"
+    }
+  }
+}

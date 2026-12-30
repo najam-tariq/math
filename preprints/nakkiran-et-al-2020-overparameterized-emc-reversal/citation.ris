@@ -1,0 +1,9 @@
+TY  - UNPB
+AU  - Tariq, Najam
+TI  - Wider ReLU networks can increase both effective model complexity and test error
+PY  - 2026
+DA  - 2026/12/05
+AB  - On a fixed continuous distribution with symmetric label noise, making a ridge-trained ReLU network wider increases its effective model complexity and worsens its independent test error. A cell occupancy calculation distinguishes the cells seen by training observations from those encountered by new data. The reversal persists far beyond interpolation and for any fixed positive fractional increase in width.
+KW  - Statistics and learning
+N1  - Manuscript 033 in najam-tariq/math
+ER  -

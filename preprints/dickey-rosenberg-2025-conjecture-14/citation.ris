@@ -1,0 +1,9 @@
+TY  - UNPB
+AU  - Tariq, Najam
+TI  - Binary trees maximizing histories with simultaneous branching
+PY  - 2026
+DA  - 2026/12/03
+AB  - We prove both parts of Dickey and Rosenberg’s conjecture on histories with simultaneous branching. For each number of occupied event slots, the specified binary tree shape maximizes the number of surjective histories. A comparison of two subtrees preserves the occupied slots as it moves internal vertices to their union and intersection. Strictness in the case without ties gives uniqueness for the total count over all slot numbers.
+KW  - Combinatorics
+N1  - Manuscript 063 in najam-tariq/math
+ER  -

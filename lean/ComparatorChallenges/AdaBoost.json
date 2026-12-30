@@ -1,0 +1,14 @@
+{
+  "challenge_module": "ComparatorChallenges.AdaBoost",
+  "solution_module": "NT.StatisticsAndLearning.AdaBoost",
+  "theorem_names": [
+    "Breiman.breiman_counterexample"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

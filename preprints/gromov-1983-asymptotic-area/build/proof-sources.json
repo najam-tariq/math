@@ -1,0 +1,92 @@
+{
+  "number": "006",
+  "declaration": "GromovArea.gromov_1983_asymptotic_minimization_false",
+  "toolchain": "leanprover/lean4:v4.29.1",
+  "archive_build_sha256": "56fe87667a4211f408dcd8bde553c28dc6091d9c48ea833feaa8258f00cadafe",
+  "archive_statement_note_sha256": "c2742bb9c5d444f5fb2592e3271a49a9c227ed66cba2f4e6fbc68e5b2375c9ad",
+  "archive_exit_code": 0,
+  "archive_markers": {
+    "sorry": 0,
+    "admit": 0,
+    "Admitted": 0,
+    "axiom_declarations": 0
+  },
+  "source_root": "../../../lean",
+  "current_receipt": "build-receipt.json",
+  "sources": {
+    "Witness/AreaIntegral.lean": {
+      "archive_sha256": "1e8a197042537d9d643cc6f66b60305dbfe243da5f0b46d3d374eccd52498636",
+      "file": "NT/Geometry/AsymptoticArea/AreaIntegral.lean",
+      "note_lines": [
+        11
+      ]
+    },
+    "Witness/Bands.lean": {
+      "archive_sha256": "9e663035a1356233e39de0ff4dd5281b84a1e44f2e1592a36f46d75feb0849a6",
+      "file": "NT/Geometry/AsymptoticArea/Bands.lean",
+      "note_lines": [
+        10
+      ]
+    },
+    "Witness/Comparison.lean": {
+      "archive_sha256": "ac14d24387a8eebc0cc1068be203fa6af1f7f26e53791970b5e8ee3852cb8292",
+      "file": "NT/Geometry/AsymptoticArea/Comparison.lean",
+      "note_lines": [
+        11
+      ]
+    },
+    "Witness/Cutoff.lean": {
+      "archive_sha256": "4d3219f26b4e44a6efea50aef8461d091c51bcde08dad08e3385d7c60bb44824",
+      "file": "NT/Geometry/AsymptoticArea/Cutoff.lean",
+      "note_lines": [
+        10
+      ]
+    },
+    "Witness/Lorentz.lean": {
+      "archive_sha256": "30a41fb59dbad5e821cb55d4e801f75c6e6b978683afef37fc203a364552b43c",
+      "file": "NT/Shared/VisualGeometry/Lorentz.lean",
+      "note_lines": [
+        10
+      ]
+    },
+    "Witness/Nesting.lean": {
+      "archive_sha256": "2cc3ea35271b97e31380da4516b8924ee2cab918f60c2b3078e57e44af38d6b0",
+      "file": "NT/Geometry/AsymptoticArea/Nesting.lean",
+      "note_lines": [
+        9
+      ]
+    },
+    "Witness/Profile.lean": {
+      "archive_sha256": "f4e5a52fd435364fcd39feb1e79c28a985fa54d3185c6fce22668e32182b959a",
+      "file": "NT/Shared/VisualGeometry/Profile.lean",
+      "note_lines": [
+        9
+      ]
+    },
+    "Witness/Result.lean": {
+      "archive_sha256": "53b7bfbb2e7fe365bce861baf7be6598c48646ba0cc1df1cff4afffc7e6477d8",
+      "file": "NT/Geometry/AsymptoticArea/Result.lean",
+      "note_lines": [
+        12
+      ]
+    },
+    "Witness/Truncation.lean": {
+      "archive_sha256": "007126c156fc5cc828714348843d277cf708482d11b4608594f89cdfb5a82533",
+      "file": "NT/Geometry/AsymptoticArea/Truncation.lean",
+      "note_lines": [
+        12
+      ]
+    },
+    "Witness/Waists.lean": {
+      "archive_sha256": "2163536477060160993f8a47cb76723613c1e94ef229ce6d7db786904cf03bda",
+      "file": "NT/Geometry/AsymptoticArea/Waists.lean",
+      "note_lines": [
+        9
+      ]
+    },
+    "Witness.lean": {
+      "archive_sha256": "974a81e0d8f8a9e43acbba87b4a2109e11c7f443bb1ff18d54c1842d8a5ee4ab",
+      "file": "NT/Geometry/AsymptoticArea.lean"
+    }
+  }
+}

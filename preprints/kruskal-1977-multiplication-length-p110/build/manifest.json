@@ -1,0 +1,64 @@
+{
+  "number": "015",
+  "title": "A Vandermonde counterexample to Kruskal’s multiplication-length bound",
+  "source": "source/main.tex",
+  "pdf": "../paper.pdf",
+  "source_sha256": "4807ad8af5ed092572049d877c92d08fd9ea438b50b3fc29c3c06eacfc5aff3e",
+  "pdf_sha256": "9d3c2b225af48bf378f02338acb29e5f384b1f44063a0d8fff3a0b329c6ddc82",
+  "compiler": "Tectonic 0.17.0",
+  "source_reference": "https://core.ac.uk/download/pdf/82529515.pdf#page=16",
+  "locator": "p. 110, unnumbered prediction immediately before Corollary 3; T from Corollary 2 on p. 109",
+  "evidence": [
+    {
+      "file": "20261204-new-1001-kruskal-length-counterexample.md",
+      "sha256": "75153465df0419e9424b029998475be6154bd04a203378cebf26594863a9c88f"
+    },
+    {
+      "file": "20261204-new-1001-kruskal-length-source.md",
+      "sha256": "761a85eaa0b2ac0f0320bf4f8edca08efbb13abb7517a6659c34c2f2a654bf01"
+    },
+    {
+      "file": "20261204-new-1001-kruskal-length-prior-art.md",
+      "sha256": "1cf3abd1c3609ae30958c91fb25ef0d59dcfcc975b2d29a00bc1124b8a202a63"
+    }
+  ],
+  "pages": 2,
+  "archive_source_sha256": "9a498cdf6f893f6ddad2f8418fbc648d6e1c4dcf8ec248fe09df05ad91b4c25c",
+  "archive_pdf_sha256": "3c73b3578a0a0f3ffec42e3bef5d4623fd868a66eb8a39e7bab1938f45eb7742",
+  "proof_summary": {
+    "source": "../../../reasoning_traces/multiplication-length.tex",
+    "source_sha256": "46eea27b9e34541ef5d4962baf9a4f90d56435da3b4c30ec23f9462021f789b5",
+    "pdf": "../../../reasoning_traces/multiplication-length.pdf",
+    "pdf_sha256": "eb3e80d01a02acf44744af49dcc2fa679c2acbcd748e0b20db7c3f941fbce651",
+    "research_record": "../evidence/20261204-new-1001-kruskal-length-counterexample.md",
+    "declaration": "KruskalLength.printedConjecture_false"
+  },
+  "proof_sources": {
+    "file": "proof-sources.json",
+    "sha256": "f72b77daed84c0162b0149ba53820be56a03b8a08aa5e7a96425e80357dc8b31",
+    "count": 11
+  },
+  "authors": [
+    "Najam Tariq"
+  ],
+  "subject": "Algebraic complexity",
+  "abstract": "We construct positive bilinear arrays of multiplication length r for which Kruskal’s proposed lower bound is twice that value. Every first-mode slice is invertible and the other two flattenings have full rank. The missing information is the number of independent first-input directions. A Vandermonde factor exposes a large common kernel and gives an exact reduction to the effective input space.",
+  "question": "Can the loss of ambient input coordinates alone lower-bound the number of multiplications saved by a compression?",
+  "outcome": "The proposed lower bound can be twice the actual multiplication length.",
+  "result_type": "Counterexample",
+  "source_name": "Joseph Kruskal (1977), p. 110",
+  "citations": {
+    "citation.bib": "fb4acfcff37027ffc7c0273b3dcd9c58946a6f39589abf5202e70e0ae064a7c9",
+    "citation.ris": "d38c661bc357e10673441509b2c77a6b80807eb447814016a9d320b6ae5b5f98"
+  },
+  "proof_date": "2026-12-04",
+  "date_record": {
+    "date": "2026-12-04",
+    "basis": "recorded proof edit",
+    "source": "../evidence/20261204-new-1001-kruskal-length-counterexample.md",
+    "note": "Dated proof manuscript.",
+    "record_timestamp": "2026-12-04T23:16:31-08:00",
+    "scope": "Historical record of the argument, not a publication date or an independent timestamp certification."
+  },
+  "coverage": "full-result"
+}

@@ -1,0 +1,64 @@
+{
+  "number": "041",
+  "title": "A disconnected local minimum of Olfati-Saber’s flocking potential",
+  "source": "source/main.tex",
+  "pdf": "../paper.pdf",
+  "source_sha256": "a5e3ba16a6ae7829ac4b21a1a22a655ddbddf2649238918c7c172819edb93090",
+  "pdf_sha256": "01379b6587a94ac524bc0092150bd6cb2e49f52d9028fd408677105c4813c043",
+  "compiler": "Tectonic 0.17.0",
+  "source_reference": "https://doi.org/10.1109/TAC.2005.864190",
+  "locator": "Printed p. 408, §V, Conjecture 1; Eq. (35) and Eqs. (14)–(16)",
+  "evidence": [
+    {
+      "file": "20261205-phase-c-harder-ten-olfati-saber-disconnected-minimum.md",
+      "sha256": "c10a2b1916a98ba86b27c0a3106204896fc6d26bc45032a8ca0d51c9b801a0a0"
+    },
+    {
+      "file": "20261205-phase-c-harder-ten-olfati-saber-connectivity-admission.md",
+      "sha256": "f5caf741727ffa798f0131be927dd9c366a7869b404a7f2762a49258db2a60d1"
+    },
+    {
+      "file": "20261205-phase-c-harder-ten-olfati-saber-connectivity-audit.md",
+      "sha256": "e3c17bd9f923dca9c20a1244e93f46b88acbaba504e65098104e95a72c5c5a92"
+    }
+  ],
+  "pages": 4,
+  "archive_source_sha256": "7f407ca041be459b8224ba170724471a6008e2fa3a4f7b92aaa63f9de4269bc5",
+  "archive_pdf_sha256": "b9923f589bbe3b774f29f9fd6242a5627e82b7cb35d281d1a9004946fd05a30e",
+  "proof_summary": {
+    "source": "../../../reasoning_traces/disconnected-flock.tex",
+    "source_sha256": "fc5fa26dff272fcd3a569b753affdc80ec7e432d29b3ed3c3ddcce49217d46bb",
+    "pdf": "../../../reasoning_traces/disconnected-flock.pdf",
+    "pdf_sha256": "4a38ba859380026c7124e771de287b9b530a0d2b1f5e9489ffd7dd3f9cb01d74",
+    "research_record": "../evidence/20261205-phase-c-harder-ten-olfati-saber-disconnected-minimum.md",
+    "declaration": "Flock.disconnected_local_minimum_and_open_basin"
+  },
+  "proof_sources": {
+    "file": "proof-sources.json",
+    "sha256": "4d255c9326418f235f462288704213c734701f443c606648c24c7d8653855a16",
+    "count": 13
+  },
+  "authors": [
+    "Najam Tariq"
+  ],
+  "subject": "Network science",
+  "abstract": "We exhibit a planar configuration of thirty agents in a rigid ring and one isolated agent at the center. With strictly positive quadratic feedback, the ring moves inward without acquiring a central edge. Energy estimates show local minimality against general planar perturbations. They also give an open set of initial conditions for which trajectories remain disconnected throughout their forward intervals of existence.",
+  "question": "Must every local minimum of the stated aggregate flocking potential have a connected interaction graph?",
+  "outcome": "A local minimum leaves the central agent isolated.",
+  "result_type": "Counterexample",
+  "source_name": "Reza Olfati-Saber (2006), Conjecture 1",
+  "citations": {
+    "citation.bib": "ba912476c0e31d32072ff641d9597cdcf380fa1b7efdb1ef6b010cf8620e357e",
+    "citation.ris": "5837bea7bd371d822c85c63f033ba4c72a0535b8be3f9c87a4efecd593f48c4a"
+  },
+  "proof_date": "2026-12-05",
+  "date_record": {
+    "date": "2026-12-05",
+    "basis": "recorded proof edit",
+    "source": "../evidence/20261205-phase-c-harder-ten-olfati-saber-disconnected-minimum.md",
+    "note": "Dated proof manuscript.",
+    "record_timestamp": "2026-12-05T16:25:01-08:00",
+    "scope": "Historical record of the argument, not a publication date or an independent timestamp certification."
+  },
+  "coverage": "full-result"
+}

@@ -1,0 +1,14 @@
+{
+  "challenge_module": "ComparatorChallenges.Aklt",
+  "solution_module": "NT.MathematicalPhysics.Aklt.AKLTConjecture",
+  "theorem_names": [
+    "AKLT.aklt_high_degree_no_neel_counterexamples"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

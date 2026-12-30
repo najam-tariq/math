@@ -1,0 +1,62 @@
+{
+  "number": "019",
+  "declaration": "KontsevichPotential.diagonalPotentialConjecture_false",
+  "toolchain": "leanprover/lean4:v4.29.1",
+  "archive_build_sha256": "d49ddfe25a3650c244d2c68887c33aed3ab2c4209ed26acd4f4b680b1e56ce7a",
+  "archive_statement_note_sha256": "d6624c392f2699c1e2f7ddee1e736600233a35ab5ebb96f9d3ac92f01fd6e5f4",
+  "archive_exit_code": 0,
+  "archive_markers": {
+    "sorry": 0,
+    "admit": 0,
+    "Admitted": 0,
+    "axiom_declarations": 0
+  },
+  "source_root": "../../../lean",
+  "current_receipt": "build-receipt.json",
+  "sources": {
+    "Witness/Coordinates.lean": {
+      "archive_sha256": "8446188880dcbe596d25ed0798d0e75138b3f8f1efbb8c68b6cda6a586a1003a",
+      "file": "NT/Shared/KontsevichIntegrals/Coordinates.lean"
+    },
+    "Witness/Hermitian.lean": {
+      "archive_sha256": "8862262d82ca1b5592fa92c08edd1520a9f47c27d133a17d6b047f39aed44c22",
+      "file": "NT/Shared/KontsevichIntegrals/Hermitian.lean"
+    },
+    "Witness/HermitianDensity.lean": {
+      "archive_sha256": "887561b3f93875fb9446eb3e598d8a7cd2d1514b0c2a518516f6428dc5fbc669",
+      "file": "NT/Shared/KontsevichIntegrals/HermitianDensity.lean"
+    },
+    "Witness/Moments.lean": {
+      "archive_sha256": "9268e6157de625cc3eb49ce0bb580e82f084faaaf5845714d352a14474e4358c",
+      "file": "NT/Shared/KontsevichIntegrals/Moments.lean"
+    },
+    "Witness/Normalization.lean": {
+      "archive_sha256": "9472ec07360527d8366f8cb9d9c543f0194040caa692a6a2f2afe10bdaa81574",
+      "file": "NT/MathematicalPhysics/DiagonalPotentials/Normalization.lean"
+    },
+    "Witness/ProductDensity.lean": {
+      "archive_sha256": "83e189a9ceb13ea7b973c83707c9d5c1eed1f1e59a6a2f2756c95b0c7a8bcf22",
+      "file": "NT/Shared/KontsevichIntegrals/ProductDensity.lean"
+    },
+    "Witness/Scalar.lean": {
+      "archive_sha256": "73b54978cff91f942153389b388af1f2ec16bacc28c50bfab6862aca9fea2774",
+      "file": "NT/Shared/KontsevichIntegrals/Scalar.lean"
+    },
+    "Witness/Statement.lean": {
+      "archive_sha256": "090bd57495aaf56fb2f25149a1f139b3f42ad06338a0335fb380c0669face83d",
+      "file": "NT/MathematicalPhysics/DiagonalPotentials/Statement.lean"
+    },
+    "Witness/Wick.lean": {
+      "archive_sha256": "a6ada1f29ac71c2ba183133e25fdbf2e53363b4df8f64c8d220180ab95b3d18f",
+      "file": "NT/Shared/KontsevichIntegrals/Wick.lean"
+    },
+    "Witness/WickResidual.lean": {
+      "archive_sha256": "c2854f88068982121ba5e265f4398ed6ca0067b048967a7385ccf0e476b237be",
+      "file": "NT/Shared/KontsevichIntegrals/WickResidual.lean"
+    },
+    "Witness.lean": {
+      "archive_sha256": "36879b8d0091852efeda693efb5f73e6f81aa7f981cd7fd716c2fbf9e6191436",
+      "file": "NT/MathematicalPhysics/DiagonalPotentials.lean"
+    }
+  }
+}

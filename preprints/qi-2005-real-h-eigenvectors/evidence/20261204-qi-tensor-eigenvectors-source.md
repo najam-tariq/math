@@ -1,0 +1,22 @@
+# Qi's 2005 tensor conjectures: original and admission
+
+Retrieved 2026-12-04. Liqun Qi, [*Eigenvalues of a real supersymmetric tensor*](https://www.sciencedirect.com/science/article/pii/S0747717105000817), DOI [10.1016/j.jsc.2005.05.007](https://doi.org/10.1016/j.jsc.2005.05.007), *Journal of Symbolic Computation* 40(6), December 2005, 1302–1324. The publisher identifies the version of record as a Research article. Its [first page](https://www.math.ucdavis.edu/~saito/data/tensor/qi-eigen-1.pdf#page=1) records receipt on 23 July 2004, acceptance on 26 May 2005 and posting on 17 June 2005. [Journal editorial instructions](https://www3.risc.jku.at/people/tkutsia/organization/synasc-jsc.pdf#page=1) refer to the journal's standard peer refereeing procedure. The [version-of-record PDF](https://www.math.ucdavis.edu/~saito/data/tensor/qi-eigen-1.pdf#page=18), printed p. 1319, gives the explicit designation:
+
+> Conjecture 5. A has n linearly independent H-eigenvectors.
+
+Here \(A\) is a real symmetric tensor of even order \(m\) and dimension \(n\), and equation (2) defines an H-eigenpair as a real \(\lambda\) and a nonzero real vector \(x\) with \(Ax^{m-1}=\lambda x^{[m-1]}\), where the right hand power is componentwise. Equivalently, the homogeneous form \(f(x)=Ax^m\) has \(\nabla f(x)=m\lambda x^{[m-1]}\). A counterexample must put all real H-eigenvector directions in a proper real linear subspace. Merely having fewer than \(n\) distinct eigenvalues is not enough.
+
+OpenAlex [W2090208105](https://openalex.org/W2090208105), [exact DOI record](https://api.openalex.org/works/https://doi.org/10.1016/j.jsc.2005.05.007?select=id,display_name,doi,cited_by_count,type), **1,585** cited_by_count on 2026-12-04. One index, one work, no version aggregation by this campaign. This target passes the 501 rule.
+
+## Prior-art screen before construction
+
+- [Chang–Pearson–Zhang 2009, Theorem 3.6, Corollary 3.7, Remark 3.8](https://rainbow.ldeo.columbia.edu/~alexeyk/Papers/Chang_etal2009.pdf#page=5) proves existence of \(n\) distinct pairs of real eigenvectors and explicitly identifies Qi's **Conjecture 3**. Distinct antipodal pairs do not imply linear independence in dimension at least three. The paper's abstract alone does not distinguish these claims.
+- [Xie–Qi 2016, original article](https://www.polyu.edu.hk/ama/staff/new/qilq/Direct.pdf) obtains a spanning result for adjacency, Laplacian and signless Laplacian tensors of a class of directed hypergraphs. That is a structured class, not arbitrary real symmetric tensors with unrestricted entries.
+- [September 2026 resultant preprint](https://arxiv.org/abs/2609.01268) addresses Qi's separate fixed-eigenvalue multiplicity conjecture; it does not provide a real H-eigenbasis via its stated multiplicity bound.
+- Searched the exact phrase “linearly independent H-eigenvectors” with Qi, 2005, counterexample and conjecture; exact paper/title plus conjecture numbers and eigentensor span; and the scope of the 2009 claimed proof. No exact general resolution of Conjecture 5 was located in the inspected sources. This is an admission screen, not evidence of global priority.
+
+## Follow-up priority screen, after construction
+
+- Repeated exact-scope searches with “Conjecture 5”, “linearly independent H-eigenvectors”, “even order”, “proper subspace”, and “real eigenbasis”, including arXiv, MathDB and GitHub searches. The [2006 Qi follow-up](https://www.polyu.edu.hk/ama/staff/new/qilq/qi-eigen-2.pdf#page=18) conjectures a related eigenvector spanning statement and does not supply a disproof. The 2005 original credits a 2004 departmental report for the H-eigenpair definition. Searches located references to that report but no accessible copy or evidence that it formulates the exact spanning conjecture; the 2005 journal paper is the earliest verified formulation and is the explicit original research record used here.
+- A counterexample in [Krinsman 2022, §8](https://arxiv.org/abs/2210.16182) is about different mode-specific eigenvalues of an order-three nonsymmetric tensor. It is a different mathematical claim. The [Xu–Xu Hankel paper](https://doi.org/10.1007/s11464-017-0666-8) discusses eigenvectors of particular third-order tensors; the hit on multiplicity of one eigenvalue is not the span of all real eigenvectors for an even-order tensor.
+- No exact earlier disproof was located in the inspected sources. World priority remains unverified.

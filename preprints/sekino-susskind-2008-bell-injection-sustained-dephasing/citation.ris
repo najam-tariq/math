@@ -1,0 +1,9 @@
+TY  - UNPB
+AU  - Tariq, Najam
+TI  - Three-body Bell dephasing and the Sekino–Susskind scrambling-time bound
+PY  - 2026
+DA  - 2026/12/08
+AB  - We construct a three-body model that rescrambles an appended quantum input faster than the stated logarithmic time bound. A complementary-purity estimate controls every physical cut strictly below half, including the largest permitted cut, using one pure reservoir per size. A fixed local dimension suffices for any specified accuracy. For vanishing error the local dimension grows slowly with system size.
+KW  - Quantum information
+N1  - Manuscript 049 in najam-tariq/math
+ER  -

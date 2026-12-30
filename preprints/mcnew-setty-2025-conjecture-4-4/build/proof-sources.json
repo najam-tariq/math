@@ -1,0 +1,70 @@
+{
+  "number": "064",
+  "declaration": "McNewSetty.mcnew_setty_conjecture_4_4",
+  "toolchain": "leanprover/lean4:v4.29.1",
+  "archive_build_sha256": "ebf8e6047808e2364eaf064be6b75d111db7da38fd882ce3212234368bebac9d",
+  "archive_statement_note_sha256": "7d67fa63b7af8c76a97012e8273309db9095991a7537fd9b8baad2c86fb7ffdd",
+  "archive_exit_code": 0,
+  "archive_markers": {
+    "sorry": 0,
+    "admit": 0,
+    "Admitted": 0,
+    "axiom_declarations": 0
+  },
+  "source_root": "../../../lean",
+  "current_receipt": "build-receipt.json",
+  "sources": {
+    "Witness/CRTBound.lean": {
+      "archive_sha256": "075b0b760c3076e98192c88507ffbfcbc8181f82f5f5ad1353062f61b2ccd7e7",
+      "file": "NT/NumberTheory/CoprimeProducts/CRTBound.lean"
+    },
+    "Witness/CRTClasses.lean": {
+      "archive_sha256": "f74cc28b697c60b1de5414749778ab723a7567eb41a7784e36ba3150760922a9",
+      "file": "NT/NumberTheory/CoprimeProducts/CRTClasses.lean"
+    },
+    "Witness/CoordinateCapacity.lean": {
+      "archive_sha256": "e75b9d125326aef5a9378239763bc0fc06860021495434a5cfc96797d72a954b",
+      "file": "NT/NumberTheory/CoprimeProducts/CoordinateCapacity.lean"
+    },
+    "Witness/Covering.lean": {
+      "archive_sha256": "5b0165d43c052014988d18b098216d363bb8bf017e6c3a8b3f76496371935127",
+      "file": "NT/NumberTheory/CoprimeProducts/Covering.lean"
+    },
+    "Witness/DivisorVectors.lean": {
+      "archive_sha256": "419da60148b34a235bb69d2a7844b3d7379041cf6c20f65d3e1a1533a8e7493c",
+      "file": "NT/NumberTheory/CoprimeProducts/DivisorVectors.lean"
+    },
+    "Witness/FactorCapacity.lean": {
+      "archive_sha256": "236d5ebc3502a394baa73d4372c87e1fd9287d65107a284f42992e43ddb11f59",
+      "file": "NT/NumberTheory/CoprimeProducts/FactorCapacity.lean"
+    },
+    "Witness/NormalizeCover.lean": {
+      "archive_sha256": "f3b7ac2b8ec8240b5d5c5cd488ee19856db272ecd7fbd747cb7e743ba2441b2e",
+      "file": "NT/NumberTheory/CoprimeProducts/NormalizeCover.lean"
+    },
+    "Witness/PrimeCoordinates.lean": {
+      "archive_sha256": "180897559f745a1afad2cfe26df3ca9484a70f342148adda11285576f57e0ee0",
+      "file": "NT/NumberTheory/CoprimeProducts/PrimeCoordinates.lean"
+    },
+    "Witness/PrimeTower.lean": {
+      "archive_sha256": "abf489ac792c13b4e45b6c857fa683f3620519b1acb819f24330023e3b57282a",
+      "file": "NT/NumberTheory/CoprimeProducts/PrimeTower.lean"
+    },
+    "Witness/Rectangles.lean": {
+      "archive_sha256": "c6766faf5d3730e2bc495aa26b641a5a07f2b3cfe5f08f35303882d1ae09ec4f",
+      "file": "NT/NumberTheory/CoprimeProducts/Rectangles.lean"
+    },
+    "Witness/SourceDefinition.lean": {
+      "archive_sha256": "6a68d4c325da91fed15d49ee6cccfc4a64ca9fa6af7803e534b085aba4c02f4a",
+      "file": "NT/NumberTheory/CoprimeProducts/SourceDefinition.lean"
+    },
+    "Witness/Statement.lean": {
+      "archive_sha256": "7f4f122da63c8cae3ce4723d6eb6a1f65ae9a131890803ebfd188dcb473e00cd",
+      "file": "NT/NumberTheory/CoprimeProducts/Statement.lean"
+    },
+    "Witness.lean": {
+      "archive_sha256": "36879b8d0091852efeda693efb5f73e6f81aa7f981cd7fd716c2fbf9e6191436",
+      "file": "NT/NumberTheory/CoprimeProducts.lean"
+    }
+  }
+}

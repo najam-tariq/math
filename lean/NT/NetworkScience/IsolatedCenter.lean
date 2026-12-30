@@ -1,0 +1,4 @@
+import NT.NetworkScience.IsolatedCenter.Confinement
+
+#print axioms Flock.published_connectivity_false
+#print axioms Flock.disconnected_local_minimum_and_open_basin

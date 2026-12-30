@@ -1,0 +1,53 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\hypersetup{unicode=true,
+  pdftitle={Proof summary: A quadratic obstruction to smoothness of the end-restriction image},
+  pdfsubject={The difference of the two squared traces obstructs a smooth embedded image.},
+  pdfkeywords={Geometry and topology, mathematics, Lean 4}}
+\title{A quadratic test for a singular image}
+\author{}
+\date{Proof summary for manuscript 024}
+\begin{document}
+\maketitle
+
+Failure of injectivity alone would say little about smoothness of
+the image. Instead compare the squared traces of the same page
+generator as seen from two neighboring ends of a four-page book.
+Their difference $F$ is zero on the whole restriction image.
+
+\paragraph{Why second order matters.}
+At the common point of the two deformations, both lifted evaluations
+are the identity, so each squared trace is $4$. Tangent matrices in $\mathrm{SL}_2$ there have trace
+zero, so $dF=0$. The quadratic coefficient of $F$ along an ambient
+curve through this point therefore depends only on its initial
+velocity.
+
+\paragraph{Adding the two tangents.}
+Each of two velocities is realized by a curve in the image. On an
+ambient curve with their sum as velocity the computed difference is
+\[
+ (2\cosh(2t))^2-4=16t^2+O(t^4).
+\]
+If the image were a smooth embedded submanifold, its tangent space
+would contain this sum and some curve in the image would realize it.
+That curve would have zero quadratic coefficient, a contradiction.
+
+\paragraph{Formal scope.}
+The Lean proof is conditional. It assumes the book geometry, local path
+connectedness and a smooth ambient character chart.
+
+\medskip
+\noindent\emph{Source.} \href{../preprints/fock-goncharov-2006-conjecture-7-3-lagrangian-submanifold/paper.pdf}{A quadratic obstruction to smoothness of the end-restriction image}.
+\end{document}

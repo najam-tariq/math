@@ -1,0 +1,20 @@
+{
+  "retrieved_date": "2026-12-04",
+  "index": "OpenAlex",
+  "work_id": "W2090208105",
+  "cited_by_count": 1585,
+  "title": "Eigenvalues of a real supersymmetric tensor",
+  "author": "Liqun Qi",
+  "doi": "10.1016/j.jsc.2005.05.007",
+  "record": "https://api.openalex.org/works/https://doi.org/10.1016/j.jsc.2005.05.007?select=id,display_name,doi,cited_by_count,type",
+  "publisher": "https://www.sciencedirect.com/science/article/pii/S0747717105000817",
+  "publisher_type": "Research article",
+  "journal": "Journal of Symbolic Computation",
+  "volume_issue": "40(6)",
+  "printed_pages": "1302–1324",
+  "publication": "2005-12",
+  "online_date": "2005-06-17",
+  "conjecture_number": 5,
+  "conjecture_printed_page": 1319,
+  "conjecture_wording": "A has n linearly independent H-eigenvectors."
+}

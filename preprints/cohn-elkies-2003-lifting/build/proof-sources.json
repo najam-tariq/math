@@ -1,0 +1,108 @@
+{
+  "number": "014",
+  "declaration": "CohnElkies.documented_lifting_obstruction",
+  "toolchain": "leanprover/lean4:v4.29.1",
+  "archive_build_sha256": "b54f3bcdced23a5f7af6de0ffc832eb9e5a3e0d2ecee5526ee46381c271b751e",
+  "archive_statement_note_sha256": "5b3cfe09e1a1a9496fb0807e082c8ef39d8a9279ed2071ce4604173b68f1b5d0",
+  "archive_exit_code": 0,
+  "archive_markers": {
+    "sorry": 0,
+    "admit": 0,
+    "Admitted": 0,
+    "axiom_declarations": 0
+  },
+  "source_root": "../../../lean",
+  "current_receipt": "build-receipt.json",
+  "sources": {
+    "Witness/CommutingObstruction.lean": {
+      "archive_sha256": "a3d1cd36c37be9eaf32172b28a416749624088928e7fd3ab6496ddab6020d246",
+      "file": "NT/DiscreteGeometry/LiftingGap/CommutingObstruction.lean",
+      "note_lines": [
+        9
+      ]
+    },
+    "Witness/DiscreteMoment.lean": {
+      "archive_sha256": "660aad94ce3e9707bd3bb9c88c756a46f2c487035dd083cd03a26f187a15a5fb",
+      "file": "NT/DiscreteGeometry/LiftingGap/DiscreteMoment.lean",
+      "note_lines": [
+        7
+      ]
+    },
+    "Witness/FirstMoment.lean": {
+      "archive_sha256": "9929f08787df3ddcda90c14a700268ff4862b51f767bf80789c6a43fd309034c",
+      "file": "NT/DiscreteGeometry/LiftingGap/FirstMoment.lean",
+      "note_lines": [
+        7
+      ]
+    },
+    "Witness/Lift.lean": {
+      "archive_sha256": "d3144e4b2921830c66279cf47bb816c58bb0733636a206c6b3c5c6671a1f368c",
+      "file": "NT/DiscreteGeometry/LiftingGap/Lift.lean",
+      "note_lines": [
+        7
+      ]
+    },
+    "Witness/Main.lean": {
+      "archive_sha256": "e35314a57ddf91a4f1a1cb36871a93bf492e771075c4675da532c5d9e5c0fd01",
+      "file": "NT/DiscreteGeometry/LiftingGap/Main.lean",
+      "note_lines": [
+        5
+      ]
+    },
+    "Witness/Modulation.lean": {
+      "archive_sha256": "735cba9ce0d41e990eda97c9dfc9fccb5767d8720f68d4e4fbe20ec35c656461",
+      "file": "NT/DiscreteGeometry/LiftingGap/Modulation.lean",
+      "note_lines": [
+        7
+      ]
+    },
+    "Witness/Moment.lean": {
+      "archive_sha256": "7e9026b674a52aae03f7d3cea700845d049bce34f5fff9b36a3bd1da2a6bd7ce",
+      "file": "NT/DiscreteGeometry/LiftingGap/Moment.lean",
+      "note_lines": [
+        5,
+        7
+      ]
+    },
+    "Witness/Poisson.lean": {
+      "archive_sha256": "96f5aebca7d480ed5a42ed95b1948b94b347b2ad6115301c10ca2330d11d9e89",
+      "file": "NT/DiscreteGeometry/LiftingGap/Poisson.lean",
+      "note_lines": [
+        6
+      ]
+    },
+    "Witness/RealFourier.lean": {
+      "archive_sha256": "fde6c272c483ea6a84655604c754b94f7d03bdcc2349922d218e5d4108355d99",
+      "file": "NT/DiscreteGeometry/LiftingGap/RealFourier.lean"
+    },
+    "Witness/SplineSamples.lean": {
+      "archive_sha256": "3a4368a1249ae54e4a392d057f0dd08a385ff9e05d07cf38c716d150a336adfc",
+      "file": "NT/DiscreteGeometry/LiftingGap/SplineSamples.lean",
+      "note_lines": [
+        8
+      ]
+    },
+    "Witness/Tail.lean": {
+      "archive_sha256": "f72571c12833f96e861fea09439aa423df3894a92f39179ae406cff83843736b",
+      "file": "NT/DiscreteGeometry/LiftingGap/Tail.lean",
+      "note_lines": [
+        5
+      ]
+    },
+    "Witness/Tent.lean": {
+      "archive_sha256": "4ac2ef83c416f6a79ac314ab207f7b779ec0551fec8befdd2ba9fd42c30f3e44",
+      "file": "NT/DiscreteGeometry/LiftingGap/Tent.lean",
+      "note_lines": [
+        5
+      ]
+    },
+    "Witness/WeightedLimit.lean": {
+      "archive_sha256": "4a657b3fe4e3c86c836ae8762df806e302ca1e2b71f29ed81c3cbcf56f253965",
+      "file": "NT/DiscreteGeometry/LiftingGap/WeightedLimit.lean"
+    },
+    "Witness.lean": {
+      "archive_sha256": "39274fefe6295144076fbc6f2a3544ef2eb050d204b3497b32b283d27d68597a",
+      "file": "NT/DiscreteGeometry/LiftingGap.lean"
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "number": "033",
+  "title": "Wider ReLU networks can increase both effective model complexity and test error",
+  "source": "source/main.tex",
+  "pdf": "../paper.pdf",
+  "source_sha256": "f51c333440e00b7dd97860007368c6d98f0e8461bf0dc9133513e66c8e18918b",
+  "pdf_sha256": "e48657f2e7283e9236919022b98a6e98c42d8b31f90ca5d2fdfc2bb4d3ce1d5f",
+  "compiler": "Tectonic 0.17.0",
+  "source_reference": "https://openreview.net/pdf?id=B1g5sA4twr#page=3",
+  "locator": "Original printed p. 3, §2, Definition 1 and Hypothesis 1, over-parameterized clause; authors call it a conjecture on p. 1",
+  "evidence": [
+    {
+      "file": "20261205-ten-distinct-papers-nakkiran-emc-disproof.md",
+      "sha256": "e5aca5906b16e0b35cf953af895032e8cdaad8a8f47a30a8a427282056dad50e"
+    },
+    {
+      "file": "20261205-ten-distinct-papers-nakkiran-emc-admission.md",
+      "sha256": "2fea2028f4126f168275775a2f420cbc1cd6b7059cd47686c129216f17c1b538"
+    },
+    {
+      "file": "20261205-ten-distinct-papers-nakkiran-emc-audit.md",
+      "sha256": "8af93152dd0e53444f6fbb4928df3391657bb022e48992893de820a88cb0f88a"
+    }
+  ],
+  "pages": 4,
+  "archive_source_sha256": "3777c75e7e6b0f35c90a45bc01d0dee1218f10173cd68552f96d9fa7d67ba97d",
+  "archive_pdf_sha256": "53bf055cd611c5b99c5042fe4bdea8dd440e4f3075dc309bdbaaba0263d23c30",
+  "proof_summary": {
+    "source": "../../../reasoning_traces/effective-complexity.tex",
+    "source_sha256": "949a67a954219a6237341ea43e2012a712299c8ba9a97f9e834727eac87d8d06",
+    "pdf": "../../../reasoning_traces/effective-complexity.pdf",
+    "pdf_sha256": "f480a21c7b176a34dbf7caed6e8e97055125006f33bf5edc6380fb16b17b2e42",
+    "research_record": "../evidence/20261205-ten-distinct-papers-nakkiran-emc-disproof.md",
+    "declaration": "EMC.large_sample_overparameterized_reversal"
+  },
+  "proof_sources": {
+    "file": "proof-sources.json",
+    "sha256": "ed746cda1a2d2514c9b68ad854278215606f0638cdea91d57b109befa9ddda87",
+    "count": 21
+  },
+  "authors": [
+    "Najam Tariq"
+  ],
+  "subject": "Statistics and learning",
+  "abstract": "On a fixed continuous distribution with symmetric label noise, making a ridge-trained ReLU network wider increases its effective model complexity and worsens its independent test error. A cell occupancy calculation distinguishes the cells seen by training observations from those encountered by new data. The reversal persists far beyond interpolation and for any fixed positive fractional increase in width.",
+  "question": "Far beyond interpolation, must a perturbation that raises effective model complexity improve independent test performance?",
+  "outcome": "Wider networks can increase both effective complexity and test error.",
+  "result_type": "Counterexample",
+  "source_name": "Nakkiran and collaborators (2020), Hypothesis 1",
+  "citations": {
+    "citation.bib": "62a0743b7dff64e057b1113d62fc8a2939183681aca3bfd1255a2ef7d1b38566",
+    "citation.ris": "30055e59906a8509ae4bf77a57036c0903ec8b7391de391460b636da736dc731"
+  },
+  "proof_date": "2026-12-05",
+  "date_record": {
+    "date": "2026-12-05",
+    "basis": "recorded proof edit",
+    "source": "../evidence/20261205-ten-distinct-papers-nakkiran-emc-disproof.md",
+    "note": "Dated proof manuscript.",
+    "record_timestamp": "2026-12-05T08:53:24-08:00",
+    "scope": "Historical record of the argument, not a publication date or an independent timestamp certification."
+  },
+  "coverage": "full-result"
+}

@@ -1,0 +1,36 @@
+import Witness.LanfordBulkCell132Data
+import Witness.LanfordBulkOperator001
+import Witness.LanfordBulkCell132Point28
+import Witness.LanfordBulkCell132Direction28
+
+namespace FeigenbaumTangency.LanfordGrid.BulkCell132.Step28
+
+set_option maxHeartbeats 0
+set_option maxRecDepth 100000
+
+theorem checked_guards : (datum.tube 12).WideGuards 24 := BulkCell132Direction28.testTube_guards
+
+private theorem point_ok : Point.StepCheck 24 (datum.tube 12).coeff (datum.tube 13).coeff :=
+  PointReplay.Step28.checkedPoint
+
+private theorem dir_ok : (datum.tube 12).directionErrorAt 24 (datum.v 12) (datum.v 13)≤58729640753060274156968858383463077053523300229926128417847187501600 :=
+  BulkCell132Direction28.direction_budget
+
+theorem affine :
+    ∃ L ε η, LanfordAffineStep (datum.tube 12).center (Point.weightedRow (datum.v 12))
+      (datum.tube 13).center (Point.weightedRow (datum.v 13)) datum.width
+      (((datum.tube 12).error:ℝ)/(unit:ℝ)) (datum.realError 12) (datum.realError 13) L ε η := by
+  have hw : datum.width=(((88815:ℤ):ℝ)/((200000000:ℤ):ℝ)) := by
+    norm_num [BulkCell.width,datum,bulkGrid]
+  rw [hw]
+  refine ⟨_,_,_,(datum.tube 12).affineStep_at_fraction_grid (m:=88815) (q:=200000000) (L:=6)
+    (v:=datum.v 12) (v':=datum.v 13) (e:=datum.e 12) (e':=datum.e 13)
+    (by decide) (by decide) (by decide) checked_guards ?_ point_ok (by decide +kernel) ?_⟩
+  · exact (datum.tube 12).opNorm_le_of_enclosing_grid (T:=BulkOperator001.testTube)
+      (by decide +kernel) BulkOperator001.testTube_guards (by decide) BulkOperator001.testTube_columns
+  · have hR : (Point.value 24 (datum.tube 12).coeff).radius=21722405032782945299112488851731799084583292472590358236855 := PointReplay.Step28.value_radius
+    rw [hR]
+    exact (add_le_add (le_rfl : (200000000:ℤ)*_≤_) (mul_le_mul_of_nonneg_left dir_ok (by decide : (0:ℤ)≤88815))).trans
+      (by decide +kernel)
+
+end FeigenbaumTangency.LanfordGrid.BulkCell132.Step28

@@ -1,0 +1,14 @@
+{
+  "challenge_module": "ComparatorChallenges.VisualDensity",
+  "solution_module": "NT.Geometry.VisualDensity.Result",
+  "theorem_names": [
+    "GromovVisual.gromov_1983_local_visual_density_false"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

@@ -1,0 +1,9 @@
+TY  - UNPB
+AU  - Tariq, Najam
+TI  - Arbitrarily many cascade windows in Watts’s threshold model
+PY  - 2026
+DA  - 2026/12/05
+AB  - The transition equation for a Poisson random graph need not have only two positive roots or none. A smooth threshold law can produce exactly two cascade windows, and a family of laws gives any prescribed positive number. A Poisson tail representation controls the crossings. We also distinguish the probabilities of a large cascade from a uniform seed on the two sides of each transition.
+KW  - Network science
+N1  - Manuscript 028 in najam-tariq/math
+ER  -

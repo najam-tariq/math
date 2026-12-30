@@ -1,0 +1,14 @@
+{
+  "challenge_module": "ComparatorChallenges.ComparableSorting",
+  "solution_module": "NT.Combinatorics.ComparableSorting.Statement",
+  "theorem_names": [
+    "ComparableSorting.mcdiarmid_penman_iliopoulos_conjecture13"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

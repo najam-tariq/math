@@ -1,0 +1,14 @@
+{
+  "challenge_module": "ComparatorChallenges.SynchronizationScore",
+  "solution_module": "NT.NetworkScience.SynchronizationScore.Statement",
+  "theorem_names": [
+    "DCB.source_threshold_false"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

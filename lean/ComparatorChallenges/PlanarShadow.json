@@ -1,0 +1,14 @@
+{
+  "challenge_module": "ComparatorChallenges.PlanarShadow",
+  "solution_module": "NT.KnotTheory.PlanarShadow.OriginalConjecture",
+  "theorem_names": [
+    "Kauffman.planar_shadow_conjecture_false"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

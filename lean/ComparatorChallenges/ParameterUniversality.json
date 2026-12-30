@@ -1,0 +1,14 @@
+{
+  "challenge_module": "ComparatorChallenges.ParameterUniversality",
+  "solution_module": "Witness.PrintedRatio",
+  "theorem_names": [
+    "FeigenbaumTangency.LanfordFlipBox.printed_ratio_false"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

@@ -1,0 +1,48 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\hypersetup{unicode=true,
+  pdftitle={Proof summary: Equal U-polynomials and different loopy polynomials on thirteen vertices},
+  pdfsubject={Equal U-polynomials can give different loopy coefficients.},
+  pdfkeywords={Graph theory, mathematics, Lean 4}}
+\title{One coefficient separates the two graphs}
+\author{}
+\date{Proof summary for manuscript 060}
+\begin{document}
+\maketitle
+
+The two graph6 strings encode simple connected graphs, each with
+thirteen vertices and twenty-four edges. The comparison needs
+equality of a whole polynomial on one side and inequality of just
+one coefficient on the other.
+
+\paragraph{Two exact counts.}
+The edge calculation groups contributions by component sizes and
+cycle information. All 584 terms in the two $U$-polynomial tables
+agree. In the loopy polynomial the coefficient of
+$t^{16}x_0^4x_3x_5$ is $6471$ in one graph and $6472$ in the other.
+
+A second calculation enumerates the $27\,644\,437$ vertex partitions
+of each graph. It gives equal polychromate tables. The two relevant
+block-size contributions to the loopy coefficient are
+\[
+ 1584+4887=6471,\qquad 1584+4888=6472 .
+\]
+This locates the difference independently of the edge enumeration.
+It disproves the asserted equivalence without requiring a claim that
+thirteen is the smallest possible order.
+
+\medskip
+\noindent\emph{Source.} \href{../preprints/knsv-2026-loopy-vs-u/paper.pdf}{Equal U-polynomials and different loopy polynomials on thirteen vertices}.
+\end{document}

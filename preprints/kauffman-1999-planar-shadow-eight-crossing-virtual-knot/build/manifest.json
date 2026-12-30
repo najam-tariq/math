@@ -1,0 +1,65 @@
+{
+  "number": "040",
+  "title": "A virtual knot with planar shadow, cyclic group and Jones polynomial one",
+  "source": "source/main.tex",
+  "pdf": "../paper.pdf",
+  "source_sha256": "6bebbe5049cb255d3a2974d04b0ae2c03c0923271e993fca8256366e6840b3da",
+  "pdf_sha256": "ecedfab5e1a7aef6906a77bb3b9cf17bca80f7ef67cacdad19a5714f2b36624d",
+  "compiler": "Tectonic 0.17.0",
+  "source_reference": "https://doi.org/10.1006/eujc.1999.0314",
+  "locator": "Printed p. 685, before §7; definition of planar unsigned shadow, p. 684",
+  "evidence": [
+    {
+      "file": "20261205-phase-c-harder-ten-kauffman-planar-shadow-disproof.md",
+      "sha256": "7b1498f697322422ac7a8c1489ab8c4defb59fd12c1faf20fa9a4d71df3761f9"
+    },
+    {
+      "file": "20261205-phase-c-harder-ten-kauffman-virtual-admission.md",
+      "sha256": "e7aa547eb227d4598adcb3a38ea91d63ba192df1cbe9a8d5a801838fe6b3dc4c"
+    },
+    {
+      "file": "20261205-phase-c-harder-ten-kauffman-planar-shadow-audit.md",
+      "sha256": "e64d2a97e752262d42b71dc9933afd06a7e07ef7669a3d4128c7f1d882ae7caa",
+      "archive_digest": "847daf27d6fa6032d4e6f6d3f20e566d7ee1e1aa589dad3e655c5e95e4538b1f"
+    }
+  ],
+  "pages": 3,
+  "archive_source_sha256": "f35442c5a0fcfde5c9dd955bf82fd403aba67614a701d93f1c1d3727e76a1278",
+  "archive_pdf_sha256": "079c007bbb43dd72a904e036dfc4b8f7de6d41e65b9797aeab1aeff0aaf10896",
+  "proof_summary": {
+    "source": "../../../reasoning_traces/planar-shadow.tex",
+    "source_sha256": "cbbae3c9e9b9819a11f68833417ae5c97bfe5014c78f394e89420551f1368157",
+    "pdf": "../../../reasoning_traces/planar-shadow.pdf",
+    "pdf_sha256": "0364133460b581361ca26acb078750f9eefc04e1478cd6a0a6842e636eff8aa5",
+    "research_record": "../evidence/20261205-phase-c-harder-ten-kauffman-planar-shadow-disproof.md",
+    "declaration": "Kauffman.planar_shadow_conjecture_false"
+  },
+  "proof_sources": {
+    "file": "proof-sources.json",
+    "sha256": "af42d65b43f0f5d5116c010147a5eea3b39d58526a2a7b043da7c84d12b7032f",
+    "count": 17
+  },
+  "authors": [
+    "Najam Tariq"
+  ],
+  "subject": "Knot theory",
+  "abstract": "We give an eight-crossing counterexample to Kauffman’s planar-shadow conjecture. A polygonal curve realizes the unsigned Gauss code, the Wirtinger group is infinite cyclic, and the normalized Jones polynomial is one. The flat arrow diagram nevertheless has a nonzero polynomial invariant. This establishes nontriviality even when orientation reversal is allowed.",
+  "question": "Does a planar unsigned shadow together with a cyclic knot group and unit Jones polynomial force a virtual knot to be trivial?",
+  "outcome": "A nontrivial virtual knot has cyclic group and Jones polynomial one.",
+  "result_type": "Counterexample",
+  "source_name": "Louis Kauffman (1999), planar-shadow conjecture",
+  "citations": {
+    "citation.bib": "7d973a76dfcc0a90b2de68bb5afe89989ad744b9065ef3be02c63ec6be272c96",
+    "citation.ris": "05eec018a20ab959f51b0c4c38590186f9677a221822e04de626298e9cd95c7c"
+  },
+  "proof_date": "2026-12-05",
+  "date_record": {
+    "date": "2026-12-05",
+    "basis": "recorded proof edit",
+    "source": "../evidence/20261205-phase-c-harder-ten-kauffman-planar-shadow-disproof.md",
+    "note": "Dated proof manuscript.",
+    "record_timestamp": "2026-12-05T15:31:25-08:00",
+    "scope": "Historical record of the argument, not a publication date or an independent timestamp certification."
+  },
+  "coverage": "full-result"
+}

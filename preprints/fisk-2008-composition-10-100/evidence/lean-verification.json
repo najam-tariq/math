@@ -1,0 +1,13 @@
+{
+  "execution_cwd": "${MATHLIB_CACHE}",
+  "command": "lake env lean archive/main-research/20261204-fisk-composition/FiskComposition.lean",
+  "exit_code": 0,
+  "checked_date": "2026-12-04",
+  "toolchain_pin": "leanprover/lean4:v4.29.1",
+  "lean_commit": "f72c35b3f637c8c6571d353742168ab66cc22c00",
+  "mathlib_commit": "5e932f97dd25535344f80f9dd8da3aab83df0fe6",
+  "declarations": ["FiskComposition.f_stable", "FiskComposition.g_q_roots", "FiskComposition.coefficient_two", "FiskComposition.no_real_root"],
+  "axiom_closure": ["propext", "Classical.choice", "Quot.sound"],
+  "file_markers": {"sorry": 0, "admit": 0, "Admitted": 0, "added_axiom": 0},
+  "scope": "The kernel checked nonvanishing on the closed upper half-planes when at least one imaginary part is positive, the substitution polynomials' roots, the exact second coefficient as a univariate polynomial evaluation, and strict positivity of that nonconstant quadratic for every real x. Positivity of the homogeneous input coefficients and matching Fisk's definitions are checked in the hand proof. The smaller closure witness is argued on paper only."
+}

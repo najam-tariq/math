@@ -1,0 +1,106 @@
+{
+  "number": "065",
+  "declaration": "ComparableSorting.mcdiarmid_penman_iliopoulos_conjecture13",
+  "toolchain": "leanprover/lean4:v4.29.1",
+  "archive_build_sha256": "4e5e0549b0fa00080949be2eb7e2611c212b53f973b7605c52cafccaabe6cf02",
+  "archive_statement_note_sha256": "d0014bed7c83c5c18e4b01124ca960583adf0fbd92e0e65de995e0dcbebefdcf",
+  "archive_exit_code": 0,
+  "archive_markers": {
+    "sorry": 0,
+    "admit": 0,
+    "Admitted": 0,
+    "axiom_declarations": 0
+  },
+  "source_root": "../../../lean",
+  "current_receipt": "build-receipt.json",
+  "sources": {
+    "Witness/AsymptoticMean.lean": {
+      "archive_sha256": "62cff6c534c830be1960faf1eab05762dfbacaddcded6e5142b716e2fcdebb5c",
+      "file": "NT/Combinatorics/ComparableSorting/AsymptoticMean.lean"
+    },
+    "Witness/BalancedBounds.lean": {
+      "archive_sha256": "40c421ac05e78a73f226beaa3e2befc0f47240e8f3a630221c73a48f129b6bc2",
+      "file": "NT/Combinatorics/ComparableSorting/BalancedBounds.lean"
+    },
+    "Witness/BalancedComparison.lean": {
+      "archive_sha256": "e21842e2a9cc7ee4d122277728f16dfdb3b535701fa8ed1dee24629597b443b7",
+      "file": "NT/Combinatorics/ComparableSorting/BalancedComparison.lean"
+    },
+    "Witness/BalancedRigidity.lean": {
+      "archive_sha256": "2fb98d0a2287665f6257e2fdae93dbdd8ae357732693743e606fa32ee1599050",
+      "file": "NT/Combinatorics/ComparableSorting/BalancedRigidity.lean"
+    },
+    "Witness/ChainComponents.lean": {
+      "archive_sha256": "db4d5d58e679fc930f790a2bd994ca43f591dc5a8a17dd3aab7e8b78ba90d41d",
+      "file": "NT/Combinatorics/ComparableSorting/ChainComponents.lean"
+    },
+    "Witness/ChainCounting.lean": {
+      "archive_sha256": "84754907c9cc47348d20429b7b4cb39d50762fc6bcdcbc7453351369f1a9750c",
+      "file": "NT/Combinatorics/ComparableSorting/ChainCounting.lean"
+    },
+    "Witness/ComparisonCounts.lean": {
+      "archive_sha256": "d135190327f87b45f24ae1dbd12462103052684461f9430d64eb64eb875dd27d",
+      "file": "NT/Combinatorics/ComparableSorting/ComparisonCounts.lean"
+    },
+    "Witness/CountingInjection.lean": {
+      "archive_sha256": "981beaae35a9e37bc4b4b81bddc70edfb284a0345d3ffa50719a084e3914c558",
+      "file": "NT/Combinatorics/ComparableSorting/CountingInjection.lean"
+    },
+    "Witness/GreedyFailure.lean": {
+      "archive_sha256": "2e9e8bde130488efd59d0ea135f6f5ddb53051286fe5a3d15c5f8c67563eb9d1",
+      "file": "NT/Combinatorics/ComparableSorting/GreedyFailure.lean"
+    },
+    "Witness/GreedyMatching.lean": {
+      "archive_sha256": "f099450c35bce04083c2d327c1068c4afc97a2a8cc1f3fb62746d48fbe072ec1",
+      "file": "NT/Combinatorics/ComparableSorting/GreedyMatching.lean"
+    },
+    "Witness/GreedyWeights.lean": {
+      "archive_sha256": "2383acf76027f74c4937a2e86f93813227ce8741e6dec48fe4956096057d7854",
+      "file": "NT/Combinatorics/ComparableSorting/GreedyWeights.lean"
+    },
+    "Witness/InducedPathFailure.lean": {
+      "archive_sha256": "013b436624c70870565628d06ee3b2734825c4e8a917f3e1b214aee32eb76708",
+      "file": "NT/Combinatorics/ComparableSorting/InducedPathFailure.lean"
+    },
+    "Witness/LogSlopes.lean": {
+      "archive_sha256": "cc4b7b0a50a5b2a9a52c4dda07859f345a641b9205c9b61385616fddb02d0ebf",
+      "file": "NT/Combinatorics/ComparableSorting/LogSlopes.lean"
+    },
+    "Witness/PermanentEntropyBound.lean": {
+      "archive_sha256": "ade532a62a4a191fbe64a2b11d6dadba15a5328b24a810bf6a6faccc6b726f48",
+      "file": "NT/Combinatorics/ComparableSorting/PermanentEntropyBound.lean"
+    },
+    "Witness/Relabel.lean": {
+      "archive_sha256": "9654665a728084d916263f0350c27aa0b03213632765b07626303a4fcdae14f2",
+      "file": "NT/Combinatorics/ComparableSorting/Relabel.lean"
+    },
+    "Witness/RowRankAverage.lean": {
+      "archive_sha256": "92e0f42a974a628ffdac2509457b0b798ef9e797c9ec236c4410de93044cd279",
+      "file": "NT/Combinatorics/ComparableSorting/RowRankAverage.lean"
+    },
+    "Witness/Sort.lean": {
+      "archive_sha256": "305d18010ffeee9ec2aca47f2592ba0199821a8981c3b063c93ebc1fb314ae1e",
+      "file": "NT/Combinatorics/ComparableSorting/Sort.lean"
+    },
+    "Witness/Statement.lean": {
+      "archive_sha256": "ee3289d0d9a29e762a3c3e101472db6f854e77f949d960b9c6b4f3c028a7f3e8",
+      "file": "NT/Combinatorics/ComparableSorting/Statement.lean"
+    },
+    "Witness/StrictBregman.lean": {
+      "archive_sha256": "880b81b6c4a3155f92911318c0c96636c720fee61a2f7e5cbbb1d3f49ebbbe4a",
+      "file": "NT/Combinatorics/ComparableSorting/StrictBregman.lean"
+    },
+    "Witness/Swap.lean": {
+      "archive_sha256": "b480bd870a1b446fbbefb342fd5421f2fa487a6ccaca02e34e1e4fcb6a8f44b4",
+      "file": "NT/Combinatorics/ComparableSorting/Swap.lean"
+    },
+    "Witness/Uniqueness.lean": {
+      "archive_sha256": "3cc49044187c981ba674669f24852e9f14467db9a3ab629edfdbcb1116fdcd87",
+      "file": "NT/Combinatorics/ComparableSorting/Uniqueness.lean"
+    },
+    "Witness.lean": {
+      "archive_sha256": "b743beb6f5f12042a3a21374fc6be3a80d2fe6cd5548d0ecbb22cad841983a23",
+      "file": "NT/Combinatorics/ComparableSorting.lean"
+    }
+  }
+}

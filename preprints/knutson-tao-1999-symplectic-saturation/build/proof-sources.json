@@ -1,0 +1,75 @@
+{
+  "number": "002",
+  "declaration": "KTSymplectic.not_source_saturation",
+  "toolchain": "leanprover/lean4:v4.29.1",
+  "archive_build_sha256": "e3b518dd6bf2cbb42a1fb10b9a4bbcf159ae93690c8429a7173f173ba09bfb1e",
+  "archive_statement_note_sha256": "0d55bd9afa21c80e5bc15253c808943996172dbbef83d81a64020de18e127b3e",
+  "archive_exit_code": 0,
+  "archive_markers": {
+    "sorry": 0,
+    "admit": 0,
+    "Admitted": 0,
+    "axiom_declarations": 0
+  },
+  "source_root": "../../../lean",
+  "current_receipt": "build-receipt.json",
+  "sources": {
+    "Witness/Arithmetic.lean": {
+      "archive_sha256": "d56c8142ff4969d75ae269181ad841158a45ee7d49086f6e4ecf2aeded9daebe",
+      "file": "NT/RepresentationTheory/SymplecticSaturation/Arithmetic.lean"
+    },
+    "Witness/Centralizer.lean": {
+      "archive_sha256": "54464497a7f8f6b3944beac655a93573ac02febb2e4e2fe576c67a97ac058afb",
+      "file": "NT/RepresentationTheory/SymplecticSaturation/Centralizer.lean",
+      "note_lines": [
+        7
+      ]
+    },
+    "Witness/Characters.lean": {
+      "archive_sha256": "58d2d8c5d99c3891b23848f31c6eefc398a82d5956673fb46564d29ad95ae78f",
+      "file": "NT/RepresentationTheory/SymplecticSaturation/Characters.lean",
+      "note_lines": [
+        9
+      ]
+    },
+    "Witness/Computed.lean": {
+      "archive_sha256": "80a87191f1244b7bb01a57d0ecb117fb486622c0e20c69d003ccaf2643fc7522",
+      "file": "NT/RepresentationTheory/SymplecticSaturation/Computed.lean",
+      "note_lines": [
+        8
+      ]
+    },
+    "Witness/Coordinates.lean": {
+      "archive_sha256": "5cc976d466cf0463a153f3aebb26d3e3ceac1895e31f3b19de7ba7ce080ac995",
+      "file": "NT/RepresentationTheory/SymplecticSaturation/Coordinates.lean",
+      "note_lines": [
+        8
+      ]
+    },
+    "Witness/Main.lean": {
+      "archive_sha256": "d33c50264da8bbb7a0f48445531e16565577af06caee26cc44c166ab7246bc66",
+      "file": "NT/RepresentationTheory/SymplecticSaturation/Main.lean",
+      "note_lines": [
+        5
+      ]
+    },
+    "Witness/Partitions.lean": {
+      "archive_sha256": "b2fdc2f6895db8e9334d057631c728221520b61476158f0116823d6602934263",
+      "file": "NT/RepresentationTheory/SymplecticSaturation/Partitions.lean",
+      "note_lines": [
+        8
+      ]
+    },
+    "Witness/Weyl.lean": {
+      "archive_sha256": "1d3f0b65b98f065fd32a394356b0db6cc03b452053ea806669d37e9ed16dd61e",
+      "file": "NT/RepresentationTheory/SymplecticSaturation/Weyl.lean",
+      "note_lines": [
+        8
+      ]
+    },
+    "Witness.lean": {
+      "archive_sha256": "39274fefe6295144076fbc6f2a3544ef2eb050d204b3497b32b283d27d68597a",
+      "file": "NT/RepresentationTheory/SymplecticSaturation.lean"
+    }
+  }
+}

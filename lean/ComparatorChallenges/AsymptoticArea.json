@@ -1,0 +1,14 @@
+{
+  "challenge_module": "ComparatorChallenges.AsymptoticArea",
+  "solution_module": "NT.Geometry.AsymptoticArea.Result",
+  "theorem_names": [
+    "GromovArea.gromov_1983_asymptotic_minimization_false"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

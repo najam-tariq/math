@@ -1,0 +1,9 @@
+TY  - UNPB
+AU  - Tariq, Najam
+TI  - The minimum permanent of nonnegative integer matrices of order nine with line sum three
+PY  - 2026
+DA  - 2026/12/03
+AB  - The minimum permanent of a nonnegative integer matrix of order nine with every row and column sum three is 42. A binary matrix attains this value. We reduce the nonbinary case to a capacity estimate and two smaller orders. An independent Lean proof treats the same nonnegative integer class by a complete finite enumeration. The result concerns this order and line sum only.
+KW  - Combinatorics
+N1  - Manuscript 066 in najam-tariq/math
+ER  -

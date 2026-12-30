@@ -1,0 +1,114 @@
+{
+  "number": "063",
+  "declaration": "DickeyRosenberg.conjecture14",
+  "toolchain": "leanprover/lean4:v4.29.1",
+  "archive_build_sha256": "d1b2f05686d549ff922a6fe7eb4aa489e11c0f25636d13f060ea3aa38c6ccee5",
+  "archive_statement_note_sha256": "593c50c3cecccedd42b9a97880fcef9180656cfd4475a821fb1baf3b0bf3439a",
+  "archive_exit_code": 0,
+  "archive_markers": {
+    "sorry": 0,
+    "admit": 0,
+    "Admitted": 0,
+    "axiom_declarations": 0
+  },
+  "source_root": "../../../lean",
+  "current_receipt": "build-receipt.json",
+  "sources": {
+    "Witness/Canonical.lean": {
+      "archive_sha256": "89f4a9db1b9808c3331b2072523541d892b0884f06cfb8bbfda8bf2bb6cdd210",
+      "file": "NT/Combinatorics/DickeyRosenberg/Canonical.lean",
+      "note_lines": [
+        6
+      ]
+    },
+    "Witness/Conclusion.lean": {
+      "archive_sha256": "21aff1959bdb5372b9d96f7a475ff5adf7d13780f90536e35b6b8d9f44449d61",
+      "file": "NT/Combinatorics/DickeyRosenberg/Conclusion.lean",
+      "note_lines": [
+        6
+      ]
+    },
+    "Witness/Fillings.lean": {
+      "archive_sha256": "60fb4b2582af494d7b96342449846f59a2fc2f959d02cf750fa13617faf45879",
+      "file": "NT/Combinatorics/DickeyRosenberg/Fillings.lean"
+    },
+    "Witness/Histories.lean": {
+      "archive_sha256": "4e0ae6a51d129414d8099ec1ab3156b1bb6af1d64f85a31775b2a9b63a3fd19e",
+      "file": "NT/Combinatorics/DickeyRosenberg/Histories.lean",
+      "note_lines": [
+        8
+      ]
+    },
+    "Witness/Main.lean": {
+      "archive_sha256": "70e24d3deec1e554419dbe80b15d5472c69a37fe9d7a6a7ec031582d7d11f8c1",
+      "file": "NT/Combinatorics/DickeyRosenberg/Main.lean",
+      "note_lines": [
+        9
+      ]
+    },
+    "Witness/Moves.lean": {
+      "archive_sha256": "dbc5b332292f11d10cffa46cde67f128db326e76ee441e604adddbe65bebdd33",
+      "file": "NT/Combinatorics/DickeyRosenberg/Moves.lean",
+      "note_lines": [
+        7
+      ]
+    },
+    "Witness/Optimality.lean": {
+      "archive_sha256": "b25b5d49626dab8be69b7feba37018ab327fa85c4f6483dfe8c87359a8080299",
+      "file": "NT/Combinatorics/DickeyRosenberg/Optimality.lean",
+      "note_lines": [
+        7
+      ]
+    },
+    "Witness/Polarization.lean": {
+      "archive_sha256": "3e374a881b181029db6f6be235f1ec63b4583577807fd4acdeb50f420f6aef41",
+      "file": "NT/Combinatorics/DickeyRosenberg/Polarization.lean",
+      "note_lines": [
+        7
+      ]
+    },
+    "Witness/SourceHistories.lean": {
+      "archive_sha256": "477253e630eed537702ddb20a4067871d7b08d5403a49d54cbfaec4241758eb8",
+      "file": "NT/Combinatorics/DickeyRosenberg/SourceHistories.lean",
+      "note_lines": [
+        5
+      ]
+    },
+    "Witness/StrictFork.lean": {
+      "archive_sha256": "2235d1a4c86df6c5d7747201e2d5be21537ff5d3a7aea7ec2f729920896fcb1e",
+      "file": "NT/Combinatorics/DickeyRosenberg/StrictFork.lean",
+      "note_lines": [
+        8
+      ]
+    },
+    "Witness/StrictLift.lean": {
+      "archive_sha256": "ab6b67a1a4e0d56c716ef461b0b06330b0465b2405fe6874beaeb6a85ee00ce1",
+      "file": "NT/Combinatorics/DickeyRosenberg/StrictLift.lean",
+      "note_lines": [
+        8
+      ]
+    },
+    "Witness/StrictMoves.lean": {
+      "archive_sha256": "e1111aeed5bf4c24ea9105b88b709d517aa4ea62c586659d2a09e7c99d827485",
+      "file": "NT/Combinatorics/DickeyRosenberg/StrictMoves.lean",
+      "note_lines": [
+        8
+      ]
+    },
+    "Witness/Trees.lean": {
+      "archive_sha256": "983c31ba7054bbb8e14c4320c463d01741fedc3ee75c4cf87deda5c4b0fa15bd",
+      "file": "NT/Combinatorics/DickeyRosenberg/Trees.lean"
+    },
+    "Witness/Uniqueness.lean": {
+      "archive_sha256": "5c80e4cdb974b37871fe6010c799f2d7d551bcedc047870caf0cfe017bde8fc7",
+      "file": "NT/Combinatorics/DickeyRosenberg/Uniqueness.lean",
+      "note_lines": [
+        8
+      ]
+    },
+    "Witness.lean": {
+      "archive_sha256": "39274fefe6295144076fbc6f2a3544ef2eb050d204b3497b32b283d27d68597a",
+      "file": "NT/Combinatorics/DickeyRosenberg.lean"
+    }
+  }
+}

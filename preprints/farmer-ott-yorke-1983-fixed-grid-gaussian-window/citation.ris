@@ -1,0 +1,9 @@
+TY  - UNPB
+AU  - Tariq, Najam
+TI  - Failure of a Gaussian information window for generalized baker maps
+PY  - 2026
+DA  - 2026/12/05
+AB  - We compare information in actual square-grid cells with the Gaussian approximation proposed by Farmer, Ott and Yorke. Stopping cylinders control the discretization error for generalized baker maps. A cubic discrepancy in the rate function produces a bin inside the stipulated window whose probability is much larger than the prediction, even using the grid’s actual mean and variance. The result concerns relative error, rather than weak convergence.
+KW  - Dynamical systems
+N1  - Manuscript 045 in najam-tariq/math
+ER  -

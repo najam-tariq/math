@@ -1,0 +1,50 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\hypersetup{unicode=true,
+  pdftitle={Proof summary: Linear extensions and comparable pairs: a sorting proof for balanced chains},
+  pdfsubject={At the stated cap the balanced union of chains uniquely minimizes the count up to isomorphism.},
+  pdfkeywords={Combinatorics, mathematics, Lean 4}}
+\title{Recording where each rank travels}
+\author{}
+\date{Proof summary for manuscript 065}
+\begin{document}
+\maketitle
+
+Assign the ranks $1,\ldots,n$ bijectively to the elements of a
+poset. When $x<y$ have reversed ranks $A>B$, swap an inverted
+pair maximizing $A-B$, with a fixed rule for ties. The assignment
+eventually becomes a linear extension.
+
+\paragraph{Why ranks do not turn back.}
+Immediately after a swap, every strict predecessor of $y$ has rank
+below $A$; otherwise the previous inversion gap could have been
+larger. The maximum rank on an order ideal never increases under
+the procedure. The dual statement holds on filters. Each individual
+rank therefore travels monotonically along comparable positions.
+
+\paragraph{An injection.}
+Record the final extension and the permutation taking each rank's
+initial position to its final position. Together these recover the
+original assignment. With $M$ the comparability matrix including
+the diagonal, the count gives
+\[
+ n!\leq e(P)\operatorname{per}(M).
+\]
+Bounding the permanent in terms of the row sums gives the extension
+bound. The equality conditions identify the balanced union of chains up to isomorphism.
+
+\medskip
+\noindent\emph{Source.} \href{../preprints/mcdiarmid-penman-iliopoulos-2016-comparable-sorting/paper.pdf}{Linear extensions and comparable pairs: a sorting proof for balanced chains}.
+\end{document}

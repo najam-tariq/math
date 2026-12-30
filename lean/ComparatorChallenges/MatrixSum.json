@@ -1,0 +1,14 @@
+{
+  "challenge_module": "ComparatorChallenges.MatrixSum",
+  "solution_module": "NT.PolynomialTheory.MatrixSum",
+  "theorem_names": [
+    "FiskMatrixSum.question213_false"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

@@ -1,0 +1,14 @@
+{
+  "challenge_module": "ComparatorChallenges.MixedPackings",
+  "solution_module": "NT.DiscreteGeometry.MixedPackings.SupportedResult",
+  "theorem_names": [
+    "TSStack.verified_stack_results"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

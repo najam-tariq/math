@@ -1,0 +1,26 @@
+{
+  "number": "067",
+  "declaration": "BasteMatchingEquality.conjecture1_equality_false",
+  "toolchain": "leanprover/lean4:v4.29.1",
+  "archive_build_sha256": "9aaaf5558fab059a6f9fdd0c33add0b406586f7a8fa692e2e3cc881f8d417643",
+  "archive_statement_note_sha256": "3f148a4074e6fb4406cb9b101574ca06df6c72a12633b5f20674c6a1410c852b",
+  "archive_exit_code": 0,
+  "archive_markers": {
+    "sorry": 0,
+    "admit": 0,
+    "Admitted": 0,
+    "axiom_declarations": 0
+  },
+  "source_root": "../../../lean",
+  "current_receipt": "build-receipt.json",
+  "sources": {
+    "Witness/Statement.lean": {
+      "archive_sha256": "694640439454663dd741d1e73c94d26c4315e2e9080edf11eff94e7820dabcfd",
+      "file": "NT/GraphTheory/EqualityExamples/Statement.lean"
+    },
+    "Witness.lean": {
+      "archive_sha256": "f8995c3568c4babc9780427019f237d0dacf9cd205f1ca7e56c99458fb2f4f5b",
+      "file": "NT/GraphTheory/EqualityExamples.lean"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "challenge_module": "ComparatorChallenges.SmallPrimeParts",
+  "solution_module": "NT.NumberTheory.SmallPrimeParts",
+  "theorem_names": [
+    "ErdosSelfridge.erdos_selfridge_proposed_threshold_false"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

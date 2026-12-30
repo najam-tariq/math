@@ -1,0 +1,19 @@
+{
+  "retrieved_date": "2026-12-04",
+  "index": "Google Scholar",
+  "work_id": "L82mYv8AAAAJ:ufrVoPGSRksC",
+  "citing_work_cluster": "12575926701984788991",
+  "cited_by_count": 641,
+  "doi": "10.1145/1536414.1536451",
+  "title": "Twice-ramanujan sparsifiers",
+  "authors": ["Joshua D. Batson", "Daniel A. Spielman", "Nikhil Srivastava"],
+  "venue": "Proceedings of the 41st Annual ACM Symposium on Theory of Computing",
+  "publication_year": 2009,
+  "article_pages": "255–262",
+  "statement_location": "Immediately after the reference to equation (2) and before Proposition 4.2 in the ACM version-of-record excerpts",
+  "verbatim_endorsement": "We conjecture that this bound also holds for weighted graphs of average degree d.",
+  "profile": "https://scholar.google.com/citations?user=L82mYv8AAAAJ&hl=en&pagesize=100",
+  "exact_row": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=L82mYv8AAAAJ&citation_for_view=L82mYv8AAAAJ:ufrVoPGSRksC",
+  "citation_cluster": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12575926701984788991",
+  "source": "20261204-batson-spielman-srivastava-original-source.md"
+}

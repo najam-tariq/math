@@ -1,0 +1,184 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\usepackage{longtable,booktabs,array,calc}
+\usepackage{graphicx,fvextra}
+\usepackage{xurl}
+\newsavebox{\ArchiveBox}
+\newcommand{\ArchiveFit}[1]{%
+  \sbox{\ArchiveBox}{$\displaystyle #1$}%
+  \ifdim\wd\ArchiveBox>\linewidth
+    \resizebox{0.98\linewidth}{!}{\usebox{\ArchiveBox}}%
+  \else\usebox{\ArchiveBox}\fi}
+\providecommand{\passthrough}[1]{#1}
+\makeatletter
+\providecommand*\pandocbounded[1]{#1}
+\makeatother
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\hypersetup{unicode=true,
+  pdftitle={A Fourier-tail correction in the Cohn–Elkies lifting problem},
+  pdfauthor={Najam Tariq},
+  pdfsubject={The omitted Fourier term cancels the proposed contradiction.},
+  pdfkeywords={Discrete geometry, mathematics, Lean 4}}
+\title{A Fourier-tail correction in the Cohn–Elkies lifting problem}
+\author{Najam Tariq}
+\date{December 4, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+The Fourier tail of a proposed spline contributes a linear term that removes an
+apparent contradiction in the lifting argument. We compute its coefficient,
+derive a necessary identity for the weighted slopes of a lift, and rule out a
+separate finite-difference construction. The slope identity does not exclude a
+lift of the spline itself. The general lifting problem remains undecided by
+these tests.
+\end{abstract}
+
+\paragraph{Question.}
+What conditions must a Cohn--Elkies lift satisfy, and does the spline argument give a contradiction?
+
+\paragraph{Scope.}
+The missing Fourier tail contributes \(5/12\) times the shift. We prove a necessary condition on the lift and an obstruction to the proposed construction.\par
+
+\section{The verified obstruction, not a counterexample}
+
+Cohn--Elkies Conjecture 7.2 has two clauses. The second asserts that
+each optimum $g$ from Proposition 7.1 can be written as
+$g=\widehat f-f$ for an optimum $f$ from Theorem 3.2.
+The archived spline argument attempted to disprove this clause in
+dimension one. Its upper estimate dropped a nonzero linear term.
+The original lifting claim remains unresolved here.
+
+\subsection{The missing Fourier term}
+
+Put $S(t)=\operatorname{sinc}(\pi t)^2$, $s(t)=\sin^2(\pi t)$ and
+$z=\pi^2t^2$. The candidate transform used in the draft is
+\[
+ K_*(t)=\tfrac32(1+\tfrac23 z)S^2
+                   -(1+z+\tfrac8{15}z^2)S^3.
+\]
+The equality $zS=s$ yields the exact decomposition
+\[
+ K_*=S(s-\tfrac8{15}s^2)+S^2(\tfrac32-S-s).
+\]
+The cosine transform of $T(x)=\max(1-|x|,0)$ is $S$ by direct
+integration. Fourier inversion gives the cosine transform of $S$
+as $T$. The first term of the decomposition is
+\[
+ S(t)\left(\tfrac3{10}-\tfrac7{30}\cos(2\pi t)
+                         -\tfrac1{15}\cos(4\pi t)\right).
+\]
+For $0\le\epsilon\le1$, integrate against
+$k_\epsilon(t)=1-\cos(2\pi\epsilon t)$. The cosine product identity
+reduces the three integrals to centered differences of $T$ at
+$0,1,2$, giving $\epsilon,-\epsilon/2,0$, respectively. Thus the
+first term contributes exactly $5\epsilon/12$.
+
+Since $0\le S,s\le1$, the remainder has modulus at most $3S^2/2$.
+Use $k_\epsilon(t)\le2\pi^2\epsilon^2t^2$ and
+$\pi^2t^2S=s\le1$ to bound its integral by
+$3\epsilon^2\int S=3\epsilon^2$. Consequently,
+\[
+ \left|\int_{\mathbb R} K_*(t)k_\epsilon(t)\,dt
+                 -\tfrac5{12}\epsilon\right|
+       \le 3\epsilon^2.
+\]
+In particular $t^2|K_*(t)|$ is not integrable: its integrability would
+give a quadratic upper bound for precisely this integral. The corrected
+upper slope is $c+5/12$, the same as the draft's lower slope. The
+upper estimate therefore supplies no contradiction.
+
+\subsection{A necessary weighted condition for lifting}
+
+Let $f$ be an even admissible input at radius one, with $f(t)\le0$
+for $|t|\ge1$, nonnegative Fourier transform, and
+$B=f(0)=\widehat f(0)>0$. Poisson summation at the integer lattice
+forces $f(n)=\widehat f(n)=0$ at every nonzero integer. Applying
+Poisson to $f$ and $\widehat f$ gives
+\[
+ \sum_n f(x+n)=B,\qquad \sum_n\widehat f(r+n)=B.
+\]
+The second identity gives $0\le B-\widehat f(r)=\int f(t)k_r(t)\,dt$.
+The positive part of $f$ is supported in $[-1,1]$. After division by
+$r^2$, Fatou on the negative part shows that $t^2|f(t)|$ is integrable.
+The same kernel bound gives $B-\widehat f(r)=O(r^2)$. At any
+nonzero integer $n$, the nonnegative term $\widehat f(n+r)$ belongs
+to the off-center portion of the second periodization and is at most
+$B-\widehat f(r)$.
+
+Fix $0<x<1$. Modulated Poisson gives a series of the samples
+$f(x+n)$ whose modulus is at most $B$ for each modulation. Taking
+the real part after removing the phase at $x$, its cosine defect is
+nonnegative. Only the $n=-1$ term outside $n=0$ can contribute with
+positive sign. Taking finite sums first and dividing by the square
+of the modulation gives
+\[
+ \sum_{n\ne-1,0}n^2[-f(x+n)]\le f(x-1).
+\]
+In particular the first absolute sample moment is summable. The
+imaginary part of the unadjusted modulated series is bounded in
+absolute value by $B-\widehat f(r)$: the central Fourier term is
+real and the remaining Fourier terms have total weight
+$B-\widehat f(r)$. Dividing by $r$ and using the first absolute
+sample moment to differentiate the series gives
+$\sum_n(x+n)f(x+n)=0$. Hence, for every $0<x<1$,
+\[
+ \sum_n n f(x+n)=-Bx .
+\]
+
+If $g=\widehat f-f$ has right derivatives at all nonzero integers,
+then $f(n+x)/x\to-g'_+(n)$ because $\widehat f(n+x)=O(x^2)$ there.
+The discrete moment inequality, divided by $x$, bounds the tails
+of the weighted first moment uniformly by a constant times $1/R$
+outside $[-R,R]$. Taking finite sums, passing to the right limit,
+and then increasing $R$ proves
+\[
+ B=\sum_{n\ne0} n\,g'_+(n)
+\]
+with absolute convergence. In particular an optimizer flat at
+all nonzero integers cannot lift. This is a conditional obstruction;
+the existence of a qualifying flat optimizer is not asserted.
+
+For the archived spline formula the nonzero right slopes at
+nonzero integers occur at $n=-1,2,-3$ and equal
+$-(c+1/2),1/20,1/30$, respectively. The last two weighted
+contributions cancel. Any lift of that formula must therefore have
+$f(0)=c+1/2$, which is positive at the draft value $c=1/6$.
+This test does not exclude a lift of that spline.
+
+\subsection{The commuting finite-difference trial}
+
+Let $Dp(t)=2p(t)-p(t-1)-p(t+1)$ and
+$M(t)=4\sin^2(\pi t)$. Consider the attempted generator $M^kD^kp$,
+where $k\ge1$, $p$ is even, continuous, integrable and decays, and
+$\widehat p(0)=-p(0)$. If this generator is nonnegative for $t\ge1$,
+then $D^kp(t)\ge0$ there by continuity, since $M$ vanishes only at
+isolated points. For the forward difference $\Delta$,
+\[
+ D^kp(x+k)=(-1)^k\Delta^{2k}p(x)\qquad(x\ge0).
+\]
+A decaying function with nonnegative $m$th forward difference on
+this half-line has sign $(-1)^m$ there. Indeed a nondecreasing
+sequence along an integer progression, with limit zero, is
+nonpositive; apply this observation successively to the differences.
+Thus $(-1)^kp\ge0$ on the half-line, and evenness makes it
+nonnegative everywhere. Its integral equals the negative of its
+value at zero, so its integral is zero. Continuity then gives $p=0$.
+This rules out the stated generator without ruling out other
+flat-at-the-integers constructions.
+
+\paragraph{Source.} \href{https://doi.org/10.4007/annals.2003.157.689}{Cohn and Elkies (2003), Conjecture 7.2}.
+\href{../../reasoning_traces/fourier-tail.pdf}{One-page proof summary.}
+
+\end{document}

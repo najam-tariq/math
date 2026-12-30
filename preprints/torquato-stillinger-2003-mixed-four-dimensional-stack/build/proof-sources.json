@@ -1,0 +1,468 @@
+{
+  "number": "042",
+  "declaration": "TSStack.verified_stack_results",
+  "toolchain": "leanprover/lean4:v4.29.1",
+  "archive_build_sha256": "8e616247e5d237203bffa6d4d7fca86e1e1c09ca50f26f681caa6687d2985655",
+  "archive_statement_note_sha256": "a8835b3572c71abb6d46d989dfec7cb2c92e68a61115ec2873d2fb44ac8fbf2f",
+  "archive_exit_code": 0,
+  "archive_markers": {
+    "sorry": 0,
+    "admit": 0,
+    "Admitted": 0,
+    "axiom_declarations": 0
+  },
+  "source_root": "../../../lean",
+  "current_receipt": "build-receipt.json",
+  "sources": {
+    "Witness/AffineCone.lean": {
+      "archive_sha256": "3b30da3f4b27bf4d6e33e6fa1e10f11fdb0f0c01475a02b1dfaa8478d6660bdd",
+      "file": "NT/DiscreteGeometry/MixedPackings/AffineCone.lean",
+      "note_lines": [
+        8
+      ]
+    },
+    "Witness/AperiodicSuspension.lean": {
+      "archive_sha256": "c2e998841b01f35c52f37d00407a906d793a534465a6ae5e1da323c1507b8ebe",
+      "file": "NT/DiscreteGeometry/MixedPackings/AperiodicSuspension.lean",
+      "note_lines": [
+        34
+      ]
+    },
+    "Witness/BallCount.lean": {
+      "archive_sha256": "332901251a94083d667b55afa75375b2724c012384940977606d6846e85fe45b",
+      "file": "NT/DiscreteGeometry/MixedPackings/BallCount.lean",
+      "note_lines": [
+        11
+      ]
+    },
+    "Witness/CountVariance.lean": {
+      "archive_sha256": "83cc80281a953d7a8d43c54552f7b94554b2d822da4c2b06b2be53f8c9d33bcc",
+      "file": "NT/DiscreteGeometry/MixedPackings/CountVariance.lean",
+      "note_lines": [
+        12
+      ]
+    },
+    "Witness/Covering.lean": {
+      "archive_sha256": "cdd95e2dbc0702eec7a9263b3d080266a8baf2351690357a47ad96c0571fd6be",
+      "file": "NT/DiscreteGeometry/MixedPackings/Covering.lean",
+      "note_lines": [
+        5
+      ]
+    },
+    "Witness/DecayingAffineRigidity.lean": {
+      "archive_sha256": "2e8347b9ca2cacd5e93367ce0eddec7b554b0f82cfb730d9d76a5f73dbbfd0a0",
+      "file": "NT/DiscreteGeometry/MixedPackings/DecayingAffineRigidity.lean",
+      "note_lines": [
+        27
+      ]
+    },
+    "Witness/DecayingAffineVelocity.lean": {
+      "archive_sha256": "774021f75024980377e1cf6d5cc2b57f0dc8ee5a39773f2e0fe6cb990316bdb7",
+      "file": "NT/DiscreteGeometry/MixedPackings/DecayingAffineVelocity.lean",
+      "note_lines": [
+        33
+      ]
+    },
+    "Witness/DecayingContactLimits.lean": {
+      "archive_sha256": "f9eb866d4437616debd193be4c5eef4421f6ef926a3516036690b3ce3c4f639a",
+      "file": "NT/DiscreteGeometry/MixedPackings/DecayingContactLimits.lean",
+      "note_lines": [
+        26
+      ]
+    },
+    "Witness/DecayingSuspendedRigidity.lean": {
+      "archive_sha256": "049816453d2422c8b2e1ffd7e3833261f52f1724db3ab022b5e308ff0de11475",
+      "file": "NT/DiscreteGeometry/MixedPackings/DecayingSuspendedRigidity.lean",
+      "note_lines": [
+        28
+      ]
+    },
+    "Witness/DecayingVelocity.lean": {
+      "archive_sha256": "74757097b878919fe43e9fe232e5372833a1750810800aa5de2b356b44658869",
+      "file": "NT/DiscreteGeometry/MixedPackings/DecayingVelocity.lean",
+      "note_lines": [
+        31
+      ]
+    },
+    "Witness/DeterminantTangent.lean": {
+      "archive_sha256": "83b0e548faf50b8b42ecae1ecac4e85a0f9ecec75414197bf58507d06c8c8e81",
+      "file": "NT/DiscreteGeometry/MixedPackings/DeterminantTangent.lean",
+      "note_lines": [
+        20
+      ]
+    },
+    "Witness/EquilibriumCountLaw.lean": {
+      "archive_sha256": "ff7dc03c4a073f6c8f70cdcf254baf6a527bd62a8d740c402ef063da58ba7434",
+      "file": "NT/DiscreteGeometry/MixedPackings/EquilibriumCountLaw.lean",
+      "note_lines": [
+        12
+      ]
+    },
+    "Witness/EquilibriumStress.lean": {
+      "archive_sha256": "14f4ade2a556f7a5eeecca586b0a079587b6187b2795ae4eed477ace2a523bbe",
+      "file": "NT/DiscreteGeometry/MixedPackings/EquilibriumStress.lean",
+      "note_lines": [
+        33
+      ]
+    },
+    "Witness/ErgodicSuspendedResult.lean": {
+      "archive_sha256": "5a7cf386ba253fc4080f4e56d6afdafaa0ad5bf6b76604c8e22edf8672510976",
+      "file": "NT/DiscreteGeometry/MixedPackings/ErgodicSuspendedResult.lean",
+      "note_lines": [
+        17
+      ]
+    },
+    "Witness/Euclidean.lean": {
+      "archive_sha256": "9141717ae1e69a64292db6c728856a75da3647e48272e89c60556341c8879033",
+      "file": "NT/DiscreteGeometry/MixedPackings/Euclidean.lean",
+      "note_lines": [
+        6
+      ]
+    },
+    "Witness/FairGapProjection.lean": {
+      "archive_sha256": "111dbc71896b01c6ec43b4b9db471f23ae7024413b712657a36f1b11a227f22f",
+      "file": "NT/DiscreteGeometry/MixedPackings/FairGapProjection.lean",
+      "note_lines": [
+        9
+      ]
+    },
+    "Witness/FiniteAffineTrapping.lean": {
+      "archive_sha256": "71668b5f4982c0e2fd5d6339333a77105a635c68abfa6b89d6d46cec7a2ae1d5",
+      "file": "NT/DiscreteGeometry/MixedPackings/FiniteAffineTrapping.lean",
+      "note_lines": [
+        28
+      ]
+    },
+    "Witness/FiniteRigidity.lean": {
+      "archive_sha256": "a01ad715bff63e8c8a1d47d057752c7392b77e0aa13e20058133ee3ab814fd1f",
+      "file": "NT/DiscreteGeometry/MixedPackings/FiniteRigidity.lean",
+      "note_lines": [
+        7
+      ]
+    },
+    "Witness/FiniteTrapping.lean": {
+      "archive_sha256": "47f719ef63a3de9c9e3ed6076a644f94679e9f8df45861ad01647720f294a798",
+      "file": "NT/DiscreteGeometry/MixedPackings/FiniteTrapping.lean",
+      "note_lines": [
+        7
+      ]
+    },
+    "Witness/ForwardSliceVariance.lean": {
+      "archive_sha256": "7b31534ea172595c7f84ad4822aa00ba2201f417bbcd40564367c1c47e775f37",
+      "file": "NT/DiscreteGeometry/MixedPackings/ForwardSliceVariance.lean",
+      "note_lines": [
+        9
+      ]
+    },
+    "Witness/GapSwitch.lean": {
+      "archive_sha256": "a8de6f838fdf4787abb29f0dced3e226728bcefb1f24fed1c1dab526e5afd049",
+      "file": "NT/DiscreteGeometry/MixedPackings/GapSwitch.lean",
+      "note_lines": [
+        9
+      ]
+    },
+    "Witness/Gaps.lean": {
+      "archive_sha256": "fde2d47530387a4e42b49b2c20e4d77f37c612d9b1f2d2dc403b030c9ef0bca4",
+      "file": "NT/DiscreteGeometry/MixedPackings/Gaps.lean",
+      "note_lines": [
+        5
+      ]
+    },
+    "Witness/GramRootCone.lean": {
+      "archive_sha256": "944f9519e37b1a7c93552c6d06d12e95aa1a7dbf69947613da1ec0081cf312bd",
+      "file": "NT/DiscreteGeometry/MixedPackings/GramRootCone.lean",
+      "note_lines": [
+        26
+      ]
+    },
+    "Witness/HalfSpaceRelaxation.lean": {
+      "archive_sha256": "1851f7c2f2e8e58d10ad1704c12ae3aabd3559e60de3e424d982e6ece8aa8c0e",
+      "file": "NT/DiscreteGeometry/MixedPackings/HalfSpaceRelaxation.lean",
+      "note_lines": [
+        30
+      ]
+    },
+    "Witness/HorizontalCell.lean": {
+      "archive_sha256": "b78bb41fa3f0ae95a64dbc4c317478c34a65bc2a4dc1eae7c44971d4e3682564",
+      "file": "NT/DiscreteGeometry/MixedPackings/HorizontalCell.lean",
+      "note_lines": [
+        11
+      ]
+    },
+    "Witness/HorizontalCount.lean": {
+      "archive_sha256": "3fd890aa22b1966a0a3a34a5f13a81f8f677af10c9fa15b018f9719fa581fa1a",
+      "file": "NT/DiscreteGeometry/MixedPackings/HorizontalCount.lean",
+      "note_lines": [
+        11
+      ]
+    },
+    "Witness/HorizontalTranslation.lean": {
+      "archive_sha256": "38395a7aa1686b20fec802e37ee296a5a5785078cf1a0746abd588422571102f",
+      "file": "NT/DiscreteGeometry/MixedPackings/HorizontalTranslation.lean",
+      "note_lines": [
+        13
+      ]
+    },
+    "Witness/Lattice.lean": {
+      "archive_sha256": "ba0f996cba92e4350c3e0de7ae2988260324265a755ffa2a1e09868328e27cbe",
+      "file": "NT/DiscreteGeometry/MixedPackings/Lattice.lean",
+      "note_lines": [
+        5
+      ]
+    },
+    "Witness/MarkErgodicity.lean": {
+      "archive_sha256": "b6f85c87f1d6deeac49a139407c248a8a9b623172e69308024f1530dfcafcac6",
+      "file": "NT/DiscreteGeometry/MixedPackings/MarkErgodicity.lean",
+      "note_lines": [
+        17
+      ]
+    },
+    "Witness/MarkSplitting.lean": {
+      "archive_sha256": "2c2709176dab804e391d31d8b5a74d844cf5561577802b06caaf70b176921b52",
+      "file": "NT/DiscreteGeometry/MixedPackings/MarkSplitting.lean",
+      "note_lines": [
+        15
+      ]
+    },
+    "Witness/PeriodQuotient.lean": {
+      "archive_sha256": "3e1f534b402c07487efeb5ea434e011b75a0ac443451e2120a2f87ae8a4a8982",
+      "file": "NT/DiscreteGeometry/MixedPackings/PeriodQuotient.lean",
+      "note_lines": [
+        23
+      ]
+    },
+    "Witness/PeriodicAlgebra.lean": {
+      "archive_sha256": "33169a58912905ae7789a3b8e0c7b927e00f9568209aa11a7ee1f5a9e8c54214",
+      "file": "NT/DiscreteGeometry/MixedPackings/PeriodicAlgebra.lean"
+    },
+    "Witness/PeriodicCellRealization.lean": {
+      "archive_sha256": "77162350db18060c8140882d1f730b7caf241dac739a45fe73fbdf2a5fe6886e",
+      "file": "NT/DiscreteGeometry/MixedPackings/PeriodicCellRealization.lean",
+      "note_lines": [
+        23
+      ]
+    },
+    "Witness/PeriodicHorizontal.lean": {
+      "archive_sha256": "eb4ee4ffc87275c85690bacfc17eecb19deca33df2da82e74744c197f0a015ee",
+      "file": "NT/DiscreteGeometry/MixedPackings/PeriodicHorizontal.lean",
+      "note_lines": [
+        8
+      ]
+    },
+    "Witness/PeriodicInfinitesimal.lean": {
+      "archive_sha256": "c86402c7bb162995dfdbb06d2681f3c17c172fc6240cb1032928efffb8ab6941",
+      "file": "NT/DiscreteGeometry/MixedPackings/PeriodicInfinitesimal.lean",
+      "note_lines": [
+        18
+      ]
+    },
+    "Witness/PeriodicKernel.lean": {
+      "archive_sha256": "b8f25ab418c0e8ede8845ec168f260e9ffbc6143a9d51ba4bc14b9c7ca5f8e98",
+      "file": "NT/DiscreteGeometry/MixedPackings/PeriodicKernel.lean",
+      "note_lines": [
+        18
+      ]
+    },
+    "Witness/PeriodicLocalIsolation.lean": {
+      "archive_sha256": "9ad399d1f7aee8787abeb46f42b74577d6da047f773ec919822eb11a7391c226",
+      "file": "NT/DiscreteGeometry/MixedPackings/PeriodicLocalIsolation.lean",
+      "note_lines": [
+        20
+      ]
+    },
+    "Witness/PeriodicMean.lean": {
+      "archive_sha256": "3938bfae83d6507b7080c876b0f2c162f17260ef8d94bae9c6d4a1f86e54315f",
+      "file": "NT/DiscreteGeometry/MixedPackings/PeriodicMean.lean",
+      "note_lines": [
+        18
+      ]
+    },
+    "Witness/PeriodicNonlinear.lean": {
+      "archive_sha256": "67ce5a9c8f18a2bc25a6ed31c85ad53a8d1af6a957496c6bc14ae890561f06bc",
+      "file": "NT/DiscreteGeometry/MixedPackings/PeriodicNonlinear.lean",
+      "note_lines": [
+        20
+      ]
+    },
+    "Witness/PeriodicPolarGauge.lean": {
+      "archive_sha256": "d491665c9b5114040c02c334cccbadaa181413c265989c40e14e369d1738643e",
+      "file": "NT/DiscreteGeometry/MixedPackings/PeriodicPolarGauge.lean",
+      "note_lines": [
+        22
+      ]
+    },
+    "Witness/PeriodicProjection.lean": {
+      "archive_sha256": "1dd14b61f3e76f5a01e12bf468543e0949d9b44045cc4f3754b3a240b0d75708",
+      "file": "NT/DiscreteGeometry/MixedPackings/PeriodicProjection.lean"
+    },
+    "Witness/PeriodicSphereIsolation.lean": {
+      "archive_sha256": "2c634198c3df23eb1addff98c88f734ec9d905feb7571b5db660e892aae06c46",
+      "file": "NT/DiscreteGeometry/MixedPackings/PeriodicSphereIsolation.lean",
+      "note_lines": [
+        24
+      ]
+    },
+    "Witness/PeriodicTrace.lean": {
+      "archive_sha256": "1567aa1c090fd9de55a3a36dc84c7f0b6c0c6d7d7ee92d6da21c9995062d2e42",
+      "file": "NT/DiscreteGeometry/MixedPackings/PeriodicTrace.lean",
+      "note_lines": [
+        18
+      ]
+    },
+    "Witness/PeriodicWordIsolation.lean": {
+      "archive_sha256": "766436964f828785aa2ec408179ff3813c93bd96cd2aaeebeb84984768b5a47d",
+      "file": "NT/DiscreteGeometry/MixedPackings/PeriodicWordIsolation.lean",
+      "note_lines": [
+        24
+      ]
+    },
+    "Witness/PhysicalMotions.lean": {
+      "archive_sha256": "fbb68b8020e370d0e3c4f09c02cfc644a42e6bbe1ec8938e76973225a2369c47",
+      "file": "NT/DiscreteGeometry/MixedPackings/PhysicalMotions.lean",
+      "note_lines": [
+        33
+      ]
+    },
+    "Witness/PhysicalPeriodAction.lean": {
+      "archive_sha256": "67738354cefd10a7183f52e2e832018d78fa021cc3a81b0f0afc8a035c8f52c8",
+      "file": "NT/DiscreteGeometry/MixedPackings/PhysicalPeriodAction.lean",
+      "note_lines": [
+        23
+      ]
+    },
+    "Witness/PhysicalPeriodicRigidity.lean": {
+      "archive_sha256": "4408130ffbad565b36797a06a816db9adf36dcacb35278098b516eea31a76417",
+      "file": "NT/DiscreteGeometry/MixedPackings/PhysicalPeriodicRigidity.lean",
+      "note_lines": [
+        24
+      ]
+    },
+    "Witness/PolarMatrix.lean": {
+      "archive_sha256": "678d4f9c728cf2438674a2b67b29aceca729c09c3f85c83b7eeac7c7e48eb5e8",
+      "file": "NT/DiscreteGeometry/MixedPackings/PolarMatrix.lean",
+      "note_lines": [
+        22
+      ]
+    },
+    "Witness/ProductVariance.lean": {
+      "archive_sha256": "3592f97af80d81602b0f4b5c004efd2c01f84d60d269357c126d5f370bf76f29",
+      "file": "NT/DiscreteGeometry/MixedPackings/ProductVariance.lean",
+      "note_lines": [
+        12
+      ]
+    },
+    "Witness/SlabRigidity.lean": {
+      "archive_sha256": "9e40c32eea11091fc40d574beb6825f60f0bfde0a5f351f194380b91bb56466d",
+      "file": "NT/DiscreteGeometry/MixedPackings/SlabRigidity.lean",
+      "note_lines": [
+        33
+      ]
+    },
+    "Witness/SliceSensitivity.lean": {
+      "archive_sha256": "e2a22248389190dd2f55db46c639bf2c03dce47520364a351ab533668806d445",
+      "file": "NT/DiscreteGeometry/MixedPackings/SliceSensitivity.lean",
+      "note_lines": [
+        9
+      ]
+    },
+    "Witness/SpatialAffineRigidity.lean": {
+      "archive_sha256": "4e18c55ef7f7b9fca13ffcf9feab4436711270bf0e30862b53b83ae7bf43b251",
+      "file": "NT/DiscreteGeometry/MixedPackings/SpatialAffineRigidity.lean",
+      "note_lines": [
+        28
+      ]
+    },
+    "Witness/Stack.lean": {
+      "archive_sha256": "9a29fe577dde443beb1a0a7afbf93583656c66e12502140cffd72676cff75e10",
+      "file": "NT/DiscreteGeometry/MixedPackings/Stack.lean",
+      "note_lines": [
+        6
+      ]
+    },
+    "Witness/StackRebase.lean": {
+      "archive_sha256": "214e3ab31e3534b5085e35764558a22849de55dbb9490e246d8a3ab7ea531b00",
+      "file": "NT/DiscreteGeometry/MixedPackings/StackRebase.lean",
+      "note_lines": [
+        13
+      ]
+    },
+    "Witness/Statement.lean": {
+      "archive_sha256": "34e024b5cf525c961368b6e5be4275f8719b6e9735fe877323ccd2bd14e1d724",
+      "file": "NT/DiscreteGeometry/MixedPackings/Statement.lean",
+      "note_lines": [
+        6
+      ]
+    },
+    "Witness/StressData.lean": {
+      "archive_sha256": "b86302c9f46f4f105797eeaf76ffb2c0121e4b05dca826968b120f72a56d7e30",
+      "file": "NT/DiscreteGeometry/MixedPackings/StressData.lean",
+      "note_lines": [
+        8
+      ]
+    },
+    "Witness/SupportedResult.lean": {
+      "archive_sha256": "008bb5908e4dd544c85c13368045d9f3f7c197560a27075d60cb3f8807b2db76",
+      "file": "NT/DiscreteGeometry/MixedPackings/SupportedResult.lean",
+      "note_lines": [
+        34
+      ]
+    },
+    "Witness/SuspendedResult.lean": {
+      "archive_sha256": "efee26a96a8a1eae384f726f9dc52b7929b2afc6e666da19754224a07fe0b3ef",
+      "file": "NT/DiscreteGeometry/MixedPackings/SuspendedResult.lean",
+      "note_lines": [
+        15
+      ]
+    },
+    "Witness/SuspensionAmbient.lean": {
+      "archive_sha256": "20cd4d2d100bb3875d6a528e855606a5395e1a8b6b47785d6e43692904bfb63e",
+      "file": "NT/DiscreteGeometry/MixedPackings/SuspensionAmbient.lean",
+      "note_lines": [
+        13
+      ]
+    },
+    "Witness/SuspensionConfigurations.lean": {
+      "archive_sha256": "0a5c95ecb8a961316cbc105917a42de6ad727809e55e560a771b9ab4d3cecae9",
+      "file": "NT/DiscreteGeometry/MixedPackings/SuspensionConfigurations.lean",
+      "note_lines": [
+        13
+      ]
+    },
+    "Witness/SuspensionErgodicity.lean": {
+      "archive_sha256": "0fdaad88f0e7918402d89caffab3f19e6c85188ba098fda254e90dd460352329",
+      "file": "NT/DiscreteGeometry/MixedPackings/SuspensionErgodicity.lean",
+      "note_lines": [
+        17
+      ]
+    },
+    "Witness/SuspensionTranslation.lean": {
+      "archive_sha256": "ca854cd67b913b915a1a8d1def00e3bad2220aca7ae02aa832869255acfe59f9",
+      "file": "NT/DiscreteGeometry/MixedPackings/SuspensionTranslation.lean"
+    },
+    "Witness/SuspensionVariance.lean": {
+      "archive_sha256": "d1713dc60a0c0c16edf9ceff35e71a1338868f625cb17faed7072ee952098759",
+      "file": "NT/DiscreteGeometry/MixedPackings/SuspensionVariance.lean",
+      "note_lines": [
+        15
+      ]
+    },
+    "Witness/VarianceProjection.lean": {
+      "archive_sha256": "5b90813f0055cc6e04bf78da30fd117b3804164a14dd8dc96c8536583044cb25",
+      "file": "NT/DiscreteGeometry/MixedPackings/VarianceProjection.lean",
+      "note_lines": [
+        9
+      ]
+    },
+    "Witness/VerticalPeriod.lean": {
+      "archive_sha256": "0e6a49dce3a1cf23e438e53ad93e65b35b08132ec8f2392380a06e3b5429fa4d",
+      "file": "NT/DiscreteGeometry/MixedPackings/VerticalPeriod.lean",
+      "note_lines": [
+        34
+      ]
+    },
+    "Witness.lean": {
+      "archive_sha256": "90d0313d5a85f22d511f98a1ccaaec9fa483503e4ed89b73591bd02a5e61158a",
+      "file": "NT/DiscreteGeometry/MixedPackings.lean"
+    }
+  }
+}

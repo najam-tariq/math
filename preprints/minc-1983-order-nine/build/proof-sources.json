@@ -1,0 +1,882 @@
+{
+  "number": "066",
+  "declaration": "Minc.order_nine_minimum",
+  "toolchain": "leanprover/lean4:v4.29.1",
+  "archive_build_sha256": "d47acd67c00f1ab9b8cc1a5db3b1ceac019a3940a3b890d53c087cd7d67440e6",
+  "archive_statement_note_sha256": "e91a3331735953542dd1ab610f02c620b153a0ad0f111cea8118d347672e92d4",
+  "archive_exit_code": 0,
+  "archive_markers": {
+    "sorry": 0,
+    "admit": 0,
+    "Admitted": 0,
+    "axiom_declarations": 0
+  },
+  "source_root": "../../../lean",
+  "current_receipt": "build-receipt.json",
+  "sources": {
+    "Witness/Cached.lean": {
+      "archive_sha256": "e52418566414f126d055525d7975f8836b9b9d4ba9e4b8eaea21e0100bfc28bb",
+      "file": "NT/Combinatorics/MincNine/Cached.lean"
+    },
+    "Witness/Capacity.lean": {
+      "archive_sha256": "384d8264d4a9a5ec4110e08bf42e259a6236b8cfa397c48aa168f7c30ed59dac",
+      "file": "NT/Combinatorics/MincNine/Capacity.lean",
+      "note_lines": [
+        13
+      ]
+    },
+    "Witness/CheckedPrefix.lean": {
+      "archive_sha256": "ed7c0ea6b5dfab01fc164d5346939c76a07b7c72fb63b62dcfcbb85a47bc6df3",
+      "file": "NT/Combinatorics/MincNine/CheckedPrefix.lean"
+    },
+    "Witness/CompactNode.lean": {
+      "archive_sha256": "e87c9193aa919e57d81b6d88594a13e56fc30212ac53ad3aa9def8dd62e90fa2",
+      "file": "NT/Combinatorics/MincNine/CompactNode.lean"
+    },
+    "Witness/Counter.lean": {
+      "archive_sha256": "fd1ee3823b898f02aa7b56a479f6bea9fa6d71ebd389fe73086bd9b2d220ed89",
+      "file": "NT/Combinatorics/MincNine/Counter.lean",
+      "note_lines": [
+        9
+      ]
+    },
+    "Witness/FastSearch.lean": {
+      "archive_sha256": "7fd08264684c53525094b8ad850ea3a5254ceffb1297b656bfdb0f5a8d1d551b",
+      "file": "NT/Combinatorics/MincNine/FastSearch.lean",
+      "note_lines": [
+        15
+      ]
+    },
+    "Witness/FirstBatch.lean": {
+      "archive_sha256": "c0604025074e7f38cbbcdd5a82806afc1d68fa0d8dbb0599178632c98d10f2aa",
+      "file": "NT/Combinatorics/MincNine/FirstBatch.lean",
+      "note_lines": [
+        17
+      ]
+    },
+    "Witness/Frontier.lean": {
+      "archive_sha256": "1125d1c85ed6386a527b9a3d6f85d792295681dd74f1040f0b927eeefc46a518",
+      "file": "NT/Combinatorics/MincNine/Frontier.lean",
+      "note_lines": [
+        13
+      ]
+    },
+    "Witness/FrontierChecks.lean": {
+      "archive_sha256": "08f530aca57b95a09430d9ac957fc633ad87495ffb98e5a9ee9bca403858a68a",
+      "file": "NT/Combinatorics/MincNine/FrontierChecks.lean",
+      "note_lines": [
+        13
+      ]
+    },
+    "Witness/LargestFacts.lean": {
+      "archive_sha256": "820a2a9d871ec7c5f1bb2c21ba34426c4644075c087f98af696dc999c70643a7",
+      "file": "NT/Combinatorics/MincNine/LargestFacts.lean"
+    },
+    "Witness/LargestReplay.lean": {
+      "archive_sha256": "d4239c34928ac1fde1565d6f4e32b9712228444aa29d3d59dbdff44e897a1c59",
+      "file": "NT/Combinatorics/MincNine/LargestReplay.lean"
+    },
+    "Witness/LiteralState.lean": {
+      "archive_sha256": "1fd9d453e13f7e65ebcde5b12ae338307307ba15f2388046d22e16c063123e0f",
+      "file": "NT/Combinatorics/MincNine/LiteralState.lean"
+    },
+    "Witness/MatchSets.lean": {
+      "archive_sha256": "2e59c5a64ae2130ea66d303367ee00fc617bbdbbd5bf37b6b2ca290d70be69f1",
+      "file": "NT/Combinatorics/MincNine/MatchSets.lean"
+    },
+    "Witness/Model.lean": {
+      "archive_sha256": "e1a9d34198b907a87801d5dd15f23c9b2081dc2c71ac340b306500092d3d6ce0",
+      "file": "NT/Combinatorics/MincNine/Model.lean",
+      "note_lines": [
+        7
+      ]
+    },
+    "Witness/PackDigits.lean": {
+      "archive_sha256": "a6ab00ffbde3e8032b6660c617cae8dc284ff83d19caf84ae859b4bb52b03815",
+      "file": "NT/Combinatorics/MincNine/PackDigits.lean"
+    },
+    "Witness/PackedCount.lean": {
+      "archive_sha256": "d0994adef874ac1f9f7d1851ca8a9e9bb1ef0ca6683a514b9f286807bc44f289",
+      "file": "NT/Combinatorics/MincNine/PackedCount.lean",
+      "note_lines": [
+        15
+      ]
+    },
+    "Witness/Packing.lean": {
+      "archive_sha256": "904198ca869ef6e41c69c25d58d05d477b0dba47f3b745c1ad3bd5f0d8c43a08",
+      "file": "NT/Combinatorics/MincNine/Packing.lean",
+      "note_lines": [
+        11
+      ]
+    },
+    "Witness/PendingReplay.lean": {
+      "archive_sha256": "51ed4699091fe06f3c45cb96b98221f66141ae2ed52659ab24d591fea8ebbc18",
+      "file": "NT/Combinatorics/MincNine/PendingReplay.lean",
+      "note_lines": [
+        17
+      ]
+    },
+    "Witness/Permanent.lean": {
+      "archive_sha256": "9961f5ab60a84ac65fd7885dd9ef7948b588a8f3090e8ac3c84d6394822b531d",
+      "file": "NT/Combinatorics/MincNine/Permanent.lean",
+      "note_lines": [
+        9
+      ]
+    },
+    "Witness/Pruning.lean": {
+      "archive_sha256": "f2a15ff1525a47a1975e5d7b92760f7437a9321e9d98c7f96473b8dca3f6eb39",
+      "file": "NT/Combinatorics/MincNine/Pruning.lean",
+      "note_lines": [
+        11
+      ]
+    },
+    "Witness/Replay/BatchTools.lean": {
+      "archive_sha256": "cad85cb3d8f83a6c4dff66229f3e71dcc5c261c89ebe292ce533583b9156c336",
+      "file": "NT/Combinatorics/MincNine/Replay/BatchTools.lean",
+      "note_lines": [
+        17
+      ]
+    },
+    "Witness/Replay/Complete.lean": {
+      "archive_sha256": "93f5bb3c65087e9a52e5dae791965a69d81674b66faeb8b8d4ba7bf5f4a1f655",
+      "file": "NT/Combinatorics/MincNine/Replay/Complete.lean",
+      "note_lines": [
+        19
+      ]
+    },
+    "Witness/Replay/L1B000.lean": {
+      "archive_sha256": "a80e6c52a899baf73634bf59a816077fd9320a32309e04412ac14be72d80f42d",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B000.lean"
+    },
+    "Witness/Replay/L1B001.lean": {
+      "archive_sha256": "31eb4774ab5b465999d85a9ccd58f2a695a40c4895069d2bd01f85e6c59944c2",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B001.lean"
+    },
+    "Witness/Replay/L1B002.lean": {
+      "archive_sha256": "bc91fc48a538b2f58a43ce5d851117e07911a683926c7f3bdf7a29cea2449446",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B002.lean"
+    },
+    "Witness/Replay/L1B003.lean": {
+      "archive_sha256": "bea4e15953afe9a0a1a5b3ccb6025090d24c679ac34022083ba7c40d0970c624",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B003.lean"
+    },
+    "Witness/Replay/L1B004.lean": {
+      "archive_sha256": "a36cf2f4034dcde907c6d59ef35e3bbe819bf33d027953f9cf0ec10575e2f9a7",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B004.lean"
+    },
+    "Witness/Replay/L1B005.lean": {
+      "archive_sha256": "494a1c13e8ceb84cb581dadd8debc66ff0ee0d8bae6eab75100e9c36a39ca9ba",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B005.lean"
+    },
+    "Witness/Replay/L1B006.lean": {
+      "archive_sha256": "69bb5f9df01077ecc5fbefe89be4a882b97c052b4db7b9b0874b928cab3bd9d5",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B006.lean"
+    },
+    "Witness/Replay/L1B007.lean": {
+      "archive_sha256": "62f251b042fbb3196e348049d8ceac7a06e6d4d728ae2824514d1f2e78e87fc5",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B007.lean"
+    },
+    "Witness/Replay/L1B008.lean": {
+      "archive_sha256": "2e4255373dcfa87d43adfa6691ec3dbf297e48d01f68da70a6926e071d304ff3",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B008.lean"
+    },
+    "Witness/Replay/L1B009.lean": {
+      "archive_sha256": "04f166acadd2d436d5cae1a562400bae2e485627eddac0e0fd69593528b9c98c",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B009.lean"
+    },
+    "Witness/Replay/L1B010.lean": {
+      "archive_sha256": "8db61e6f68a4d39f065d8fa677ff9fe4a3895e3bf09c7884be9fa58223758f02",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B010.lean"
+    },
+    "Witness/Replay/L1B011.lean": {
+      "archive_sha256": "b7fd2dd02e0275b8f22d62c404e4b37c251ec0e673ae82458b4c13acecebdce9",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B011.lean"
+    },
+    "Witness/Replay/L1B012.lean": {
+      "archive_sha256": "660c55f3b69d602dd421ad6ac8ee3fb0fde08213b730b60876c08b4a46910efb",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B012.lean"
+    },
+    "Witness/Replay/L1B013.lean": {
+      "archive_sha256": "5deb6e332ffe79b8739d36ac77be3e847bee377fe38e37430f207cd751610f5e",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B013.lean"
+    },
+    "Witness/Replay/L1B014.lean": {
+      "archive_sha256": "89c4f845a146a0d1364099a68e005f5d2f903d1a92944f71c42a9f8a1e9cd7ab",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B014.lean"
+    },
+    "Witness/Replay/L1B015.lean": {
+      "archive_sha256": "3735a7e90c3bc9021e16a7cf5bcae8daf2858fcd9152b8483a36164e368e0be2",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B015.lean"
+    },
+    "Witness/Replay/L1B016.lean": {
+      "archive_sha256": "cdeeb1e579fb1a9b55c3b49d0653a98fb88b9957a7bb25eee1f3b7d549db06ae",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B016.lean"
+    },
+    "Witness/Replay/L1B017.lean": {
+      "archive_sha256": "c766b7a1e894310322acfe68b374a9b48ed8f7b7e516bfb945b380f5e0938968",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B017.lean"
+    },
+    "Witness/Replay/L1B018.lean": {
+      "archive_sha256": "4069ef605bb81aad1277b87ffbf59e2f4ed3e6bcdaf10c429c62f127fd08ceef",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B018.lean"
+    },
+    "Witness/Replay/L1B019.lean": {
+      "archive_sha256": "c8c5d8e8002cfb7b9b90ff48eaa4a487ad095f419355cdd9ddb2faa413434289",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B019.lean"
+    },
+    "Witness/Replay/L1B020.lean": {
+      "archive_sha256": "483345717c17858fc00218f9f2f6abbedb3817ebaa0b156988cba8ace291c00b",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B020.lean"
+    },
+    "Witness/Replay/L1B021.lean": {
+      "archive_sha256": "f1ec1b8444b8e70a3911211fc82fb265ccb4c3277e9d54e29bc766ef299c0728",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B021.lean"
+    },
+    "Witness/Replay/L1B022.lean": {
+      "archive_sha256": "3d1063083e9edad580cc8cb6ca59ea932ddf245b1c22d0a6643c309bc1435251",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B022.lean"
+    },
+    "Witness/Replay/L1B023.lean": {
+      "archive_sha256": "d97b11140f9452f93926e40900f693c1be3e065b4abc330e4ab81de2959ac2b5",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B023.lean"
+    },
+    "Witness/Replay/L1B024.lean": {
+      "archive_sha256": "f52c297ee8c3366e0dfdf706bcbc24d418bd1284eeb2d7e45775808fd065ae25",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B024.lean"
+    },
+    "Witness/Replay/L1B025.lean": {
+      "archive_sha256": "7ad6e56cc0f34128e288719a2814ff9134e4f0393d9b1a1f1268216769ab0a9d",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B025.lean"
+    },
+    "Witness/Replay/L1B026.lean": {
+      "archive_sha256": "c81aae57b053c28de4fc434fc989c1d660cfbc952ce52f270265a0b7ebc32aa3",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B026.lean"
+    },
+    "Witness/Replay/L1B027.lean": {
+      "archive_sha256": "93a04a89056c2a6ba1d7ec822861245aef5968f47d49ea01ae3e3f442ac427f7",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B027.lean"
+    },
+    "Witness/Replay/L1B028.lean": {
+      "archive_sha256": "c37d93ea129cc5ed76f42b98fab3a17f1ad0e6db1fb5f015932616d5107dd487",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B028.lean"
+    },
+    "Witness/Replay/L1B029.lean": {
+      "archive_sha256": "71e26b1c9dadfcf705e90b37e563b5228e45e395899c6d9dba8a0cc550eb2fd4",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B029.lean"
+    },
+    "Witness/Replay/L1B030.lean": {
+      "archive_sha256": "13f9ca1c7ddd9c3a8a34d3bed6078aa648ab30d57fc18979709325982f82e08f",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B030.lean"
+    },
+    "Witness/Replay/L1B031.lean": {
+      "archive_sha256": "c2fff083a1ef600e5a35fec7d8837406ce5b6e4c8d2324f126aa602736069688",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B031.lean"
+    },
+    "Witness/Replay/L1B032.lean": {
+      "archive_sha256": "2a0dda6adbe42c800368c2e80226e5eb497f0f85d8a971c4591d8f483df63eb5",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B032.lean"
+    },
+    "Witness/Replay/L1B033.lean": {
+      "archive_sha256": "dff9c965b42898912922f15ce609289a5b1a4c09c786e9ba46a7568fe6664476",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B033.lean"
+    },
+    "Witness/Replay/L1B034.lean": {
+      "archive_sha256": "de7921164b6e7dd545093e27c6c55bc7b8072bf669a7ae9d0a49ceb6bc53f070",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B034.lean"
+    },
+    "Witness/Replay/L1B035.lean": {
+      "archive_sha256": "e220725bba21d959eb4fafa90f796cad1517e072961d1aa588f3e5073fdd4753",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B035.lean"
+    },
+    "Witness/Replay/L1B036.lean": {
+      "archive_sha256": "d560ffca42844432fd23a8096838fe48ca6b5f15549024aff2571c168ae8a12c",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B036.lean"
+    },
+    "Witness/Replay/L1B037.lean": {
+      "archive_sha256": "0b60e3d7e740ee602bfcd1c5212a20e8cb68ed15939c636cde9afbc2c9adf19f",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B037.lean"
+    },
+    "Witness/Replay/L1B038.lean": {
+      "archive_sha256": "dd1dafe71f78a9197ca786ec20aebaa3932cbf4be4abfbc71ff2e9a5c750c777",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B038.lean"
+    },
+    "Witness/Replay/L1B039.lean": {
+      "archive_sha256": "471526f1dd3be0c1d5daef8425bb0d29aa333d89142b0590be1a5656fa673355",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B039.lean"
+    },
+    "Witness/Replay/L1B040.lean": {
+      "archive_sha256": "55a24cc5d9bed866549c0a04549b4081f513256e2d4e6090c2d59f618dfd4a1b",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B040.lean"
+    },
+    "Witness/Replay/L1B041.lean": {
+      "archive_sha256": "8312de7072f9ae7ff1952c2e60fe44e48b52d8323c421ab1134935fc06f6fa38",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B041.lean"
+    },
+    "Witness/Replay/L1B042.lean": {
+      "archive_sha256": "4f43db58b733bed3e2e409db9051fbc57c9dcda9b009c1704679324d0d655023",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B042.lean"
+    },
+    "Witness/Replay/L1B043.lean": {
+      "archive_sha256": "dfff9d354be63d0f5867bece55bbaf397f39d557e87aad297a33a9f69686603f",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B043.lean"
+    },
+    "Witness/Replay/L1B044.lean": {
+      "archive_sha256": "f4121b83e0970c2630dc8808cb2ec5cdb554618ab14aea19a922f1de96726610",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B044.lean"
+    },
+    "Witness/Replay/L1B045.lean": {
+      "archive_sha256": "5a481aee1b0e96a3e04673ceaaec3a4c4c8759ab59cfdc46128f76beebd0f503",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B045.lean"
+    },
+    "Witness/Replay/L1B046.lean": {
+      "archive_sha256": "eb4d0a8da9b1b0a55d26c1f43d865f9b95d6424d839ab6277da064cabad1e764",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B046.lean"
+    },
+    "Witness/Replay/L1B047.lean": {
+      "archive_sha256": "852385647827b1dae9ff9c26bec8678603eb56c7a4c16a18840de9bb5c5e7f13",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B047.lean"
+    },
+    "Witness/Replay/L1B048.lean": {
+      "archive_sha256": "7e65d1116b63f9d07ea6a9b6291c387456a552dbec0075f2d8cb41576db7ce18",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B048.lean"
+    },
+    "Witness/Replay/L1B049.lean": {
+      "archive_sha256": "d47695a0e282ce36a0d53594e0d4e79d27e5fa7a6e664765dfb0f17b7823cdef",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B049.lean"
+    },
+    "Witness/Replay/L1B050.lean": {
+      "archive_sha256": "815da7f349c9fd66618564b878684c62f67a735524e860822a0cbcb3a01cce03",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B050.lean"
+    },
+    "Witness/Replay/L1B051.lean": {
+      "archive_sha256": "ce88a89d67454f9b4ab7b599f5fbf79931b2d7cb985519c60be40bbdbcad996d",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B051.lean"
+    },
+    "Witness/Replay/L1B052.lean": {
+      "archive_sha256": "c177c307db01545c1a4df5055d1766ef777ef9c4ae2823528c785dba0aa09a53",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B052.lean"
+    },
+    "Witness/Replay/L1B053.lean": {
+      "archive_sha256": "10f3311777001ab236b5d6c6a083af5d6895d0964ef43ba78751a5a707d19e46",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B053.lean"
+    },
+    "Witness/Replay/L1B054.lean": {
+      "archive_sha256": "7c64eefa3ebf38badb803a8dd767849050209220a253a53c32f2d37deed7278a",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B054.lean"
+    },
+    "Witness/Replay/L1B055.lean": {
+      "archive_sha256": "529cc09aedb5133984dcb651e0e2cfd31336c46ec130cf286ee8e8e38cbcbf7b",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B055.lean"
+    },
+    "Witness/Replay/L1B056.lean": {
+      "archive_sha256": "2114cc334ee4612f9e9e394a6543f82b8c59479ef3201734e3460a5e3aae3135",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B056.lean"
+    },
+    "Witness/Replay/L1B057.lean": {
+      "archive_sha256": "31021b372eeaaf5dc0cf6421bf64f2f2e09858999c1ecb562b8929d979ac7d27",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B057.lean"
+    },
+    "Witness/Replay/L1B058.lean": {
+      "archive_sha256": "ce8bcb38dde306e78cd80de9be6dd3e82f84acb7ee1848b2b32c2f8b6f936575",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B058.lean"
+    },
+    "Witness/Replay/L1B059.lean": {
+      "archive_sha256": "460b9470fe41677cdd34d9db3235e80a9e610790d10f24934b7f534632752b1d",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B059.lean"
+    },
+    "Witness/Replay/L1B060.lean": {
+      "archive_sha256": "276e650f6bab10937000fb3e903879faf21855f3abfc36aa7ce0f34370830a8d",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B060.lean"
+    },
+    "Witness/Replay/L1B061.lean": {
+      "archive_sha256": "6ea307a35684ff75bd12c68372e6385445c71e6c710e0e1ac892d9e735ca752b",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B061.lean"
+    },
+    "Witness/Replay/L1B062.lean": {
+      "archive_sha256": "3b35226d3678906fc79984e20e8be821d8346ffc072d12990851f71efce65cda",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B062.lean"
+    },
+    "Witness/Replay/L1B063.lean": {
+      "archive_sha256": "eb989534a1570a6c2afdbf6fc8cd9a76b822f670cf914bbbc8f64de40072b247",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B063.lean"
+    },
+    "Witness/Replay/L1B064.lean": {
+      "archive_sha256": "26b906de8fa739925de20767f7342988cec4d753a4467fd305d6e0f54fca38f1",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B064.lean"
+    },
+    "Witness/Replay/L1B065.lean": {
+      "archive_sha256": "60149f28e9cef23a24f85f320efa533dddc816e8b4b5708630731b1fe9dc6a37",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B065.lean"
+    },
+    "Witness/Replay/L1B066.lean": {
+      "archive_sha256": "19e9bbd103d21603f4ccd2a7df97c657fd6818a085d2cc3a5c8419f21287e048",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B066.lean"
+    },
+    "Witness/Replay/L1B067.lean": {
+      "archive_sha256": "176bc163945082be65ab89b4e1c625f026aff6a48cb8da944eed53c069967056",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B067.lean"
+    },
+    "Witness/Replay/L1B068.lean": {
+      "archive_sha256": "c87cd302a6d5ea1bba6a805d3d0c79c3561facd32dd10fcc9d35877ee5fe2621",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B068.lean"
+    },
+    "Witness/Replay/L1B069.lean": {
+      "archive_sha256": "01cb4e6b88d7fa47c2660b7764cd362e5a8104c0489feb1a4f43e06a68deacaf",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B069.lean"
+    },
+    "Witness/Replay/L1B070.lean": {
+      "archive_sha256": "f86411235ba68ad62c7235fd42a86d22fab1fd5f0a945f85e9da41541145a1e4",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B070.lean"
+    },
+    "Witness/Replay/L1B071.lean": {
+      "archive_sha256": "a3980ed2f43cd52897605591a0de3856ec4886d6e1262009a37d3c442533f16d",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B071.lean"
+    },
+    "Witness/Replay/L1B072.lean": {
+      "archive_sha256": "4abb4c9058db77dc824bc7488ca5e9bdcdb3115dc9bfa739e87e723cc6ee2ea7",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B072.lean"
+    },
+    "Witness/Replay/L1B073.lean": {
+      "archive_sha256": "d7dbe8106500d6ba1bb63db85be8bdb021bb3b7588e1cfcb9b9dd57caf28f25c",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B073.lean"
+    },
+    "Witness/Replay/L1B074.lean": {
+      "archive_sha256": "7b99b53454c48ee518b0e4a84eea3c08299c6bfd3c410b788e856742f8cd56ac",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B074.lean"
+    },
+    "Witness/Replay/L1B075.lean": {
+      "archive_sha256": "99a9d87eef2848863e8a2fc25076b37a8bdef08deedac78ec56c92bdf9c01393",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B075.lean"
+    },
+    "Witness/Replay/L1B076.lean": {
+      "archive_sha256": "1b089ea64fb3a447aefe37f4db82bab4939ca6d613a19b2a32b34252321f4636",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B076.lean"
+    },
+    "Witness/Replay/L1B077.lean": {
+      "archive_sha256": "6ee3a42b8c41846cafe99aa27b35cb1a4aeed7e9b2b6c37d7da31a329888d8a9",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B077.lean"
+    },
+    "Witness/Replay/L1B078.lean": {
+      "archive_sha256": "1af9a790ae8d1b585e87f4cb572b84fb5748c40403a86ff2b68518ffc370223a",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B078.lean"
+    },
+    "Witness/Replay/L1B079.lean": {
+      "archive_sha256": "ef1fa0832f6ead63f3cb3a1136f5821161de0625ec4556987bfc9b3d5fb69cf7",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B079.lean"
+    },
+    "Witness/Replay/L1B080.lean": {
+      "archive_sha256": "3e50dbd5bd9b04eb6af72075cdd2b08d01749508a53ac0c7a871912bc29d7e12",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B080.lean"
+    },
+    "Witness/Replay/L1B081.lean": {
+      "archive_sha256": "16095ecf930dc9262c7ef0ebccf3911e8eaef33c108dc55fba4eb1d2f1d60cdb",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B081.lean"
+    },
+    "Witness/Replay/L1B082.lean": {
+      "archive_sha256": "0957c32ce8001233e4b046f9755d1953c1926779a11b443cbc118902ad41aceb",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B082.lean"
+    },
+    "Witness/Replay/L1B083.lean": {
+      "archive_sha256": "65eb7a80be6ce37c67da3abe1f82e227280f6c0bd26a9966ec0221228f6c3dfd",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B083.lean"
+    },
+    "Witness/Replay/L1B084.lean": {
+      "archive_sha256": "a0b16ea9f85ea52ad8b7c466e8c9acb6d6e4cbd12b04d4187995a8c1a1cdf5f7",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B084.lean"
+    },
+    "Witness/Replay/L1B085.lean": {
+      "archive_sha256": "8d6984461cd001df6c9d8e6dc347d6c47acf80c39ca0e10d7331c635b6dab87b",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B085.lean"
+    },
+    "Witness/Replay/L1B086.lean": {
+      "archive_sha256": "41d8ec7a7e293c6a991c11a8a50cf65386312a8806698a0b3c1186c2afad1d28",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B086.lean"
+    },
+    "Witness/Replay/L1B087.lean": {
+      "archive_sha256": "998aaaadb9ebc83635983d9d600093c07f690fd975e162d3b9329b9157909f81",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B087.lean"
+    },
+    "Witness/Replay/L1B088.lean": {
+      "archive_sha256": "dd34172268650355c5d6536b771d79b140c3fb065a5702d5f1fc411fa0ef97d6",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B088.lean"
+    },
+    "Witness/Replay/L1B089.lean": {
+      "archive_sha256": "cd9f6f1a8c4550998969bb8c1596adae36cd1305ef2db3d3d510a83f2c3a8701",
+      "file": "NT/Combinatorics/MincNine/Replay/L1B089.lean"
+    },
+    "Witness/Replay/L2B000.lean": {
+      "archive_sha256": "9db7df3aa2417b670da35c9b6daae9abf1ad0cf59c7cc39eb4161e15275302de",
+      "file": "NT/Combinatorics/MincNine/Replay/L2B000.lean"
+    },
+    "Witness/Replay/L2B001.lean": {
+      "archive_sha256": "5ee721c979adc9204449eda61ede8567b47d65b8cc060496fa97b664ca873ec9",
+      "file": "NT/Combinatorics/MincNine/Replay/L2B001.lean"
+    },
+    "Witness/Replay/L2B002.lean": {
+      "archive_sha256": "c8c02dce79d02ea2290fff1b3c118fad74f1a5d61b43671b49cfa378e091273f",
+      "file": "NT/Combinatorics/MincNine/Replay/L2B002.lean"
+    },
+    "Witness/Replay/L2B003.lean": {
+      "archive_sha256": "847b9d961bd48db806510716483d2e7021ca2911ad58a630c8dafcc8e494671d",
+      "file": "NT/Combinatorics/MincNine/Replay/L2B003.lean"
+    },
+    "Witness/Replay/L2B004.lean": {
+      "archive_sha256": "5abdfae8a2898a55843e40d0a910aea3be60924c7f7f75cde2540709dd4e4923",
+      "file": "NT/Combinatorics/MincNine/Replay/L2B004.lean"
+    },
+    "Witness/Replay/L2B005.lean": {
+      "archive_sha256": "2bc8771f3844371e3faef69c96bb152bfcdde306ee46f76c5679d8da9872818a",
+      "file": "NT/Combinatorics/MincNine/Replay/L2B005.lean"
+    },
+    "Witness/Replay/L2B006.lean": {
+      "archive_sha256": "41508274dfaa345d2d9d643a0a1526c5dcd2275c5b1ecdd4d0bc92a8ca21b4f8",
+      "file": "NT/Combinatorics/MincNine/Replay/L2B006.lean"
+    },
+    "Witness/Replay/L2B007.lean": {
+      "archive_sha256": "472608eb218b3b7f8373d8a716b5335fb28743a6a687d7491cd27560b1fd5648",
+      "file": "NT/Combinatorics/MincNine/Replay/L2B007.lean"
+    },
+    "Witness/Replay/L2B008.lean": {
+      "archive_sha256": "a5df02566c7b987547bd61aa0b279adc414b23e4d82d93bed13d8da527b2cecb",
+      "file": "NT/Combinatorics/MincNine/Replay/L2B008.lean"
+    },
+    "Witness/Replay/L2B009.lean": {
+      "archive_sha256": "e3763490377d2f26fc361b2d85277880b3ff12984deb7b9424391ceab7b816a8",
+      "file": "NT/Combinatorics/MincNine/Replay/L2B009.lean"
+    },
+    "Witness/Replay/L2B010.lean": {
+      "archive_sha256": "39f99f259fa1ae543dd3a12f75df9cf63da40955ad7868882a2cc443eb09db65",
+      "file": "NT/Combinatorics/MincNine/Replay/L2B010.lean"
+    },
+    "Witness/Replay/L2B011.lean": {
+      "archive_sha256": "66ef8ca8ce2be13e4cf498ee270a0e45f41ca394699faf1acff93f04b1cdbca5",
+      "file": "NT/Combinatorics/MincNine/Replay/L2B011.lean"
+    },
+    "Witness/Replay/L2B012.lean": {
+      "archive_sha256": "70b3192514c19600e1481f50404ae3fcadd3bf7c3ed938d1f830c6dd611cbe33",
+      "file": "NT/Combinatorics/MincNine/Replay/L2B012.lean"
+    },
+    "Witness/Replay/L2B013.lean": {
+      "archive_sha256": "6b8ea358f4c9c0e19e340f634dc19264b5c8d394a3c5486850a13c1e549e157a",
+      "file": "NT/Combinatorics/MincNine/Replay/L2B013.lean"
+    },
+    "Witness/Replay/L2B014.lean": {
+      "archive_sha256": "fe2f121bb1ed3a0fc3c09b635c950b39a9c1b0dc3d7baaedd92af1a7952ff32d",
+      "file": "NT/Combinatorics/MincNine/Replay/L2B014.lean"
+    },
+    "Witness/Replay/L2B015.lean": {
+      "archive_sha256": "d1501ae08d057f9303a14b765b3a0f7ab7626ca9076f8f5a9534bbdfee59ff5c",
+      "file": "NT/Combinatorics/MincNine/Replay/L2B015.lean"
+    },
+    "Witness/Replay/L2B016.lean": {
+      "archive_sha256": "52bba4ac64eb3d6ca908028c57d452a6d51b10736a11b69b7a865709269487d0",
+      "file": "NT/Combinatorics/MincNine/Replay/L2B016.lean"
+    },
+    "Witness/Replay/L2B017.lean": {
+      "archive_sha256": "e79fb826dc38c3031cda9550279c3d9532fb6793e657ac349fc6e188f32cff81",
+      "file": "NT/Combinatorics/MincNine/Replay/L2B017.lean"
+    },
+    "Witness/Replay/L2B018.lean": {
+      "archive_sha256": "e59f27fd4dc7b22fb029eb1b9b37df0794e4f365f7e1cc3bd693219cefdbffe4",
+      "file": "NT/Combinatorics/MincNine/Replay/L2B018.lean"
+    },
+    "Witness/Replay/L2B019.lean": {
+      "archive_sha256": "020dee32ada9ea3b3f272200b64025adb0853791559ad9d4042e3e95bf276ae9",
+      "file": "NT/Combinatorics/MincNine/Replay/L2B019.lean"
+    },
+    "Witness/Replay/L2B020.lean": {
+      "archive_sha256": "e92fdd8c4782e4cf2dbef1d7a80dfcf0d7ecb4c1af3a12ba84ae16b84f02f61d",
+      "file": "NT/Combinatorics/MincNine/Replay/L2B020.lean"
+    },
+    "Witness/Replay/L2B021.lean": {
+      "archive_sha256": "dd2fea6c333da7b7e7a4c606aa73acc731abf9433f31cb88bc4f3f467846a833",
+      "file": "NT/Combinatorics/MincNine/Replay/L2B021.lean"
+    },
+    "Witness/Replay/L2B022.lean": {
+      "archive_sha256": "12800791f2185cd39e6c82f8a18c349d3ad8edfa19906a89952fededec495bb5",
+      "file": "NT/Combinatorics/MincNine/Replay/L2B022.lean"
+    },
+    "Witness/Replay/L2B023.lean": {
+      "archive_sha256": "0ac776e00b621f8a427a9c09d74d867ea0baf03e6988a66eb8c6e97a86a9e9da",
+      "file": "NT/Combinatorics/MincNine/Replay/L2B023.lean"
+    },
+    "Witness/Replay/L2B024.lean": {
+      "archive_sha256": "f5628aab500161cad99abd24db47dc711f4c951b7b99657c13b59ede3fd1ce72",
+      "file": "NT/Combinatorics/MincNine/Replay/L2B024.lean"
+    },
+    "Witness/Replay/L2B025.lean": {
+      "archive_sha256": "3df59e647c61edf7f2ae4747c689af6527352fef7fd1be0650e0e6632a47bfc3",
+      "file": "NT/Combinatorics/MincNine/Replay/L2B025.lean"
+    },
+    "Witness/Replay/L2B026.lean": {
+      "archive_sha256": "bf741dc6c33931790c25c1a2f02932fc7e25fcf841cfb7ce502332ba558a0f56",
+      "file": "NT/Combinatorics/MincNine/Replay/L2B026.lean"
+    },
+    "Witness/Replay/L2B027.lean": {
+      "archive_sha256": "1b3805554914b87a5fe0d37fc649c20f964a884ffd57007965276f52a581e9ed",
+      "file": "NT/Combinatorics/MincNine/Replay/L2B027.lean"
+    },
+    "Witness/Replay/L2B028.lean": {
+      "archive_sha256": "b9a0a04963e5d67e5a7b08459fc71a011b5a6537ff4fd956c0f0fc52d171c15c",
+      "file": "NT/Combinatorics/MincNine/Replay/L2B028.lean"
+    },
+    "Witness/Replay/L2B029.lean": {
+      "archive_sha256": "3a59b1bb96d4cfebe39048d8d11fe47e3532887b3058524d0d09ee9da3b51968",
+      "file": "NT/Combinatorics/MincNine/Replay/L2B029.lean"
+    },
+    "Witness/Replay/L2B030.lean": {
+      "archive_sha256": "731ebbfa2c2f1c126f778ce22ea376bcf3762cfe4a49ca66f421690fac6796e6",
+      "file": "NT/Combinatorics/MincNine/Replay/L2B030.lean"
+    },
+    "Witness/Replay/L2B031.lean": {
+      "archive_sha256": "b9e99a6c3a1a56e3365118edda5c9f6ea9d0b665fad7cde2636579e1a0ba3126",
+      "file": "NT/Combinatorics/MincNine/Replay/L2B031.lean"
+    },
+    "Witness/Replay/L2B032.lean": {
+      "archive_sha256": "eaa1003c4e278032af27ad27d8d7326fb6e1a15563b928692c184ebacc4c2f45",
+      "file": "NT/Combinatorics/MincNine/Replay/L2B032.lean"
+    },
+    "Witness/Replay/L2B033.lean": {
+      "archive_sha256": "3a20350678b129d4411361c46e480a83b1cbfb6833ad76b9885735736d3553bc",
+      "file": "NT/Combinatorics/MincNine/Replay/L2B033.lean"
+    },
+    "Witness/Replay/L2B034.lean": {
+      "archive_sha256": "920e9fde5ef551c598aa574c818322de3a6c52a6e309dce3975aa60e058ccb5b",
+      "file": "NT/Combinatorics/MincNine/Replay/L2B034.lean"
+    },
+    "Witness/Replay/L2B035.lean": {
+      "archive_sha256": "2ff0a152cd0a01ef790b3564bd6b02d788d8791bd034c14b6021d85208f8b4a6",
+      "file": "NT/Combinatorics/MincNine/Replay/L2B035.lean"
+    },
+    "Witness/Replay/L2B036.lean": {
+      "archive_sha256": "f5577d84c8fd6b8f124801d5ad8a13b7f31a3f7f802f9d61c1b119e82ef638de",
+      "file": "NT/Combinatorics/MincNine/Replay/L2B036.lean"
+    },
+    "Witness/Replay/L2B037.lean": {
+      "archive_sha256": "a7ef26db9aedf3cf7c1cb8e4095d3ac3ad60a213f7e75763dc971a42a130ff14",
+      "file": "NT/Combinatorics/MincNine/Replay/L2B037.lean"
+    },
+    "Witness/Replay/L2B038.lean": {
+      "archive_sha256": "150515ee2c35dc2e1bf4f7f7a79fb6fde9b5578e86d2a863fe139e13616abafd",
+      "file": "NT/Combinatorics/MincNine/Replay/L2B038.lean"
+    },
+    "Witness/Replay/L2B039.lean": {
+      "archive_sha256": "485e3c0cf29bf03367488f252ed5dcf907476a50b215290054c7423e3121f49a",
+      "file": "NT/Combinatorics/MincNine/Replay/L2B039.lean"
+    },
+    "Witness/Replay/L2B040.lean": {
+      "archive_sha256": "888b74b6284acfe433461e089847236756183f73908b16eca50c33a5e49dc2f7",
+      "file": "NT/Combinatorics/MincNine/Replay/L2B040.lean"
+    },
+    "Witness/Replay/L2B041.lean": {
+      "archive_sha256": "d1b0022202318e41406208e34d56ba9e24609ac23c3da9586139002dc660fa2a",
+      "file": "NT/Combinatorics/MincNine/Replay/L2B041.lean"
+    },
+    "Witness/Replay/L2B042.lean": {
+      "archive_sha256": "65cc311dd924b52d98cbb11bf9b2b01f5ddaead7cb36479a45ede0128c1da955",
+      "file": "NT/Combinatorics/MincNine/Replay/L2B042.lean"
+    },
+    "Witness/Replay/L2B043.lean": {
+      "archive_sha256": "60a29772cfd5d21f3f4bfa5b301316d4781a64d24c9fee6229a5fe028ae23898",
+      "file": "NT/Combinatorics/MincNine/Replay/L2B043.lean"
+    },
+    "Witness/Replay/L2B044.lean": {
+      "archive_sha256": "b24cd84d2ba22b797f5776aa1e8ec753a34afedc260a84050cf0d67202c5da43",
+      "file": "NT/Combinatorics/MincNine/Replay/L2B044.lean"
+    },
+    "Witness/Replay/L2B045.lean": {
+      "archive_sha256": "900e575338e38721144c5ca07ba489cfc5eca860573c5eec87cca87725926758",
+      "file": "NT/Combinatorics/MincNine/Replay/L2B045.lean"
+    },
+    "Witness/Replay/L2B046.lean": {
+      "archive_sha256": "49490511543ecbd3db4ab7c5ea381ffff8845903f303060ec17ea1a7821d9e93",
+      "file": "NT/Combinatorics/MincNine/Replay/L2B046.lean"
+    },
+    "Witness/Replay/L2B047.lean": {
+      "archive_sha256": "f68d72ad8df3c611e886f05797af28eefcc4f19bdbfa33a5c5aeab9e009c4b74",
+      "file": "NT/Combinatorics/MincNine/Replay/L2B047.lean"
+    },
+    "Witness/Replay/L2B048.lean": {
+      "archive_sha256": "686f523ea5f61963ffb844317a242555e179aa7f8e96df797c71c7ef0a4a9864",
+      "file": "NT/Combinatorics/MincNine/Replay/L2B048.lean"
+    },
+    "Witness/Replay/L2B049.lean": {
+      "archive_sha256": "2a93e9450393cbfe170d018173c3205f9f44491df11af538a85433302a6087bd",
+      "file": "NT/Combinatorics/MincNine/Replay/L2B049.lean"
+    },
+    "Witness/Replay/L2B050.lean": {
+      "archive_sha256": "fdc757c4b8782b2af45948c60f529716aa9f21f77dcdb8e40bcf19ef6a3f406f",
+      "file": "NT/Combinatorics/MincNine/Replay/L2B050.lean"
+    },
+    "Witness/Replay/L2B051.lean": {
+      "archive_sha256": "3ebdd8d2f9b797c1f3d379bf1107ffc7b4f0c580d6309cbbe0609f890aa4b527",
+      "file": "NT/Combinatorics/MincNine/Replay/L2B051.lean"
+    },
+    "Witness/Replay/L2B052.lean": {
+      "archive_sha256": "0a0c829986f8045a1574c43c412634dda0b33ae9900494c4c3e5f2460469ddf2",
+      "file": "NT/Combinatorics/MincNine/Replay/L2B052.lean"
+    },
+    "Witness/Replay/L2B053.lean": {
+      "archive_sha256": "0461b539073b9d6cb32bf48be627cba610252f059e31374aa60851b54bd5669a",
+      "file": "NT/Combinatorics/MincNine/Replay/L2B053.lean"
+    },
+    "Witness/Replay/L2B054.lean": {
+      "archive_sha256": "025e8a127eefa87e4826a4473b099ce1ce52e82a67e03b2694bd4cd4e26b8d9d",
+      "file": "NT/Combinatorics/MincNine/Replay/L2B054.lean"
+    },
+    "Witness/Replay/L2B055.lean": {
+      "archive_sha256": "d45dcc25564433bd3477d5f42bef3054f8b7b8b6e81ef06c8e8eca9b518c7710",
+      "file": "NT/Combinatorics/MincNine/Replay/L2B055.lean"
+    },
+    "Witness/Replay/L2B056.lean": {
+      "archive_sha256": "d89f2de9dc83b11dc03e4af5ba99b6989af1c1d0df35dd685926ae0237a0e483",
+      "file": "NT/Combinatorics/MincNine/Replay/L2B056.lean"
+    },
+    "Witness/Replay/L2B057.lean": {
+      "archive_sha256": "83a955a61a179549e22948e6ee7c6baac6dcdb62e71c1bef3a39196113b6cd01",
+      "file": "NT/Combinatorics/MincNine/Replay/L2B057.lean"
+    },
+    "Witness/Replay/L2B058.lean": {
+      "archive_sha256": "1b6a902f53099268fc8769c4123d4480b2d95ed9a12e784010ee88e0f22c67de",
+      "file": "NT/Combinatorics/MincNine/Replay/L2B058.lean"
+    },
+    "Witness/Replay/L2B059.lean": {
+      "archive_sha256": "e5127e42b0e60a06f81737fc768c4b8f518316a1143b194ad8f53ae64c3fe91b",
+      "file": "NT/Combinatorics/MincNine/Replay/L2B059.lean"
+    },
+    "Witness/Replay/L2B060.lean": {
+      "archive_sha256": "4c29e748e6e1d78a03148c8f61d028d12928aab0f35f74563f65e879bd7bad40",
+      "file": "NT/Combinatorics/MincNine/Replay/L2B060.lean"
+    },
+    "Witness/Replay/L2B061.lean": {
+      "archive_sha256": "2919266b61dfbafc2474cc1093a6dffeb86642ecaf2f5a48a260de876e41216b",
+      "file": "NT/Combinatorics/MincNine/Replay/L2B061.lean"
+    },
+    "Witness/Replay/L2B062.lean": {
+      "archive_sha256": "945ac03c8a66fafc3aba0f16bbc42237815965e9d6fbf0f5f2d6f3d291dbcf50",
+      "file": "NT/Combinatorics/MincNine/Replay/L2B062.lean"
+    },
+    "Witness/Replay/L2B063.lean": {
+      "archive_sha256": "ac6362f78e0609dff400f5fdec7c787b24b3cb898ee5214dd3e76b2527c9092f",
+      "file": "NT/Combinatorics/MincNine/Replay/L2B063.lean"
+    },
+    "Witness/Replay/L2B064.lean": {
+      "archive_sha256": "7f3cd9924e5837278cf72896660f047bc217a4026522cd18b12606f3690d8ff4",
+      "file": "NT/Combinatorics/MincNine/Replay/L2B064.lean"
+    },
+    "Witness/Replay/L2B065.lean": {
+      "archive_sha256": "18cfc33695f50490fb01281cf0767e55f26db50138d0026fbe9be1f8f644499d",
+      "file": "NT/Combinatorics/MincNine/Replay/L2B065.lean"
+    },
+    "Witness/Replay/L2B066.lean": {
+      "archive_sha256": "e53a4b32b7cbc727c4fd2ba2d3e12bc0912c9230f41b2c76845e7f5eb4a6a247",
+      "file": "NT/Combinatorics/MincNine/Replay/L2B066.lean"
+    },
+    "Witness/Replay/L2B067.lean": {
+      "archive_sha256": "a42806d0ff213d607de3a15c959a74f5d2f75052a0b1d401e41d26baa8c6b57c",
+      "file": "NT/Combinatorics/MincNine/Replay/L2B067.lean"
+    },
+    "Witness/Replay/L2B068.lean": {
+      "archive_sha256": "25477207b7c1ed798bed9fbcbbc768bf1493eeb4ac37df3d067b67f5ef668978",
+      "file": "NT/Combinatorics/MincNine/Replay/L2B068.lean"
+    },
+    "Witness/Replay/L2B069.lean": {
+      "archive_sha256": "c68120b4959928b8da3463a09a56fab83cb723bb76cfaae73d1da8f99926b0c7",
+      "file": "NT/Combinatorics/MincNine/Replay/L2B069.lean"
+    },
+    "Witness/Replay/L2B070.lean": {
+      "archive_sha256": "9265aaadccde16f0656427929e99be48def56d4d19c3c48197f94e4e39029a2f",
+      "file": "NT/Combinatorics/MincNine/Replay/L2B070.lean"
+    },
+    "Witness/Replay/L2B071.lean": {
+      "archive_sha256": "0477a8b5fc032bac825c315a3fe76e6cf89b36d129ddaabc5f43af649be77993",
+      "file": "NT/Combinatorics/MincNine/Replay/L2B071.lean"
+    },
+    "Witness/Replay/L2B072.lean": {
+      "archive_sha256": "0ab9df31274f9892eee13a93a3658f6b2a538a65b295b40f9abd728d25334e27",
+      "file": "NT/Combinatorics/MincNine/Replay/L2B072.lean"
+    },
+    "Witness/Replay/L2B073.lean": {
+      "archive_sha256": "4d5694c9e26140933606a50731c4db639d6af752fa8fd453bf0788972aa1c43e",
+      "file": "NT/Combinatorics/MincNine/Replay/L2B073.lean"
+    },
+    "Witness/Replay/L2B074.lean": {
+      "archive_sha256": "80aaaa9be0d9773c4c1a1da4e2b501a15ea4f537dddb0f8adc668fd0c1b78262",
+      "file": "NT/Combinatorics/MincNine/Replay/L2B074.lean"
+    },
+    "Witness/Replay/L2B075.lean": {
+      "archive_sha256": "8674fc679b0cf7a03774addaac28f0bcaf05e0b77619fa6d7c9c7fb5413522b4",
+      "file": "NT/Combinatorics/MincNine/Replay/L2B075.lean"
+    },
+    "Witness/Replay/L2B076.lean": {
+      "archive_sha256": "98b69e44eb64a1172b94a6dc7e4f0abc978bd15253b12e9ef943dd39d69ba5e2",
+      "file": "NT/Combinatorics/MincNine/Replay/L2B076.lean"
+    },
+    "Witness/Replay/L2B077.lean": {
+      "archive_sha256": "54d2a70a581ee96589ebfe19fd9df26d6afe09c38b415ab13e9a4957b9a9c78a",
+      "file": "NT/Combinatorics/MincNine/Replay/L2B077.lean"
+    },
+    "Witness/Replay/L2B078.lean": {
+      "archive_sha256": "d231344c9506a15198edf5812001847d6b562cde5b4566269c33a5d20f2c0bb3",
+      "file": "NT/Combinatorics/MincNine/Replay/L2B078.lean"
+    },
+    "Witness/Replay/L2B079.lean": {
+      "archive_sha256": "e92f53c05276c002f602bc018a0675d66db3b73e1b74491d4c1a70bfeae6e687",
+      "file": "NT/Combinatorics/MincNine/Replay/L2B079.lean"
+    },
+    "Witness/Replay/L2B080.lean": {
+      "archive_sha256": "318f35dc4b7bff79c06f7f2b117bddacf012062f4d9639ffe6939c55241d4498",
+      "file": "NT/Combinatorics/MincNine/Replay/L2B080.lean"
+    },
+    "Witness/Replay/L2B081.lean": {
+      "archive_sha256": "8a3fef9e9adfd130540aaca404e4fc6aee92516c99aea3793c4aebbddc4d6940",
+      "file": "NT/Combinatorics/MincNine/Replay/L2B081.lean"
+    },
+    "Witness/Replay/L2B082.lean": {
+      "archive_sha256": "cc25912f17ebaf479f3d2e53cccc472dbc54cc2365611780c0564922046bc224",
+      "file": "NT/Combinatorics/MincNine/Replay/L2B082.lean"
+    },
+    "Witness/Replay/L2B083.lean": {
+      "archive_sha256": "b85c420b0ea15e833dde2d914948e4907d14788030b3bc6a5985ec712cde9133",
+      "file": "NT/Combinatorics/MincNine/Replay/L2B083.lean"
+    },
+    "Witness/Replay/L2B084.lean": {
+      "archive_sha256": "bedd1b6505acae65cba5d174e8b1d3687f566c7c17e0e5993ff2061eaeb069f1",
+      "file": "NT/Combinatorics/MincNine/Replay/L2B084.lean"
+    },
+    "Witness/ReplaySlices.lean": {
+      "archive_sha256": "38bf33851c67699ff469ba8fafc4fbb460a4fb3434839a2b09ea33a1a26aaa14",
+      "file": "NT/Combinatorics/MincNine/ReplaySlices.lean"
+    },
+    "Witness/Search.lean": {
+      "archive_sha256": "c01a764b61737532f9ba496419c8528c4550a3bb80575ccdd4c48130aeffd882",
+      "file": "NT/Combinatorics/MincNine/Search.lean"
+    },
+    "Witness/Sound.lean": {
+      "archive_sha256": "c83faf670cda030cad0e7eeaaae4fa484423ba82a0b9e0d376a0f07b67817b82",
+      "file": "NT/Combinatorics/MincNine/Sound.lean",
+      "note_lines": [
+        11
+      ]
+    },
+    "Witness/Statement.lean": {
+      "archive_sha256": "5c7354b2a77683cea0a5b3844dfba331ba2bfcf115128267f5b179ceb0736393",
+      "file": "NT/Combinatorics/MincNine/Statement.lean",
+      "note_lines": [
+        9
+      ]
+    },
+    "Witness/WireCuts.lean": {
+      "archive_sha256": "e16dbcf2ae0c7dfe93e240b93cabe45e6ba14036c7758bcc6716a31d3e47cd4d",
+      "file": "NT/Combinatorics/MincNine/WireCuts.lean"
+    },
+    "Witness/WireFour.lean": {
+      "archive_sha256": "d7a4badc1a5d3e87d65cc93785a45b0148edd822efba0ebf48cdcdbedb02067c",
+      "file": "NT/Combinatorics/MincNine/WireFour.lean"
+    },
+    "Witness.lean": {
+      "archive_sha256": "e1c8dba7506a5cb70bf57fc188916db17a274f772ce0035d4090efb43201d754",
+      "file": "NT/Combinatorics/MincNine.lean"
+    }
+  }
+}

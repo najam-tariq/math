@@ -1,0 +1,90 @@
+{
+  "number": "037",
+  "declaration": "Mirollo.mirollo_strogatz_counterexample",
+  "toolchain": "leanprover/lean4:v4.29.1",
+  "archive_build_sha256": "17a9b1dcae708517dffe9895e59a7857200e5113d163851987e85ba47eda7d71",
+  "archive_statement_note_sha256": "cd82ab870053a880ee26b5e7a354d3f569040dbcdacff19ef13133dc3cc931c7",
+  "archive_exit_code": 0,
+  "archive_markers": {
+    "sorry": 0,
+    "admit": 0,
+    "Admitted": 0,
+    "axiom_declarations": 0
+  },
+  "source_root": "../../../lean",
+  "current_receipt": "build-receipt.json",
+  "sources": {
+    "Witness/Capture.lean": {
+      "archive_sha256": "0d392e8055164fb4b128404a2ded1033e695474b6ac5d2fbf71035afc2bf655d",
+      "file": "NT/DynamicalSystems/Synchronization/Capture.lean",
+      "note_lines": [
+        11
+      ]
+    },
+    "Witness/ClockCoordinates.lean": {
+      "archive_sha256": "41f6fd641948831b59cdbd25c489cab0aa8776a75db5e77e8d21b1a103218859",
+      "file": "NT/DynamicalSystems/Synchronization/ClockCoordinates.lean",
+      "note_lines": [
+        7
+      ]
+    },
+    "Witness/ClusterCycle.lean": {
+      "archive_sha256": "4f38a2599f73de4bf2fcfc09f6dac39b34e8aa31840f9d70c3bf33a599f97191",
+      "file": "NT/DynamicalSystems/Synchronization/ClusterCycle.lean",
+      "note_lines": [
+        9
+      ]
+    },
+    "Witness/Consequences.lean": {
+      "archive_sha256": "ceb497774288d9695084b28eab852b136554bc049446a205979afdd33cd72e06",
+      "file": "NT/DynamicalSystems/Synchronization/Consequences.lean",
+      "note_lines": [
+        11
+      ]
+    },
+    "Witness/History.lean": {
+      "archive_sha256": "61b89b3d313095d90b013c8e63929fc422271b4551908c13728c35913434ef0a",
+      "file": "NT/DynamicalSystems/Synchronization/History.lean",
+      "note_lines": [
+        11
+      ]
+    },
+    "Witness/Justification.lean": {
+      "archive_sha256": "ec901f803827fbc64dc3dda79a197698b47df2c4c05f55de83a716b92e7713a8",
+      "file": "NT/DynamicalSystems/Synchronization/Justification.lean",
+      "note_lines": [
+        7
+      ]
+    },
+    "Witness/PhaseBasin.lean": {
+      "archive_sha256": "71149b666eafe8a3fa3ea427bb1e7a382e507f486ed784fb1d2ef541b7138fb7",
+      "file": "NT/DynamicalSystems/Synchronization/PhaseBasin.lean",
+      "note_lines": [
+        11
+      ]
+    },
+    "Witness/Pulses.lean": {
+      "archive_sha256": "5952dea10c9f496c3e1992314ce9d0390b230e2c733bf9c5ddd8fa1c81365c2a",
+      "file": "NT/DynamicalSystems/Synchronization/Pulses.lean"
+    },
+    "Witness/Scaling.lean": {
+      "archive_sha256": "553ba47fff17b58e25ce277efc7fcee267c4029a1c58cc30076faa80f7ddf860",
+      "file": "NT/DynamicalSystems/Synchronization/Scaling.lean"
+    },
+    "Witness/Statement.lean": {
+      "archive_sha256": "d4efbac15322e6b1f88a8def84645c693de1b2fc691043945d2d013e06625b25",
+      "file": "NT/DynamicalSystems/Synchronization/Statement.lean",
+      "note_lines": [
+        13
+      ]
+    },
+    "Witness/TimerAlgebra.lean": {
+      "archive_sha256": "a684121cc5e5e63ea7f540b7df813832df50b3469eb450064c3eebe5ac262b2d",
+      "file": "NT/DynamicalSystems/Synchronization/TimerAlgebra.lean"
+    },
+    "Witness.lean": {
+      "archive_sha256": "6f49cd20a93e0f33580224f2c84fab525e07db88b4231367f884abeb557f825d",
+      "file": "NT/DynamicalSystems/Synchronization.lean"
+    }
+  }
+}

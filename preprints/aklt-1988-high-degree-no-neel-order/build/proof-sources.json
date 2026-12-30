@@ -1,0 +1,747 @@
+{
+  "number": "031",
+  "declaration": "AKLT.aklt_high_degree_no_neel_counterexamples",
+  "toolchain": "leanprover/lean4:v4.29.1",
+  "archive_build_sha256": "fe2d0bae56b27cb0804f95c76c8898e12569aba1c090f73a50f422d05fe1fb4b",
+  "archive_statement_note_sha256": "2f647a88e1523874a883df60247e91fc6ec52a5433e002c53458c17d0b9182e8",
+  "archive_exit_code": 0,
+  "archive_markers": {
+    "sorry": 0,
+    "admit": 0,
+    "Admitted": 0,
+    "axiom_declarations": 0
+  },
+  "source_root": "../../../lean",
+  "current_receipt": "build-receipt.json",
+  "sources": {
+    "Witness/AKLTConjecture.lean": {
+      "archive_sha256": "ed81ed5d6269e6885e43d005b0ce20075c4b8158b44b106253cf1b31e89478ac",
+      "file": "NT/MathematicalPhysics/Aklt/AKLTConjecture.lean",
+      "note_lines": [
+        29
+      ]
+    },
+    "Witness/ActualHubComparison.lean": {
+      "archive_sha256": "c639a9254fe14b550ef7f4bb72d5903837792bc58ea9f9ba5d33b98e12cd4cea",
+      "file": "NT/MathematicalPhysics/Aklt/ActualHubComparison.lean",
+      "note_lines": [
+        20
+      ]
+    },
+    "Witness/AlgebraicGroundState.lean": {
+      "archive_sha256": "00d76ff2a7031826d5c65696c01b87f834330c18e74cd4600293ea7a2c52a7f9",
+      "file": "NT/MathematicalPhysics/Aklt/AlgebraicGroundState.lean",
+      "note_lines": [
+        27
+      ]
+    },
+    "Witness/AlgebraicLocalObservables.lean": {
+      "archive_sha256": "9d621bb18e3d993a3f835770510a4eb189ccf37deee65834bfe13fc758edf8f1",
+      "file": "NT/MathematicalPhysics/Aklt/AlgebraicLocalObservables.lean",
+      "note_lines": [
+        24
+      ]
+    },
+    "Witness/AveragedLocalEnergy.lean": {
+      "archive_sha256": "604add29b1a27c0a944873a3f751b09852ea3ea50cb39f8942408d126992c902",
+      "file": "NT/MathematicalPhysics/Aklt/AveragedLocalEnergy.lean",
+      "note_lines": [
+        27
+      ]
+    },
+    "Witness/Bloch.lean": {
+      "archive_sha256": "b4f3fa9fe345b7916646a51959f240e991d7db53a95383cfc57a39ca1edca668",
+      "file": "NT/MathematicalPhysics/Aklt/Bloch.lean",
+      "note_lines": [
+        6
+      ]
+    },
+    "Witness/BlockLaw.lean": {
+      "archive_sha256": "7111dd47aad1c03d2fcc028ac15f553a28cd7d64efbd117c61a7e501d5bf33a8",
+      "file": "NT/MathematicalPhysics/Aklt/BlockLaw.lean",
+      "note_lines": [
+        16
+      ]
+    },
+    "Witness/BondStateEnergy.lean": {
+      "archive_sha256": "8b0334d1ef6586de865870d3ea835aa6b62f6b46dd544848e37dbdee7f910c2c",
+      "file": "NT/MathematicalPhysics/Aklt/BondStateEnergy.lean"
+    },
+    "Witness/BoundaryFactor.lean": {
+      "archive_sha256": "59f9338c11b08cf38cf53c24de065e11ace5a8853a43a82cfcac6e326864aa22",
+      "file": "NT/MathematicalPhysics/Aklt/BoundaryFactor.lean",
+      "note_lines": [
+        10
+      ]
+    },
+    "Witness/BoundaryPhase.lean": {
+      "archive_sha256": "3b4be05f862ba3b988ec49c33e00da229e336d1ba6aea423771aacef5fca8174",
+      "file": "NT/MathematicalPhysics/Aklt/BoundaryPhase.lean",
+      "note_lines": [
+        10
+      ]
+    },
+    "Witness/CartesianLocality.lean": {
+      "archive_sha256": "5f99e897fc4964fa4ea837e43b593944a1b9270fe9e63923039bec93bf3c493a",
+      "file": "NT/MathematicalPhysics/Aklt/CartesianLocality.lean",
+      "note_lines": [
+        25
+      ]
+    },
+    "Witness/CartesianSpinMoments.lean": {
+      "archive_sha256": "e71b5905520809291f0dbf010aeba1ca7cc7fcebf8965c05f57837fa0fb21e0a",
+      "file": "NT/MathematicalPhysics/Aklt/CartesianSpinMoments.lean",
+      "note_lines": [
+        22
+      ]
+    },
+    "Witness/ChainConditional.lean": {
+      "archive_sha256": "eb048d851d59c2562d5f65f46a37b15c7e40747218f98d2fcf4a75d988a6f5ed",
+      "file": "NT/MathematicalPhysics/Aklt/ChainConditional.lean",
+      "note_lines": [
+        21
+      ]
+    },
+    "Witness/ChainEdgeCodes.lean": {
+      "archive_sha256": "7f57b3cf2511282346f376fb6018fb329d501c0b1f4180ef9c43e17f34c31719",
+      "file": "NT/MathematicalPhysics/Aklt/ChainEdgeCodes.lean",
+      "note_lines": [
+        17
+      ]
+    },
+    "Witness/ChainIntegral.lean": {
+      "archive_sha256": "85ae953f25f03f441b771985ff8382c5af7faf7ca461528eddd9d0c7e45d9635",
+      "file": "NT/MathematicalPhysics/Aklt/ChainIntegral.lean",
+      "note_lines": [
+        16
+      ]
+    },
+    "Witness/ChainMomentLift.lean": {
+      "archive_sha256": "7d49ef773c7d049c735434f476499f612dd9faa36dc11a58c169f8677353695c",
+      "file": "NT/MathematicalPhysics/Aklt/ChainMomentLift.lean",
+      "note_lines": [
+        21
+      ]
+    },
+    "Witness/ChainNormalization.lean": {
+      "archive_sha256": "09ab9ac94413ddca26c1a7fceec205dbcb7231dcf219cb4f0f127382804938aa",
+      "file": "NT/MathematicalPhysics/Aklt/ChainNormalization.lean",
+      "note_lines": [
+        17
+      ]
+    },
+    "Witness/ChainTemplateFactors.lean": {
+      "archive_sha256": "5276af61c54bd9d37150fbdadd27acbf352f2c39b4c071288b66b009f693f0b8",
+      "file": "NT/MathematicalPhysics/Aklt/ChainTemplateFactors.lean",
+      "note_lines": [
+        17
+      ]
+    },
+    "Witness/CoarseBox.lean": {
+      "archive_sha256": "1bdf3bf854acc6a8ab434832fc785ea6dec7678bde06b2a8c68a57efcc969d1f",
+      "file": "NT/MathematicalPhysics/Aklt/CoarseBox.lean",
+      "note_lines": [
+        11
+      ]
+    },
+    "Witness/CoarseCoupledUpdate.lean": {
+      "archive_sha256": "7c16fd7cd976a63120f65e57a17e2ebcbb7ba0a3ccb02a17154ffe08b820276c",
+      "file": "NT/MathematicalPhysics/Aklt/CoarseCoupledUpdate.lean",
+      "note_lines": [
+        19
+      ]
+    },
+    "Witness/CoarseDisagreementStep.lean": {
+      "archive_sha256": "df091649019d9490c7b6d5affafc0d624ab0793cac3b921c1eda49162bf9860c",
+      "file": "NT/MathematicalPhysics/Aklt/CoarseDisagreementStep.lean",
+      "note_lines": [
+        19
+      ]
+    },
+    "Witness/CoarseGibbsInvariance.lean": {
+      "archive_sha256": "85714bc3e34cb8cb1ebf61c1e7b434e0a214428bc8b36d68c89d1c74d3995f4a",
+      "file": "NT/MathematicalPhysics/Aklt/CoarseGibbsInvariance.lean",
+      "note_lines": [
+        20
+      ]
+    },
+    "Witness/CoarseGibbsLaw.lean": {
+      "archive_sha256": "4c1f4e1f4db187b19f55f5e7c199c114e2069f491c86c45d433373678ddf19ce",
+      "file": "NT/MathematicalPhysics/Aklt/CoarseGibbsLaw.lean",
+      "note_lines": [
+        17
+      ]
+    },
+    "Witness/CoarseHamming.lean": {
+      "archive_sha256": "c7e7ceef00e611ba4019e513c2b1230805fa5cd76e55cdb4134b28373cb0a65a",
+      "file": "NT/MathematicalPhysics/Aklt/CoarseHamming.lean",
+      "note_lines": [
+        19
+      ]
+    },
+    "Witness/CoarseLayerGeometry.lean": {
+      "archive_sha256": "080b978be74cecd26ca5e172b252dd188c92d6a29b9cec4efcc4a5cb4d5f5a40",
+      "file": "NT/MathematicalPhysics/Aklt/CoarseLayerGeometry.lean",
+      "note_lines": [
+        22
+      ]
+    },
+    "Witness/CoarseOneNeighbor.lean": {
+      "archive_sha256": "651f1ba437d83d84a5e9ba2cdc52b3939d769043ff439d2c523dfb60128e2046",
+      "file": "NT/MathematicalPhysics/Aklt/CoarseOneNeighbor.lean",
+      "note_lines": [
+        18
+      ]
+    },
+    "Witness/CoarseRegion.lean": {
+      "archive_sha256": "9d8418cb49e887864b739fc36dda2adb43f8688125bb9c147026b0026f8d6e3f",
+      "file": "NT/MathematicalPhysics/Aklt/CoarseRegion.lean",
+      "note_lines": [
+        11
+      ]
+    },
+    "Witness/CoarseSpecification.lean": {
+      "archive_sha256": "7f3efce26c2b234b4cc9d2a5b394ae3e3730864ddc17e71aaf5d2014644120c3",
+      "file": "NT/MathematicalPhysics/Aklt/CoarseSpecification.lean",
+      "note_lines": [
+        18
+      ]
+    },
+    "Witness/CoarseSweep.lean": {
+      "archive_sha256": "97acfdb2e537546dfb7bdb328dc47808c35c8913ccd4c7b0cad2fc3c524018ef",
+      "file": "NT/MathematicalPhysics/Aklt/CoarseSweep.lean",
+      "note_lines": [
+        20
+      ]
+    },
+    "Witness/CoherentHubMarginal.lean": {
+      "archive_sha256": "b4c3bb4c35eea22d4dab14463eb7efbef96fd48ec23871ab30b645b70b7824a7",
+      "file": "NT/MathematicalPhysics/Aklt/CoherentHubMarginal.lean",
+      "note_lines": [
+        15
+      ]
+    },
+    "Witness/CoherentLadder.lean": {
+      "archive_sha256": "37680761230263c2f4e678e7fae00f53baf15a637cbf9fbaf0a7e13e5a512103",
+      "file": "NT/MathematicalPhysics/Aklt/CoherentLadder.lean",
+      "note_lines": [
+        13
+      ]
+    },
+    "Witness/CoherentObservables.lean": {
+      "archive_sha256": "c2c0ed12bcda870808bcf7719655297ea3292bf7e8a2cc22aa7d984c70b32279",
+      "file": "NT/MathematicalPhysics/Aklt/CoherentObservables.lean",
+      "note_lines": [
+        14
+      ]
+    },
+    "Witness/CoherentRegionLaw.lean": {
+      "archive_sha256": "87e383e340c05e23005b12d3e2c15ce2e720229d8496265198f7f30f9e4f45d1",
+      "file": "NT/MathematicalPhysics/Aklt/CoherentRegionLaw.lean",
+      "note_lines": [
+        15
+      ]
+    },
+    "Witness/CoherentResolution.lean": {
+      "archive_sha256": "783e8aa9cc7ffd6e8f1a1c95756b2dcada8e481490173e5fd4c1a066162d7cc2",
+      "file": "NT/MathematicalPhysics/Aklt/CoherentResolution.lean",
+      "note_lines": [
+        13
+      ]
+    },
+    "Witness/CoherentSection.lean": {
+      "archive_sha256": "a9273394eca887551ceae51af47b2467a704238b7e07e4ed173844943ed21da0",
+      "file": "NT/MathematicalPhysics/Aklt/CoherentSection.lean",
+      "note_lines": [
+        14
+      ]
+    },
+    "Witness/CoherentTensor.lean": {
+      "archive_sha256": "7079dd9f67d7cc2ff36b8102f37ffd9ba16b468d52e4ab7c1c0e8ea9907e3a4e",
+      "file": "NT/MathematicalPhysics/Aklt/CoherentTensor.lean",
+      "note_lines": [
+        14
+      ]
+    },
+    "Witness/CoherentZSymbol.lean": {
+      "archive_sha256": "aa4f3d222ca07c6a4d612441980b6c56a1e85d14a1be25c0624ddedf6cc6a764",
+      "file": "NT/MathematicalPhysics/Aklt/CoherentZSymbol.lean",
+      "note_lines": [
+        13
+      ]
+    },
+    "Witness/Comparison.lean": {
+      "archive_sha256": "8d73b28a12e5f08198ef221e34084e6ce4394ecfbde7856f1ec60f2aea6a592a",
+      "file": "NT/MathematicalPhysics/Aklt/Comparison.lean",
+      "note_lines": [
+        18
+      ]
+    },
+    "Witness/CubeAlgebraicRestriction.lean": {
+      "archive_sha256": "23a059024922c0f31f4e1108022bac33d9f48f845c5f4b49cb1ea04cb6fa73e8",
+      "file": "NT/MathematicalPhysics/Aklt/CubeAlgebraicRestriction.lean",
+      "note_lines": [
+        25
+      ]
+    },
+    "Witness/CubeFolner.lean": {
+      "archive_sha256": "e3589a5a4e3075c37467677c65880bf6eb4491465588329e09bfdc2e2c6d1db5",
+      "file": "NT/MathematicalPhysics/Aklt/CubeFolner.lean",
+      "note_lines": [
+        28
+      ]
+    },
+    "Witness/CubeFrustrationFree.lean": {
+      "archive_sha256": "f1428cf46b851a1a2956d4e4bb7f5b766b9bac155b060df3ae3ee7b7106b0c3f",
+      "file": "NT/MathematicalPhysics/Aklt/CubeFrustrationFree.lean",
+      "note_lines": [
+        25
+      ]
+    },
+    "Witness/CubeMixedSpinBounds.lean": {
+      "archive_sha256": "51da8762a79a0c7fb68a882c99ed1d95d9c95b284014430a3bb67ec98c4b78cd",
+      "file": "NT/MathematicalPhysics/Aklt/CubeMixedSpinBounds.lean",
+      "note_lines": [
+        23
+      ]
+    },
+    "Witness/CubeResetEnergy.lean": {
+      "archive_sha256": "2d75add8dc9b2ecd5ba3eaec4562bd16d126a35912fc03f8e5bd496f7ca0b743",
+      "file": "NT/MathematicalPhysics/Aklt/CubeResetEnergy.lean",
+      "note_lines": [
+        27
+      ]
+    },
+    "Witness/CubeSpinBlock.lean": {
+      "archive_sha256": "e831003d8351b20861f08d4c520110aa9d3bdb917048e78aff7c2005fd00a24d",
+      "file": "NT/MathematicalPhysics/Aklt/CubeSpinBlock.lean",
+      "note_lines": [
+        28
+      ]
+    },
+    "Witness/DensityCoupling.lean": {
+      "archive_sha256": "ef8d9083d0161c13862f685747d742ca2b0a7e8985389c230b284397f8d42a28",
+      "file": "NT/MathematicalPhysics/Aklt/DensityCoupling.lean",
+      "note_lines": [
+        19
+      ]
+    },
+    "Witness/DisjointLocalMatrices.lean": {
+      "archive_sha256": "84e02f673c865e6a6856858a784b1ce577114ccb33007d82635b2a86a5ba35bf",
+      "file": "NT/MathematicalPhysics/Aklt/DisjointLocalMatrices.lean",
+      "note_lines": [
+        27
+      ]
+    },
+    "Witness/FiniteBlockSquare.lean": {
+      "archive_sha256": "3acebf3e0754d9ca84a7b9ce7a5c4115cf050b61cacbe252ae5518a0d3f1c7ee",
+      "file": "NT/MathematicalPhysics/Aklt/FiniteBlockSquare.lean",
+      "note_lines": [
+        28
+      ]
+    },
+    "Witness/FiniteBondAssembly.lean": {
+      "archive_sha256": "e7869edc58239704f24058936e6aae5a9d7db526752c45c44b34ec19ee86ab16",
+      "file": "NT/MathematicalPhysics/Aklt/FiniteBondAssembly.lean",
+      "note_lines": [
+        9
+      ]
+    },
+    "Witness/FiniteBondSlices.lean": {
+      "archive_sha256": "8ded5f71a210ea5154c00bc79b7537053047403defa31e5aad1d0038dad378b8",
+      "file": "NT/MathematicalPhysics/Aklt/FiniteBondSlices.lean",
+      "note_lines": [
+        9
+      ]
+    },
+    "Witness/FiniteCubeState.lean": {
+      "archive_sha256": "868353402df2d4092cc827c35e88c2648b19868155098c02d7603e5c9ad000fb",
+      "file": "NT/MathematicalPhysics/Aklt/FiniteCubeState.lean",
+      "note_lines": [
+        28
+      ]
+    },
+    "Witness/FiniteDensityCompactness.lean": {
+      "archive_sha256": "c7bcb4851da1140e3cd010e7124597d2c9bd710a7f5865883d7783e199d813cb",
+      "file": "NT/MathematicalPhysics/Aklt/FiniteDensityCompactness.lean",
+      "note_lines": [
+        28
+      ]
+    },
+    "Witness/FiniteHamiltonian.lean": {
+      "archive_sha256": "d2142d63b82758aae01afd11f204596bd72cfe991ea091fc372d6585e86679d0",
+      "file": "NT/MathematicalPhysics/Aklt/FiniteHamiltonian.lean",
+      "note_lines": [
+        9
+      ]
+    },
+    "Witness/FiniteMixedSpin.lean": {
+      "archive_sha256": "a45b780ed804dee876480cdc973bd4b62edc86185b807db3c60a4ccd6e0a2d85",
+      "file": "NT/MathematicalPhysics/Aklt/FiniteMixedSpin.lean",
+      "note_lines": [
+        23
+      ]
+    },
+    "Witness/FiniteSmoothing.lean": {
+      "archive_sha256": "f5cd041c3c83bce0f88bd2651269c8821b716a5edf89b538d45fca9627ff7228",
+      "file": "NT/MathematicalPhysics/Aklt/FiniteSmoothing.lean",
+      "note_lines": [
+        28
+      ]
+    },
+    "Witness/FiniteSpinBounds.lean": {
+      "archive_sha256": "04eb256a9a2429bf7de4c56814289f565b5efb9456e713b69364663f5c571e9a",
+      "file": "NT/MathematicalPhysics/Aklt/FiniteSpinBounds.lean",
+      "note_lines": [
+        23
+      ]
+    },
+    "Witness/FiniteTensorCoordinates.lean": {
+      "archive_sha256": "3ffd6c7b8df1ea164989c970291952d4ff2d226fb0b382981c7d19c76b13be36",
+      "file": "NT/MathematicalPhysics/Aklt/FiniteTensorCoordinates.lean",
+      "note_lines": [
+        9
+      ]
+    },
+    "Witness/Geometry.lean": {
+      "archive_sha256": "ad41af834e58768bfe8b9a6b6d4d602be859991ac5b4cd3a2ce7dfee5dc25288",
+      "file": "NT/MathematicalPhysics/Aklt/Geometry.lean",
+      "note_lines": [
+        5
+      ]
+    },
+    "Witness/GibbsResampling.lean": {
+      "archive_sha256": "c7ca4864d03c78215a18b4f432d7b6ffae5dc9570719bc06b081a9dd3cc0d221",
+      "file": "NT/MathematicalPhysics/Aklt/GibbsResampling.lean",
+      "note_lines": [
+        20
+      ]
+    },
+    "Witness/GroundStateConvexity.lean": {
+      "archive_sha256": "271ffafd15a7fd37d7e26befba1875eb83dc6627c6344387a4a32e89681720c0",
+      "file": "NT/MathematicalPhysics/Aklt/GroundStateConvexity.lean",
+      "note_lines": [
+        27
+      ]
+    },
+    "Witness/HubCovariance.lean": {
+      "archive_sha256": "76a802ff5293c1aacf7425df01f66a01933b8251cf85db0e8cce9406ebe8e8d6",
+      "file": "NT/MathematicalPhysics/Aklt/HubCovariance.lean",
+      "note_lines": [
+        21
+      ]
+    },
+    "Witness/HubObservableComparison.lean": {
+      "archive_sha256": "76479ba23c3d9507823b621763ec822a3e67ff89a3ad6f3e948db2ecf0f80208",
+      "file": "NT/MathematicalPhysics/Aklt/HubObservableComparison.lean",
+      "note_lines": [
+        21
+      ]
+    },
+    "Witness/InducedAKLT.lean": {
+      "archive_sha256": "215c2d25d120445081f9ad327c9f9aa79f5ef27d1f27e557059d7bbc0434ea32",
+      "file": "NT/MathematicalPhysics/Aklt/InducedAKLT.lean",
+      "note_lines": [
+        11
+      ]
+    },
+    "Witness/InfiniteFrustrationFree.lean": {
+      "archive_sha256": "88e0d6eac7b7aadd8ab88e5767a9a5076f58dca91aa4ea468a31f82702347fe8",
+      "file": "NT/MathematicalPhysics/Aklt/InfiniteFrustrationFree.lean",
+      "note_lines": [
+        26
+      ]
+    },
+    "Witness/Influence.lean": {
+      "archive_sha256": "418f88ce5d966263d867fefb23029ee9129a90d5609edc17b3b491172c150c47",
+      "file": "NT/MathematicalPhysics/Aklt/Influence.lean",
+      "note_lines": [
+        18
+      ]
+    },
+    "Witness/Lattice.lean": {
+      "archive_sha256": "18b128746ecbba35593f5800be4a396b9d90025fd09b0f8c2c0e4acab435bcee",
+      "file": "NT/MathematicalPhysics/Aklt/Lattice.lean",
+      "note_lines": [
+        5
+      ]
+    },
+    "Witness/LatticeDiagonal.lean": {
+      "archive_sha256": "29cabe86fd5c6339398b1df88f918d0f81cc5b69a9faabcbf888ba8c6f954fad",
+      "file": "NT/MathematicalPhysics/Aklt/LatticeDiagonal.lean",
+      "note_lines": [
+        8
+      ]
+    },
+    "Witness/LatticeDistance.lean": {
+      "archive_sha256": "d0331b7cd96bd98c683f89ea08b13dc41eb82ba54b8847c31bc1bdd8408f7fc9",
+      "file": "NT/MathematicalPhysics/Aklt/LatticeDistance.lean",
+      "note_lines": [
+        22
+      ]
+    },
+    "Witness/LocalBondEnergy.lean": {
+      "archive_sha256": "526eeaf90c6d3e6149fecaabd33d72690e7a8b223d8ca80a99b6db3c305a07a4",
+      "file": "NT/MathematicalPhysics/Aklt/LocalBondEnergy.lean",
+      "note_lines": [
+        25
+      ]
+    },
+    "Witness/LocalMatrixAlgebra.lean": {
+      "archive_sha256": "c801097d5f3b4324cfaf3d040fe13828250c96fba4580202466cb77b398ad8b7",
+      "file": "NT/MathematicalPhysics/Aklt/LocalMatrixAlgebra.lean",
+      "note_lines": [
+        24
+      ]
+    },
+    "Witness/LocalRelabel.lean": {
+      "archive_sha256": "ad7e83e566b45e2c97f032813cd44e6fde753f5b40b457bc915aed3a355b0838",
+      "file": "NT/MathematicalPhysics/Aklt/LocalRelabel.lean",
+      "note_lines": [
+        26
+      ]
+    },
+    "Witness/LocalReset.lean": {
+      "archive_sha256": "69f7f3062317afe6bab0c599dcfeee6b925925c8405a3e7ef58ae3703b172a7b",
+      "file": "NT/MathematicalPhysics/Aklt/LocalReset.lean",
+      "note_lines": [
+        27
+      ]
+    },
+    "Witness/LocalStateDensity.lean": {
+      "archive_sha256": "5540d3355e7580b77774cda9f766f3ce5f46efee4ea2cca2ca3c767777291dde",
+      "file": "NT/MathematicalPhysics/Aklt/LocalStateDensity.lean",
+      "note_lines": [
+        24
+      ]
+    },
+    "Witness/ManySiteSinglet.lean": {
+      "archive_sha256": "e273b1ab51c2b1fb1f13550e510732d1be0877fa5421617a83429afae7804f73",
+      "file": "NT/MathematicalPhysics/Aklt/ManySiteSinglet.lean",
+      "note_lines": [
+        8
+      ]
+    },
+    "Witness/MatrixStateAveraging.lean": {
+      "archive_sha256": "d4ba048d129636cdeb92bffaae2c44883d0c33d9258ad15529d2964e8c60ae41",
+      "file": "NT/MathematicalPhysics/Aklt/MatrixStateAveraging.lean",
+      "note_lines": [
+        28
+      ]
+    },
+    "Witness/OccupationBasis.lean": {
+      "archive_sha256": "7b8f648c04884b0483fbd2c35a22463d34cd6524bfcdc5e9bc697bedcbd6c99c",
+      "file": "NT/MathematicalPhysics/Aklt/OccupationBasis.lean",
+      "note_lines": [
+        14
+      ]
+    },
+    "Witness/OccupationDensityBridge.lean": {
+      "archive_sha256": "0033383bf13d7470e9287254f9e3cae4111c38c043c1b6677f3974577f602d83",
+      "file": "NT/MathematicalPhysics/Aklt/OccupationDensityBridge.lean",
+      "note_lines": [
+        24
+      ]
+    },
+    "Witness/OccupationLocality.lean": {
+      "archive_sha256": "7e3010d108c8a0566b55b5bc0027281cef631d17126f582af6b0be54f2410f7a",
+      "file": "NT/MathematicalPhysics/Aklt/OccupationLocality.lean",
+      "note_lines": [
+        25
+      ]
+    },
+    "Witness/PhysicalBond.lean": {
+      "archive_sha256": "790f213cb6d0c2a7e25365fb137f904ed44dad4a1d59d0d92391308d70b9e0fd",
+      "file": "NT/MathematicalPhysics/Aklt/PhysicalBond.lean",
+      "note_lines": [
+        7
+      ]
+    },
+    "Witness/PhysicalChainCovariance.lean": {
+      "archive_sha256": "c81a16fb5cb5b215b3408aa751d53ac285dad87a1d639ec06e875869151bfdc0",
+      "file": "NT/MathematicalPhysics/Aklt/PhysicalChainCovariance.lean",
+      "note_lines": [
+        21
+      ]
+    },
+    "Witness/PhysicalEffects.lean": {
+      "archive_sha256": "65472922bda1f1de4f27ce57e2133786fde9e3519e84d367137f465ea6a6377c",
+      "file": "NT/MathematicalPhysics/Aklt/PhysicalEffects.lean",
+      "note_lines": [
+        27
+      ]
+    },
+    "Witness/PhysicalSiteComparison.lean": {
+      "archive_sha256": "16d45f4b38165c55be31a750646260c5eedaabfbdd0d43f5341a24a977467ee6",
+      "file": "NT/MathematicalPhysics/Aklt/PhysicalSiteComparison.lean",
+      "note_lines": [
+        22
+      ]
+    },
+    "Witness/PhysicalSpinMean.lean": {
+      "archive_sha256": "57faa3de6742a92963fdc501e4c921d7036ca81583efd491d11a8f245b8d74b5",
+      "file": "NT/MathematicalPhysics/Aklt/PhysicalSpinMean.lean",
+      "note_lines": [
+        23
+      ]
+    },
+    "Witness/RegionChains.lean": {
+      "archive_sha256": "1ed2143c10223ccec411dfab95f69ffecb9a1b91d6c5572a773f104448bc293c",
+      "file": "NT/MathematicalPhysics/Aklt/RegionChains.lean",
+      "note_lines": [
+        12
+      ]
+    },
+    "Witness/RegionProductCoordinates.lean": {
+      "archive_sha256": "366ffa55b83e6960eeab5e38aaaaad25a2cfabf3e1e3d181dbfa2519e2fae4e2",
+      "file": "NT/MathematicalPhysics/Aklt/RegionProductCoordinates.lean",
+      "note_lines": [
+        15
+      ]
+    },
+    "Witness/RegionalTransfer.lean": {
+      "archive_sha256": "64fd63dfe5dccd5a233a4846c75e912d9770d18f97e7227577674948928f140d",
+      "file": "NT/MathematicalPhysics/Aklt/RegionalTransfer.lean",
+      "note_lines": [
+        17
+      ]
+    },
+    "Witness/SeparatedSpinBlock.lean": {
+      "archive_sha256": "fcd1a2953fafffdaf9b2741c8942523a7699d0c2783d8b4ae09f916996eec358",
+      "file": "NT/MathematicalPhysics/Aklt/SeparatedSpinBlock.lean",
+      "note_lines": [
+        28
+      ]
+    },
+    "Witness/Singlet.lean": {
+      "archive_sha256": "cef2db018a76e99f885d2d3799101bbc2eb6813a02066eb8f400b7a47db6a4db",
+      "file": "NT/MathematicalPhysics/Aklt/Singlet.lean",
+      "note_lines": [
+        6
+      ]
+    },
+    "Witness/SiteCoordinates.lean": {
+      "archive_sha256": "b0ca95e0b63c4ee7350b4bf5e277069a699411ea80aa3c150d2fb2ab733af1bd",
+      "file": "NT/MathematicalPhysics/Aklt/SiteCoordinates.lean",
+      "note_lines": [
+        20
+      ]
+    },
+    "Witness/Sphere.lean": {
+      "archive_sha256": "7d43b37dba86227396e65d543e5c1b521236b15cc07fb53f2e79a67bcfd2de7d",
+      "file": "NT/MathematicalPhysics/Aklt/Sphere.lean",
+      "note_lines": [
+        16
+      ]
+    },
+    "Witness/SphereAzimuth.lean": {
+      "archive_sha256": "3651a2e6ceed2d0408891a1884ec2564c653f07bc615d2c370f2f1a34eb1cf81",
+      "file": "NT/MathematicalPhysics/Aklt/SphereAzimuth.lean",
+      "note_lines": [
+        13
+      ]
+    },
+    "Witness/SphereHeight.lean": {
+      "archive_sha256": "efe667091b4e0c2dc8a73cc147ec47a6d6364664ed87fa895c72cea7409d661b",
+      "file": "NT/MathematicalPhysics/Aklt/SphereHeight.lean",
+      "note_lines": [
+        13
+      ]
+    },
+    "Witness/SpherePolynomial.lean": {
+      "archive_sha256": "0e0f4d6dcceb7ecc648286bd743dca43100d25c8b9fe2699e3571d7afc275127",
+      "file": "NT/MathematicalPhysics/Aklt/SpherePolynomial.lean",
+      "note_lines": [
+        13
+      ]
+    },
+    "Witness/SpinBlockTransport.lean": {
+      "archive_sha256": "fc2d9d94e50567f347c26715e506fd30da9eb08300732766ae4b853b1a9c86b6",
+      "file": "NT/MathematicalPhysics/Aklt/SpinBlockTransport.lean",
+      "note_lines": [
+        28
+      ]
+    },
+    "Witness/SpinCasimir.lean": {
+      "archive_sha256": "a663823cdbf5f2bf17dcd31ee5d5661b66b2fba7db2a5b98d8a38659089586be",
+      "file": "NT/MathematicalPhysics/Aklt/SpinCasimir.lean",
+      "note_lines": [
+        7
+      ]
+    },
+    "Witness/SpinExpectationReality.lean": {
+      "archive_sha256": "c5356cdb6ed1c301be94fc43d558e3e3bc9e68d6a2cc18b065798bf6fa76cdc5",
+      "file": "NT/MathematicalPhysics/Aklt/SpinExpectationReality.lean",
+      "note_lines": [
+        26
+      ]
+    },
+    "Witness/SpinRelabel.lean": {
+      "archive_sha256": "28f53f8d80ff9fd2a4f4b5926e35b1bb0516030c4f681b92d2035655a026a1fa",
+      "file": "NT/MathematicalPhysics/Aklt/SpinRelabel.lean",
+      "note_lines": [
+        26
+      ]
+    },
+    "Witness/SpinReversal.lean": {
+      "archive_sha256": "c6319c6b7f10a6e54a00c41768b5a5d9af7a048c54aa2d556449039215ee51b2",
+      "file": "NT/MathematicalPhysics/Aklt/SpinReversal.lean",
+      "note_lines": [
+        23
+      ]
+    },
+    "Witness/SquaredMagnetization.lean": {
+      "archive_sha256": "d64b75ae3e1caef590ecaeab39cf6d385e20474349cbb3662c746ac7a5634013",
+      "file": "NT/MathematicalPhysics/Aklt/SquaredMagnetization.lean",
+      "note_lines": [
+        28
+      ]
+    },
+    "Witness/StaggeredSpinObservables.lean": {
+      "archive_sha256": "05f95d68578a23191859da5135d033d9cab5c78364ddce6bd4738c2036a6fb65",
+      "file": "NT/MathematicalPhysics/Aklt/StaggeredSpinObservables.lean",
+      "note_lines": [
+        26
+      ]
+    },
+    "Witness/Transfer.lean": {
+      "archive_sha256": "d1da4a7d9d80be5cef8e1900a72af9e9961178033025a08ecbec9c55ca2cbefe",
+      "file": "NT/MathematicalPhysics/Aklt/Transfer.lean",
+      "note_lines": [
+        16
+      ]
+    },
+    "Witness/TranslatedBondCounting.lean": {
+      "archive_sha256": "ccb7c294d9d21bc47fc09c68affce4f8fcf936908a3944a0d54cab231d6f1171",
+      "file": "NT/MathematicalPhysics/Aklt/TranslatedBondCounting.lean",
+      "note_lines": [
+        27
+      ]
+    },
+    "Witness/TranslatedCubeGeometry.lean": {
+      "archive_sha256": "5ff976aef85e40a3681b4a477e89587d5b57a7a6fecb619cd0bf902f949f6e73",
+      "file": "NT/MathematicalPhysics/Aklt/TranslatedCubeGeometry.lean",
+      "note_lines": [
+        26
+      ]
+    },
+    "Witness/VBSLocalLimits.lean": {
+      "archive_sha256": "0d5f91c492a07fcd45d8993f91092b68e8d35b68896dcc1f956d0febd67305c0",
+      "file": "NT/MathematicalPhysics/Aklt/VBSLocalLimits.lean",
+      "note_lines": [
+        29
+      ]
+    },
+    "Witness/WordProjector.lean": {
+      "archive_sha256": "8450000884547bbaa86f9076cf0ba3675c60810776fd8d9d3ffce9c1edd78909",
+      "file": "NT/MathematicalPhysics/Aklt/WordProjector.lean",
+      "note_lines": [
+        7
+      ]
+    },
+    "Witness.lean": {
+      "archive_sha256": "0125fb4c4b37482c97b80b7a7d1e2a583fdf977d74fb685e79cfecf20750bc1c",
+      "file": "NT/MathematicalPhysics/Aklt.lean"
+    }
+  }
+}

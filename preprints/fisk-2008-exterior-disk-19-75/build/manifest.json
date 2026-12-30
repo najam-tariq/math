@@ -1,0 +1,75 @@
+{
+  "number": "009",
+  "title": "An exterior zero in Fisk’s unit-disk nonvanishing conjecture",
+  "source": "source/main.tex",
+  "pdf": "../paper.pdf",
+  "source_sha256": "f4c814cbc62a30e2f822e536dfb7144404bbcf8e147f51927b6ebd017d054403",
+  "pdf_sha256": "a0cc074a4b90fb888f5b0ad3f71183e9eb26b9f140c55ae9dc5ac492f1b9c685",
+  "compiler": "Tectonic 0.17.0",
+  "source_reference": "https://arxiv.org/pdf/math/0612833v2#page=599",
+  "locator": "arXiv v2, Conjecture 19.75, printed p. 586",
+  "evidence": [
+    {
+      "file": "counterexample.md",
+      "sha256": "591b6eba9d0c951928fd1246003665d7926d7d7e457954ca1a0bbcaa897fb9b3"
+    },
+    {
+      "file": "source-and-prior-art.md",
+      "sha256": "c0619342c7b08c19dff4395a5162d24cbdb264e9c923fdcb7fd578c80281aedb",
+      "archive_digest": "8a668062ae04c5521463b8631cd3c2e0217f15efb4d223a9e1a2df6362a48863"
+    },
+    {
+      "file": "lean-verification.json",
+      "sha256": "acfbe865c2c712aece1b56116abddb79dd24e87ff49a2575a3f5f160e600f909",
+      "archive_digest": "a798c95bf934e58abf10550e817128642ae72a44c353d310ac747807b8dd3d30"
+    },
+    {
+      "file": "citation-receipt.json",
+      "sha256": "29bcf46db4e98a2b2e9d5dd4ab1c2453563c77119cd612bdee959317a33864a2"
+    },
+    {
+      "file": "FiskExteriorDisk.lean",
+      "sha256": "f9ef5981ac0cc866508d465b3a44b81f5e3cad0f08e29db7d0a1b164d579516b",
+      "description": "Original exterior-zero check"
+    }
+  ],
+  "pages": 1,
+  "archive_source_sha256": "c28665346ad7839a3bfdaa64ab87656827b1ef6531aded8dfc251bff545f14dd",
+  "archive_pdf_sha256": "ed80378f5538e63cddd17da340ff2c17215f8b9a4613aec84b3b84e7dae34ce9",
+  "proof_summary": {
+    "source": "../../../reasoning_traces/exterior-zero.tex",
+    "source_sha256": "6daed14686ca7ca00cfa9857a07317ee2ca0d6ae4da4302583edd0b6acc0c8d1",
+    "pdf": "../../../reasoning_traces/exterior-zero.pdf",
+    "pdf_sha256": "76c350c26b69688f2c197c6ffa9fd45119a81a00b88c997e05298a8559cc6f11",
+    "research_record": "../evidence/counterexample.md",
+    "declaration": "FiskExteriorDisk.fisk_conjecture_19_75_false"
+  },
+  "proof_sources": {
+    "file": "proof-sources.json",
+    "sha256": "d3ada2b82b78d9667b782175e39a221afd3e4208794b5ab06d95b4fb63e33de1",
+    "count": 2
+  },
+  "authors": [
+    "Najam Tariq"
+  ],
+  "subject": "Polynomial theory",
+  "abstract": "A strictly increasing list of positive coefficients need not give the asserted nonvanishing outside two unit disks. The list 18, 36, 145 produces an exact zero at reciprocal conjugate arguments whose squared moduli are both 18/17. Reversing the two univariate factors reduces the cancellation to a single real identity and shows that neither coordinate lies on the boundary.",
+  "question": "Can a strictly increasing positive coefficient sequence yield a zero with both coordinates outside the closed unit disk?",
+  "outcome": "A zero can lie strictly outside both unit disks.",
+  "result_type": "Counterexample",
+  "source_name": "Steve Fisk (2008), Conjecture 19.75",
+  "citations": {
+    "citation.bib": "7c9e02e7b1d03fd8f812c050916608262cc27d5f8705209ed2580eaf9a75fefe",
+    "citation.ris": "55330ba8309cddfdbecf4c22bc8173f75ec6de1a8daa43d3776804d807764978"
+  },
+  "proof_date": "2026-12-04",
+  "date_record": {
+    "date": "2026-12-04",
+    "basis": "recorded proof edit",
+    "source": "../evidence/counterexample.md",
+    "note": "Dated proof manuscript.",
+    "record_timestamp": "2026-12-04T14:14:21-08:00",
+    "scope": "Historical record of the argument, not a publication date or an independent timestamp certification."
+  },
+  "coverage": "full-result"
+}

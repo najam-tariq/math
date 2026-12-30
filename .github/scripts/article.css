@@ -1,0 +1,98 @@
+@font-face { font-family: "Latin Modern Roman"; src: url("fonts/lmroman10-regular.otf") format("opentype"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Latin Modern Roman"; src: url("fonts/lmroman10-bold.otf") format("opentype"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Latin Modern Roman"; src: url("fonts/lmroman10-italic.otf") format("opentype"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Latin Modern Roman"; src: url("fonts/lmroman10-bolditalic.otf") format("opentype"); font-weight: 700; font-style: italic; font-display: swap; }
+@font-face { font-family: "Latin Modern Mono"; src: url("fonts/lmmono10-regular.otf") format("opentype"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Latin Modern Math"; src: url("fonts/latinmodern-math.otf") format("opentype"); font-weight: 400; font-style: normal; font-display: swap; }
+/* Measurements follow the 11 pt article class and the 6.5 inch text block. */
+:root { background: white; color: black; color-scheme: light; }
+body {
+    font: 1.125rem/1.32 "Latin Modern Roman", serif;
+    max-width: 42.75em;
+    margin: 0 auto;
+    padding: 4.85em 1.6em 3em;
+    overflow-wrap: anywhere;
+}
+h1, h2, h3, h4 { line-height: 1.2; text-align: left; break-after: avoid; }
+h1 { font-size: 1.58em; font-weight: 400; text-align: center; margin: 0; }
+h2 { font-size: 1.32em; margin: 1.28em 0 .65em; }
+h3 { font-size: 1.10em; margin: 1.36em 0 .58em; }
+h4 { font-size: 1em; margin: 1.3em 0 .5em; }
+.section-number { display: inline-block; margin-right: .8em; }
+p { margin: 0; text-align: justify; hyphens: auto; }
+.manuscript > p + p:not(.paragraph),
+.paragraph + .manuscript > p:first-child:not(.paragraph) { text-indent: 1.5em; }
+.manuscript p.paragraph, p.paragraph { margin-top: 1.22em; text-indent: 0; }
+.paragraph > strong:first-child { margin-right: .65em; }
+.byline { margin: 1.08em 0 0; text-align: center; font-size: 1.096em; line-height: 1.25; }
+.byline time { display: block; margin-top: .72em; }
+.abstract { margin: 2.15em 2.55em 1.4em; font-size: .913em; }
+.abstract h2 { text-align: center; font-size: 1em; margin: 0 0 .46em; }
+.abstract p { text-indent: 1.5em; }
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: .15em; }
+a:hover, a:focus-visible { text-decoration: underline; }
+a:focus-visible, summary:focus-visible { outline: 1px dotted; outline-offset: 3px; }
+.paper-links, footer { font-size: .88em; text-align: center; line-height: 1.55; }
+.paper-links { margin: 1.5em 0 1.35em; }
+.paper-links a { white-space: nowrap; }
+footer { margin-top: 3em; }
+.theorem, .lemma, .proposition, .proof { margin-block: .8em; }
+.manuscript strong { font-weight: bold; }
+blockquote { margin: 1em 2.5em; }
+ul, ol { padding-left: 2.45em; margin-block: .82em; }
+li { margin-block: .35em; padding-left: .1em; }
+li > p:first-child { text-indent: 0; }
+li ul, li ol { margin-block: .35em; }
+.manuscript > details { margin: 1.25em 0; }
+.manuscript > details ul { padding-left: 1.5em; list-style: none; }
+.manuscript > details > ul { padding-left: 0; }
+details { margin: .55em 0; }
+summary { cursor: pointer; }
+details[open] summary { margin-bottom: .6em; }
+.overview dl { margin: 0; }
+.overview dt { float: left; font-weight: bold; }
+.overview dd { margin: 0 0 .78em 2.7em; break-inside: avoid; }
+.overview dd p { text-align: left; }
+.overview dl a, .contents a { text-decoration: none; }
+.overview a:hover, .overview a:focus-visible { text-decoration: underline; }
+.contents p { display: flex; justify-content: space-between; gap: 1.3em; font-weight: bold; margin: .7em 0; }
+.contents p a { text-indent: 0; }
+#subjects p { margin: .28em 0; text-align: left; }
+.downloads { margin-top: 2em; }
+code, pre { font: .94em/1.35 "Latin Modern Mono", monospace; white-space: pre-wrap; overflow-wrap: anywhere; }
+math { font: normal 1em "Latin Modern Math", math; }
+.display-math { display: block; margin: .65em 0; text-indent: 0; }
+.display-math.numbered {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    column-gap: .7em;
+}
+.equation-body { overflow-x: auto; }
+.equation-number { white-space: nowrap; text-align: right; }
+mtd.equation-number { padding-left: 1em; }
+.display-math, pre, table { max-width: 100%; overflow-x: auto; }
+math[display="block"] { width: max-content; max-width: none; margin-inline: auto; }
+table { display: block; border-collapse: collapse; margin: 1em auto; }
+td, th { padding: .22em .65em; }
+th { border-bottom: 1px solid; }
+img { max-width: 100%; height: auto; }
+article > section:not(.abstract) > p + p { margin-top: .55em; }
+@media (max-width: 44rem) {
+    body { font-size: 1.06rem; line-height: 1.4; padding: 2.8em 1.12em 2em; }
+    .abstract { margin-inline: .8em; }
+    p { text-align: left; }
+    h1 { font-size: 1.47em; }
+    .contents p { gap: .6em; text-align: left; }
+    .overview dd { margin-left: 2.25em; }
+    math[display="inline"] { max-width: 100%; overflow-x: auto; }
+}
+@page { size: letter; margin: 1in; }
+@media print {
+    body { padding: 0; margin: 0; max-width: none; font-size: 11pt; line-height: 1.24; }
+    .paper-links, footer, .downloads, .manuscript > details { display: none; }
+    a { color: inherit; text-decoration: none; }
+    p { orphans: 2; widows: 2; }
+    table, .display-math { break-inside: avoid; }
+    .overview > h2:not(.unnumbered) { break-before: page; }
+}

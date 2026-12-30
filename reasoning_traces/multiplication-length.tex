@@ -1,0 +1,48 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\hypersetup{unicode=true,
+  pdftitle={Proof summary: A Vandermonde counterexample to Kruskal’s multiplication-length bound},
+  pdfsubject={The proposed lower bound can be twice the actual multiplication length.},
+  pdfkeywords={Algebraic complexity, mathematics, Lean 4}}
+\title{The difference between slices and independent slices}
+\author{}
+\date{Proof summary for manuscript 015}
+\begin{document}
+\maketitle
+
+For $r\geq2$ take a positive $r\times3r$ Vandermonde matrix $A$,
+with $A_{ji}=i^{j-1}$, and positive invertible $r\times r$ matrices
+$B,C$. Consider the bilinear map
+\[
+ (u,v)\longmapsto C\big((Au)\odot(Bv)\big),
+\]
+where $\odot$ denotes coordinatewise multiplication. It uses $r$
+scalar multiplications. Fixing $u$ to any coordinate vector gives an
+invertible slice, so fewer than $r$ products cannot suffice.
+
+\paragraph{Compressing the first input.}
+Despite the invertible slices, $\ker A$ has dimension $2r$. Restrict
+the first input to an $r$-dimensional subspace of this kernel. The
+compressed map vanishes and costs zero multiplications. In contrast
+the proposed lower bound adds $3r-r=2r$ to that minimum, twice the
+true length.
+
+The relevant dimension is the dimension of the space of independent
+first-input directions. Testing individual slices for invertibility
+cannot detect the dependencies among them.
+
+\medskip
+\noindent\emph{Source.} \href{../preprints/kruskal-1977-multiplication-length-p110/paper.pdf}{A Vandermonde counterexample to Kruskal’s multiplication-length bound}.
+\end{document}

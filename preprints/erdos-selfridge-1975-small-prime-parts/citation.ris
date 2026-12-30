@@ -1,0 +1,9 @@
+TY  - UNPB
+AU  - Tariq, Najam
+TI  - Sixteen consecutive integers and the Erdős–Selfridge small-prime product problem
+PY  - 2026
+DA  - 2026/12/04
+AB  - For sixteen consecutive integers, take the largest divisor of each supported on primes below sixteen. We use simultaneous congruences with exponent eight to make all 136 unordered products of two such divisors distinct, including squares. The Lean proof verifies the same conclusion with a different block, starting at 22126933374. Both disprove the proposed threshold of sixteen.
+KW  - Number theory
+N1  - Manuscript 059 in najam-tariq/math
+ER  -

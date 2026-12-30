@@ -1,0 +1,14 @@
+{
+  "challenge_module": "ComparatorChallenges.SymplecticSaturation",
+  "solution_module": "NT.RepresentationTheory.SymplecticSaturation.Main",
+  "theorem_names": [
+    "KTSymplectic.not_source_saturation"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

@@ -1,0 +1,10 @@
+{
+  "working_directory": "${WORKSPACE}",
+  "command": [
+    "python3",
+    "artifacts/cairn-counterexamples/main-research/20261208-phase-d-frontier-ten-sekino-susskind-largest-cut-qudits-check.py"
+  ],
+  "exit_code": 0,
+  "scope": "fixed exact generalized Bell Choi, complementary two-copy moment and largest-cut dimensions; no computational witness search or independently reviewed proof",
+  "stdout": "All 16 generalized Bell projectors pass orthonormality, exact Choi reference pinching, and gap checks.\nDirect two-copy arithmetic verifies the complementary purity identity and variance inequality.\nLargest strictly sub-half cut: exact post-injection reference ratio 1/d, physical purity ratio 1/d^2.\n"
+}

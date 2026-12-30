@@ -1,0 +1,9 @@
+TY  - UNPB
+AU  - Tariq, Najam
+TI  - Weighted clique sparsifiers below the fixed-degree Ramanujan ratio
+PY  - 2026
+DA  - 2026/12/04
+AB  - The proposed fixed-degree lower bound for weighted sparsification fails at average degree 6000/2999. We subdivide every edge of a cubic expander and reduce the weights at the two ends of each path. A comparison of the path energy with the spectral gap of the base graph gives a uniform approximation factor below the predicted ratio, for connected simple graphs of arbitrarily large order.
+KW  - Graph algorithms
+N1  - Manuscript 005 in najam-tariq/math
+ER  -

@@ -1,0 +1,34 @@
+{
+  "number": "007",
+  "declaration": "Qi.ComplexCubic.conjecture4_false",
+  "toolchain": "leanprover/lean4:v4.29.1",
+  "archive_build_sha256": "2037b92442c2c3107c330f99f87c077159df5a51323448d9c368b7d3ab962787",
+  "archive_statement_note_sha256": "bf88436a3f7393224783015d962d5f832b9b4c575ea26929c5d43a28af28c505",
+  "archive_exit_code": 0,
+  "archive_markers": {
+    "sorry": 0,
+    "admit": 0,
+    "Admitted": 0,
+    "axiom_declarations": 0
+  },
+  "source_root": "../../../lean",
+  "current_receipt": "build-receipt.json",
+  "sources": {
+    "Witness/Cubic.lean": {
+      "archive_sha256": "8cabb02f4c9736069b9ae2661f2211ce602c532e2caec21cb4e47a2277fd1020",
+      "file": "NT/MultilinearAlgebra/ComplexEigenvectors/Cubic.lean"
+    },
+    "Witness/Pencil.lean": {
+      "archive_sha256": "3378722811c2ea14bdd94b709f5eb04bcfe5d6e6a0341b7a417dca6481846f3d",
+      "file": "NT/MultilinearAlgebra/ComplexEigenvectors/Pencil.lean"
+    },
+    "Witness/Statement.lean": {
+      "archive_sha256": "31ad8c41c86791c6c65677d46bd8abc0327bc443672e34258cd5e4a01fb1ec40",
+      "file": "NT/MultilinearAlgebra/ComplexEigenvectors/Statement.lean"
+    },
+    "Witness.lean": {
+      "archive_sha256": "7658e464568e073f3857b9db4b91e523398e76e593ee8215a7a40ec2565d4f04",
+      "file": "NT/MultilinearAlgebra/ComplexEigenvectors.lean"
+    }
+  }
+}

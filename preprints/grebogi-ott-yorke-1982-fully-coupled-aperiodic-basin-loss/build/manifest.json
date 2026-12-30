@@ -1,0 +1,93 @@
+{
+  "number": "043",
+  "title": "An aperiodic basin crisis with no autonomous proper coordinate subsystem",
+  "source": "source/main.tex",
+  "pdf": "../paper.pdf",
+  "source_sha256": "0e875e08650edc395e1cc71461dc6d132e65ad8acad79bcd1646519374450e46",
+  "pdf_sha256": "111a94cb363dc02f17a5de2898ee5c967fd3a05a37381bdcebadca78edf8e50e",
+  "compiler": "Tectonic 0.17.0",
+  "source_reference": "https://doi.org/10.1103/PhysRevLett.48.1507",
+  "locator": "Printed p. 1510, footnote 14; symmetry-necessity assertion for alternatives to the periodic-orbit mechanism of p. 1507",
+  "evidence": [
+    {
+      "file": "20261205-phase-c-harder-ten-goy-full-upper-basin.md",
+      "sha256": "d9b58bed994a163d76d615447352ebe488a97a19361d776a6d17c0a7561b632b"
+    },
+    {
+      "file": "20261205-ten-distinct-papers-goy-1982-admission.md",
+      "sha256": "2bc609e8aa52178861da0ea71c62b2f0eafe80e989be61c7bd01031ca2d395f7"
+    },
+    {
+      "file": "20261205-phase-c-harder-ten-goy-physical-basin-audit.md",
+      "sha256": "f2823f88eb5d23c3736c0dfadff7f31217d1317475fb03d949e991f58cd1da10"
+    },
+    {
+      "file": "20261205-phase-c-harder-ten-goy-full-feedback-entropy-loss.md",
+      "sha256": "88f0a95d186f47feb272404e753fd5ceae1e47acce4a5bcb0ff33b01794c2ef8"
+    },
+    {
+      "file": "20261205-phase-c-harder-ten-goy-physical-basin-collision.md",
+      "sha256": "1db0c3521e572ca1c474bc0496f39099d183232d31edb32fc726dbd5706a9c91"
+    },
+    {
+      "file": "20261205-phase-c-harder-ten-goy-coupled-base-persistence.md",
+      "sha256": "f82d0e73466615259cee40da10e77a0d7df5273a0e139974023e77ef1baf0b6a"
+    },
+    {
+      "file": "20261205-phase-c-harder-ten-goy-analytic-fold-persistence.md",
+      "sha256": "0d962cda8654361e791e72a354b0a0a9766935f2f9e126ad250831bf9cb4e0ae"
+    },
+    {
+      "file": "20261205-phase-c-harder-ten-goy-spectral-contact-fiber.md",
+      "sha256": "e9902cf1ce83dd4a86b674c092f3cd04f8f05111613751cfc525aa862f70a706"
+    },
+    {
+      "file": "20261205-phase-c-harder-ten-goy-pinned-fiber-crisis.md",
+      "sha256": "9fdcd9ad82ef9c1396ab4a09d59035fcde46cd1fcebb5bafbcd6cdc179fd2d37"
+    },
+    {
+      "file": "20261205-phase-c-harder-ten-goy-aperiodic-contact.md",
+      "sha256": "6de1708804693c0844afbf1aaa80011a29609b37b1160ff504f68a3fe119334b",
+      "description": "Earlier contact model"
+    }
+  ],
+  "pages": 84,
+  "archive_source_sha256": "b239fc43152af81475ca4be5778ccabe9beeef710061384f1176c2429702156f",
+  "archive_pdf_sha256": "5514dea8d3e3c78c4040d3e704e1306d1d9ebf18f139387486a06152b93757d4",
+  "proof_summary": {
+    "source": "../../../reasoning_traces/aperiodic-crisis.tex",
+    "source_sha256": "a9902b87b8e116de2b1dc049d8351adf2b347da81245c99c6324858832e95c68",
+    "pdf": "../../../reasoning_traces/aperiodic-crisis.pdf",
+    "pdf_sha256": "f3ff7e916e5d4c4deac1362342a9578ee8d0f4665e95ee763f95594216904611",
+    "research_record": "../evidence/20261205-phase-c-harder-ten-goy-full-upper-basin.md",
+    "declaration": "BasinCrisis.CoupledNewtonData.grebogi_ott_yorke_symmetry_necessity_counterexample"
+  },
+  "proof_sources": {
+    "file": "proof-sources.json",
+    "sha256": "a832710231892c08d7b79764745c1f361a9f3d9bf20b7f0b4ded9fe0c9c4ff57",
+    "count": 582
+  },
+  "authors": [
+    "Najam Tariq"
+  ],
+  "subject": "Dynamical systems",
+  "abstract": "We construct smooth coupled maps in which a chaotic attractor meets its basin boundary along an aperiodic rotating circle. No nonempty proper subset of the coordinates evolves autonomously. An interior fixed point excludes an irrational rotation factor of the entire critical upper core. After contact, almost every point in the specified window eventually stays in a lower band. These exclusions do not rule out other symmetries.",
+  "question": "Can a basin crisis occur on an aperiodic circle without an autonomous coordinate subsystem or a global irrational rotation factor on the critical core?",
+  "outcome": "No proper coordinate subsystem is autonomous, and the critical core has no irrational rotation factor.",
+  "result_type": "Construction",
+  "source_name": "Grebogi, Ott and Yorke (1982), footnote 14",
+  "citations": {
+    "citation.bib": "b14becae7e33a5eb76130592ad087306e01210d688e5ca5023b874818cda5141",
+    "citation.ris": "a4a899e218ee0fbba0ffdca4403c434e27de33bc05581af172aacb803c5dc7e2"
+  },
+  "proof_date": "2026-12-05",
+  "date_record": {
+    "date": "2026-12-05",
+    "basis": "recorded proof edit",
+    "source": "../evidence/20261205-phase-c-harder-ten-goy-full-upper-basin.md",
+    "note": "Dated proof manuscript.",
+    "record_timestamp": "2026-12-05T18:24:30-08:00",
+    "scope": "Historical record of the argument, not a publication date or an independent timestamp certification."
+  },
+  "coverage": "full-result"
+}

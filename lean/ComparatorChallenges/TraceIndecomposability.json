@@ -1,0 +1,14 @@
+{
+  "challenge_module": "ComparatorChallenges.TraceIndecomposability",
+  "solution_module": "NT.GeometryAndTopology.TraceIndecomposability.FunctionField",
+  "theorem_names": [
+    "FGTrace.not_conjecture9_1"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

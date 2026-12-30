@@ -1,0 +1,29 @@
+# Two cliques and one hub defeat almost-sure pulse synchronization
+
+December 5, 2026. Solo pen-and-paper counterexample to the connected-graph assertion of [Mirollo and Strogatz, §4.2.1, printed p. 1660](https://www.clear.rice.edu/comp551/papers/MirolloStrogatz-TemporalSynchronization-SIAM1990.pdf#page=17), for the authors' explicitly allowed [instantaneous chain-reaction convention, printed p. 1654](https://www.clear.rice.edu/comp551/papers/MirolloStrogatz-TemporalSynchronization-SIAM1990.pdf#page=11). It gives a full-dimensional open basin. See the separate source, provenance and prior-art audit.
+
+Take disjoint cliques \(A=K_9\), \(B=K_4\), and a vertex \(c\) adjacent to every vertex of \(A\cup B\). There are no other edges. The graph is simple, connected, undirected and unweighted. Every oscillator has \(\dot x=I-x\), \(I=117/107\), threshold 1 and reset 0. Each firing delivers \(\epsilon=6/107\) to every neighbor with saturation at 1. At an event, recursively fire all vertices brought to threshold, and leave every fired vertex at reset at the end of the event; no pulse received during that same event survives a firing. Everyone receives the same positive pulse per edge. There is no delay or refractory interval. For the uncoupled period \(T=\log(117/10)\), the normalized rise \(f(\phi)=I(1-e^{-T\phi})\) has \(f(0)=0\), \(f(1)=1\), \(f'>0\) and \(f''<0\) on \([0,1]\).
+
+**Exact event map.** Start immediately after \(A\cup\{c\}\) has fired and all vertices of \(B\) have voltage \(b\). At elapsed time \(s\), use \(q=e^s\). An oscillator's timer is its next free threshold in this clock, \(q(I-x)/(I-1)\) at current clock \(q\). A reset sets its timer to \(\alpha q\), where \(\alpha=I/(I-1)=117/10\), and any received pulse that does not trigger firing subtracts \(\beta q\), where \(\beta=\epsilon/(I-1)=3/5\). These identities follow by solving the scalar differential equation. Write \(u=(I-b)/(I-1)\). For \(J=[2999/1000,3001/1000]\), prove that from every \(u\in J\) the next three events are exactly:
+
+| Firing set | Clock value | What happens |
+|---|---:|---|
+| \(B\) | \(u\) | \(B\) is first because \(1<u<\alpha\); its four pulses advance the hub's timer to \(v=\alpha-4\beta u\). Since \(v>u\), the hub does not fire. \(A\) receives no pulse. |
+| \(\{c\}\) | \(v\) | \(v<\alpha\) and \(v<\alpha u\), so the hub fires next. It advances the two clique timers to \(w=\alpha-\beta v\) and \(\alpha u-\beta v=w+\alpha(u-1)\), respectively. Both exceed \(v\) and neither clique fires. |
+| \(A\cup\{c\}\) | \(w\) | \(A\) is first since \(w<\alpha v\) and \(w<w+\alpha(u-1)\). The nine pulses from \(A\) recruit the hub, which sends one pulse to each \(B\) vertex. \(B\) stays below threshold. |
+
+Here \(v=117/10-(12/5)u\) and \(w=(117+36u)/25\), so \(4.49<v<4.51\) and \(8.99<w<9.01\) throughout \(J\) (terminating decimals denote exact rationals). At \(w\), the hub's deficit in units of one pulse is \((\alpha v/w-1)/\beta\). In fact
+\[
+\frac{58}{117}<\frac{449}{901}<\frac v w<\frac{451}{899}<\frac{64}{117},
+\]
+so this deficit is strictly between 8 and 9: even processing the \(A\) spikes one at a time, the hub fires on the ninth, with no threshold tie. After the hub's pulse, the \(B\) timer divided by the new clock origin \(w\) is
+\[
+F(u)=\frac{\alpha u-\beta v-\beta w}{w}
+     =1-\beta+\frac{\alpha(u-1)}{w}
+     =\frac25+\frac{(117/10)(u-1)}{(117+36u)/25}.
+\]
+The last pulse does not recruit \(B\) since \(F(u)>1\) on \(J\): \(F(3)=3\) and \(0<F'(u)=(17901/250)/w^2<9/10\), as \(w^2>80\) and \(17901/250<72\). The same derivative bound proves \(F(J)\subset\operatorname{int}J\) and that the iterates converge to 3. At the fixed point the clock times are exactly \(3,9/2,9\); the hub fires twice per period, while each clique fires once. Away from it the same order persists and each return interval has elapsed time at least \(\log(8.99)>0\). Thus the sequence neither accumulates in finite time nor ever has a global firing. The gap between the distinct firing times stays bounded away from zero.
+
+**An open set in all 14 initial voltages.** Choose pre-event values \(x_{a_1}=1\) for one \(A\) vertex, \(x_a=104/107\) for the other eight, \(x_c=58/107\) and \(x_b=81/107\) for the four \(B\) vertices. Starting a small positive time earlier along the backwards free flow gives an interior point of \((0,1)^{14}\). At its first event \(a_1\) is the unique natural leader. All other \(A\) vertices are pulled to threshold by its first pulse, and the nine pulses recruit \(c\); the \(B\) vertices receive one pulse each and remain below threshold, at \(87/107\). For initial voltages in a sufficiently small open box around that point, continuity of the leader's free hitting time and the strict inequalities give the same first reset group and all \(B\) voltages near \(87/107\). By shrinking this box, their earliest next threshold \(u\) lies in \(\operatorname{int}J\), and their voltages differ by less than \(\epsilon\) at that next event (differences contract during free drift). Thus whichever \(B\) vertex reaches threshold first, one pulse within its clique recruits the other three. The formulas above already apply from that event: \(u\) is the first \(B\) clock value, the hub receives exactly four pulses, and all \(B\) vertices now have the same reset time. The open box is full-dimensional, not a set of initially equal voltages. The original phase coordinates give the same positive-measure conclusion because \(f\) is a smooth bijection with positive derivative.
+
+This proves the strict negation for the instantaneous cascade rule. It uses neither heterogeneous oscillators or link strengths, a delay, nor an exceptional convention for resolving equal firing times. For the separate simulation convention on p. 1654 that suppresses induced spikes, the induced hub pulse at \(w\) would be absent; the displayed return map makes no claim about that convention.

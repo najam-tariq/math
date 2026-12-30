@@ -1,0 +1,822 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: v0.4
+project:
+  name: Najam Tariq · Mathematics
+  description: Manuscripts, pinned Lean developments, and verification artifacts.
+  authors:
+  - Najam Tariq
+  license: NOASSERTION; upstream licenses apply to their respective files
+sources:
+- title: "Coplanar real H-eigenvectors of symmetric tensors: Qi’s Conjecture 5"
+  id: ../preprints/qi-2005-real-h-eigenvectors/paper.pdf
+  type: article
+  note: Family 001 · Counterexample · docs/001.md
+- title: "A symplectic counterexample to Knutson–Tao saturation"
+  id: ../preprints/knutson-tao-1999-symplectic-saturation/paper.pdf
+  type: article
+  note: Family 002 · Conditional on external hypotheses · Counterexample · docs/002.md
+- title: "Vanishing rank-two entropy at fixed volume in Gromov’s conjecture"
+  id: ../preprints/gromov-1983-rank-two-entropy/paper.pdf
+  type: article
+  note: Family 003 · Conditional on external hypotheses · Counterexample · docs/003.md
+- title: "Local density can exceed visual length in hyperbolic three-space"
+  id: ../preprints/gromov-1983-visual-density/paper.pdf
+  type: article
+  note: Family 004 · Conditional on external hypotheses · Counterexample · docs/004.md
+- title: "Weighted clique sparsifiers below the fixed-degree Ramanujan ratio"
+  id: ../preprints/batson-spielman-srivastava-2009-fixed-degree/paper.pdf
+  type: article
+  note: Family 005 · Conditional on external hypotheses · Counterexample · docs/005.md
+- title: "Failure of asymptotic area minimization in hyperbolic three-space"
+  id: ../preprints/gromov-1983-asymptotic-area/paper.pdf
+  type: article
+  note: Family 006 · Conditional on external hypotheses · Counterexample · docs/006.md
+- title: "A real cubic with only two complex eigenlines: Qi’s Conjecture 4"
+  id: ../preprints/qi-2005-complex-eigenvectors/paper.pdf
+  type: article
+  note: Family 007 · Counterexample · docs/007.md
+- title: "Nonreal roots after composition in Fisk’s Conjecture 10.100"
+  id: ../preprints/fisk-2008-composition-10-100/paper.pdf
+  type: article
+  note: Family 008 · Counterexample · docs/008.md
+- title: "An exterior zero in Fisk’s unit-disk nonvanishing conjecture"
+  id: ../preprints/fisk-2008-exterior-disk-19-75/paper.pdf
+  type: article
+  note: Family 009 · Counterexample · docs/009.md
+- title: "A Bézout matrix entry that fails Hurwitz stability"
+  id: ../preprints/fisk-2006-bezout/paper.pdf
+  type: article
+  note: Family 010 · Counterexample · docs/010.md
+- title: "Determinantal order does not imply Loewner order"
+  id: ../preprints/bbl-2009-loewner/paper.pdf
+  type: article
+  note: Family 011 · Counterexample · docs/011.md
+- title: "Positive definite matrix coefficients and a Hurwitz-unstable determinant"
+  id: ../preprints/fisk-2006-matrix-sum/paper.pdf
+  type: article
+  note: Family 012 · Counterexample · docs/012.md
+- title: "A nonanalytic giant-component fraction above the percolation threshold"
+  id: ../preprints/bjr-2007-analyticity/paper.pdf
+  type: article
+  note: Family 013 · Restricted theorem · docs/013.md
+- title: "A Fourier-tail correction in the Cohn–Elkies lifting problem"
+  id: ../preprints/cohn-elkies-2003-lifting/paper.pdf
+  type: article
+  note: Family 014 · Obstruction · docs/014.md
+- title: "A Vandermonde counterexample to Kruskal’s multiplication-length bound"
+  id: ../preprints/kruskal-1977-multiplication-length-p110/paper.pdf
+  type: article
+  note: Family 015 · Counterexample · docs/015.md
+- title: "Lamination length beyond the quasifuchsian domain"
+  id: ../preprints/fock-goncharov-2006-length-continuation-12-1/paper.pdf
+  type: article
+  note: Family 016 · Conditional on external hypotheses · Counterexample · docs/016.md
+- title: "A decomposable monodromy trace in the Fock–Goncharov positive semiring"
+  id: ../preprints/fock-goncharov-2006-trace-indecomposability-9-1/paper.pdf
+  type: article
+  note: Family 017 · Conditional on external hypotheses · Counterexample · docs/017.md
+- title: "A noncontractible quasifuchsian domain for a product group"
+  id: ../preprints/fock-goncharov-2006-product-quasifuchsian-7-1/paper.pdf
+  type: article
+  note: Family 018 · Conditional on external hypotheses · Counterexample · docs/018.md
+- title: "A Gaussian obstruction to the KdV identity in Kontsevich’s potential times"
+  id: ../preprints/kontsevich-1992-potential-times-kdv-3-2/paper.pdf
+  type: article
+  note: Family 019 · Counterexample · docs/019.md
+- title: "A quintic counterexample to Kontsevich’s external-time KdV conjecture"
+  id: ../preprints/kontsevich-1992-external-times-kdv-3-1/paper.pdf
+  type: article
+  note: Family 020 · Counterexample · docs/020.md
+- title: "Conditional nonuniqueness of a closed-surface basis from pinching data"
+  id: ../preprints/fock-goncharov-2006-closed-basis-boundary-uniqueness/paper.pdf
+  type: article
+  note: Family 021 · Conditional on external hypotheses · Conditional nonuniqueness · docs/021.md
+- title: "Superexponential decay of separable-state volume in balanced dimensions"
+  id: ../preprints/zyczkowski-horodecki-sanpera-lewenstein-1998-separable-volume-rate/paper.pdf
+  type: article
+  note: Family 022 · Counterexample · docs/022.md
+- title: "Four equal end restrictions from distinct Kleinian local systems"
+  id: ../preprints/fock-goncharov-2006-conjecture-7-3-end-restriction-injectivity/paper.pdf
+  type: article
+  note: Family 023 · Conditional on external hypotheses · Counterexample · docs/023.md
+- title: "A quadratic obstruction to smoothness of the end-restriction image"
+  id: ../preprints/fock-goncharov-2006-conjecture-7-3-lagrangian-submanifold/paper.pdf
+  type: article
+  note: Family 024 · Conditional on external hypotheses · Counterexample · docs/024.md
+- title: "A counterexample to the Mumford–Shah gradient threshold for cracks"
+  id: ../preprints/mumford-shah-1989-crack-support-p641/paper.pdf
+  type: article
+  note: Family 025 · Counterexample · docs/025.md
+- title: "Targeted and random deletion reverse network robustness rankings"
+  id: ../preprints/newman-2003-deletion-ordering/paper.pdf
+  type: article
+  note: Family 026 · Counterexample · docs/026.md
+- title: "Sparse branching and the failure of Cheeger’s Conjecture 4.65"
+  id: ../preprints/cheeger-1999-conjecture-4-65-sparse-branching/paper.pdf
+  type: article
+  note: Family 027 · Counterexample · docs/027.md
+- title: "Arbitrarily many cascade windows in Watts’s threshold model"
+  id: ../preprints/watts-2002-disconnected-cascade-windows/paper.pdf
+  type: article
+  note: Family 028 · Counterexample · docs/028.md
+- title: "Local vanishing without global Čech comparison in Serre’s FAC"
+  id: ../preprints/serre-1955-fac-cech-b-prime/paper.pdf
+  type: article
+  note: Family 029 · Conditional on external hypotheses · Counterexample · docs/029.md
+- title: "A nonconvergent AdaBoost vote with weight-dependent tie breaking"
+  id: ../preprints/breiman-2001-optimal-ada-oscillating-vote/paper.pdf
+  type: article
+  note: Family 030 · Counterexample · docs/030.md
+- title: "Absence of Néel order in AKLT lattices of high degree and dimension"
+  id: ../preprints/aklt-1988-high-degree-no-neel-order/paper.pdf
+  type: article
+  note: Family 031 · Counterexample · docs/031.md
+- title: "Stable synchronization with unbounded linear stress on degree-three graphs"
+  id: ../preprints/dorfler-chertkov-bullo-2013-unbounded-sync-score/paper.pdf
+  type: article
+  note: Family 032 · Counterexample · docs/032.md
+- title: "Wider ReLU networks can increase both effective model complexity and test error"
+  id: ../preprints/nakkiran-et-al-2020-overparameterized-emc-reversal/paper.pdf
+  type: article
+  note: Family 033 · Counterexample · docs/033.md
+- title: "Equal interaction blocks can reverse May’s stability prediction"
+  id: ../preprints/may-1972-centered-equal-block-stability-reversal/paper.pdf
+  type: article
+  note: Family 034 · Counterexample · docs/034.md
+- title: "Linear growth of normalized asymptotic variance in a bootstrap particle filter"
+  id: ../preprints/andrieu-doucet-holenstein-2010-bootstrap-gibbs-linear-path-variance/paper.pdf
+  type: article
+  note: Family 036 · Restricted theorem · docs/036.md
+- title: "Two cliques and a hub prevent almost-sure pulse synchronization"
+  id: ../preprints/mirollo-strogatz-1990-clique-hub/paper.pdf
+  type: article
+  note: Family 037 · Counterexample · docs/037.md
+- title: "A gapped lattice Hamiltonian without an exact local sum of squares"
+  id: ../preprints/kitaev-2006-exact-local-squares-frustrated-perimeters/paper.pdf
+  type: article
+  note: Family 039 · Counterexample · docs/039.md
+- title: "A virtual knot with planar shadow, cyclic group and Jones polynomial one"
+  id: ../preprints/kauffman-1999-planar-shadow-eight-crossing-virtual-knot/paper.pdf
+  type: article
+  note: Family 040 · Counterexample · docs/040.md
+- title: "A disconnected local minimum of Olfati-Saber’s flocking potential"
+  id: ../preprints/olfati-saber-2006-ring-isolated-center/paper.pdf
+  type: article
+  note: Family 041 · Counterexample · docs/041.md
+- title: "Saturation, number variance and periodic rigidity in a four-dimensional packing"
+  id: ../preprints/torquato-stillinger-2003-mixed-four-dimensional-stack/paper.pdf
+  type: article
+  note: Family 042 · Restricted theorem · docs/042.md
+- title: "An aperiodic basin crisis with no autonomous proper coordinate subsystem"
+  id: ../preprints/grebogi-ott-yorke-1982-fully-coupled-aperiodic-basin-loss/paper.pdf
+  type: article
+  note: Family 043 · Construction · docs/043.md
+- title: "Strange nonchaotic attractors in weakly mixing autonomous flows"
+  id: ../preprints/grebogi-ott-pelikan-yorke-1984-autonomous-weakly-mixing-attractor/paper.pdf
+  type: article
+  note: Family 044 · Counterexample · docs/044.md
+- title: "Failure of a Gaussian information window for generalized baker maps"
+  id: ../preprints/farmer-ott-yorke-1983-fixed-grid-gaussian-window/paper.pdf
+  type: article
+  note: Family 045 · Counterexample · docs/045.md
+- title: "Unbounded degrees of freedom at the last two-variable Lasso fit"
+  id: ../preprints/efron-hastie-johnstone-tibshirani-2004-last-lasso-unbounded-degrees-of-freedom/paper.pdf
+  type: article
+  note: Family 046 · Counterexample · docs/046.md
+- title: "Quadratic tangency changes the Feigenbaum parameter-gap ratio"
+  id: ../preprints/feigenbaum-1978-multiplicative-parameter-quadratic-tangency/paper.pdf
+  type: article
+  note: Family 047 · Counterexample · docs/047.md
+- title: "Endless Nelder–Mead reflections on a smooth strongly convex function"
+  id: ../preprints/gao-han-2012-infinite-strict-nelder-mead-reflections/paper.pdf
+  type: article
+  note: Family 048 · Counterexample · docs/048.md
+- title: "Three-body Bell dephasing and the Sekino–Susskind scrambling-time bound"
+  id: ../preprints/sekino-susskind-2008-bell-injection-sustained-dephasing/paper.pdf
+  type: article
+  note: Family 049 · Counterexample · docs/049.md
+- title: "Erasing two computational basis states does not certify quantum erasure"
+  id: ../preprints/sekino-susskind-2008-magnetization-pulse/paper.pdf
+  type: article
+  note: Family 050 · Obstruction · docs/050.md
+- title: "Fixed-fraction cut estimates do not control the largest cut below half"
+  id: ../preprints/sekino-susskind-2008-fixed-fraction-bell-injection/paper.pdf
+  type: article
+  note: Family 051 · Obstruction · docs/051.md
+- title: "A stationary preimage obstructs a proposed Feigenbaum scaling example"
+  id: ../preprints/feigenbaum-1978-spatial-universality/paper.pdf
+  type: article
+  note: Family 052 · Obstruction · docs/052.md
+- title: "A counterexample to the stable degree bound for permutation polytopes"
+  id: ../preprints/baumeister-haase-nill-paffenholz-2007-permutation-polytopes/paper.pdf
+  type: article
+  note: Family 053 · Counterexample · docs/053.md
+- title: "Total domination and path covers: a counterexample to Graffiti.pc 247"
+  id: ../preprints/delavina-2007-graffiti-247/paper.pdf
+  type: article
+  note: Family 054 · Counterexample · docs/054.md
+- title: "Independent domination and maximum degree: Graffiti.pc 422a"
+  id: ../preprints/delavina-2010-graffiti-422a/paper.pdf
+  type: article
+  note: Family 055 · Counterexample · docs/055.md
+- title: "Independent domination above half degree: Graffiti.pc 422c"
+  id: ../preprints/delavina-2010-graffiti-422c/paper.pdf
+  type: article
+  note: Family 056 · Counterexample · docs/056.md
+- title: "A 24-regular counterexample to the minimum maximal matching bound"
+  id: ../preprints/baste-et-al-2019-minimum-maximal-matching/paper.pdf
+  type: article
+  note: Family 057 · Counterexample · docs/057.md
+- title: "A restricted sumset of size 23 contradicting Ouyang’s Conjecture 1.10"
+  id: ../preprints/ouyang-2025-restricted-sumsets/paper.pdf
+  type: article
+  note: Family 058 · Counterexample · docs/058.md
+- title: "Sixteen consecutive integers and the Erdős–Selfridge small-prime product problem"
+  id: ../preprints/erdos-selfridge-1975-small-prime-parts/paper.pdf
+  type: article
+  note: Family 059 · Counterexample · docs/059.md
+- title: "Equal U-polynomials and different loopy polynomials on thirteen vertices"
+  id: ../preprints/knsv-2026-loopy-vs-u/paper.pdf
+  type: article
+  note: Family 060 · Counterexample · docs/060.md
+- title: "The Herzog–Schönheim conjecture for finite almost simple groups"
+  id: ../preprints/herzog-schonheim-almost-simple/paper.pdf
+  type: article
+  note: Family 061 · Restricted theorem · docs/061.md
+- title: "Why quotient counts do not suffice in the Herzog–Schönheim problem"
+  id: ../preprints/herzog-schonheim-full/paper.pdf
+  type: article
+  note: Family 062 · Obstruction · docs/062.md
+- title: "Binary trees maximizing histories with simultaneous branching"
+  id: ../preprints/dickey-rosenberg-2025-conjecture-14/paper.pdf
+  type: article
+  note: Family 063 · Theorem · docs/063.md
+- title: "An additive bound for covering numbers of coprime products"
+  id: ../preprints/mcnew-setty-2025-conjecture-4-4/paper.pdf
+  type: article
+  note: Family 064 · Theorem · docs/064.md
+- title: "Linear extensions and comparable pairs: a sorting proof for balanced chains"
+  id: ../preprints/mcdiarmid-penman-iliopoulos-2016-comparable-sorting/paper.pdf
+  type: article
+  note: Family 065 · Theorem · docs/065.md
+- title: "The minimum permanent of nonnegative integer matrices of order nine with line sum three"
+  id: ../preprints/minc-1983-order-nine/paper.pdf
+  type: article
+  note: Family 066 · Restricted theorem · docs/066.md
+- title: "A degree-four counterexample to equality for minimum maximal matchings"
+  id: ../preprints/baste-et-al-2019-equality-rediscovery/paper.pdf
+  type: article
+  note: Family 067 · Counterexample · docs/067.md
+- title: "Two-independence and cuts in the high-degree core: Graffiti.pc 449"
+  id: ../preprints/delavina-2012-graffiti-449/paper.pdf
+  type: article
+  note: Family 068 · Known result · docs/068.md
+related_formalizations:
+- id: https://github.com/leanprover-community/mathlib4
+  relationship: builds-on
+- id: https://github.com/AxiomMath/CFSG
+  relationship: builds-on
+- id: https://github.com/TauCetiProject/TauCeti
+  relationship: builds-on
+status:
+  scope: 66 formally verified results or obstructions. Each entry is limited to its named declaration and scope note.
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+  main_results:
+  - declaration: Qi.RealConstruction.conjecture5_false
+    file: NT/MultilinearAlgebra/RealEigenvectors/Conclusion.lean
+    comparator_config: ComparatorChallenges/RealEigenvectors.json
+    axioms:
+    - Classical.choice
+    - Quot.sound
+    - propext
+    sorry_count: 0
+  - declaration: KTSymplectic.not_source_saturation
+    file: NT/RepresentationTheory/SymplecticSaturation/Main.lean
+    comparator_config: ComparatorChallenges/SymplecticSaturation.json
+    axioms:
+    - Classical.choice
+    - Quot.sound
+    - propext
+    sorry_count: 0
+  - declaration: GromovEntropy.gromov_1983_rank_two_false
+    file: NT/Geometry/RankTwoEntropy/Entropy.lean
+    comparator_config: ComparatorChallenges/RankTwoEntropy.json
+    axioms:
+    - Classical.choice
+    - Quot.sound
+    - propext
+    sorry_count: 0
+  - declaration: GromovVisual.gromov_1983_local_visual_density_false
+    file: NT/Geometry/VisualDensity/Result.lean
+    comparator_config: ComparatorChallenges/VisualDensity.json
+    axioms:
+    - Classical.choice
+    - Quot.sound
+    - propext
+    sorry_count: 0
+  - declaration: FixedDegree.fixed_degree_false
+    file: NT/GraphAlgorithms/FixedDegree/Tower.lean
+    comparator_config: ComparatorChallenges/FixedDegree.json
+    axioms:
+    - Classical.choice
+    - Quot.sound
+    - propext
+    sorry_count: 0
+  - declaration: GromovArea.gromov_1983_asymptotic_minimization_false
+    file: NT/Geometry/AsymptoticArea/Result.lean
+    comparator_config: ComparatorChallenges/AsymptoticArea.json
+    axioms:
+    - Classical.choice
+    - Quot.sound
+    - propext
+    sorry_count: 0
+  - declaration: Qi.ComplexCubic.conjecture4_false
+    file: NT/MultilinearAlgebra/ComplexEigenvectors.lean
+    comparator_config: ComparatorChallenges/ComplexEigenvectors.json
+    axioms:
+    - Classical.choice
+    - Quot.sound
+    - propext
+    sorry_count: 0
+  - declaration: FiskComposition.fisk_conjecture_10_100_one_part_one_false
+    file: NT/PolynomialTheory/PolynomialComposition.lean
+    comparator_config: ComparatorChallenges/PolynomialComposition.json
+    axioms:
+    - Classical.choice
+    - Quot.sound
+    - propext
+    sorry_count: 0
+  - declaration: FiskExteriorDisk.fisk_conjecture_19_75_false
+    file: NT/PolynomialTheory/ExteriorDisks.lean
+    comparator_config: ComparatorChallenges/ExteriorDisks.json
+    axioms:
+    - Classical.choice
+    - Quot.sound
+    - propext
+    sorry_count: 0
+  - declaration: FiskBezout.question210_false
+    file: NT/PolynomialTheory/Bezout.lean
+    comparator_config: ComparatorChallenges/Bezout.json
+    axioms:
+    - Classical.choice
+    - Quot.sound
+    - propext
+    sorry_count: 0
+  - declaration: BBLLoewner.question41_false
+    file: NT/PolynomialTheory/Loewner.lean
+    comparator_config: ComparatorChallenges/Loewner.json
+    axioms:
+    - Classical.choice
+    - Quot.sound
+    - propext
+    sorry_count: 0
+  - declaration: FiskMatrixSum.question213_false
+    file: NT/PolynomialTheory/MatrixSum.lean
+    comparator_config: ComparatorChallenges/MatrixSum.json
+    axioms:
+    - Classical.choice
+    - Quot.sound
+    - propext
+    sorry_count: 0
+  - declaration: BJR.author_copy_counterexample
+    file: NT/RandomGraphs/Analyticity/Conclusion.lean
+    comparator_config: ComparatorChallenges/Analyticity.json
+    axioms:
+    - Classical.choice
+    - Quot.sound
+    - propext
+    sorry_count: 0
+  - declaration: CohnElkies.documented_lifting_obstruction
+    file: NT/DiscreteGeometry/LiftingGap/Main.lean
+    comparator_config: ComparatorChallenges/LiftingGap.json
+    axioms:
+    - Classical.choice
+    - Quot.sound
+    - propext
+    sorry_count: 0
+  - declaration: KruskalLength.printedConjecture_false
+    file: NT/AlgebraicComplexity/MultiplicationLength/Fixed.lean
+    comparator_config: ComparatorChallenges/MultiplicationLength.json
+    axioms:
+    - Classical.choice
+    - Quot.sound
+    - propext
+    sorry_count: 0
+  - declaration: FGLength.not_published_exclusion
+    file: NT/GeometryAndTopology/LengthContinuation/PublishedClaim.lean
+    comparator_config: ComparatorChallenges/LengthContinuation.json
+    axioms:
+    - Classical.choice
+    - Quot.sound
+    - propext
+    sorry_count: 0
+  - declaration: FGTrace.not_conjecture9_1
+    file: NT/GeometryAndTopology/TraceIndecomposability/FunctionField.lean
+    comparator_config: ComparatorChallenges/TraceIndecomposability.json
+    axioms:
+    - Classical.choice
+    - Quot.sound
+    - propext
+    sorry_count: 0
+  - declaration: FGProduct.not_Fock_Goncharov_7_14
+    file: NT/GeometryAndTopology/Quasifuchsian/Homology.lean
+    comparator_config: ComparatorChallenges/Quasifuchsian.json
+    axioms:
+    - Classical.choice
+    - Quot.sound
+    - propext
+    sorry_count: 0
+  - declaration: KontsevichPotential.diagonalPotentialConjecture_false
+    file: NT/MathematicalPhysics/DiagonalPotentials/Statement.lean
+    comparator_config: ComparatorChallenges/DiagonalPotentials.json
+    axioms:
+    - Classical.choice
+    - Quot.sound
+    - propext
+    sorry_count: 0
+  - declaration: KontsevichExternal.kontsevich31_pure_quintic_refutation
+    file: NT/MathematicalPhysics/ExternalPotentials/PureWitness.lean
+    comparator_config: ComparatorChallenges/ExternalPotentials.json
+    axioms:
+    - Classical.choice
+    - Quot.sound
+    - propext
+    sorry_count: 0
+  - declaration: FGBasis.closed_basis_not_uniquely_determined
+    file: NT/GeometryAndTopology/ClosedBasis/Uniqueness.lean
+    comparator_config: ComparatorChallenges/ClosedBasis.json
+    axioms:
+    - Classical.choice
+    - Quot.sound
+    - propext
+    sorry_count: 0
+  - declaration: SeparableVolume.complete_result
+    file: NT/QuantumInformation/LocalRanks/Statement.lean
+    comparator_config: ComparatorChallenges/LocalRanks.json
+    axioms:
+    - Classical.choice
+    - Quot.sound
+    - propext
+    sorry_count: 0
+  - declaration: FGEnds.not_end_restriction_injective
+    file: NT/Shared/EndRepresentations/Geometry.lean
+    comparator_config: ComparatorChallenges/EndRestriction.json
+    axioms:
+    - Classical.choice
+    - Quot.sound
+    - propext
+    sorry_count: 0
+  - declaration: FGEnds.not_embedded_end_image
+    file: NT/GeometryAndTopology/LagrangianEnds/Singular.lean
+    comparator_config: ComparatorChallenges/LagrangianEnds.json
+    axioms:
+    - Classical.choice
+    - Quot.sound
+    - propext
+    sorry_count: 0
+  - declaration: MumfordShah.fixed_smooth_archived_counterexample
+    file: NT/Analysis/CrackSupport/SpliceConstruction.lean
+    comparator_config: ComparatorChallenges/CrackSupport.json
+    axioms:
+    - Classical.choice
+    - Quot.sound
+    - propext
+    sorry_count: 0
+  - declaration: Newman.Pairing.sampled_exact_reversal
+    file: NT/NetworkScience/DeletionOrdering/SampledExactReversal.lean
+    comparator_config: ComparatorChallenges/DeletionOrdering.json
+    axioms:
+    - Classical.choice
+    - Quot.sound
+    - propext
+    sorry_count: 0
+  - declaration: SparseBranching.cheeger_4_65_squareBranching_counterexample
+    file: NT/MetricGeometry/SparseBranches/CheegerCounterexample.lean
+    comparator_config: ComparatorChallenges/SparseBranches.json
+    axioms:
+    - Classical.choice
+    - Quot.sound
+    - propext
+    sorry_count: 0
+  - declaration: Watts.complete_result
+    file: NT/NetworkScience/CascadeWindows.lean
+    comparator_config: ComparatorChallenges/CascadeWindows.json
+    axioms:
+    - Classical.choice
+    - Quot.sound
+    - propext
+    sorry_count: 0
+  - declaration: SerreFAC.contreexemple_FAC_29
+    file: NT/AlgebraicGeometry/CechCohomology/SerreGlobal.lean
+    comparator_config: ComparatorChallenges/CechCohomology.json
+    axioms:
+    - Classical.choice
+    - Quot.sound
+    - propext
+    sorry_count: 0
+  - declaration: Breiman.breiman_counterexample
+    file: NT/StatisticsAndLearning/AdaBoost.lean
+    comparator_config: ComparatorChallenges/AdaBoost.json
+    axioms:
+    - Classical.choice
+    - Quot.sound
+    - propext
+    sorry_count: 0
+  - declaration: AKLT.aklt_high_degree_no_neel_counterexamples
+    file: NT/MathematicalPhysics/Aklt/AKLTConjecture.lean
+    comparator_config: ComparatorChallenges/Aklt.json
+    axioms:
+    - Classical.choice
+    - Quot.sound
+    - propext
+    sorry_count: 0
+  - declaration: DCB.source_threshold_false
+    file: NT/NetworkScience/SynchronizationScore/Statement.lean
+    comparator_config: ComparatorChallenges/SynchronizationScore.json
+    axioms:
+    - Classical.choice
+    - Quot.sound
+    - propext
+    sorry_count: 0
+  - declaration: EMC.large_sample_overparameterized_reversal
+    file: NT/StatisticsAndLearning/Interpolation/MainReversal.lean
+    comparator_config: ComparatorChallenges/Interpolation.json
+    axioms:
+    - Classical.choice
+    - Quot.sound
+    - propext
+    sorry_count: 0
+  - declaration: May.may_block_reversal
+    file: NT/NetworkScience/NetworkStability/Comparison.lean
+    comparator_config: ComparatorChallenges/NetworkStability.json
+    axioms:
+    - Classical.choice
+    - Quot.sound
+    - propext
+    sorry_count: 0
+  - declaration: ParticleGibbs.documented_particle_results
+    file: NT/StatisticsAndLearning/GibbsFilter/Main.lean
+    comparator_config: ComparatorChallenges/GibbsFilter.json
+    axioms:
+    - Classical.choice
+    - Quot.sound
+    - propext
+    sorry_count: 0
+  - declaration: Mirollo.mirollo_strogatz_counterexample
+    file: NT/DynamicalSystems/Synchronization/Statement.lean
+    comparator_config: ComparatorChallenges/Synchronization.json
+    axioms:
+    - Classical.choice
+    - Quot.sound
+    - propext
+    sorry_count: 0
+  - declaration: LocalSquares.exact_local_squares_false
+    file: NT/MathematicalPhysics/KitaevSquares/Result.lean
+    comparator_config: ComparatorChallenges/KitaevSquares.json
+    axioms:
+    - Classical.choice
+    - Quot.sound
+    - propext
+    sorry_count: 0
+  - declaration: Kauffman.planar_shadow_conjecture_false
+    file: NT/KnotTheory/PlanarShadow/OriginalConjecture.lean
+    comparator_config: ComparatorChallenges/PlanarShadow.json
+    axioms:
+    - Classical.choice
+    - Quot.sound
+    - propext
+    sorry_count: 0
+  - declaration: Flock.disconnected_local_minimum_and_open_basin
+    file: NT/NetworkScience/IsolatedCenter/Confinement.lean
+    comparator_config: ComparatorChallenges/IsolatedCenter.json
+    axioms:
+    - Classical.choice
+    - Quot.sound
+    - propext
+    sorry_count: 0
+  - declaration: TSStack.verified_stack_results
+    file: NT/DiscreteGeometry/MixedPackings/SupportedResult.lean
+    comparator_config: ComparatorChallenges/MixedPackings.json
+    axioms:
+    - Classical.choice
+    - Quot.sound
+    - propext
+    sorry_count: 0
+  - declaration: BasinCrisis.CoupledNewtonData.grebogi_ott_yorke_symmetry_necessity_counterexample
+    file: NT/DynamicalSystems/BasinCrisis/FullyCoupledAperiodicBasinLoss.lean
+    comparator_config: ComparatorChallenges/BasinCrisis.json
+    axioms:
+    - Classical.choice
+    - Quot.sound
+    - propext
+    sorry_count: 0
+  - declaration: AutonomousStrange.BaseProjective.certified_autonomous_family
+    file: NT/DynamicalSystems/AutonomousAttractor/ConcreteCertifiedAutonomousFamily.lean
+    comparator_config: ComparatorChallenges/AutonomousAttractor.json
+    axioms:
+    - Classical.choice
+    - Quot.sound
+    - propext
+    sorry_count: 0
+  - declaration: FOY.geometric_conjecture4_counterexample
+    file: NT/DynamicalSystems/InformationDimension/Conjecture4.lean
+    comparator_config: ComparatorChallenges/InformationDimension.json
+    axioms:
+    - Classical.choice
+    - Quot.sound
+    - propext
+    sorry_count: 0
+  - declaration: LastLasso.lars_lastTwo_source_result
+    file: NT/StatisticsAndLearning/LeastAngleRegression/RobustWitness.lean
+    comparator_config: ComparatorChallenges/LeastAngleRegression.json
+    axioms:
+    - Classical.choice
+    - Quot.sound
+    - propext
+    sorry_count: 0
+  - declaration: FeigenbaumTangency.LanfordFlipBox.printed_ratio_false
+    file: Certificates/ParameterUniversality/Witness/PrintedRatio.lean
+    comparator_config: ComparatorChallenges/ParameterUniversality.json
+    axioms:
+    - Classical.choice
+    - Quot.sound
+    - propext
+    sorry_count: 0
+  - declaration: GaoHan.gao_han_convex_finiteness_false
+    file: NT/Optimization/InfiniteReflections/SourceClaim.lean
+    comparator_config: ComparatorChallenges/InfiniteReflections.json
+    axioms:
+    - Classical.choice
+    - Quot.sound
+    - propext
+    sorry_count: 0
+  - declaration: FastScramblers.appendedInput_below_log_bound
+    file: NT/QuantumInformation/BellInjection/AppendedInputScrambling.lean
+    comparator_config: ComparatorChallenges/BellInjection.json
+    axioms:
+    - Classical.choice
+    - Quot.sound
+    - propext
+    sorry_count: 0
+  - declaration: MagnetizationPulse.two_label_test_does_not_certify_quantum_input
+    file: NT/QuantumInformation/Magnetization/TwoPulseScope.lean
+    comparator_config: ComparatorChallenges/Magnetization.json
+    axioms:
+    - Classical.choice
+    - Quot.sound
+    - propext
+    sorry_count: 0
+  - declaration: FixedFractionBell.fixed_fraction_does_not_control_subhalf
+    file: NT/QuantumInformation/BellFraction/CutScope.lean
+    comparator_config: ComparatorChallenges/BellFraction.json
+    axioms:
+    - Classical.choice
+    - Quot.sound
+    - propext
+    sorry_count: 0
+  - declaration: FeigenbaumSpatial.spatial_obstruction
+    file: NT/DynamicalSystems/SpatialUniversality/SpatialObstruction.lean
+    comparator_config: ComparatorChallenges/SpatialUniversality.json
+    axioms:
+    - Classical.choice
+    - Quot.sound
+    - propext
+    sorry_count: 0
+  - declaration: PermutationPolytope.permutation_polytope_conjecture_5_2_false
+    file: NT/RepresentationTheory/PermutationPolytopes/Statement.lean
+    comparator_config: ComparatorChallenges/PermutationPolytopes.json
+    axioms:
+    - Classical.choice
+    - Quot.sound
+    - propext
+    sorry_count: 0
+  - declaration: W247.conjecture247_false
+    file: NT/GraphTheory/Graffiti247.lean
+    comparator_config: ComparatorChallenges/Graffiti247.json
+    axioms:
+    - Classical.choice
+    - Quot.sound
+    - propext
+    sorry_count: 0
+  - declaration: W422.A.conjecture422a_false
+    file: NT/GraphTheory/Graffiti422A.lean
+    comparator_config: ComparatorChallenges/Graffiti422A.json
+    axioms:
+    - Classical.choice
+    - Quot.sound
+    - propext
+    sorry_count: 0
+  - declaration: W422.C.conjecture422c_false
+    file: NT/GraphTheory/Graffiti422C.lean
+    comparator_config: ComparatorChallenges/Graffiti422C.json
+    axioms:
+    - Classical.choice
+    - Quot.sound
+    - propext
+    sorry_count: 0
+  - declaration: BasteMatching.conjecture1_numerical_false
+    file: NT/GraphTheory/MaximalMatching.lean
+    comparator_config: ComparatorChallenges/MaximalMatching.json
+    axioms:
+    - Classical.choice
+    - Quot.sound
+    - propext
+    sorry_count: 0
+  - declaration: Ouyang.ouyang_conjecture_1_10_false
+    file: NT/AdditiveCombinatorics/RestrictedSumsets.lean
+    comparator_config: ComparatorChallenges/RestrictedSumsets.json
+    axioms:
+    - Classical.choice
+    - Quot.sound
+    - propext
+    sorry_count: 0
+  - declaration: ErdosSelfridge.erdos_selfridge_proposed_threshold_false
+    file: NT/NumberTheory/SmallPrimeParts.lean
+    comparator_config: ComparatorChallenges/SmallPrimeParts.json
+    axioms:
+    - Classical.choice
+    - Quot.sound
+    - propext
+    sorry_count: 0
+  - declaration: KNSV.knsv_conjecture_8_1_false
+    file: NT/GraphTheory/LoopyGames/FullReplay.lean
+    comparator_config: ComparatorChallenges/LoopyGames.json
+    axioms:
+    - Classical.choice
+    - Quot.sound
+    - propext
+    sorry_count: 0
+  - declaration: HS.AlmostSimple.theorem_one
+    file: Classified/Bridge/Interval.lean
+    comparator_config: ComparatorChallenges/AlmostSimple.json
+    axioms:
+    - Classical.choice
+    - Quot.sound
+    - propext
+    sorry_count: 0
+  - declaration: HS.Packets.manuscript_quotient_nonconverse
+    file: NT/GroupTheory/CosetPartitions/PrimeAggregateCertificate.lean
+    comparator_config: ComparatorChallenges/CosetPartitions.json
+    axioms:
+    - Classical.choice
+    - Quot.sound
+    - propext
+    sorry_count: 0
+  - declaration: DickeyRosenberg.conjecture14
+    file: NT/Combinatorics/DickeyRosenberg/Main.lean
+    comparator_config: ComparatorChallenges/DickeyRosenberg.json
+    axioms:
+    - Classical.choice
+    - Quot.sound
+    - propext
+    sorry_count: 0
+  - declaration: McNewSetty.mcnew_setty_conjecture_4_4
+    file: NT/NumberTheory/CoprimeProducts/Statement.lean
+    comparator_config: ComparatorChallenges/CoprimeProducts.json
+    axioms:
+    - Classical.choice
+    - Quot.sound
+    - propext
+    sorry_count: 0
+  - declaration: ComparableSorting.mcdiarmid_penman_iliopoulos_conjecture13
+    file: NT/Combinatorics/ComparableSorting/Statement.lean
+    comparator_config: ComparatorChallenges/ComparableSorting.json
+    axioms:
+    - Classical.choice
+    - Quot.sound
+    - propext
+    sorry_count: 0
+  - declaration: Minc.order_nine_minimum
+    file: NT/Combinatorics/MincNine/Replay/Complete.lean
+    comparator_config: ComparatorChallenges/MincNine.json
+    axioms:
+    - Classical.choice
+    - Quot.sound
+    - propext
+    sorry_count: 0
+  - declaration: BasteMatchingEquality.conjecture1_equality_false
+    file: NT/GraphTheory/EqualityExamples.lean
+    comparator_config: ComparatorChallenges/EqualityExamples.json
+    axioms:
+    - Classical.choice
+    - Quot.sound
+    - propext
+    sorry_count: 0
+  - declaration: W449.alphaTwo_bound
+    file: NT/GraphTheory/Graffiti449.lean
+    comparator_config: ComparatorChallenges/Graffiti449.json
+    axioms:
+    - Classical.choice
+    - Quot.sound
+    - propext
+    sorry_count: 0
+automation:
+  methods:
+  - method: agent
+review:
+  status: self-assessed
+  notes: Compiler results and scope notes accompany the 66 results. Specialist review is recorded separately where available.
+acknowledgements: Thanks to the contributors to Lean, Mathlib, CFSG, TauCeti and the upstream developments credited in the source files.

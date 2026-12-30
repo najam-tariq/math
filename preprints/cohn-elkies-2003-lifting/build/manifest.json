@@ -1,0 +1,97 @@
+{
+  "number": "014",
+  "title": "A Fourier-tail correction in the Cohn–Elkies lifting problem",
+  "source": "source/main.tex",
+  "pdf": "../paper.pdf",
+  "source_sha256": "1057f49824f4329ac4b696f6faa3c3ba7095c8dcf99f85e7f151bd7b398b9ef3",
+  "pdf_sha256": "6ed2d222952407b6423426fccb71fc6bd12f88dc23395504905285a288dfb166",
+  "compiler": "Tectonic 0.17.0",
+  "source_reference": "https://doi.org/10.4007/annals.2003.157.689",
+  "locator": "Conjecture 7.2, second clause",
+  "evidence": [
+    {
+      "file": "20261204-cohn-elkies-no-lift-counterexample.md",
+      "sha256": "79f749c621469992a4479165dd0281bb61bae23f3d848c59ae3f291e772174da"
+    },
+    {
+      "file": "20261204-cohn-elkies-one-dimensional-lifts.md",
+      "sha256": "bdffd897d41dfb32ef005d6cdfb1dc03d48c467c939f4a0076679f6e9b0b4974"
+    },
+    {
+      "file": "20261204-cohn-elkies-no-lift-prior-art.md",
+      "sha256": "0846f0c1e37ea7541391e5ad3788614ee30c80fe18f7a51779736cc19a766cb9"
+    },
+    {
+      "file": "20261204-cohn-elkies-lift-tail-correction.md",
+      "sha256": "c691e98fac6d9802d2ba65cf33fa032835079085aab9b5243910f72c84fae649"
+    },
+    {
+      "file": "20261204-cohn-elkies-no-lift-citation.json",
+      "sha256": "9ea447995cce2b38d57fdc4df00535a80b2083ff7f73f03a5fef2feb5df3b032"
+    },
+    {
+      "file": "20261204-cohn-elkies-flat-optimizer-decay-obstruction.md",
+      "sha256": "3e700cce84e5689eb15d34b7f0f618f4760f7c3c28b3465f8df2a9a0cc32865b",
+      "description": "Flatness and decay"
+    },
+    {
+      "file": "20261204-cohn-elkies-rational-fiber-lift-test.md",
+      "sha256": "6c0769822ba0abf091cc12764e971ac82d9302b87c2426fc8d5d884f17b5b655",
+      "description": "Rational sampling test"
+    },
+    {
+      "file": "20261204-cohn-elkies-shifted-second-moment-test.md",
+      "sha256": "bb87e838fd455c48ec7bbaed5b0886135b32702cc0988d8d2f550a4d32ebca93",
+      "description": "Shifted second moment"
+    },
+    {
+      "file": "20261204-cohn-elkies-spline-lift-cardinal-tent-test.md",
+      "sha256": "57ce9374e0be6fbd8be5ec2970d1ee330e5268e88c5b992b2e12e0560a245c19",
+      "description": "Cardinal tent test"
+    },
+    {
+      "file": "20261204-cohn-elkies-spline-lift-gaussian-test.md",
+      "sha256": "b39a8a8f2315a063791c8bcb344c3a02bcc2f953ecc0d9e7b067aee6721525c1",
+      "description": "Gaussian correction test"
+    }
+  ],
+  "pages": 3,
+  "archive_source_sha256": "320dac11bdb97a0d8eebd986bf9076d83cfe9303c678700e5b4b2df04819b992",
+  "archive_pdf_sha256": "8192cf2573cafec86e580135f8b5f7f0daf77ed9a48964e43912e8886f137dc6",
+  "proof_summary": {
+    "source": "../../../reasoning_traces/fourier-tail.tex",
+    "source_sha256": "ae735c0d857876f378170974de508bb2f102fc0933ab89b0a7372977971dbc79",
+    "pdf": "../../../reasoning_traces/fourier-tail.pdf",
+    "pdf_sha256": "9c0e64ac97b92ac7b8daee6f284fa485b8afb165406e90831c767908be23f9ad",
+    "research_record": "../evidence/20261204-cohn-elkies-lift-tail-correction.md",
+    "declaration": "CohnElkies.documented_lifting_obstruction"
+  },
+  "proof_sources": {
+    "file": "proof-sources.json",
+    "sha256": "98341e5ba5834b4005cc37bd15b77825029b25f2f1d72bde7b06bfcf7db0908c",
+    "count": 14
+  },
+  "authors": [
+    "Najam Tariq"
+  ],
+  "subject": "Discrete geometry",
+  "abstract": "The Fourier tail of a proposed spline contributes a linear term that removes an apparent contradiction in the lifting argument. We compute its coefficient, derive a necessary identity for the weighted slopes of a lift, and rule out a separate finite-difference construction. The slope identity does not exclude a lift of the spline itself. The general lifting problem remains undecided by these tests.",
+  "question": "What conditions must a Cohn–Elkies lift satisfy, and does the spline argument give a contradiction?",
+  "outcome": "The omitted Fourier term cancels the proposed contradiction.",
+  "result_type": "Obstruction",
+  "source_name": "Cohn and Elkies (2003), Conjecture 7.2",
+  "citations": {
+    "citation.bib": "c742fab841096cd72e16547a95127a9088b0c4e213b3d3ee75902b7f1c5fd3a2",
+    "citation.ris": "2c9ffbdef04186b067f487b2f4e71440544c5244019d98cbdac5a0776eedb389"
+  },
+  "proof_date": "2026-12-04",
+  "date_record": {
+    "date": "2026-12-04",
+    "basis": "correction",
+    "source": "../evidence/20261204-cohn-elkies-lift-tail-correction.md",
+    "note": "The correction and necessary condition, not the withdrawn no-lift claim.",
+    "record_timestamp": "2026-12-04T17:43:07-08:00",
+    "scope": "Historical record of the argument, not a publication date or an independent timestamp certification."
+  },
+  "coverage": "full-result"
+}

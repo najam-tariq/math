@@ -1,0 +1,78 @@
+{
+  "number": "004",
+  "declaration": "GromovVisual.gromov_1983_local_visual_density_false",
+  "toolchain": "leanprover/lean4:v4.29.1",
+  "archive_build_sha256": "387871d85dbc5a45426f1de5ec7e9d6608be1dffaa0b85c24ddcd56a6c539ac1",
+  "archive_statement_note_sha256": "81b06ecd5d5f857c5c55975c3a72998d0b55ae473edc81f4e0c4f3e8e1e2f023",
+  "archive_exit_code": 0,
+  "archive_markers": {
+    "sorry": 0,
+    "admit": 0,
+    "Admitted": 0,
+    "axiom_declarations": 0
+  },
+  "source_root": "../../../lean",
+  "current_receipt": "build-receipt.json",
+  "sources": {
+    "Witness/Crossing.lean": {
+      "archive_sha256": "f12b2ea4c36d617107473e06102948bb5631d027c1cb3e391066fb26efb26bd0",
+      "file": "NT/Geometry/VisualDensity/Crossing.lean",
+      "note_lines": [
+        10
+      ]
+    },
+    "Witness/Ideal.lean": {
+      "archive_sha256": "b54353ff3173f60b44d3fd16e0a9b9e5441ba589f77a44c86bf4d82131d7ab4b",
+      "file": "NT/Geometry/VisualDensity/Ideal.lean",
+      "note_lines": [
+        11
+      ]
+    },
+    "Witness/Lorentz.lean": {
+      "archive_sha256": "30a41fb59dbad5e821cb55d4e801f75c6e6b978683afef37fc203a364552b43c",
+      "file": "NT/Shared/VisualGeometry/Lorentz.lean",
+      "note_lines": [
+        9
+      ]
+    },
+    "Witness/Model.lean": {
+      "archive_sha256": "63effc23b1a9b82860da1dfb1d0861fbebd29d0ecc7cf0e67f5fe267468c0a2f",
+      "file": "NT/Geometry/VisualDensity/Model.lean",
+      "note_lines": [
+        11
+      ]
+    },
+    "Witness/Profile.lean": {
+      "archive_sha256": "f4e5a52fd435364fcd39feb1e79c28a985fa54d3185c6fce22668e32182b959a",
+      "file": "NT/Shared/VisualGeometry/Profile.lean",
+      "note_lines": [
+        9
+      ]
+    },
+    "Witness/Result.lean": {
+      "archive_sha256": "343c9bfd5c0390fdd2874de111b3d0d9d98add9ebde40244cd17dbe8b2d6abbd",
+      "file": "NT/Geometry/VisualDensity/Result.lean",
+      "note_lines": [
+        13
+      ]
+    },
+    "Witness/Size.lean": {
+      "archive_sha256": "301eb5af2a7d2e1dd99ebd2fe69cfa9ece635c1eb545ee75de3a80fb99f0a79e",
+      "file": "NT/Geometry/VisualDensity/Size.lean",
+      "note_lines": [
+        11
+      ]
+    },
+    "Witness/Spanning.lean": {
+      "archive_sha256": "ca7ae9d4ad6a1d1c0f93f5fb53f022976b77eed489cfea9ea7a87954c9013c2f",
+      "file": "NT/Geometry/VisualDensity/Spanning.lean",
+      "note_lines": [
+        12
+      ]
+    },
+    "Witness.lean": {
+      "archive_sha256": "974a81e0d8f8a9e43acbba87b4a2109e11c7f443bb1ff18d54c1842d8a5ee4ab",
+      "file": "NT/Geometry/VisualDensity.lean"
+    }
+  }
+}

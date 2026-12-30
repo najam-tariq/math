@@ -1,0 +1,457 @@
+{
+  "number": "027",
+  "declaration": "SparseBranching.cheeger_4_65_squareBranching_counterexample",
+  "toolchain": "leanprover/lean4:v4.29.1",
+  "archive_build_sha256": "128749dfb0756615f9dc27b493273e84c87b680f795fd6e13f433f402405e7bd",
+  "archive_statement_note_sha256": "c762575c0e1b1d2c867eeef8927e798320b38d94e37e80b61cc86a3270c57e9d",
+  "archive_exit_code": 0,
+  "archive_markers": {
+    "sorry": 0,
+    "admit": 0,
+    "Admitted": 0,
+    "axiom_declarations": 0
+  },
+  "source_root": "../../../lean",
+  "current_receipt": "build-receipt.json",
+  "sources": {
+    "Witness/AnalyticBoundary.lean": {
+      "archive_sha256": "4660c07915612bfe8ae915c266ecb07ba3b63f6f62dc2c155f3d075ec8503b30",
+      "file": "NT/MetricGeometry/SparseBranches/AnalyticBoundary.lean",
+      "note_lines": [
+        48
+      ]
+    },
+    "Witness/ArclengthCompact.lean": {
+      "archive_sha256": "7e6fc4d3f51d4bef86e97b99a0ef003de2ad4335683a1fe9948f56f61d39dec2",
+      "file": "NT/MetricGeometry/SparseBranches/ArclengthCompact.lean",
+      "note_lines": [
+        13
+      ]
+    },
+    "Witness/ArclengthFold.lean": {
+      "archive_sha256": "cb10576628a3474b8dcfd8875eb6fc09413acf27b510d84a6b8eab99c1ba4c63",
+      "file": "NT/MetricGeometry/SparseBranches/ArclengthFold.lean",
+      "note_lines": [
+        13
+      ]
+    },
+    "Witness/AveragedFiberGradient.lean": {
+      "archive_sha256": "4a6fe950ef10f3868a5946ed2eac8a0eaacdcdf37c2f815ced53ddc9d843774e",
+      "file": "NT/MetricGeometry/SparseBranches/AveragedFiberGradient.lean",
+      "note_lines": [
+        46
+      ]
+    },
+    "Witness/BaseChartUnique.lean": {
+      "archive_sha256": "a6cf5d14cbc3d1d72eed42e7fd03ce1bae621acb90c42e98cb3e8ff308321247",
+      "file": "NT/MetricGeometry/SparseBranches/BaseChartUnique.lean",
+      "note_lines": [
+        47
+      ]
+    },
+    "Witness/BitwiseGradient.lean": {
+      "archive_sha256": "02bc1b3a974ce3656020625dca6e6b2c95dac8ba8daed7dfb16a8607dfd8d293",
+      "file": "NT/MetricGeometry/SparseBranches/BitwiseGradient.lean",
+      "note_lines": [
+        46
+      ]
+    },
+    "Witness/BoxPairEnergy.lean": {
+      "archive_sha256": "d61524bf4b19761e716a71e393a55060ed09326f177d252037c4f4ea509487ea",
+      "file": "NT/MetricGeometry/SparseBranches/BoxPairEnergy.lean",
+      "note_lines": [
+        52
+      ]
+    },
+    "Witness/BranchLimitDimension.lean": {
+      "archive_sha256": "fb441535cb203508e54d78ea6438b776c60c79b81d7c3b67d310ea9b21cbb388",
+      "file": "NT/MetricGeometry/SparseBranches/BranchLimitDimension.lean",
+      "note_lines": [
+        30
+      ]
+    },
+    "Witness/BranchLimitEmbeddings.lean": {
+      "archive_sha256": "d70a4ed4d395fe82701317c00ed7f9aaf0a400bd6e63378605fe6fe7ef44e1b6",
+      "file": "NT/MetricGeometry/SparseBranches/BranchLimitEmbeddings.lean",
+      "note_lines": [
+        30
+      ]
+    },
+    "Witness/BranchLimitObstruction.lean": {
+      "archive_sha256": "7182fb219c8c4ae91cfa6275a6d1e1adf1a8043d5116ff28d844de16ddc4d154",
+      "file": "NT/MetricGeometry/SparseBranches/BranchLimitObstruction.lean",
+      "note_lines": [
+        30
+      ]
+    },
+    "Witness/BranchScaleObstruction.lean": {
+      "archive_sha256": "5e5916a46ecb443341d3a2b0c52e1a9c52d489cbcc6df4a4096a3296264d1718",
+      "file": "NT/MetricGeometry/SparseBranches/BranchScaleObstruction.lean",
+      "note_lines": [
+        28
+      ]
+    },
+    "Witness/CheegerCounterexample.lean": {
+      "archive_sha256": "d4d2c9452c930ed5c427ab52f2e57db406928f69ee696778ab2a5f66e3c69cc4",
+      "file": "NT/MetricGeometry/SparseBranches/CheegerCounterexample.lean",
+      "note_lines": [
+        57
+      ]
+    },
+    "Witness/CheegerFromBaseChart.lean": {
+      "archive_sha256": "25de4f8f7e248d28c293a6334dd78902c8a47182fdf81c6d961f123b28afb75b",
+      "file": "NT/MetricGeometry/SparseBranches/CheegerFromBaseChart.lean",
+      "note_lines": [
+        52
+      ]
+    },
+    "Witness/EdgeMeasure.lean": {
+      "archive_sha256": "769c706206426d64dad7291f39b7fb67196a8ee3f1e398ee3fcf68881e5f9477",
+      "file": "NT/MetricGeometry/SparseBranches/EdgeMeasure.lean",
+      "note_lines": [
+        20
+      ]
+    },
+    "Witness/FiniteGraphs.lean": {
+      "archive_sha256": "0e27b240c526316f7e4c2ee38bb5757c708bdfae16235a4b3f426f9e5283015d",
+      "file": "NT/MetricGeometry/SparseBranches/FiniteGraphs.lean",
+      "note_lines": [
+        7
+      ]
+    },
+    "Witness/FoldIncidence.lean": {
+      "archive_sha256": "7e9e4b011ebb8fbce944ef2164c51fb35c83652bf8b92797d87f87c781660e47",
+      "file": "NT/MetricGeometry/SparseBranches/FoldIncidence.lean",
+      "note_lines": [
+        24
+      ]
+    },
+    "Witness/FullBaseDifferentiation.lean": {
+      "archive_sha256": "2f76fb1c4361e4584f457c048a1bd0868bb976aad344678ab588e248c699dd26",
+      "file": "NT/MetricGeometry/SparseBranches/FullBaseDifferentiation.lean",
+      "note_lines": [
+        56
+      ]
+    },
+    "Witness/HorizontalDerivativeField.lean": {
+      "archive_sha256": "3650bcfa8e040577f16c6830f764554d8114668e2edc960aab3b26f7186d11f2",
+      "file": "NT/MetricGeometry/SparseBranches/HorizontalDerivativeField.lean",
+      "note_lines": [
+        54
+      ]
+    },
+    "Witness/HorizontalTransport.lean": {
+      "archive_sha256": "ac4f348e5918a3d833f40d99c06ca9134819b406e48a9af165116019b0f5c03b",
+      "file": "NT/MetricGeometry/SparseBranches/HorizontalTransport.lean",
+      "note_lines": [
+        45
+      ]
+    },
+    "Witness/InverseLimitSections.lean": {
+      "archive_sha256": "10f0430e28f161dea3a2bd84bac7dbaf3d5d5b7dbd620aec5866357b733ba7de",
+      "file": "NT/MetricGeometry/SparseBranches/InverseLimitSections.lean",
+      "note_lines": [
+        14
+      ]
+    },
+    "Witness/LimitHausdorff.lean": {
+      "archive_sha256": "bade15f157a44e4a71c58f40f083d59015be4ca13ff5abc89b57e4aaf9b67578",
+      "file": "NT/MetricGeometry/SparseBranches/LimitHausdorff.lean",
+      "note_lines": [
+        17
+      ]
+    },
+    "Witness/LimitMeasure.lean": {
+      "archive_sha256": "1eb49ec85b67e5de3aa6bd34a34d9631692e2e9803eb2a960743f26a3bb63e85",
+      "file": "NT/MetricGeometry/SparseBranches/LimitMeasure.lean",
+      "note_lines": [
+        19
+      ]
+    },
+    "Witness/LimitMidpoints.lean": {
+      "archive_sha256": "0a7efddd5d8fb783e8ce6b232c9c484380f8c6b18ac8cfca74787759976458aa",
+      "file": "NT/MetricGeometry/SparseBranches/LimitMidpoints.lean",
+      "note_lines": [
+        15
+      ]
+    },
+    "Witness/LocalBoxMeasures.lean": {
+      "archive_sha256": "e857864828b0acc7d09457a17f0ad566185a6177b13c75960f88929afa3806d8",
+      "file": "NT/MetricGeometry/SparseBranches/LocalBoxMeasures.lean",
+      "note_lines": [
+        50
+      ]
+    },
+    "Witness/LocalCover.lean": {
+      "archive_sha256": "d024c124f2b1ee44d883ee6b2e3e0ba02ed5216295002ee138660df4572e3421",
+      "file": "NT/MetricGeometry/SparseBranches/LocalCover.lean",
+      "note_lines": [
+        29
+      ]
+    },
+    "Witness/LocalFiberAverage.lean": {
+      "archive_sha256": "815b0f8e065a2acb1dce0389d8df95b17ef071040160aec64dfc2ba483ec9a59",
+      "file": "NT/MetricGeometry/SparseBranches/LocalFiberAverage.lean",
+      "note_lines": [
+        51
+      ]
+    },
+    "Witness/LocalFiberCosts.lean": {
+      "archive_sha256": "8f446dce93010e99bb654c63d1a83a0c334162b4a435f64bcaa39aca262fe4c0",
+      "file": "NT/MetricGeometry/SparseBranches/LocalFiberCosts.lean",
+      "note_lines": [
+        51
+      ]
+    },
+    "Witness/LocalFiberIntegral.lean": {
+      "archive_sha256": "3f2e6ea0a1098734418525c70ae356b63adba321067ad1d5b665e22b31a18c0b",
+      "file": "NT/MetricGeometry/SparseBranches/LocalFiberIntegral.lean",
+      "note_lines": [
+        51
+      ]
+    },
+    "Witness/LocalGradientSlab.lean": {
+      "archive_sha256": "8f34d20c425050336b918485ea81678a1a6b2ecb8a42f1150f8516f9c3d91d34",
+      "file": "NT/MetricGeometry/SparseBranches/LocalGradientSlab.lean",
+      "note_lines": [
+        51
+      ]
+    },
+    "Witness/LocalPoincare.lean": {
+      "archive_sha256": "944641e8389c2b2758e036ec97bd70277b595aff37f9c504941447ee308d29bd",
+      "file": "NT/MetricGeometry/SparseBranches/LocalPoincare.lean",
+      "note_lines": [
+        52
+      ]
+    },
+    "Witness/LocalPrefixBoxes.lean": {
+      "archive_sha256": "8cf316777bdfadc1bd10853a8dfd377e78f4959133b292c2df86d90f4cbf5a89",
+      "file": "NT/MetricGeometry/SparseBranches/LocalPrefixBoxes.lean",
+      "note_lines": [
+        50
+      ]
+    },
+    "Witness/MeasuredConvergence.lean": {
+      "archive_sha256": "d7be0b1fb63bfaf0199fe85f56e04b7272f170b21369a25350ed937bcb37c040",
+      "file": "NT/MetricGeometry/SparseBranches/MeasuredConvergence.lean",
+      "note_lines": [
+        26
+      ]
+    },
+    "Witness/MeasuredIncidence.lean": {
+      "archive_sha256": "1ed93ec1262f24e077bbf13b370c87aaa9c46a78d8290acfbe1b87a9a04baad8",
+      "file": "NT/MetricGeometry/SparseBranches/MeasuredIncidence.lean",
+      "note_lines": [
+        24
+      ]
+    },
+    "Witness/MetricInverseLimit.lean": {
+      "archive_sha256": "f2ed21857079cb1f17adf0b9b281efec993b996c0ddfe272dfcc851bce8c0ac6",
+      "file": "NT/MetricGeometry/SparseBranches/MetricInverseLimit.lean",
+      "note_lines": [
+        14
+      ]
+    },
+    "Witness/Nonrectifiable.lean": {
+      "archive_sha256": "33e96156db732f6b917288b55ed9990592ee4037f8c002a76117fb4cfd144815",
+      "file": "NT/MetricGeometry/SparseBranches/Nonrectifiable.lean",
+      "note_lines": [
+        21
+      ]
+    },
+    "Witness/NormalizedBlowupMass.lean": {
+      "archive_sha256": "0ecae0c00de0256d0be68e17f11af23a66637b2185463c24d8f22ec9079b0b31",
+      "file": "NT/MetricGeometry/SparseBranches/NormalizedBlowupMass.lean",
+      "note_lines": [
+        34
+      ]
+    },
+    "Witness/OpenFolds.lean": {
+      "archive_sha256": "e74cb95c85395233a94d6ea7986d5fc25499183a8658d493bb62e995e3e104b0",
+      "file": "NT/MetricGeometry/SparseBranches/OpenFolds.lean",
+      "note_lines": [
+        22
+      ]
+    },
+    "Witness/PointedBorelApproximation.lean": {
+      "archive_sha256": "a6522e413aba4848586869a845c36f7fb2a37a9f1619de3c4a17761d33bcf863",
+      "file": "NT/MetricGeometry/SparseBranches/PointedBorelApproximation.lean",
+      "note_lines": [
+        39
+      ]
+    },
+    "Witness/PointedLimitLabels.lean": {
+      "archive_sha256": "583a3130556ec8a50ffde2f6e5d9d13fc670d2be4b7e4dde60e71b8f8643901c",
+      "file": "NT/MetricGeometry/SparseBranches/PointedLimitLabels.lean",
+      "note_lines": [
+        37
+      ]
+    },
+    "Witness/PointedMetricLimit.lean": {
+      "archive_sha256": "c09191e72a0d85a5c0c397de6c7384ede054875fe517958411285e6d263d569d",
+      "file": "NT/MetricGeometry/SparseBranches/PointedMetricLimit.lean",
+      "note_lines": [
+        38
+      ]
+    },
+    "Witness/PrefixLaws.lean": {
+      "archive_sha256": "382f447272e63d7915312b1fde8f69b312c587d0dc41ba5c7338b819e56b9aec",
+      "file": "NT/MetricGeometry/SparseBranches/PrefixLaws.lean",
+      "note_lines": [
+        50
+      ]
+    },
+    "Witness/RealWormholes.lean": {
+      "archive_sha256": "4869b2328f652503a2ea31b814670d4397b19e5b00fb8c0b59ec155f5a4b3b1d",
+      "file": "NT/MetricGeometry/SparseBranches/RealWormholes.lean",
+      "note_lines": [
+        12
+      ]
+    },
+    "Witness/RescaledBallCompactness.lean": {
+      "archive_sha256": "11a7ba21e2af43effab552f834fb0385058416ebcd75702c163e525892ff76e5",
+      "file": "NT/MetricGeometry/SparseBranches/RescaledBallCompactness.lean",
+      "note_lines": [
+        35
+      ]
+    },
+    "Witness/ResidualHorizontalControl.lean": {
+      "archive_sha256": "14f1b0e55fc1b4391ceff4a5446d88e35e9da56678c3772665d00fcfee554480",
+      "file": "NT/MetricGeometry/SparseBranches/ResidualHorizontalControl.lean",
+      "note_lines": [
+        55
+      ]
+    },
+    "Witness/SheetDifferentiability.lean": {
+      "archive_sha256": "312ee2ed7faf21cf86668c0258b65a9caaafee9f9bf589b683114d3144c96bce",
+      "file": "NT/MetricGeometry/SparseBranches/SheetDifferentiability.lean",
+      "note_lines": [
+        47
+      ]
+    },
+    "Witness/SheetPathMetric.lean": {
+      "archive_sha256": "5b03891c0c1dc4e12198ec8b7b10d4ee4812e739d90a6a83742cda98f68dcfd1",
+      "file": "NT/MetricGeometry/SparseBranches/SheetPathMetric.lean",
+      "note_lines": [
+        12
+      ]
+    },
+    "Witness/SlopeDifferentiationAverages.lean": {
+      "archive_sha256": "a019eab57afbea7e43ca1455acc61f30a2b415d27e043ee411596a5e2ece9545",
+      "file": "NT/MetricGeometry/SparseBranches/SlopeDifferentiationAverages.lean",
+      "note_lines": [
+        56
+      ]
+    },
+    "Witness/SmallBallMass.lean": {
+      "archive_sha256": "13a3bc43b4b4fa6bf2ad2748d4a29954b301ba931faa6dea3aa343d901e19145",
+      "file": "NT/MetricGeometry/SparseBranches/SmallBallMass.lean",
+      "note_lines": [
+        21
+      ]
+    },
+    "Witness/SparseFold.lean": {
+      "archive_sha256": "7588d02951ee3682917a012f9ec69377fa3bc05fd3dcafa36fb9c731c8fa94b8",
+      "file": "NT/MetricGeometry/SparseBranches/SparseFold.lean",
+      "note_lines": [
+        8
+      ]
+    },
+    "Witness/SparseGraphs.lean": {
+      "archive_sha256": "9214226c3c37fbe457b7aa43aaccca8fb8a7ea2f17f5325a40c7455d7de1705b",
+      "file": "NT/MetricGeometry/SparseBranches/SparseGraphs.lean",
+      "note_lines": [
+        7
+      ]
+    },
+    "Witness/SparseScales.lean": {
+      "archive_sha256": "519f9a39c1001a9bcd9adea522900c62e3a18e7346a5ab3ff30621d05d3d51c4",
+      "file": "NT/MetricGeometry/SparseBranches/SparseScales.lean",
+      "note_lines": [
+        10,
+        14
+      ]
+    },
+    "Witness/SparseVertexFold.lean": {
+      "archive_sha256": "4c94fe6af5ccfb554642437b0471fd19ebd06ee47c080bfbf4415ae408fb9766",
+      "file": "NT/MetricGeometry/SparseBranches/SparseVertexFold.lean",
+      "note_lines": [
+        9
+      ]
+    },
+    "Witness/SpliceLaws.lean": {
+      "archive_sha256": "f8bdf023fd22763a7e559206842eac3caa5ad0ceee37d7095cb1f33d538b850a",
+      "file": "NT/MetricGeometry/SparseBranches/SpliceLaws.lean",
+      "note_lines": [
+        46
+      ]
+    },
+    "Witness/SquareStar.lean": {
+      "archive_sha256": "cc495a2308d8bd66b1fdf96eb1193f524bb2a738979a62e99d4369e1811e961e",
+      "file": "NT/MetricGeometry/SparseBranches/SquareStar.lean",
+      "note_lines": [
+        28
+      ]
+    },
+    "Witness/TangentCutoffs.lean": {
+      "archive_sha256": "98b2867acdd4c067e737d30d8ad5e8286e1b06b7d7165d69de67ef781b4f076d",
+      "file": "NT/MetricGeometry/SparseBranches/TangentCutoffs.lean",
+      "note_lines": [
+        41
+      ]
+    },
+    "Witness/TangentMassPositive.lean": {
+      "archive_sha256": "ebffb9369f97b2ddc5eb0f3b36088c1222b2c7417937ed1667a549de1827be69",
+      "file": "NT/MetricGeometry/SparseBranches/TangentMassPositive.lean",
+      "note_lines": [
+        43
+      ]
+    },
+    "Witness/TangentMeasure.lean": {
+      "archive_sha256": "c6ada1d4475d926ad02d200510d3ba95dc6abc9ff60c57dcdd8eb9de26f229ed",
+      "file": "NT/MetricGeometry/SparseBranches/TangentMeasure.lean",
+      "note_lines": [
+        42
+      ]
+    },
+    "Witness/TowerDoubling.lean": {
+      "archive_sha256": "9e6cab49eee1f8dd32b306f9d485d1f5e7d3dacb73b6de96db54aea00203ba73",
+      "file": "NT/MetricGeometry/SparseBranches/TowerDoubling.lean",
+      "note_lines": [
+        33
+      ]
+    },
+    "Witness/TowerGeodesic.lean": {
+      "archive_sha256": "1d4c06aaf0d28bf32b306db875ecf4fff0f3532193cb0e897c6f3e0d6ff32d56",
+      "file": "NT/MetricGeometry/SparseBranches/TowerGeodesic.lean",
+      "note_lines": [
+        32
+      ]
+    },
+    "Witness/TowerGeometry.lean": {
+      "archive_sha256": "39b13c66c93aed7ccb107dea3ad87e39f39491fe1468f99762f4e93ca734f304",
+      "file": "NT/MetricGeometry/SparseBranches/TowerGeometry.lean",
+      "note_lines": [
+        25
+      ]
+    },
+    "Witness/UpperGradient.lean": {
+      "archive_sha256": "f949b7b6081190a337399c8bc12c935fb0dea3488f98f444d1089172cb812cb1",
+      "file": "NT/MetricGeometry/SparseBranches/UpperGradient.lean",
+      "note_lines": [
+        45
+      ]
+    },
+    "Witness/WindowGradient.lean": {
+      "archive_sha256": "329e167ab3df8d02d8e12ee911f3e43477a19a5cbf3ed7fad3d408adc03b258b",
+      "file": "NT/MetricGeometry/SparseBranches/WindowGradient.lean",
+      "note_lines": [
+        46
+      ]
+    },
+    "Witness.lean": {
+      "archive_sha256": "6d6a59f0a9891a71da4fe92968918e45974b88f31b5c017eafc4062c58f49665",
+      "file": "NT/MetricGeometry/SparseBranches.lean"
+    }
+  }
+}

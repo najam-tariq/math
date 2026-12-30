@@ -1,0 +1,64 @@
+{
+  "number": "026",
+  "title": "Targeted and random deletion reverse network robustness rankings",
+  "source": "source/main.tex",
+  "pdf": "../paper.pdf",
+  "source_sha256": "ca90a0b6bd529c1e9c809d400cf850a4ac4cd3df0bf13c3696adebfaef2a228f",
+  "pdf_sha256": "00733057c26654bc0cb2b8ae45a5e96a327a4c7beff91229c7c89dec99d7010e",
+  "compiler": "Tectonic 0.17.0",
+  "source_reference": "https://pdodds.w3.uvm.edu/research/papers/others/2003/newman2003e.pdf#page=11",
+  "locator": "§III C, 026126-10, and §IV, 026126-11; comparison based on degree before removal as in reference note 68; general family from eqs. (35)–(36)",
+  "evidence": [
+    {
+      "file": "20261205-ten-distinct-papers-newman-mixing-disproof.md",
+      "sha256": "f9d013d84091d42ed7b9d2ba52f198c7b4960823bc2d7cc800ae264cb3fc0cae"
+    },
+    {
+      "file": "20261205-ten-distinct-papers-newman-mixing-admission.md",
+      "sha256": "0339a2a680dc6e70b01586331789ba6676612183fd47375624cdd7e487223ad6"
+    },
+    {
+      "file": "20261205-ten-distinct-papers-newman-mixing-prior-art.md",
+      "sha256": "d41faf96123dbc8244eac1b19d49571ba9835f0b6bab316a2cd7c6451b33e257"
+    }
+  ],
+  "pages": 3,
+  "archive_source_sha256": "9e3655d55804e4b97dd641a7c4f6c4b66ed29454d89f153420ba6dd80cd85499",
+  "archive_pdf_sha256": "f5c95f697d276b4390d618a45bb90bb61d065277a341d6332c60a6abe5a06f5c",
+  "proof_summary": {
+    "source": "../../../reasoning_traces/deletion-order.tex",
+    "source_sha256": "37068011affab261265f8e9c99f0367ac3bc095ae015f4dc03026492cd64ceb2",
+    "pdf": "../../../reasoning_traces/deletion-order.pdf",
+    "pdf_sha256": "97d4b85464d8b7f3a78b42fcd83d9213b695157aa65795edb1daead5bcc3dd3f",
+    "research_record": "../evidence/20261205-ten-distinct-papers-newman-mixing-disproof.md",
+    "declaration": "Newman.Pairing.sampled_exact_reversal"
+  },
+  "proof_sources": {
+    "file": "proof-sources.json",
+    "sha256": "70dcdf5513a2a92ec264abeeac2a85b9d12fa110e8cc4ab83537f651a79c8940",
+    "count": 127
+  },
+  "authors": [
+    "Najam Tariq"
+  ],
+  "subject": "Network science",
+  "abstract": "Two networks with the same degree distribution can have opposite robustness rankings under targeted and uniform deletion. In an explicit assortativity family, the assortative ensemble withstands more removal by initial degree but less uniform removal. Exact branching comparisons give strict survival and extinction regimes. The finite graph analysis transfers them to the specified matching and simple-graph laws.",
+  "question": "If an assortative network is more robust under targeted deletion, must it also be more robust to uniform deletion?",
+  "outcome": "Targeted and uniform deletion can reverse the robustness ranking.",
+  "result_type": "Counterexample",
+  "source_name": "Mark Newman (2003), Sections III C and IV",
+  "citations": {
+    "citation.bib": "dea9cc4c286d498c993e96b9a2f49e419df7365c6d6f71599bde66d542a8b6df",
+    "citation.ris": "fb268af9df0450583793d834427394932a3bf925594895f40bd68676bd4d8144"
+  },
+  "proof_date": "2026-12-05",
+  "date_record": {
+    "date": "2026-12-05",
+    "basis": "recorded proof edit",
+    "source": "../evidence/20261205-ten-distinct-papers-newman-mixing-disproof.md",
+    "note": "Dated proof manuscript.",
+    "record_timestamp": "2026-12-05T02:52:31-08:00",
+    "scope": "Historical record of the argument, not a publication date or an independent timestamp certification."
+  },
+  "coverage": "full-result"
+}

@@ -1,0 +1,89 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\usepackage{longtable,booktabs,array,calc}
+\usepackage{graphicx,fvextra}
+\usepackage{xurl}
+\newsavebox{\ArchiveBox}
+\newcommand{\ArchiveFit}[1]{%
+  \sbox{\ArchiveBox}{$\displaystyle #1$}%
+  \ifdim\wd\ArchiveBox>\linewidth
+    \resizebox{0.98\linewidth}{!}{\usebox{\ArchiveBox}}%
+  \else\usebox{\ArchiveBox}\fi}
+\providecommand{\passthrough}[1]{#1}
+\makeatletter
+\providecommand*\pandocbounded[1]{#1}
+\makeatother
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\hypersetup{unicode=true,
+  pdftitle={Total domination and path covers: a counterexample to Graffiti.pc 247},
+  pdfauthor={Najam Tariq},
+  pdfsubject={Total domination number 5 is less than twice the path-cover number 3.},
+  pdfkeywords={Graph theory, mathematics, Lean 4}}
+\title{Total domination and path covers: a counterexample to Graffiti.pc 247}
+\author{Najam Tariq}
+\date{December 3, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+A connected regular graph can have total domination number less than twice its
+path-cover number. We join four almost complete graphs to a common hub,
+obtaining an eight-regular graph on 37 vertices. Direct domination estimates
+give total domination number five, while removing the hub and joining
+Hamiltonian paths gives path-cover number three. The argument extends to a
+family with a variable number of blocks.
+\end{abstract}
+
+\paragraph{Question.}
+Is the total domination number of every connected regular graph at least twice its path-cover number?
+
+\section{A family with one cut vertex}
+
+Write $\gamma_t(G)$ for the least size of a set whose open neighborhoods
+cover every vertex, including the vertices in the set. Write $p(G)$
+for the smallest number of disjoint paths covering the vertices. The
+paths need not be induced. Graffiti.pc 247 predicts
+$\gamma_t(G)\geq2p(G)$ for connected regular graphs.
+
+Fix $c\geq4$. From each of $c$ disjoint copies of $K_{2c+1}$ remove
+one edge $a_i b_i$. Join both exposed vertices of every copy to a new
+vertex $z$. The resulting graph has $c(2c+1)+1$ vertices. The new hub
+has degree $2c$, and every endpoint of a deleted edge has regained its
+lost neighbor. The graph is connected and $2c$-regular.
+
+\paragraph{Total domination.}
+The set consisting of $z$ and the $c$ vertices $a_i$ totally dominates
+the graph. The hub and the chosen endpoints cover each other, every
+$b_i$ is adjacent to $z$, and each remaining vertex sees $a_i$ in its
+own block. Conversely, if the hub is selected, the internal vertices
+of each block still require at least one selection in that block.
+Without the hub, each block needs two selections because no vertex
+can cover itself. Thus $\gamma_t(G)=c+1$.
+
+\paragraph{Path cover.}
+Removing $z$ leaves $c$ components. Its deletion can increase the
+number of paths in a cover by at most one, giving $p(G)\geq c-1$.
+Every block has a Hamiltonian path from $a_i$ to $b_i$: put all
+its other vertices between these two endpoints in any order.
+Join two of these paths through $z$ and keep the others. Hence
+\[
+ p(G)=c-1,\qquad \gamma_t(G)=c+1<2(c-1).
+\]
+In particular $c=4$ gives the claimed graph on 37 vertices with total
+domination number five and path-cover number three.
+
+\paragraph{Source.} \href{https://www.uhd.edu/documents/academics/sciences/total-dom-2007.pdf}{DeLaViña (2007), Graffiti.pc 247}.
+\href{../../reasoning_traces/total-domination.pdf}{One-page proof summary.}
+
+\end{document}

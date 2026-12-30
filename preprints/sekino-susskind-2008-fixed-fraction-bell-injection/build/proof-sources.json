@@ -1,0 +1,57 @@
+{
+  "number": "051",
+  "declaration": "FixedFractionBell.fixed_fraction_does_not_control_subhalf",
+  "toolchain": "leanprover/lean4:v4.29.1",
+  "archive_build_sha256": "e48c8f9e2ff791812fd308a00314f88d87c6262d80a806ecbb3a2a84faa31a07",
+  "archive_statement_note_sha256": "3308ae34ea64acf1a978fc8492f4834845931a7788940cdddccf815aa73b6de7",
+  "archive_exit_code": 0,
+  "archive_markers": {
+    "sorry": 0,
+    "admit": 0,
+    "Admitted": 0,
+    "axiom_declarations": 0
+  },
+  "source_root": "../../../lean",
+  "current_receipt": "build-receipt.json",
+  "sources": {
+    "Witness/BellMatrices.lean": {
+      "archive_sha256": "7503b93232a48d5a3a7ff2a23fa8e3788f92596ef804c64d22c71f229e536a9b",
+      "file": "NT/QuantumInformation/BellFraction/BellMatrices.lean",
+      "note_lines": [
+        8
+      ]
+    },
+    "Witness/BiasedBath.lean": {
+      "archive_sha256": "5a25c868285c31a235fa5882fee7899147ed9c95eddc84503ed0b26273de7f62",
+      "file": "NT/QuantumInformation/BellFraction/BiasedBath.lean",
+      "note_lines": [
+        9
+      ]
+    },
+    "Witness/CutScope.lean": {
+      "archive_sha256": "7416933e5ed97ba1497576465343b657a08a1d2b724debea3324d13bfe16d89e",
+      "file": "NT/QuantumInformation/BellFraction/CutScope.lean",
+      "note_lines": [
+        7
+      ]
+    },
+    "Witness/SustainedWindow.lean": {
+      "archive_sha256": "3ffbc7522f97a272484b5e710988287de8b5268cdc9c75c05d5efd0903430393",
+      "file": "NT/QuantumInformation/BellFraction/SustainedWindow.lean",
+      "note_lines": [
+        11
+      ]
+    },
+    "Witness/ThermalComparison.lean": {
+      "archive_sha256": "435475347aa8e469ee7d5fd97b063047e46ed737f06a17e57373ad60d0e4652f",
+      "file": "NT/QuantumInformation/BellFraction/ThermalComparison.lean",
+      "note_lines": [
+        10
+      ]
+    },
+    "Witness.lean": {
+      "archive_sha256": "e1a27095b1e7f248919822a00cc712e01bfd913b45034acc213072e29b32e4ac",
+      "file": "NT/QuantumInformation/BellFraction.lean"
+    }
+  }
+}

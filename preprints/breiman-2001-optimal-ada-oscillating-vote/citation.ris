@@ -1,0 +1,9 @@
+TY  - UNPB
+AU  - Tariq, Najam
+TI  - A nonconvergent AdaBoost vote with weight-dependent tie breaking
+PY  - 2026
+DA  - 2026/12/05
+AB  - We construct a deterministic, weight-dependent rule for breaking ties among exact minimizers of the weighted training error in AdaBoost. With a uniform start on 64 points and twelve fixed stumps, the normalized vote has subsequential limits of one third and two thirds. A polynomial statistic of the empirical weight distribution also fails to converge. The construction does not address fixed tie orders or unique minimizers.
+KW  - Statistics and learning
+N1  - Manuscript 030 in najam-tariq/math
+ER  -

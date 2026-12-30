@@ -1,0 +1,14 @@
+{
+  "challenge_module": "ComparatorChallenges.Quasifuchsian",
+  "solution_module": "NT.GeometryAndTopology.Quasifuchsian.Homology",
+  "theorem_names": [
+    "FGProduct.not_Fock_Goncharov_7_14"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

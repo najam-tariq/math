@@ -1,0 +1,47 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\hypersetup{unicode=true,
+  pdftitle={Proof summary: Nonreal roots after composition in Fisk’s Conjecture 10.100},
+  pdfsubject={The second coefficient can have nonreal roots.},
+  pdfkeywords={Polynomial theory, mathematics, Lean 4}}
+\title{A coefficient with negative discriminant}
+\author{}
+\date{Proof summary for manuscript 008}
+\begin{document}
+\maketitle
+
+The input is a product of three real affine forms. Whatever real values
+are assigned to three of the variables, the remaining variable has
+positive slope in each factor. Thus every required slice is real-rooted.
+The top homogeneous part also has positive coefficients throughout.
+
+\paragraph{Keeping the second coefficient.}
+Substitute $(1+y)^2,1+y,1+y$ in the last three slots. These substitutions
+have only the negative root $-1$. With $t=10x+12$ the product becomes
+\[
+ (t+200+22y+10y^2)(t+13y+y^2)^2.
+\]
+The first three coefficients of the square are $t^2$, $26t$, and
+$169+2t$. The coefficient of $y^2$ in the product is consequently
+\[
+ 12t^2+1141t+33800.
+\]
+Its discriminant is $-320519$. The real affine change between $t$ and
+$x$ preserves nonreal roots. This single coefficient violates the
+required conclusion already in the one-variable case.
+
+\medskip
+\noindent\emph{Source.} \href{../preprints/fisk-2008-composition-10-100/paper.pdf}{Nonreal roots after composition in Fisk’s Conjecture 10.100}.
+\end{document}

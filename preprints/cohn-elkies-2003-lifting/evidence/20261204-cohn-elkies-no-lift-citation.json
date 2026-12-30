@@ -1,0 +1,22 @@
+{
+  "verified_date": "2026-12-04",
+  "title": "New upper bounds on sphere packings I",
+  "authors": ["Henry Cohn", "Noam Elkies"],
+  "publication": "Annals of Mathematics 157(2), 689–714 (2003), peer-reviewed original journal research",
+  "doi": "10.4007/annals.2003.157.689",
+  "publisher": "https://annals.math.princeton.edu/2003/157-2/p09",
+  "publisher_guidelines": "https://annals.math.princeton.edu/submission-guidelines",
+  "publisher_printed_page": 706,
+  "publisher_version_of_record": "https://annals.math.princeton.edu/wp-content/uploads/annals-v157-n2-p09.pdf#page=18",
+  "conjecture_label": "Conjecture 7.2",
+  "exact_refuted_clause": "for each optimal g from Proposition 7.1, there exists an optimal f from Theorem 3.2 such that g = f̂ − f.",
+  "scope": "Refutes the second clause through a dimension-one optimal radial admissible g. The first clause, equality of the optimal radii, holds in dimension one.",
+  "citation_index": "Google Scholar",
+  "work_id": "8O8MQEUAAAAJ:9yKSN-GCB0IC",
+  "citations": 580,
+  "work_record": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=8O8MQEUAAAAJ&citation_for_view=8O8MQEUAAAAJ:9yKSN-GCB0IC",
+  "author_profile_verified": "https://scholar.google.com/citations?user=8O8MQEUAAAAJ&hl=en&pagesize=100",
+  "displayed_work_cited_by": "https://scholar.google.com/scholar?oi=bibs&hl=en&oe=ASCII&cites=10496320813162879314,15832530902126770548",
+  "citation_match": "A single live journal row showed 580, matching both authors, exact title, journal, volume, year and page range. The cited-by link is the one supplied by that row. No other work, version, row or index was added to the displayed count.",
+  "admitted_before_witness_in": "20261204-cohn-elkies-one-dimensional-lifts.md"
+}

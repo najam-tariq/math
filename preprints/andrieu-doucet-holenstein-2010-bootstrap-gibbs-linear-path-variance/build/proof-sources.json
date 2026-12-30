@@ -1,0 +1,168 @@
+{
+  "number": "036",
+  "declaration": "ParticleGibbs.documented_particle_results",
+  "toolchain": "leanprover/lean4:v4.29.1",
+  "archive_build_sha256": "5bfeaf0fc1b67253b723d2f9c80a9fc34d0608acca6520b7ca59209e072e59ac",
+  "archive_statement_note_sha256": "ff37e10926ba360eae8c9ab83ff6d945a264ba0f4b86e51215147d80e0d3d161",
+  "archive_exit_code": 0,
+  "archive_markers": {
+    "sorry": 0,
+    "admit": 0,
+    "Admitted": 0,
+    "axiom_declarations": 0
+  },
+  "source_root": "../../../lean",
+  "current_receipt": "build-receipt.json",
+  "sources": {
+    "Witness/AsymCore.lean": {
+      "archive_sha256": "bcc45a9476fad75dfd17533b3e87b9e32a4024dce0d9720223b7bd6f08943784",
+      "file": "NT/StatisticsAndLearning/GibbsFilter/AsymCore.lean",
+      "note_lines": [
+        9
+      ]
+    },
+    "Witness/Compare.lean": {
+      "archive_sha256": "fea9a04d6457fe4002a5d81cec1e3845aabfb0d02ebf1043fba5b055cdb45435",
+      "file": "NT/StatisticsAndLearning/GibbsFilter/Compare.lean",
+      "note_lines": [
+        9
+      ]
+    },
+    "Witness/Covariance.lean": {
+      "archive_sha256": "4d399084b784cdbc217d0ea8ca5a1b5cd0587460c44c1405d1ffc2016421c068",
+      "file": "NT/StatisticsAndLearning/GibbsFilter/Covariance.lean"
+    },
+    "Witness/DataAverage.lean": {
+      "archive_sha256": "5fc88133f383d908d42444486ebfd90100c0ce2b1d99e1c84c2deacb06a03eeb",
+      "file": "NT/StatisticsAndLearning/GibbsFilter/DataAverage.lean",
+      "note_lines": [
+        11
+      ]
+    },
+    "Witness/DataLaw.lean": {
+      "archive_sha256": "ae26bef6760b8c524ff7bbbe7c918c22548f6c439e25937cd18de00e35b568dc",
+      "file": "NT/StatisticsAndLearning/GibbsFilter/DataLaw.lean",
+      "note_lines": [
+        11
+      ]
+    },
+    "Witness/FilterFourth.lean": {
+      "archive_sha256": "4fd6962f3cbc0373bbfe382667be7da50ca387cd5bf1bb865b46a67cedb361df",
+      "file": "NT/StatisticsAndLearning/GibbsFilter/FilterFourth.lean",
+      "note_lines": [
+        9
+      ]
+    },
+    "Witness/Finite.lean": {
+      "archive_sha256": "c0d3b4e0cba24be1b414a30bd8677c1f58a5996a22aa32f248604d59523bf8e3",
+      "file": "NT/StatisticsAndLearning/GibbsFilter/Finite.lean"
+    },
+    "Witness/Fourth.lean": {
+      "archive_sha256": "4428ae7d2ce2978235678febed81b7898aa0d1b4a47a849a30852e47a4f9a714",
+      "file": "NT/StatisticsAndLearning/GibbsFilter/Fourth.lean"
+    },
+    "Witness/Future.lean": {
+      "archive_sha256": "b46c68099d5212df56cc1026e74474f2362cd4911bef7e686921265352ba5e83",
+      "file": "NT/StatisticsAndLearning/GibbsFilter/Future.lean",
+      "note_lines": [
+        10
+      ]
+    },
+    "Witness/Joint.lean": {
+      "archive_sha256": "18e4f885c20a372eef63c6b2e7ff7b283c640593217aae8895e3650baec991a1",
+      "file": "NT/StatisticsAndLearning/GibbsFilter/Joint.lean",
+      "note_lines": [
+        8,
+        13
+      ]
+    },
+    "Witness/JointLimit.lean": {
+      "archive_sha256": "030efdb3e9851a01964840397592cf30ee22d4fd8bbab635969bdc04640b98bf",
+      "file": "NT/StatisticsAndLearning/GibbsFilter/JointLimit.lean",
+      "note_lines": [
+        9
+      ]
+    },
+    "Witness/Lower.lean": {
+      "archive_sha256": "d6e4e5703b1c87e18417013c3728b99b734a940a1990a6c345777cc26da07787",
+      "file": "NT/StatisticsAndLearning/GibbsFilter/Lower.lean",
+      "note_lines": [
+        10
+      ]
+    },
+    "Witness/Main.lean": {
+      "archive_sha256": "6e0966a7222e7de4f7ecc2ab14114d8b7329193c8113944dc4644df80ad0e102",
+      "file": "NT/StatisticsAndLearning/GibbsFilter/Main.lean",
+      "note_lines": [
+        10
+      ]
+    },
+    "Witness/Model.lean": {
+      "archive_sha256": "0e189685bae8d274a5b24e8bc5ae86e5ae280e3c9f0d594003ca92a3929ab36c",
+      "file": "NT/StatisticsAndLearning/GibbsFilter/Model.lean",
+      "note_lines": [
+        7
+      ]
+    },
+    "Witness/Normalized.lean": {
+      "archive_sha256": "bc1e59f74dd59cd93e78d19937d9be655c297d6325f8580647e265ddd8f79707",
+      "file": "NT/StatisticsAndLearning/GibbsFilter/Normalized.lean",
+      "note_lines": [
+        13
+      ]
+    },
+    "Witness/Odds.lean": {
+      "archive_sha256": "fa5f8bda709a90d0ca74b88ed3a9c46c2958f1ba252d5f88672ba5cb0ecb366e",
+      "file": "NT/StatisticsAndLearning/GibbsFilter/Odds.lean",
+      "note_lines": [
+        7
+      ]
+    },
+    "Witness/Parameter.lean": {
+      "archive_sha256": "2830de3561b4e0c85b8fc26a0425a7fa02d842993a3e2cbbcc855e6dfbf64d5e",
+      "file": "NT/StatisticsAndLearning/GibbsFilter/Parameter.lean",
+      "note_lines": [
+        12
+      ]
+    },
+    "Witness/PathFilter.lean": {
+      "archive_sha256": "9fca38fbb2ece5394ca03aca47c359749d3fcd94d2852182b7081e1087a9e64a",
+      "file": "NT/StatisticsAndLearning/GibbsFilter/PathFilter.lean",
+      "note_lines": [
+        8
+      ]
+    },
+    "Witness/Readings.lean": {
+      "archive_sha256": "01d59cdc3bdce505328b00d08a022a6eccbc040a0e2ca65c966e9daba75283e1",
+      "file": "NT/StatisticsAndLearning/GibbsFilter/Readings.lean",
+      "note_lines": [
+        10
+      ]
+    },
+    "Witness/Stage.lean": {
+      "archive_sha256": "a7a8807040261bcceb65a3eb03bd3f282e51a3511291bc9ab7026464015085a3",
+      "file": "NT/StatisticsAndLearning/GibbsFilter/Stage.lean",
+      "note_lines": [
+        8
+      ]
+    },
+    "Witness/Symmetry.lean": {
+      "archive_sha256": "2f8cf66d89f15c5817f04b8a4be7aeb33acb05610643e6940eef420aaf0d5d1e",
+      "file": "NT/StatisticsAndLearning/GibbsFilter/Symmetry.lean",
+      "note_lines": [
+        10
+      ]
+    },
+    "Witness/Upper.lean": {
+      "archive_sha256": "18120dcf97967c4d60dd0b3dd30540bf79231e1ae6ff845ceac177bb52e02332",
+      "file": "NT/StatisticsAndLearning/GibbsFilter/Upper.lean",
+      "note_lines": [
+        10
+      ]
+    },
+    "Witness.lean": {
+      "archive_sha256": "39274fefe6295144076fbc6f2a3544ef2eb050d204b3497b32b283d27d68597a",
+      "file": "NT/StatisticsAndLearning/GibbsFilter.lean"
+    }
+  }
+}

@@ -1,0 +1,1927 @@
+{
+  "001": {
+    "family": "001",
+    "subject": "Multilinear algebra",
+    "title": "Coplanar real H-eigenvectors of symmetric tensors: Qi’s Conjecture 5",
+    "proof": "NT/MultilinearAlgebra/RealEigenvectors/Conclusion.lean",
+    "line": 215,
+    "main": "Qi.RealConstruction.conjecture5_false",
+    "scope": "Refutation of Qi’s printed real H-eigenvector span conjecture by the exact archived tensor family. For every sufficiently large even order its entries are algebraic over ℚ and its three punctured real H-eigenvector lines span the specified two-dimensional plane. The Fermat approximation, uniform compact C² convergence, exact correction, and global exclusion are kernel-checked.",
+    "coverage": "full-result",
+    "article": "../preprints/qi-2005-real-h-eigenvectors/paper.pdf",
+    "module": "NT.MultilinearAlgebra.RealEigenvectors",
+    "toolchain": "leanprover/lean4:v4.29.1",
+    "reference": "ComparatorChallenges/RealEigenvectors.lean",
+    "reference_hash": "5c61ae25475780976bbd55fbadf7a131bef2717d91ed7a8e963ef6db46aa822a",
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "outcome": "Three real H-eigenlines can be coplanar and exhaust the possibilities.",
+    "result_type": "Counterexample",
+    "proof_date": "2026-12-04"
+  },
+  "002": {
+    "family": "002",
+    "subject": "Representation theory",
+    "title": "A symplectic counterexample to Knutson–Tao saturation",
+    "proof": "NT/RepresentationTheory/SymplecticSaturation/Main.lean",
+    "line": 64,
+    "main": "KTSymplectic.not_source_saturation",
+    "scope": "The rank-four counterexample to Knutson–Tao §7 meets the semisimple-centralizer condition and has invariant dimensions zero and one at scales one and two. Lean verifies the complex matrix centralizer argument, the partition cardinality, both exact signed sums, and the negation of the printed implication from explicitly stated classical representation theory inputs. The Weyl and Kostant formulas, complete reducibility and the highest-weight identification with invariant dimensions are imported as mathematical results, not re-proved in Lean.",
+    "coverage": "conditional",
+    "article": "../preprints/knutson-tao-1999-symplectic-saturation/paper.pdf",
+    "module": "NT.RepresentationTheory.SymplecticSaturation",
+    "toolchain": "leanprover/lean4:v4.29.1",
+    "reference": "ComparatorChallenges/SymplecticSaturation.lean",
+    "reference_hash": "bde5e81326f0981b778749c42266d5740b2658b98b1442ad8d71fb4efe744a6a",
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "outcome": "Doubling the weights changes the invariant dimension from zero to one.",
+    "result_type": "Counterexample",
+    "proof_date": "2026-12-04",
+    "external_hypotheses": "The semisimple centralizer criterion and the highest-weight multiplicity model, including the Weyl and Kostant formulas and complete reducibility."
+  },
+  "003": {
+    "family": "003",
+    "subject": "Geometry",
+    "title": "Vanishing rank-two entropy at fixed volume in Gromov’s conjecture",
+    "proof": "NT/Geometry/RankTwoEntropy/Entropy.lean",
+    "line": 257,
+    "main": "GromovEntropy.gromov_1983_rank_two_false",
+    "scope": "Gromov's positive volume-normalized rank-two entropy lower bound fails for the degree-one identity maps from rescaled metrics on a fixed product of closed hyperbolic manifolds of dimensions two and three. Lean checks all rank-two subgroups, stationarity concentration, orbit packing, the geometric-image count and the entropy upper bound C/j at constant ambient volume. The classical hyperbolic and covering-space identifications are the explicit geometric inputs.",
+    "coverage": "conditional",
+    "article": "../preprints/gromov-1983-rank-two-entropy/paper.pdf",
+    "module": "NT.Geometry.RankTwoEntropy",
+    "toolchain": "leanprover/lean4:v4.29.1",
+    "reference": "ComparatorChallenges/RankTwoEntropy.lean",
+    "reference_hash": "d09e3bd967a1d0fa248d1c18563bedde0c76431be439133090ecf883f40874d3",
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "outcome": "Rank-two entropy can tend to zero at fixed volume.",
+    "result_type": "Counterexample",
+    "proof_date": "2026-12-04",
+    "context_lines": [
+      13
+    ],
+    "external_hypotheses": "The hyperbolic factor data and product model, including the covering, first-variation, volume and geodesic-count identifications."
+  },
+  "004": {
+    "family": "004",
+    "subject": "Geometry",
+    "title": "Local density can exceed visual length in hyperbolic three-space",
+    "proof": "NT/Geometry/VisualDensity/Result.lean",
+    "line": 105,
+    "main": "GromovVisual.gromov_1983_local_visual_density_false",
+    "scope": "Gromov's §8.3 expectation that (8.1) holds for every spanning minimal variety fails in H³. At a transverse crossing of an explicit spherical catenoid and its reflection, the closed union with a plane has local density two and normalized visual length below two. Lean checks the cutoff point, density addition, visual projection and the homological spanning argument from stated classical surface and measure facts.",
+    "coverage": "conditional",
+    "article": "../preprints/gromov-1983-visual-density/paper.pdf",
+    "module": "NT.Geometry.VisualDensity",
+    "toolchain": "leanprover/lean4:v4.29.1",
+    "reference": "ComparatorChallenges/VisualDensity.lean",
+    "reference_hash": "532bd1fe04511a694ab1b8b1cc08a159bb162a5680aa8ed416bbe70449e1b466",
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "outcome": "Local density can exceed the normalized visual length.",
+    "result_type": "Counterexample",
+    "proof_date": "2026-12-04",
+    "external_hypotheses": "The surface and area properties of the hyperbolic model and a homotopy-invariant homology functor vanishing on a point."
+  },
+  "005": {
+    "family": "005",
+    "subject": "Graph algorithms",
+    "title": "Weighted clique sparsifiers below the fixed-degree Ramanujan ratio",
+    "proof": "NT/GraphAlgorithms/FixedDegree/Tower.lean",
+    "line": 169,
+    "main": "FixedDegree.fixed_degree_false",
+    "scope": "The exact fixed-degree hypothesis fails at ordinary average degree 6000/2999. Lean proves the unbounded cubic tower by two-sheet lifts from the published degree-three good-signing theorem of Marcus–Spielman–Srivastava, then checks the connected positive-weight subdivisions and a uniform clique approximation factor 35,792,000 below the conjectured ratio. No unbounded graph family is assumed as input.",
+    "coverage": "conditional",
+    "article": "../preprints/batson-spielman-srivastava-2009-fixed-degree/paper.pdf",
+    "module": "NT.GraphAlgorithms.FixedDegree",
+    "toolchain": "leanprover/lean4:v4.29.1",
+    "reference": "ComparatorChallenges/FixedDegree.lean",
+    "reference_hash": "33a87943dffc58a6bc966010262064c348b177acbbb7cd358646d70e61b97ce9",
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "outcome": "Weighted subdivisions beat the proposed fixed-degree ratio.",
+    "result_type": "Counterexample",
+    "proof_date": "2026-12-04",
+    "external_hypotheses": "The Marcus–Spielman–Srivastava good-signing theorem for finite connected cubic graphs."
+  },
+  "006": {
+    "family": "006",
+    "subject": "Geometry",
+    "title": "Failure of asymptotic area minimization in hyperbolic three-space",
+    "proof": "NT/Geometry/AsymptoticArea/Result.lean",
+    "line": 141,
+    "main": "GromovArea.gromov_1983_asymptotic_minimization_false",
+    "scope": "Gromov’s §8.3 expectation on p. 110 fails: a closed smooth spanning minimal two-variety in H³ satisfies the growth condition (1), but the area ratio to an exact-boundary competitor tends to three, refuting (2). Lean checks the equal openings, disjointness, cutoff uniqueness, exact six circles, annulus containment and area limits from stated classical geometric inputs.",
+    "coverage": "conditional",
+    "article": "../preprints/gromov-1983-asymptotic-area/paper.pdf",
+    "module": "NT.Geometry.AsymptoticArea",
+    "toolchain": "leanprover/lean4:v4.29.1",
+    "reference": "ComparatorChallenges/AsymptoticArea.lean",
+    "reference_hash": "30b57950414981f2a83e404e2f6c8ab7e06c4ae2162aa40b57874f34ad8338d0",
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "outcome": "A competitor with the same boundary costs a third of the area in the limit.",
+    "result_type": "Counterexample",
+    "proof_date": "2026-12-04",
+    "external_hypotheses": "The classical geometric input for the hyperbolic catenoids, including minimality, boundary behavior and area formulas."
+  },
+  "007": {
+    "family": "007",
+    "subject": "Multilinear algebra",
+    "title": "A real cubic with only two complex eigenlines: Qi’s Conjecture 4",
+    "proof": "NT/MultilinearAlgebra/ComplexEigenvectors.lean",
+    "line": 170,
+    "main": "Qi.ComplexCubic.conjecture4_false",
+    "scope": "Refutation of Qi Conjecture 4 under its printed unrestricted order assumption. The exact real symmetric cubic has exactly two projective complex eigenvector directions under Eq. (2), at eigenvalues i and −i; the two lines are independent and span the plane u=v.",
+    "coverage": "full-result",
+    "article": "../preprints/qi-2005-complex-eigenvectors/paper.pdf",
+    "module": "NT.MultilinearAlgebra.ComplexEigenvectors",
+    "toolchain": "leanprover/lean4:v4.29.1",
+    "reference": "ComparatorChallenges/ComplexEigenvectors.lean",
+    "reference_hash": "655a58082dc2fe9262c53f61bc0b478be15a30d1f625bf98155eda8686d5abb2",
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "outcome": "A real cubic has only two complex eigenlines in three dimensions.",
+    "result_type": "Counterexample",
+    "proof_date": "2026-12-04"
+  },
+  "008": {
+    "family": "008",
+    "subject": "Polynomial theory",
+    "title": "Nonreal roots after composition in Fisk’s Conjecture 10.100",
+    "proof": "NT/PolynomialTheory/PolynomialComposition.lean",
+    "line": 198,
+    "main": "FiskComposition.fisk_conjecture_10_100_one_part_one_false",
+    "scope": "Complete disproof of Fisk 10.100 part (1) by its d=1 instance, including input-class membership, the analytic composition expansion, and exclusion of the coefficient from the polynomial closure.",
+    "coverage": "full-result",
+    "article": "../preprints/fisk-2008-composition-10-100/paper.pdf",
+    "module": "NT.PolynomialTheory.PolynomialComposition",
+    "toolchain": "leanprover/lean4:v4.29.1",
+    "reference": "ComparatorChallenges/PolynomialComposition.lean",
+    "reference_hash": "3e7fdde757fb554651d3aaa9cffb9272431609758c22e2f76694b2abe8cd06d4",
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "outcome": "The second coefficient can have nonreal roots.",
+    "result_type": "Counterexample",
+    "proof_date": "2026-12-04"
+  },
+  "009": {
+    "family": "009",
+    "subject": "Polynomial theory",
+    "title": "An exterior zero in Fisk’s unit-disk nonvanishing conjecture",
+    "proof": "NT/PolynomialTheory/ExteriorDisks.lean",
+    "line": 70,
+    "main": "FiskExteriorDisk.fisk_conjecture_19_75_false",
+    "scope": "Complete nonvanishing disproof with a strictly increasing positive coefficient sequence, the original polynomial, and a zero strictly outside the closed disk in both coordinates.",
+    "coverage": "full-result",
+    "article": "../preprints/fisk-2008-exterior-disk-19-75/paper.pdf",
+    "module": "NT.PolynomialTheory.ExteriorDisks",
+    "toolchain": "leanprover/lean4:v4.29.1",
+    "reference": "ComparatorChallenges/ExteriorDisks.lean",
+    "reference_hash": "924913f2a98c59a18388cbdc803ba14343c7791665cd4137683c80a7aa500716",
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "outcome": "A zero can lie strictly outside both unit disks.",
+    "result_type": "Counterexample",
+    "proof_date": "2026-12-04"
+  },
+  "010": {
+    "family": "010",
+    "subject": "Polynomial theory",
+    "title": "A Bézout matrix entry that fails Hurwitz stability",
+    "proof": "NT/PolynomialTheory/Bezout.lean",
+    "line": 29,
+    "main": "FiskBezout.question210_false",
+    "scope": "Negative answer to Fisk v1 Question 210 / v2 Question 190. The formal bivariate inputs satisfy the real-slice and positivity conditions. Their unique Bézoutian has a constant entry with a strict right-half-plane zero, even though the joint upper-half-plane condition holds.",
+    "coverage": "full-result",
+    "article": "../preprints/fisk-2006-bezout/paper.pdf",
+    "module": "NT.PolynomialTheory.Bezout",
+    "toolchain": "leanprover/lean4:v4.29.1",
+    "reference": "ComparatorChallenges/Bezout.lean",
+    "reference_hash": "895e42eadc61fc72b37acef556a43799529d7c3c396c0b2a7d51204a4578755e",
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "outcome": "A Bézout entry can have a zero with positive real part.",
+    "result_type": "Counterexample",
+    "proof_date": "2026-12-04"
+  },
+  "011": {
+    "family": "011",
+    "subject": "Polynomial theory",
+    "title": "Determinantal order does not imply Loewner order",
+    "proof": "NT/PolynomialTheory/Loewner.lean",
+    "line": 122,
+    "main": "BBLLoewner.question41_false",
+    "scope": "Negative answer to Borcea–Brändén–Liggett Question 4.1. The two archived positive-definite matrices give distinct strongly Rayleigh determinant laws in the required order by one proper-position step, while the specified matrices fail the Loewner comparison.",
+    "coverage": "full-result",
+    "article": "../preprints/bbl-2009-loewner/paper.pdf",
+    "module": "NT.PolynomialTheory.Loewner",
+    "toolchain": "leanprover/lean4:v4.29.1",
+    "reference": "ComparatorChallenges/Loewner.lean",
+    "reference_hash": "96dce448ce5ea65055eae9b03dee324303db01fea5adc4d484ab91f778462f31",
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "outcome": "Determinantal comparison need not imply Loewner order.",
+    "result_type": "Counterexample",
+    "proof_date": "2026-12-04"
+  },
+  "012": {
+    "family": "012",
+    "subject": "Polynomial theory",
+    "title": "Positive definite matrix coefficients and a Hurwitz-unstable determinant",
+    "proof": "NT/PolynomialTheory/MatrixSum.lean",
+    "line": 92,
+    "main": "FiskMatrixSum.question213_false",
+    "scope": "Negative answer to Fisk v1 Question 213 / v2 Question 193. The standard polynomial determinant of two positive-definite, noncommuting matrices weighted by positive-coefficient real-rooted cubics has a zero of real part 1.",
+    "coverage": "full-result",
+    "article": "../preprints/fisk-2006-matrix-sum/paper.pdf",
+    "module": "NT.PolynomialTheory.MatrixSum",
+    "toolchain": "leanprover/lean4:v4.29.1",
+    "reference": "ComparatorChallenges/MatrixSum.lean",
+    "reference_hash": "302d02f70d13c3ef7166c90a59045066b4bf7f24254b80c2d2156554332a9336",
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "outcome": "The determinant can vanish in the right half-plane.",
+    "result_type": "Counterexample",
+    "proof_date": "2026-12-04"
+  },
+  "013": {
+    "family": "013",
+    "subject": "Random graphs",
+    "title": "A nonanalytic giant-component fraction above the percolation threshold",
+    "proof": "NT/RandomGraphs/Analyticity/Conclusion.lean",
+    "line": 46,
+    "main": "BJR.author_copy_counterexample",
+    "scope": "In this countable kernel, survival has positive probability at 3/4. At 1 the centered second difference quotient, with denominator equal to the square of the step, tends to positive infinity. This refutes the analyticity assertion in the authors’ version of Conjecture 15.6.",
+    "coverage": "full-result",
+    "article": "../preprints/bjr-2007-analyticity/paper.pdf",
+    "module": "NT.RandomGraphs.Analyticity",
+    "toolchain": "leanprover/lean4:v4.29.1",
+    "reference": "ComparatorChallenges/Analyticity.lean",
+    "reference_hash": "9448ad7fc5b2645bf9a7888dbe5770266fbed23a7cef04fbfa76385dcf512883",
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "outcome": "The centered second difference quotient at one diverges despite survival at 3/4.",
+    "result_type": "Restricted theorem",
+    "proof_date": "2026-12-04"
+  },
+  "014": {
+    "family": "014",
+    "subject": "Discrete geometry",
+    "title": "A Fourier-tail correction in the Cohn–Elkies lifting problem",
+    "proof": "NT/DiscreteGeometry/LiftingGap/Main.lean",
+    "line": 45,
+    "main": "CohnElkies.documented_lifting_obstruction",
+    "scope": "The corrected Fourier slope is c + 5/12, which removes the apparent contradiction. The weighted-slope identity is necessary for a lift. A separate finite-difference construction fails; neither test rules out a lift of the spline itself.",
+    "coverage": "full-result",
+    "article": "../preprints/cohn-elkies-2003-lifting/paper.pdf",
+    "module": "NT.DiscreteGeometry.LiftingGap",
+    "toolchain": "leanprover/lean4:v4.29.1",
+    "reference": "ComparatorChallenges/LiftingGap.lean",
+    "reference_hash": "b8ad577fd2f2b2ae77c2dba0e98a92ebc6c82b19bda17260a2235103bc597d14",
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "outcome": "The omitted Fourier term cancels the proposed contradiction.",
+    "result_type": "Obstruction",
+    "proof_date": "2026-12-04"
+  },
+  "015": {
+    "family": "015",
+    "subject": "Algebraic complexity",
+    "title": "A Vandermonde counterexample to Kruskal’s multiplication-length bound",
+    "proof": "NT/AlgebraicComplexity/MultiplicationLength/Fixed.lean",
+    "line": 178,
+    "main": "KruskalLength.printedConjecture_false",
+    "scope": "Refutation of the printed 1977 multiplication-length bound by the fixed archived array and the full positive Vandermonde family. At every r ≥ 2 the family has length r, minimum compressed length 0, and proposed bound 2r, with invertible slices and full second and output flattenings. The exact effective-input reduction preserves length, identifies the restriction minimum in dimension max(0,M−s), and gives the corrected offset I−max(M,s).",
+    "coverage": "full-result",
+    "article": "../preprints/kruskal-1977-multiplication-length-p110/paper.pdf",
+    "module": "NT.AlgebraicComplexity.MultiplicationLength",
+    "toolchain": "leanprover/lean4:v4.29.1",
+    "reference": "ComparatorChallenges/MultiplicationLength.lean",
+    "reference_hash": "b5df773894cfaf360fd1a324d42e2e2f3fec448695d712ae9e8d8c7630ddb99c",
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "outcome": "The proposed lower bound can be twice the actual multiplication length.",
+    "result_type": "Counterexample",
+    "proof_date": "2026-12-04"
+  },
+  "016": {
+    "family": "016",
+    "subject": "Geometry and topology",
+    "title": "Lamination length beyond the quasifuchsian domain",
+    "proof": "NT/GeometryAndTopology/LengthContinuation/PublishedClaim.lean",
+    "line": 161,
+    "main": "FGLength.not_published_exclusion",
+    "scope": "Fock–Goncharov Conjecture 12.1 fails for the weight-one simple generator of a once-punctured torus. Lean verifies the actual framed projective quotient, the analytic continuation and its agreement with the real length pairing, and the continuous framed path to a nonfaithful point outside the quasifuchsian domain. The marked Fricke criterion and the identification of geodesic length with minimum displacement are the explicit geometric inputs.",
+    "coverage": "conditional",
+    "article": "../preprints/fock-goncharov-2006-length-continuation-12-1/paper.pdf",
+    "module": "NT.GeometryAndTopology.LengthContinuation",
+    "toolchain": "leanprover/lean4:v4.29.1",
+    "reference": "ComparatorChallenges/LengthContinuation.lean",
+    "reference_hash": "059be182929a965be4b621f354402a4ffaa9caa3130f8a3654802d975bed8d93",
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "outcome": "One loop's length continues beyond the quasifuchsian domain.",
+    "result_type": "Counterexample",
+    "proof_date": "2026-12-05",
+    "external_hypotheses": "The marked Fricke criterion and the identification of geodesic length with minimum displacement in the source geometry."
+  },
+  "017": {
+    "family": "017",
+    "subject": "Geometry and topology",
+    "title": "A decomposable monodromy trace in the Fock–Goncharov positive semiring",
+    "proof": "NT/GeometryAndTopology/TraceIndecomposability/FunctionField.lean",
+    "line": 52,
+    "main": "FGTrace.not_conjecture9_1",
+    "scope": "The trace of the square of the nonperipheral loop a²b⁻¹ on the once-punctured genus-two surface splits into two nonzero positive Laurent rational functions. Lean checks the marked pants presentation, the determinant-one trace identity, the positivity and integral exponents in every modeled shear chart, and the descent to the rational function field. The published marked shear atlas and the signs of positive pants lifts supply the explicit geometric inputs.",
+    "coverage": "conditional",
+    "article": "../preprints/fock-goncharov-2006-trace-indecomposability-9-1/paper.pdf",
+    "module": "NT.GeometryAndTopology.TraceIndecomposability",
+    "toolchain": "leanprover/lean4:v4.29.1",
+    "reference": "ComparatorChallenges/TraceIndecomposability.lean",
+    "reference_hash": "10bb8c786d7932107169e8b741b603df46673347f3a2109ba86f2d635bc7bbd1",
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "outcome": "A nonsimple loop gives a trace that splits into two positive terms.",
+    "result_type": "Counterexample",
+    "proof_date": "2026-12-05",
+    "context_lines": [
+      5
+    ],
+    "external_hypotheses": "The marked shear atlas, the signs of the positive pants lifts and the function-field interpretation of the trace model."
+  },
+  "018": {
+    "family": "018",
+    "subject": "Geometry and topology",
+    "title": "A noncontractible quasifuchsian domain for a product group",
+    "proof": "NT/GeometryAndTopology/Quasifuchsian/Homology.lean",
+    "line": 101,
+    "main": "FGProduct.not_Fock_Goncharov_7_14",
+    "scope": "Fock–Goncharov Conjecture 7.1, Eq. (7.14), fails for the closed genus-two surface and PGL₂ × PGL₂. Lean checks the lifting sign and the retraction inside the specified discrete-faithful component interior, and shows positive-degree rational singular homology survives. Both the ordinary conjugacy orbit and categorical quotient versions are checked. The classical rank-one, Kempf–Ness and nonabelian Hodge identifications are explicit inputs.",
+    "coverage": "conditional",
+    "article": "../preprints/fock-goncharov-2006-product-quasifuchsian-7-1/paper.pdf",
+    "module": "NT.GeometryAndTopology.Quasifuchsian",
+    "toolchain": "leanprover/lean4:v4.29.1",
+    "reference": "ComparatorChallenges/Quasifuchsian.lean",
+    "reference_hash": "62ae17daa966b7f48d002d5d173e90d90de9db6fff1b517f1a9811c3c5950951",
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "outcome": "The product domain has nonzero homology in positive degree.",
+    "result_type": "Counterexample",
+    "proof_date": "2026-12-05",
+    "external_hypotheses": "The rank-one model, Kempf–Ness comparison, nonabelian Hodge identifications and positive-coordinate model, including nonzero core homology."
+  },
+  "019": {
+    "family": "019",
+    "subject": "Mathematical physics",
+    "title": "A Gaussian obstruction to the KdV identity in Kontsevich’s potential times",
+    "proof": "NT/MathematicalPhysics/DiagonalPotentials/Statement.lean",
+    "line": 16,
+    "main": "KontsevichPotential.diagonalPotentialConjecture_false",
+    "scope": "Refutation of Kontsevich’s potential-time KdV Conjecture 3.2. For every positive diagonal matrix parameter in every nonzero size, the checked Hermitian Gaussian series has normalized Hirota coefficient 6 times the trace of Λ⁻³. The scalar specialization and the nonzero polynomial 6Nq³ along the formal external-parameter ray are checked.",
+    "coverage": "full-result",
+    "article": "../preprints/kontsevich-1992-potential-times-kdv-3-2/paper.pdf",
+    "module": "NT.MathematicalPhysics.DiagonalPotentials",
+    "toolchain": "leanprover/lean4:v4.29.1",
+    "reference": "ComparatorChallenges/DiagonalPotentials.lean",
+    "reference_hash": "f85ae2036d3be459fb748c19ae7a88340340399285d954846d1548a9aed43de0",
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "outcome": "A Gaussian coefficient violates the first KdV identity.",
+    "result_type": "Counterexample",
+    "proof_date": "2026-12-05"
+  },
+  "020": {
+    "family": "020",
+    "subject": "Mathematical physics",
+    "title": "A quintic counterexample to Kontsevich’s external-time KdV conjecture",
+    "proof": "NT/MathematicalPhysics/ExternalPotentials/PureWitness.lean",
+    "line": 112,
+    "main": "KontsevichExternal.kontsevich31_pure_quintic_refutation",
+    "scope": "Complete refutation of Kontsevich’s external-time KdV Conjecture 3.1 at the fixed purely quintic potential s₂=1. For every positive diagonal precision, the checked Gaussian fifth-trace square is 180p₁⁵+600p₁²p₃+165p₅. The explicit independent-time jet matches the Gaussian integral through weight five, and the first bilinear and logarithmic residuals both have T₁ coefficient 9. The independent mixed-potential counterexample is also checked.",
+    "coverage": "full-result",
+    "article": "../preprints/kontsevich-1992-external-times-kdv-3-1/paper.pdf",
+    "module": "NT.MathematicalPhysics.ExternalPotentials",
+    "toolchain": "leanprover/lean4:v4.29.1",
+    "reference": "ComparatorChallenges/ExternalPotentials.lean",
+    "reference_hash": "34e0e88ea9cd7e88b9ca8a112feb0ee0f671612f1557b95f031d7f2744d63aeb",
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "outcome": "A purely quintic potential violates the external-time identity.",
+    "result_type": "Counterexample",
+    "proof_date": "2026-12-05"
+  },
+  "021": {
+    "family": "021",
+    "subject": "Geometry and topology",
+    "title": "Conditional nonuniqueness of a closed-surface basis from pinching data",
+    "proof": "NT/GeometryAndTopology/ClosedBasis/Uniqueness.lean",
+    "line": 110,
+    "main": "FGBasis.closed_basis_not_uniquely_determined",
+    "scope": "For the closed genus-two surface and PGL₂, the stated geometric and character-ring hypotheses imply that every compatible basis has a distinct equivariant partner with the same labeled cut data. Lean proves that there is not exactly one such basis. It does not establish the existence of a first compatible basis.",
+    "coverage": "conditional",
+    "article": "../preprints/fock-goncharov-2006-closed-basis-boundary-uniqueness/paper.pdf",
+    "module": "NT.GeometryAndTopology.ClosedBasis",
+    "toolchain": "leanprover/lean4:v4.29.1",
+    "reference": "ComparatorChallenges/ClosedBasis.lean",
+    "reference_hash": "d6fe55513dede246b0728f6ca02a9f845d3c9b54532789eb05393e112450d587",
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "outcome": "Given one compatible basis, a shear produces a distinct one with the same restrictions.",
+    "result_type": "Conditional nonuniqueness",
+    "proof_date": "2026-12-05",
+    "context_lines": [
+      10,
+      11
+    ],
+    "related_declarations": [
+      {
+        "theorem": "FGBasis.another_closed_basis",
+        "file": "NT/GeometryAndTopology/ClosedBasis/Uniqueness.lean",
+        "line": 105,
+        "context_lines": [
+          10,
+          11
+        ],
+        "label": "A second basis from a given compatible basis"
+      }
+    ],
+    "external_hypotheses": "The surface and character-ring model and its boundary data. Producing a second basis requires a first compatible basis."
+  },
+  "022": {
+    "family": "022",
+    "subject": "Quantum information",
+    "title": "Superexponential decay of separable-state volume in balanced dimensions",
+    "proof": "NT/QuantumInformation/LocalRanks/Statement.lean",
+    "line": 78,
+    "main": "SeparableVolume.complete_result",
+    "scope": "Complete refutation of a finite exponential law for separable-state volume under the original independent uniform simplex and full Haar sampling. Lean proves that the balanced negative log rate tends to infinity, the explicit upper bound and power-of-two lower bound, both same-dimension comparisons, and the separate exponential PPT lower bound and gap. The concentration estimate for the actual probes is proved internally by positive polynomial convolution on special-unitary Haar and the scalar-phase transfer.",
+    "coverage": "full-result",
+    "article": "../preprints/zyczkowski-horodecki-sanpera-lewenstein-1998-separable-volume-rate/paper.pdf",
+    "module": "NT.QuantumInformation.LocalRanks",
+    "toolchain": "leanprover/lean4:v4.29.1",
+    "reference": "ComparatorChallenges/LocalRanks.lean",
+    "reference_hash": "94ccb41a856ec781118b76fe92e7519f50811358686d29c08b2dc4f80e754e49",
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "outcome": "Balanced separability probability decays faster than exponentially.",
+    "result_type": "Counterexample",
+    "proof_date": "2026-12-05"
+  },
+  "023": {
+    "family": "023",
+    "subject": "Geometry and topology",
+    "title": "Four equal end restrictions from distinct Kleinian local systems",
+    "proof": "NT/Shared/EndRepresentations/Geometry.lean",
+    "line": 159,
+    "main": "FGEnds.not_end_restriction_injective",
+    "scope": "The injectivity assertion of Fock–Goncharov Conjecture 7.3 fails for PGL₂ × PGL₂ on the marked four-page book. Lean checks both distinct product-group classes in the principal deformation interior and their matching restrictions in all four target interiors. The classical convex-cocompact book geometry, rank-one end paths, and local path connectedness of the finite representation varieties are explicit inputs.",
+    "coverage": "conditional",
+    "article": "../preprints/fock-goncharov-2006-conjecture-7-3-end-restriction-injectivity/paper.pdf",
+    "module": "NT.GeometryAndTopology.EndRestriction",
+    "toolchain": "leanprover/lean4:v4.29.1",
+    "reference": "ComparatorChallenges/EndRestriction.lean",
+    "reference_hash": "45ad981bc72ef414a3cb9a137be6546fbd5c90aa82edfa1440285afa9b9b465b",
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "outcome": "Distinct global classes can agree on all four ends.",
+    "result_type": "Counterexample",
+    "proof_date": "2026-12-05",
+    "context_lines": [
+      110,
+      111
+    ],
+    "external_hypotheses": "The convex-cocompact four-page book, the rank-one end paths and local path connectedness of the two representation spaces."
+  },
+  "024": {
+    "family": "024",
+    "subject": "Geometry and topology",
+    "title": "A quadratic obstruction to smoothness of the end-restriction image",
+    "proof": "NT/GeometryAndTopology/LagrangianEnds/Singular.lean",
+    "line": 100,
+    "main": "FGEnds.not_embedded_end_image",
+    "scope": "In the four-page book model for PGL₂ × PGL₂, both squared traces equal 4 at the base point. Their difference vanishes on the restriction image. Lean checks two image curves, the sum of their velocities and the nonzero quadratic coefficient of the difference on that sum. Under the stated geometric and ambient chart hypotheses this rules out a smooth embedded image, as proposed in Fock–Goncharov Conjecture 7.3.",
+    "coverage": "conditional",
+    "article": "../preprints/fock-goncharov-2006-conjecture-7-3-lagrangian-submanifold/paper.pdf",
+    "module": "NT.GeometryAndTopology.LagrangianEnds",
+    "toolchain": "leanprover/lean4:v4.29.1",
+    "reference": "ComparatorChallenges/LagrangianEnds.lean",
+    "reference_hash": "27adaae1f1b21a206a245f4c9e88890358f6e5b39130c70c8122b8c55243af69",
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "outcome": "The difference of the two squared traces obstructs a smooth embedded image.",
+    "result_type": "Counterexample",
+    "proof_date": "2026-12-05",
+    "context_lines": [
+      12,
+      38,
+      85
+    ],
+    "external_hypotheses": "The geometric book, local path connectedness of the page representation space and the smooth chart on the ambient end character space."
+  },
+  "025": {
+    "family": "025",
+    "subject": "Analysis",
+    "title": "A counterexample to the Mumford–Shah gradient threshold for cracks",
+    "proof": "NT/Analysis/CrackSupport/SpliceConstruction.lean",
+    "line": 185,
+    "main": "MumfordShah.fixed_smooth_archived_counterexample",
+    "scope": "Complete kernel-checked counterexample to the finite-parameter crack-support clause of Mumford–Shah §7, p. 641, in the archived finite-arc class. One fixed smooth datum on the unit square gives a strict gap between the unrestricted global energy infimum and the infimum restricted to cracks with squared gradient at least one, at all sufficiently late dyadic fidelity scales with μν/2=1. Lean verifies the ordinary planar splice and a uniform energy improvement of at least η/(200μ), without assuming that either infimum is attained.",
+    "coverage": "full-result",
+    "article": "../preprints/mumford-shah-1989-crack-support-p641/paper.pdf",
+    "module": "NT.Analysis.CrackSupport",
+    "toolchain": "leanprover/lean4:v4.29.1",
+    "reference": "ComparatorChallenges/CrackSupport.lean",
+    "reference_hash": "54af268c023bdf074ba164c308579d465b41d5da8c5e6d7ee7fa75b26e695c06",
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "outcome": "Imposing the gradient threshold can raise the energy infimum.",
+    "result_type": "Counterexample",
+    "proof_date": "2026-12-05"
+  },
+  "026": {
+    "family": "026",
+    "subject": "Network science",
+    "title": "Targeted and random deletion reverse network robustness rankings",
+    "proof": "NT/NetworkScience/DeletionOrdering/SampledExactReversal.lean",
+    "line": 135,
+    "main": "Newman.Pairing.sampled_exact_reversal",
+    "scope": "Lean proves the opposite threshold orders in the source equations and all four finite phase comparisons at exact deletion counts in the Eq. (29) matching and direct simple-graph laws, for both the compatible fixed degree populations and independently sampled initial degrees on even populations. It also checks the four exact-count comparisons in the prescribed incidence-table matching law.",
+    "coverage": "full-result",
+    "article": "../preprints/newman-2003-deletion-ordering/paper.pdf",
+    "module": "NT.NetworkScience.DeletionOrdering",
+    "toolchain": "leanprover/lean4:v4.29.1",
+    "reference": "ComparatorChallenges/DeletionOrdering.lean",
+    "reference_hash": "8bfb75af94855788e7c88e3242eef0b4bfb18484f900d6b6bcd0126802c8e13e",
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "outcome": "Targeted and uniform deletion can reverse the robustness ranking.",
+    "result_type": "Counterexample",
+    "proof_date": "2026-12-05"
+  },
+  "027": {
+    "family": "027",
+    "subject": "Metric geometry",
+    "title": "Sparse branching and the failure of Cheeger’s Conjecture 4.65",
+    "proof": "NT/MetricGeometry/SparseBranches/CheegerCounterexample.lean",
+    "line": 26,
+    "main": "SparseBranching.cheeger_4_65_squareBranching_counterexample",
+    "scope": "Complete counterexample to both conclusions of Cheeger Conjecture 4.65 for the recorded square-branching construction. Lean verifies the geodesic doubling space, the weak Poincaré inequality in the source's Lipschitz-test formulation, a global one-dimensional differentiability chart of Hausdorff dimension one, non-normed measured tangents at every basepoint, and zero reference mass on countably many Lipschitz curves.",
+    "coverage": "full-result",
+    "article": "../preprints/cheeger-1999-conjecture-4-65-sparse-branching/paper.pdf",
+    "module": "NT.MetricGeometry.SparseBranches",
+    "toolchain": "leanprover/lean4:v4.29.1",
+    "reference": "ComparatorChallenges/SparseBranches.lean",
+    "reference_hash": "c8ee0c06401e90b26b47e6ca4d515f9d589077a4472ca068da569f20123dfde0",
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "outcome": "Sparse branching defeats both conclusions in dimension one.",
+    "result_type": "Counterexample",
+    "proof_date": "2026-12-05"
+  },
+  "028": {
+    "family": "028",
+    "subject": "Network science",
+    "title": "Arbitrarily many cascade windows in Watts’s threshold model",
+    "proof": "NT/NetworkScience/CascadeWindows.lean",
+    "line": 56,
+    "main": "Watts.complete_result",
+    "scope": "Lean refutes Watts’s two-or-none prediction for Eq. (5), proves exactly two windows for the explicit witness, and constructs exactly r windows and 2r simple roots for every r ≥ 1. The strict regimes are proved for the actual finite marked binomial graph: below R_f(z)=1 the probability of a linear-sized cascade from one uniform seed tends to zero; above it the probability is bounded away from zero for some positive fraction.",
+    "coverage": "full-result",
+    "article": "../preprints/watts-2002-disconnected-cascade-windows/paper.pdf",
+    "module": "NT.NetworkScience.CascadeWindows",
+    "toolchain": "leanprover/lean4:v4.29.1",
+    "reference": "ComparatorChallenges/CascadeWindows.lean",
+    "reference_hash": "88bc1ce2e38c6b61c0b8b14eb596c304be80efbf99cac7f5d0687c5fe2ab02a4",
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "outcome": "A threshold law can have any positive number of cascade windows.",
+    "result_type": "Counterexample",
+    "proof_date": "2026-12-05"
+  },
+  "029": {
+    "family": "029",
+    "subject": "Algebraic geometry",
+    "title": "Local vanishing without global Čech comparison in Serre’s FAC",
+    "proof": "NT/AlgebraicGeometry/CechCohomology/SerreGlobal.lean",
+    "line": 170,
+    "main": "SerreFAC.contreexemple_FAC_29",
+    "scope": "The replacement of (b) by (b′) in Serre FAC §29 is false for the constant integer sheaf on the Hausdorff pair-block space. Lean checks local vanishing on cofinal global covers, zero degree-three cohomology on the original cover, and a nonzero global degree-three class from the actual refinement maps and the stated standard Čech comparison facts.",
+    "coverage": "conditional",
+    "article": "../preprints/serre-1955-fac-cech-b-prime/paper.pdf",
+    "module": "NT.AlgebraicGeometry.CechCohomology",
+    "toolchain": "leanprover/lean4:v4.29.1",
+    "reference": "ComparatorChallenges/CechCohomology.lean",
+    "reference_hash": "a302807d48df6d93cf2a483e234ea08b1fb8805cc055a70218e03af836ea1282",
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "outcome": "Local vanishing can miss a global class in degree three.",
+    "result_type": "Counterexample",
+    "proof_date": "2026-12-05",
+    "external_hypotheses": "The sheaf and annulus comparison data, the change-of-order comparison and the direct-limit description of Čech cohomology."
+  },
+  "030": {
+    "family": "030",
+    "subject": "Statistics and learning",
+    "title": "A nonconvergent AdaBoost vote with weight-dependent tie breaking",
+    "proof": "NT/StatisticsAndLearning/AdaBoost.lean",
+    "line": 10,
+    "main": "Breiman.breiman_counterexample",
+    "scope": "The example uses a specially constructed deterministic tie-breaking rule that depends on the current weights. Starting uniformly on 64 points, it chooses an exact minimizer among twelve fixed stumps at every round. The vote has subsequential limits 1/3 and 2/3; the polynomial weight averages have limits −1/6 and +1/6 along subsequences. There is no invariant subsequential empirical probability. Neither a fixed tie order nor unique minimizers are covered.",
+    "coverage": "full-result",
+    "article": "../preprints/breiman-2001-optimal-ada-oscillating-vote/paper.pdf",
+    "module": "NT.StatisticsAndLearning.AdaBoost",
+    "toolchain": "leanprover/lean4:v4.29.1",
+    "reference": "ComparatorChallenges/AdaBoost.lean",
+    "reference_hash": "c47633ac47c07cd650b4de79d391bd23c9514f4d90baa0f136218b96bbe0d361",
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "outcome": "A weight-dependent tie rule gives vote limits of 1/3 and 2/3 along subsequences.",
+    "result_type": "Counterexample",
+    "proof_date": "2026-12-05"
+  },
+  "031": {
+    "family": "031",
+    "subject": "Mathematical physics",
+    "title": "Absence of Néel order in AKLT lattices of high degree and dimension",
+    "proof": "NT/MathematicalPhysics/Aklt/AKLTConjecture.lean",
+    "line": 113,
+    "main": "AKLT.aklt_high_degree_no_neel_counterexamples",
+    "scope": "Complete counterexample to the high-dimension and high-coordination clause of the 1988 AKLT conjecture for arbitrary periodic lattices. The explicit connected bipartite decorated family exceeds both thresholds and has the same physical maximum-spin projector on every edge. Lean proves zero staggered spin means and exponential graph-distance correlations for every frustration-free state, including local limits of finite zero-energy VBS boundary states. For every algebraic ground state it proves that the squared staggered magnetization per squared physical volume tends to zero, without assuming translation invariance or frustration freeness.",
+    "coverage": "full-result",
+    "article": "../preprints/aklt-1988-high-degree-no-neel-order/paper.pdf",
+    "module": "NT.MathematicalPhysics.Aklt",
+    "toolchain": "leanprover/lean4:v4.29.1",
+    "reference": "ComparatorChallenges/Aklt.lean",
+    "reference_hash": "8a0c38c5ff5920b1a9166ff973463e7e66dda83a03260698a1d97e0cc3eb0fd0",
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "outcome": "Néel order can fail at arbitrarily large dimension and degree.",
+    "result_type": "Counterexample",
+    "proof_date": "2026-12-05"
+  },
+  "032": {
+    "family": "032",
+    "subject": "Network science",
+    "title": "Stable synchronization with unbounded linear stress on degree-three graphs",
+    "proof": "NT/NetworkScience/SynchronizationScore/Statement.lean",
+    "line": 50,
+    "main": "DCB.source_threshold_false",
+    "scope": "The literal simple unweighted degree-three family gives bounded frequencies, stable cohesive states with scores of order √n, and an exactly equal-score frequency vector with no synchronized state. Lean checks the source threshold negation, the universal order bound, and persistence of stable equilibria and high scores under the stated local perturbations.",
+    "coverage": "full-result",
+    "article": "../preprints/dorfler-chertkov-bullo-2013-unbounded-sync-score/paper.pdf",
+    "module": "NT.NetworkScience.SynchronizationScore",
+    "toolchain": "leanprover/lean4:v4.29.1",
+    "reference": "ComparatorChallenges/SynchronizationScore.lean",
+    "reference_hash": "85c85d34e3aa8cff5d0975c77dda9c25b88c82232a51cbbfeef129fbdb751248",
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "outcome": "Equal linear scores can give opposite synchronization outcomes.",
+    "result_type": "Counterexample",
+    "proof_date": "2026-12-05"
+  },
+  "033": {
+    "family": "033",
+    "subject": "Statistics and learning",
+    "title": "Wider ReLU networks can increase both effective model complexity and test error",
+    "proof": "NT/StatisticsAndLearning/Interpolation/MainReversal.lean",
+    "line": 110,
+    "main": "EMC.large_sample_overparameterized_reversal",
+    "scope": "On one fixed continuous two-interval distribution with symmetric label noise, the ridge-trained ReLU classifiers have strictly higher actual EMC and strictly worse independent test error after a width increase. Both EMC-to-sample-size ratios can diverge. The same reversal holds for any fixed positive fractional increase in width.",
+    "coverage": "full-result",
+    "article": "../preprints/nakkiran-et-al-2020-overparameterized-emc-reversal/paper.pdf",
+    "module": "NT.StatisticsAndLearning.Interpolation",
+    "toolchain": "leanprover/lean4:v4.29.1",
+    "reference": "ComparatorChallenges/Interpolation.lean",
+    "reference_hash": "8fa39f3acc3510ec57cd992f89d0f4c0897d2b175423c97192e64b1fc9267058",
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "outcome": "Wider networks can increase both effective complexity and test error.",
+    "result_type": "Counterexample",
+    "proof_date": "2026-12-05"
+  },
+  "034": {
+    "family": "034",
+    "subject": "Network science",
+    "title": "Equal interaction blocks can reverse May’s stability prediction",
+    "proof": "NT/NetworkScience/NetworkStability/Comparison.lean",
+    "line": 198,
+    "main": "May.may_block_reversal",
+    "scope": "At matched population, connectance, damping and centered independent Gaussian weights, stability tends to one under each of three unstructured support laws and to zero for equal blocks. The exact total and row counts, weakly connected block variant, and fixed fraction of the nominal stability threshold are verified.",
+    "coverage": "full-result",
+    "article": "../preprints/may-1972-centered-equal-block-stability-reversal/paper.pdf",
+    "module": "NT.NetworkScience.NetworkStability",
+    "toolchain": "leanprover/lean4:v4.29.1",
+    "reference": "ComparatorChallenges/NetworkStability.lean",
+    "reference_hash": "acaab1bee06bc5bb25ccb911920ef5a361cb6220110bf507da4a51bb667de2fc",
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "outcome": "Equal blocks can make stability unlikely at matched connectance.",
+    "result_type": "Counterexample",
+    "proof_date": "2026-12-05"
+  },
+  "036": {
+    "family": "036",
+    "subject": "Statistics and learning",
+    "title": "Linear growth of normalized asymptotic variance in a bootstrap particle filter",
+    "proof": "NT/StatisticsAndLearning/GibbsFilter/Main.lean",
+    "line": 45,
+    "main": "ParticleGibbs.documented_particle_results",
+    "scope": "For the specified bootstrap filter with conditional Gibbs updates, first fix the horizon and take the limit of the particle count times the conditional variance. The worst normalized asymptotic variance over joint tests bounded in absolute value by one grows linearly in the horizon almost surely. The raw variance is at most 1. The lower bound uses the first hidden bit.",
+    "coverage": "full-result",
+    "article": "../preprints/andrieu-doucet-holenstein-2010-bootstrap-gibbs-linear-path-variance/paper.pdf",
+    "module": "NT.StatisticsAndLearning.GibbsFilter",
+    "toolchain": "leanprover/lean4:v4.29.1",
+    "reference": "ComparatorChallenges/GibbsFilter.lean",
+    "reference_hash": "df65ab0e1a9b4482414169cd5ac9572d04198ff2c6c723ca3f9d3879b1d31696",
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "outcome": "The worst normalized asymptotic variance grows linearly in the horizon.",
+    "result_type": "Restricted theorem",
+    "proof_date": "2026-12-05"
+  },
+  "037": {
+    "family": "037",
+    "subject": "Dynamical systems",
+    "title": "Two cliques and a hub prevent almost-sure pulse synchronization",
+    "proof": "NT/DynamicalSystems/Synchronization/Statement.lean",
+    "line": 16,
+    "main": "Mirollo.mirollo_strogatz_counterexample",
+    "scope": "The exact connected clique-and-hub system defeats the source’s almost-all initial-phase prediction under its immediate cascade with complete reset. Lean checks the actual leaky flow, saturated positive pulses, the three-event return map, a positive-measure open basin of 14-dimensional phase data, and proper histories at arbitrarily late physical times.",
+    "coverage": "full-result",
+    "article": "../preprints/mirollo-strogatz-1990-clique-hub/paper.pdf",
+    "module": "NT.DynamicalSystems.Synchronization",
+    "toolchain": "leanprover/lean4:v4.29.1",
+    "reference": "ComparatorChallenges/Synchronization.lean",
+    "reference_hash": "44ec1731d7dd482a86229b4e8e0aa0a0e4e6f5a49e469b691dc820c3e6db5142",
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "outcome": "Two cliques and a hub can avoid synchrony on an open set.",
+    "result_type": "Counterexample",
+    "proof_date": "2026-12-05"
+  },
+  "039": {
+    "family": "039",
+    "subject": "Mathematical physics",
+    "title": "A gapped lattice Hamiltonian without an exact local sum of squares",
+    "proof": "NT/MathematicalPhysics/KitaevSquares/Result.lean",
+    "line": 47,
+    "main": "LocalSquares.exact_local_squares_false",
+    "scope": "One fixed nearest-neighbor square-lattice qubit Hamiltonian has the all-up product ground state and gap one. Rapidly local vacuum-annihilating squares cannot reproduce even its finite-spin-flip energies, nor its local generator up to constants. This refutes the exact representation clause of Kitaev's Appendix D.1.2.",
+    "coverage": "full-result",
+    "article": "../preprints/kitaev-2006-exact-local-squares-frustrated-perimeters/paper.pdf",
+    "module": "NT.MathematicalPhysics.KitaevSquares",
+    "toolchain": "leanprover/lean4:v4.29.1",
+    "reference": "ComparatorChallenges/KitaevSquares.lean",
+    "reference_hash": "1c377bae3c78d9b67034ae245286d433e5a3a3b9d24d4a9418549e4e6a4a46a6",
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "outcome": "A gapped model need not be an exact sum of local squares.",
+    "result_type": "Counterexample",
+    "proof_date": "2026-12-05"
+  },
+  "040": {
+    "family": "040",
+    "subject": "Knot theory",
+    "title": "A virtual knot with planar shadow, cyclic group and Jones polynomial one",
+    "proof": "NT/KnotTheory/PlanarShadow/OriginalConjecture.lean",
+    "line": 75,
+    "main": "Kauffman.planar_shadow_conjecture_false",
+    "scope": "Lean disproves Kauffman’s printed planar-shadow conjecture. The eight-crossing witness has a real planar polygonal shadow with exactly the recorded unsigned Gauss code, an infinite cyclic Wirtinger group, and normalized Jones polynomial 1. Its signed virtual diagram cannot be reduced to the unknot, even allowing orientation reversal.",
+    "coverage": "full-result",
+    "article": "../preprints/kauffman-1999-planar-shadow-eight-crossing-virtual-knot/paper.pdf",
+    "module": "NT.KnotTheory.PlanarShadow",
+    "toolchain": "leanprover/lean4:v4.29.1",
+    "reference": "ComparatorChallenges/PlanarShadow.lean",
+    "reference_hash": "3b39fbb393cc38f4c1def7db4099dac302da3285c01cfcdd62c0191c11719e52",
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "outcome": "A nontrivial virtual knot has cyclic group and Jones polynomial one.",
+    "result_type": "Counterexample",
+    "proof_date": "2026-12-05"
+  },
+  "041": {
+    "family": "041",
+    "subject": "Network science",
+    "title": "A disconnected local minimum of Olfati-Saber’s flocking potential",
+    "proof": "NT/NetworkScience/IsolatedCenter/Confinement.lean",
+    "line": 44,
+    "main": "Flock.disconnected_local_minimum_and_open_basin",
+    "scope": "The published flocking potential has a centered planar local minimum with a connected ring of 30 agents and an isolated center at the explicit positive feedback. The proof also gives an open basin whose initial states admit local solutions and whose trajectories stay disconnected on every forward interval. This refutes the original connectivity conjecture for the specified permitted source parameters.",
+    "coverage": "full-result",
+    "article": "../preprints/olfati-saber-2006-ring-isolated-center/paper.pdf",
+    "module": "NT.NetworkScience.IsolatedCenter",
+    "toolchain": "leanprover/lean4:v4.29.1",
+    "reference": "ComparatorChallenges/IsolatedCenter.lean",
+    "reference_hash": "7a882dadeaee3f32467ce8b063fd3c6989eb0859b0b851ae7d3d046bbb298538",
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "outcome": "A local minimum leaves the central agent isolated.",
+    "result_type": "Counterexample",
+    "proof_date": "2026-12-05"
+  },
+  "042": {
+    "family": "042",
+    "subject": "Discrete geometry",
+    "title": "Saturation, number variance and periodic rigidity in a four-dimensional packing",
+    "proof": "NT/DiscreteGeometry/MixedPackings/SupportedResult.lean",
+    "line": 109,
+    "main": "TSStack.verified_stack_results",
+    "scope": "Lean verifies strict saturation, a variance lower bound of order R⁷ under a stationary ergodic law, and local strict jamming of every periodic supercell. The result does not assume or conclude global strict jamming of the infinite aperiodic stack.",
+    "coverage": "full-result",
+    "article": "../preprints/torquato-stillinger-2003-mixed-four-dimensional-stack/paper.pdf",
+    "module": "NT.DiscreteGeometry.MixedPackings",
+    "toolchain": "leanprover/lean4:v4.29.1",
+    "reference": "ComparatorChallenges/MixedPackings.lean",
+    "reference_hash": "cefc644d5135b36a4d8f82fe701970e38cf14cbcf8320a275223c51bf1f04eb0",
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "outcome": "Local strict jamming holds in every periodic supercell of the stack.",
+    "result_type": "Restricted theorem",
+    "proof_date": "2026-12-05"
+  },
+  "043": {
+    "family": "043",
+    "subject": "Dynamical systems",
+    "title": "An aperiodic basin crisis with no autonomous proper coordinate subsystem",
+    "proof": "NT/DynamicalSystems/BasinCrisis/FullyCoupledAperiodicBasinLoss.lean",
+    "line": 23,
+    "main": "BasinCrisis.CoupledNewtonData.grebogi_ott_yorke_symmetry_necessity_counterexample",
+    "scope": "For the exhibited open family of smooth maps, the critical support meets the basin frontier along an aperiodic rotating circle. Every nonempty proper coordinate subset depends on an omitted input. A fixed point in the critical upper core excludes an irrational rotation factor of that entire core. Above contact, almost every point in the specified window eventually remains in the low band. This does not prove absence of symmetry in general or prevalence among arbitrary smooth systems.",
+    "coverage": "full-result",
+    "article": "../preprints/grebogi-ott-yorke-1982-fully-coupled-aperiodic-basin-loss/paper.pdf",
+    "module": "NT.DynamicalSystems.BasinCrisis",
+    "toolchain": "leanprover/lean4:v4.29.1",
+    "reference": "ComparatorChallenges/BasinCrisis.lean",
+    "reference_hash": "711b882241cef26c9b6f1602f4a67a0af4ed832e753776e78d662d86ec611721",
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "outcome": "No proper coordinate subsystem is autonomous, and the critical core has no irrational rotation factor.",
+    "result_type": "Construction",
+    "proof_date": "2026-12-05"
+  },
+  "044": {
+    "family": "044",
+    "subject": "Dynamical systems",
+    "title": "Strange nonchaotic attractors in weakly mixing autonomous flows",
+    "proof": "NT/DynamicalSystems/AutonomousAttractor/ConcreteCertifiedAutonomousFamily.lean",
+    "line": 19,
+    "main": "AutonomousStrange.BaseProjective.certified_autonomous_family",
+    "scope": "Lean proves the full stated construction without a twist-slice hypothesis. The concrete sine-forced projective return is minimal and has positive top matrix exponent on positive-measure twist slices. The fixed response and variable roof give one jointly smooth complete family on the four-torus times the real line, a positive four-dimensional Lebesgue parameter set, a compact invariant common forward limit with no locally Lipschitz graph patch or countable regular C¹ cover, and zero maximal Lyapunov exponent for ambient almost every initial point. A single physical probability on each selected attractor has full support, no nonconstant L² eigenfunctions of the flow, and no nontrivial finite-dimensional Haar torus translation factor. The measure statement concerns this specified family.",
+    "coverage": "full-result",
+    "article": "../preprints/grebogi-ott-pelikan-yorke-1984-autonomous-weakly-mixing-attractor/paper.pdf",
+    "module": "NT.DynamicalSystems.AutonomousAttractor",
+    "toolchain": "leanprover/lean4:v4.29.1",
+    "reference": "ComparatorChallenges/AutonomousAttractor.lean",
+    "reference_hash": "c3d18a1d2276ae9f995bd71c155171b42d6bfadca32b0dc6ac1ba4810c269449",
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "outcome": "Strange nonchaos occurs on a positive-measure parameter set.",
+    "result_type": "Counterexample",
+    "proof_date": "2026-12-05"
+  },
+  "045": {
+    "family": "045",
+    "subject": "Dynamical systems",
+    "title": "Failure of a Gaussian information window for generalized baker maps",
+    "proof": "NT/DynamicalSystems/InformationDimension/Conjecture4.lean",
+    "line": 21,
+    "main": "FOY.geometric_conjecture4_counterexample",
+    "scope": "Farmer–Ott–Yorke Conjecture 4 fails inside Eq. (28) on an open, dense, full-measure set of separated generalized-baker parameters. Lean constructs the globally invertible planar baker, proves attraction to the compact invariant set and proves that its ergodic law is obtained from time averages on a positive-area open annulus. For the same law, the actual square-grid information bins beat the Gaussian with their actual mean and variance at all sufficiently small meshes.",
+    "coverage": "full-result",
+    "article": "../preprints/farmer-ott-yorke-1983-fixed-grid-gaussian-window/paper.pdf",
+    "module": "NT.DynamicalSystems.InformationDimension",
+    "toolchain": "leanprover/lean4:v4.29.1",
+    "reference": "ComparatorChallenges/InformationDimension.lean",
+    "reference_hash": "30e028f73f6899008d7ef96293a07d9888bd93d50d5ecd08b4d4e801632ad7ce",
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "outcome": "A bin inside the proposed window exceeds the Gaussian estimate.",
+    "result_type": "Counterexample",
+    "proof_date": "2026-12-05"
+  },
+  "046": {
+    "family": "046",
+    "subject": "Statistics and learning",
+    "title": "Unbounded degrees of freedom at the last two-variable Lasso fit",
+    "proof": "NT/StatisticsAndLearning/LeastAngleRegression/RobustWitness.lean",
+    "line": 24,
+    "main": "LastLasso.lars_lastTwo_source_result",
+    "scope": "The exact globally measurable last Lasso knot with two nonzero coefficients gives covariance degrees of freedom above 25,000 and unbounded divergence in the archived Gaussian family. Lean checks generic distinctness of the archived knot events, the open neighborhood of full-rank designs and means, exact selection for every experiment in that neighborhood, and invariance under rescaling the noise to unit standard deviation.",
+    "coverage": "full-result",
+    "article": "../preprints/efron-hastie-johnstone-tibshirani-2004-last-lasso-unbounded-degrees-of-freedom/paper.pdf",
+    "module": "NT.StatisticsAndLearning.LeastAngleRegression",
+    "toolchain": "leanprover/lean4:v4.29.1",
+    "reference": "ComparatorChallenges/LeastAngleRegression.lean",
+    "reference_hash": "d61174f50df27b87956140394f17956b2f13d71da02883d5e17249947380bca5",
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "outcome": "A two-predictor fit can have unbounded degrees of freedom.",
+    "result_type": "Counterexample",
+    "proof_date": "2026-12-05"
+  },
+  "047": {
+    "family": "047",
+    "subject": "Dynamical systems",
+    "title": "Quadratic tangency changes the Feigenbaum parameter-gap ratio",
+    "proof": "Certificates/ParameterUniversality/Witness/PrintedRatio.lean",
+    "line": 84,
+    "main": "FeigenbaumTangency.LanfordFlipBox.printed_ratio_false",
+    "scope": "Lean refutes the printed parameter-gap prediction for quadratic maxima for every proposed rate δ ≥ 3, including the rate beginning 4.669 on p. 30. A single smooth Appendix A shape under literal multiplication has a fixed stable seed and consecutive superstable descendants of least periods r·2ⁿ. Each is followed by the first new doubled return zero. In every intervening gap, the old cycle loses stability at its unique −1 contact, its multiplier derivative is strictly negative, and the attracting doubled cycle merges there. The gap ratio tends to √λ with 4.669201609101 ≤ λ ≤ 4.669201609105, hence below 3. This concerns the fixed-seed parameter law, not the spatial claim or universality under a transverse-accumulation hypothesis.",
+    "coverage": "full-result",
+    "article": "../preprints/feigenbaum-1978-multiplicative-parameter-quadratic-tangency/paper.pdf",
+    "module": "NT.DynamicalSystems.ParameterUniversality",
+    "toolchain": "leanprover/lean4:v4.29.1",
+    "reference": "ComparatorChallenges/ParameterUniversality.lean",
+    "reference_hash": "f7251c94749d29b5348a2059b0df79b5aff260d86fad0d0c7af592184698a4ac",
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "outcome": "Quadratic contact gives a limiting parameter-gap ratio below three.",
+    "result_type": "Counterexample",
+    "proof_date": "2026-12-06"
+  },
+  "048": {
+    "family": "048",
+    "subject": "Optimization",
+    "title": "Endless Nelder–Mead reflections on a smooth strongly convex function",
+    "proof": "NT/Optimization/InfiniteReflections/SourceClaim.lean",
+    "line": 135,
+    "main": "GaoHan.gao_han_convex_finiteness_false",
+    "scope": "A smooth strongly convex objective on real three-space with bounded sublevel sets makes the ordinary Nelder–Mead method take its direct reflection branch forever. The initial tetrahedron is affinely independent, the diameter stays one, and the fixed best vertex has nonzero derivative. This refutes the unnumbered convex finiteness conjecture after Example 2.3, rather than the repeated-pattern Claim 2.4.",
+    "coverage": "full-result",
+    "article": "../preprints/gao-han-2012-infinite-strict-nelder-mead-reflections/paper.pdf",
+    "module": "NT.Optimization.InfiniteReflections",
+    "toolchain": "leanprover/lean4:v4.29.1",
+    "reference": "ComparatorChallenges/InfiniteReflections.lean",
+    "reference_hash": "92ee0c7133a7d002de70356915687ab05f06b87f8455afc6f680d340e1ef3ccd",
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "outcome": "A strongly convex objective permits infinitely many strict reflections.",
+    "result_type": "Counterexample",
+    "proof_date": "2026-12-06"
+  },
+  "049": {
+    "family": "049",
+    "subject": "Quantum information",
+    "title": "Three-body Bell dephasing and the Sekino–Susskind scrambling-time bound",
+    "proof": "NT/QuantumInformation/BellInjection/AppendedInputScrambling.lean",
+    "line": 123,
+    "main": "FastScramblers.appendedInput_below_log_bound",
+    "scope": "Lean checks the counterexample to the literal three-body scrambling-time bound of Eq. (2.4): one pure reservoir per size, every strictly sub-half physical cut, every finite reference, both pure-input observables, and trace distance for all mixed inputs. It checks the fixed-dimension constant window and full Gibbs comparison, and the growing family's vanishing error before every positive logarithmic bound.",
+    "coverage": "full-result",
+    "article": "../preprints/sekino-susskind-2008-bell-injection-sustained-dephasing/paper.pdf",
+    "module": "NT.QuantumInformation.BellInjection",
+    "toolchain": "leanprover/lean4:v4.29.1",
+    "reference": "ComparatorChallenges/BellInjection.lean",
+    "reference_hash": "b626e7e95d9bfc864ac5b69ff0193a453db10ad3de2c686b37b136b47c1f1db1",
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "outcome": "The three-body construction beats the logarithmic time bound.",
+    "result_type": "Counterexample",
+    "proof_date": "2026-12-08",
+    "context_lines": [
+      9
+    ]
+  },
+  "050": {
+    "family": "050",
+    "subject": "Quantum information",
+    "title": "Erasing two computational basis states does not certify quantum erasure",
+    "proof": "NT/QuantumInformation/Magnetization/TwoPulseScope.lean",
+    "line": 82,
+    "main": "MagnetizationPulse.two_label_test_does_not_certify_quantum_input",
+    "scope": "An explicit qubit channel has identical outputs on the two computational basis states and preserves two distinct orthogonal phase states. Thus a two-label test does not certify erasure of arbitrary quantum input.",
+    "coverage": "full-result",
+    "article": "../preprints/sekino-susskind-2008-magnetization-pulse/paper.pdf",
+    "module": "NT.QuantumInformation.Magnetization",
+    "toolchain": "leanprover/lean4:v4.29.1",
+    "reference": "ComparatorChallenges/Magnetization.lean",
+    "reference_hash": "d8b39f0f7267750d1fd583c964ba48bd9168d5f71717a9a03a1dbc1b3b9c8ff9",
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "outcome": "Equal outputs on two basis states do not certify erasure.",
+    "result_type": "Obstruction",
+    "proof_date": "2026-12-09"
+  },
+  "051": {
+    "family": "051",
+    "subject": "Quantum information",
+    "title": "Fixed-fraction cut estimates do not control the largest cut below half",
+    "proof": "NT/QuantumInformation/BellFraction/CutScope.lean",
+    "line": 56,
+    "main": "FixedFractionBell.fixed_fraction_does_not_control_subhalf",
+    "scope": "A monotone family of error profiles vanishes eventually on all cuts below any fixed fraction less than one half. For every system size in the sequence, an allowed larger cut still has error one.",
+    "coverage": "full-result",
+    "article": "../preprints/sekino-susskind-2008-fixed-fraction-bell-injection/paper.pdf",
+    "module": "NT.QuantumInformation.BellFraction",
+    "toolchain": "leanprover/lean4:v4.29.1",
+    "reference": "ComparatorChallenges/BellFraction.lean",
+    "reference_hash": "f3fbbe252dfb3c6d5f3fc2ae0efce9e6bf9bd432a53a6c0bf6c0478b955dbc25",
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "outcome": "Fixed fractions miss the largest cut below half.",
+    "result_type": "Obstruction",
+    "proof_date": "2026-12-09"
+  },
+  "052": {
+    "family": "052",
+    "subject": "Dynamical systems",
+    "title": "A stationary preimage obstructs a proposed Feigenbaum scaling example",
+    "proof": "NT/DynamicalSystems/SpatialUniversality/SpatialObstruction.lean",
+    "line": 73,
+    "main": "FeigenbaumSpatial.spatial_obstruction",
+    "scope": "For every parameter from 0.249 to 0.25 inclusive, the forward map has zero derivative at the right preimage of its critical point. The quadratic drop quotient of the second iterate there is zero. Flatness persists at scaled first hits and defeats both specified coordinate repairs. No vanishing derivative of the inverse is asserted.",
+    "coverage": "full-result",
+    "article": "../preprints/feigenbaum-1978-spatial-universality/paper.pdf",
+    "module": "NT.DynamicalSystems.SpatialUniversality",
+    "toolchain": "leanprover/lean4:v4.29.1",
+    "reference": "ComparatorChallenges/SpatialUniversality.lean",
+    "reference_hash": "8e6ab4335063155a362e8e4a3cce1f2941f52671a076c1fb2a7993501112e49d",
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "outcome": "The forward derivative vanishes at a preimage of the critical point.",
+    "result_type": "Obstruction",
+    "proof_date": "2026-12-06"
+  },
+  "053": {
+    "family": "053",
+    "subject": "Representation theory",
+    "title": "A counterexample to the stable degree bound for permutation polytopes",
+    "proof": "NT/RepresentationTheory/PermutationPolytopes/Statement.lean",
+    "line": 26,
+    "main": "PermutationPolytope.permutation_polytope_conjecture_5_2_false",
+    "scope": "Complete refutation of permutation-polytope Conjecture 5.2. Lean constructs the faithful 60-point and 73,920-point actions, computes affine dimensions 29 and 36,854, and proves that no stably equivalent action of the same group has smaller degree. For the prime-product family it proves the exact dimension and degree formulas, and that no universal multiple of dimension bounds the degree under stable equivalence.",
+    "coverage": "full-result",
+    "article": "../preprints/baumeister-haase-nill-paffenholz-2007-permutation-polytopes/paper.pdf",
+    "module": "NT.RepresentationTheory.PermutationPolytopes",
+    "toolchain": "leanprover/lean4:v4.29.1",
+    "reference": "ComparatorChallenges/PermutationPolytopes.lean",
+    "reference_hash": "8f7cdf602283ae665a8eb0af23199fb7c75889f0da861f1d3b55f807a8563034",
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "outcome": "Dimension 29 can require permutation degree 60.",
+    "result_type": "Counterexample",
+    "proof_date": "2026-12-03"
+  },
+  "054": {
+    "family": "054",
+    "subject": "Graph theory",
+    "title": "Total domination and path covers: a counterexample to Graffiti.pc 247",
+    "proof": "NT/GraphTheory/Graffiti247.lean",
+    "line": 86,
+    "main": "W247.conjecture247_false",
+    "scope": "Refutation of the exact Graffiti.pc 247 inequality on a connected 8-regular 37-vertex graph. The formalization proves exact total domination number 5 and exact ordinary path-cover number 3, using a reusable hub-cut lemma.",
+    "coverage": "full-result",
+    "article": "../preprints/delavina-2007-graffiti-247/paper.pdf",
+    "module": "NT.GraphTheory.Graffiti247",
+    "toolchain": "leanprover/lean4:v4.29.1",
+    "reference": "ComparatorChallenges/Graffiti247.lean",
+    "reference_hash": "d94ce816bc8fffd8813a922642d6310d814a16ac44909c2a31c9d5a39c810004",
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "outcome": "Total domination number 5 is less than twice the path-cover number 3.",
+    "result_type": "Counterexample",
+    "proof_date": "2026-12-03"
+  },
+  "055": {
+    "family": "055",
+    "subject": "Graph theory",
+    "title": "Independent domination and maximum degree: Graffiti.pc 422a",
+    "proof": "NT/GraphTheory/Graffiti422A.lean",
+    "line": 50,
+    "main": "W422.A.conjecture422a_false",
+    "scope": "Refutation of the exact Graffiti.pc 422a maximum-degree bound, on the recorded connected 32-vertex graph. Its independent domination number is 4 while the right-hand side is 3.",
+    "coverage": "full-result",
+    "article": "../preprints/delavina-2010-graffiti-422a/paper.pdf",
+    "module": "NT.GraphTheory.Graffiti422A",
+    "toolchain": "leanprover/lean4:v4.29.1",
+    "reference": "ComparatorChallenges/Graffiti422A.lean",
+    "reference_hash": "53962b4017c02080fc5e79700c450e412ffd23a989ae541ddb3b691556e130a9",
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "outcome": "Four vertices are needed where the bound predicts three.",
+    "result_type": "Counterexample",
+    "proof_date": "2026-12-03"
+  },
+  "056": {
+    "family": "056",
+    "subject": "Graph theory",
+    "title": "Independent domination above half degree: Graffiti.pc 422c",
+    "proof": "NT/GraphTheory/Graffiti422C.lean",
+    "line": 52,
+    "main": "W422.C.conjecture422c_false",
+    "scope": "Refutation of the exact Graffiti.pc 422c high-degree induced maximum-degree bound, on the recorded connected 49-vertex graph. Its independent domination number is 3 while the right-hand side is 2.",
+    "coverage": "full-result",
+    "article": "../preprints/delavina-2010-graffiti-422c/paper.pdf",
+    "module": "NT.GraphTheory.Graffiti422C",
+    "toolchain": "leanprover/lean4:v4.29.1",
+    "reference": "ComparatorChallenges/Graffiti422C.lean",
+    "reference_hash": "132d9d794ad4f25f46b07545fc7858c1117184c0e4a388783e180edb98fc44ac",
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "outcome": "Three vertices are needed where the bound predicts two.",
+    "result_type": "Counterexample",
+    "proof_date": "2026-12-03"
+  },
+  "057": {
+    "family": "057",
+    "subject": "Graph theory",
+    "title": "A 24-regular counterexample to the minimum maximal matching bound",
+    "proof": "NT/GraphTheory/MaximalMatching.lean",
+    "line": 186,
+    "main": "BasteMatching.conjecture1_numerical_false",
+    "scope": "Refutation of the numerical upper bound in Baste–Fürst–Henning–Mohr–Rautenbach Conjecture 1 (2019). On the recorded connected 24-regular graph with 7,105 vertices, every maximal matching has at least 3,479 edges, whereas the bound is 3,479 − 1/96.",
+    "coverage": "full-result",
+    "article": "../preprints/baste-et-al-2019-minimum-maximal-matching/paper.pdf",
+    "module": "NT.GraphTheory.MaximalMatching",
+    "toolchain": "leanprover/lean4:v4.29.1",
+    "reference": "ComparatorChallenges/MaximalMatching.lean",
+    "reference_hash": "e3e2af10e4bee82afb96a78d5c0641d6219b0e0b9aaac29eb1218237ab5c3607",
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "outcome": "The numerical bound falls short by at least 1/96.",
+    "result_type": "Counterexample",
+    "proof_date": "2026-12-03"
+  },
+  "058": {
+    "family": "058",
+    "subject": "Additive combinatorics",
+    "title": "A restricted sumset of size 23 contradicting Ouyang’s Conjecture 1.10",
+    "proof": "NT/AdditiveCombinatorics/RestrictedSumsets.lean",
+    "line": 25,
+    "main": "Ouyang.ouyang_conjecture_1_10_false",
+    "scope": "Complete refutation of the integer restricted-sumset conjecture, including the forbidden relation, nonempty finite inputs, the one-sided degree cap, and the floor-adjusted bound.",
+    "coverage": "full-result",
+    "article": "../preprints/ouyang-2025-restricted-sumsets/paper.pdf",
+    "module": "NT.AdditiveCombinatorics.RestrictedSumsets",
+    "toolchain": "leanprover/lean4:v4.29.1",
+    "reference": "ComparatorChallenges/RestrictedSumsets.lean",
+    "reference_hash": "4d5fd39b67dd9a8d948f0f089205e9d78cd577ba44bd167c49b3d4ed504d1836",
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "outcome": "The restricted sumset has 23 elements instead of at least 24.",
+    "result_type": "Counterexample",
+    "proof_date": "2026-12-03"
+  },
+  "059": {
+    "family": "059",
+    "subject": "Number theory",
+    "title": "Sixteen consecutive integers and the Erdős–Selfridge small-prime product problem",
+    "proof": "NT/NumberTheory/SmallPrimeParts.lean",
+    "line": 55,
+    "main": "ErdosSelfridge.erdos_selfridge_proposed_threshold_false",
+    "scope": "The manuscript constructs a block by congruences with exponent eight. Lean proves the same existential conclusion with a different witness: n = 22126933373, so the block is n + 1 through n + 16. For this block Lean checks that the listed factors are the largest admissible divisors and that all 136 products with nondecreasing indices are distinct.",
+    "coverage": "full-result",
+    "article": "../preprints/erdos-selfridge-1975-small-prime-parts/paper.pdf",
+    "module": "NT.NumberTheory.SmallPrimeParts",
+    "toolchain": "leanprover/lean4:v4.29.1",
+    "reference": "ComparatorChallenges/SmallPrimeParts.lean",
+    "reference_hash": "787427c2babe3ba5d0b32c3eb19367898ff6b5909fdd51840887ea9bc6f61c39",
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "outcome": "Two different blocks each give 136 distinct unordered products, including squares.",
+    "result_type": "Counterexample",
+    "proof_date": "2026-12-04"
+  },
+  "060": {
+    "family": "060",
+    "subject": "Graph theory",
+    "title": "Equal U-polynomials and different loopy polynomials on thirteen vertices",
+    "proof": "NT/GraphTheory/LoopyGames/FullReplay.lean",
+    "line": 17,
+    "main": "KNSV.knsv_conjecture_8_1_false",
+    "scope": "A kernel-checked counterexample to Conjecture 8.1: the exact two simple connected 13-vertex graphs have identical U-polynomials, and the loopy coefficient of t^16 x0^4 x3 x5 is 6471 versus 6472. The full weighted forest replays, table comparison, and graph6 decoding are checked.",
+    "coverage": "full-result",
+    "article": "../preprints/knsv-2026-loopy-vs-u/paper.pdf",
+    "module": "NT.GraphTheory.LoopyGames",
+    "toolchain": "leanprover/lean4:v4.29.1",
+    "reference": "ComparatorChallenges/LoopyGames.lean",
+    "reference_hash": "6e486ee5e2eab1ad9fe8c6575b1d25f8d4c29e5320f48664d99cd6f8bc8d24f2",
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "outcome": "Equal U-polynomials can give different loopy coefficients.",
+    "result_type": "Counterexample",
+    "proof_date": "2026-11-25"
+  },
+  "061": {
+    "family": "061",
+    "subject": "Group theory",
+    "title": "The Herzog–Schönheim conjecture for finite almost simple groups",
+    "proof": "Classified/Bridge/Interval.lean",
+    "line": 13,
+    "main": "HS.AlmostSimple.theorem_one",
+    "scope": "Theorem 1 is proved for every finite nonabelian simple group S and every group between Inn(S) and Aut(S). Every nontrivial left or right coset partition repeats a subgroup index. Lean checks classification, the family cases, and both the interval and socle formulations. The general conjecture remains outside this result.",
+    "coverage": "full-result",
+    "article": "../preprints/herzog-schonheim-almost-simple/paper.pdf",
+    "module": "Bridge.Interval",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "reference": "ComparatorChallenges/AlmostSimple.lean",
+    "reference_hash": "c6f1f45a38397ed7f353744d4ceb23ca33c2f5a6aafbb2cf6aacd621dd8d4b3c",
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "outcome": "Nontrivial coset partitions of almost simple groups repeat an index.",
+    "result_type": "Restricted theorem",
+    "proof_date": "2026-12-02",
+    "context_lines": [
+      11
+    ]
+  },
+  "062": {
+    "family": "062",
+    "subject": "Group theory",
+    "title": "Why quotient counts do not suffice in the Herzog–Schönheim problem",
+    "proof": "NT/GroupTheory/CosetPartitions/PrimeAggregateCertificate.lean",
+    "line": 661,
+    "main": "HS.Packets.manuscript_quotient_nonconverse",
+    "scope": "The explicit alternating-product family admits one placement with exact counts in each specified quotient, yet no placement partitions the group. The proof establishes a nonconverse for quotient tests; the unrestricted partition conjecture is a different question.",
+    "coverage": "full-result",
+    "article": "../preprints/herzog-schonheim-full/paper.pdf",
+    "module": "NT.GroupTheory.CosetPartitions",
+    "toolchain": "leanprover/lean4:v4.29.1",
+    "reference": "ComparatorChallenges/CosetPartitions.lean",
+    "reference_hash": "397338edefbdbbcd8ea9233c4bd49f4008aeebdd682fff75759cc3f17fd7234c",
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "outcome": "Exact quotient counts do not guarantee a coset partition.",
+    "result_type": "Obstruction",
+    "proof_date": "2026-12-03"
+  },
+  "063": {
+    "family": "063",
+    "subject": "Combinatorics",
+    "title": "Binary trees maximizing histories with simultaneous branching",
+    "proof": "NT/Combinatorics/DickeyRosenberg/Main.lean",
+    "line": 14,
+    "main": "DickeyRosenberg.conjecture14",
+    "scope": "Both clauses of Dickey–Rosenberg Conjecture 14 are proved. The specified binary shape maximizes the exact count of surjective histories at every event count, and its total is strictly greater for every different unordered shape. The proof of strictness is kernel checked independently of the published no-ties theorem.",
+    "coverage": "full-result",
+    "article": "../preprints/dickey-rosenberg-2025-conjecture-14/paper.pdf",
+    "module": "NT.Combinatorics.DickeyRosenberg",
+    "toolchain": "leanprover/lean4:v4.29.1",
+    "reference": "ComparatorChallenges/DickeyRosenberg.lean",
+    "reference_hash": "09219abe05d8ae008b0df61a8a8edb77cebab98445e5903faa7ad448eb37dd13",
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "outcome": "One tree shape maximizes every slot count and uniquely maximizes the total.",
+    "result_type": "Theorem",
+    "proof_date": "2026-12-03"
+  },
+  "064": {
+    "family": "064",
+    "subject": "Number theory",
+    "title": "An additive bound for covering numbers of coprime products",
+    "proof": "NT/NumberTheory/CoprimeProducts/Statement.lean",
+    "line": 70,
+    "main": "McNewSetty.mcnew_setty_conjecture_4_4",
+    "scope": "Complete affirmative proof of McNew–Setty Conjecture 4.4 for all positive coprime factors, including units. Lean checks the original maximum over optional residue classes, the prime-power normalization, the exact CRT decomposition, and the stronger bound c(mn) ≤ c(m)+c(n)−1, which is strictly stronger than c(m)c(n) when both factors exceed one.",
+    "coverage": "full-result",
+    "article": "../preprints/mcnew-setty-2025-conjecture-4-4/paper.pdf",
+    "module": "NT.NumberTheory.CoprimeProducts",
+    "toolchain": "leanprover/lean4:v4.29.1",
+    "reference": "ComparatorChallenges/CoprimeProducts.lean",
+    "reference_hash": "ae4f974159f71c6277f977130259108365ff3fc987f451dde9da8f6ebb17b93d",
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "outcome": "An additive inequality implies the conjectured product bound.",
+    "result_type": "Theorem",
+    "proof_date": "2026-12-03"
+  },
+  "065": {
+    "family": "065",
+    "subject": "Combinatorics",
+    "title": "Linear extensions and comparable pairs: a sorting proof for balanced chains",
+    "proof": "NT/Combinatorics/ComparableSorting/Statement.lean",
+    "line": 152,
+    "main": "ComparableSorting.mcdiarmid_penman_iliopoulos_conjecture13",
+    "scope": "Lean proves both published clauses of McDiarmid–Penman–Iliopoulos Conjecture 13 and the manuscript’s stronger finite uniqueness result. At the balanced-chain cap the minimum is attained exactly by posets isomorphic to the balanced union. At density 1/k the nth roots of the exact minima tend to k. The sorting injection, strict permanent bound, and both equality classifications are checked.",
+    "coverage": "full-result",
+    "article": "../preprints/mcdiarmid-penman-iliopoulos-2016-comparable-sorting/paper.pdf",
+    "module": "NT.Combinatorics.ComparableSorting",
+    "toolchain": "leanprover/lean4:v4.29.1",
+    "reference": "ComparatorChallenges/ComparableSorting.lean",
+    "reference_hash": "d23d8abc700c0f41005378927e9132fe1e3b2af14d59348c24d8383ca58522df",
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "outcome": "At the stated cap the balanced union of chains uniquely minimizes the count up to isomorphism.",
+    "result_type": "Theorem",
+    "proof_date": "2026-12-03",
+    "related_declarations": [
+      {
+        "theorem": "ComparableSorting.balanced_minimizer_unique",
+        "file": "NT/Combinatorics/ComparableSorting/Uniqueness.lean",
+        "line": 108,
+        "label": "Uniqueness of the minimizer",
+        "context_lines": [
+          13,
+          14
+        ]
+      }
+    ]
+  },
+  "066": {
+    "family": "066",
+    "subject": "Combinatorics",
+    "title": "The minimum permanent of nonnegative integer matrices of order nine with line sum three",
+    "proof": "NT/Combinatorics/MincNine/Replay/Complete.lean",
+    "line": 424,
+    "main": "Minc.order_nine_minimum",
+    "scope": "The order-nine line-sum-three permanent minimum is 42 over all nonnegative integer matrices, and a binary matrix attains it. Lean verifies the exact permanent counter and all branches needed for the universal lower bound. This completes the order-nine dossier, a restricted case of Minc Conjecture 24.",
+    "coverage": "full-result",
+    "article": "../preprints/minc-1983-order-nine/paper.pdf",
+    "module": "NT.Combinatorics.MincNine",
+    "toolchain": "leanprover/lean4:v4.29.1",
+    "reference": "ComparatorChallenges/MincNine.lean",
+    "reference_hash": "3ee76598e807c96683e92ee85d23346a7e6de08d4ac75e017dfe2f2caeb2fd7d",
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "outcome": "For nonnegative integer matrices of order nine with line sum three, the minimum permanent is 42.",
+    "result_type": "Restricted theorem",
+    "proof_date": "2026-12-03"
+  },
+  "067": {
+    "family": "067",
+    "subject": "Graph theory",
+    "title": "A degree-four counterexample to equality for minimum maximal matchings",
+    "proof": "NT/GraphTheory/EqualityExamples.lean",
+    "line": 127,
+    "main": "BasteMatchingEquality.conjecture1_equality_false",
+    "scope": "Refutation of the equality characterization in Baste–Fürst–Henning–Mohr–Rautenbach Conjecture 1 (2019), using the recorded 24-vertex, 4-regular witness. A maximal matching of size 10 exists, below the claimed equality value 11. The equality characterization was already refuted for cubic graphs by Cames van Batenburg.",
+    "coverage": "full-result",
+    "article": "../preprints/baste-et-al-2019-equality-rediscovery/paper.pdf",
+    "module": "NT.GraphTheory.EqualityExamples",
+    "toolchain": "leanprover/lean4:v4.29.1",
+    "reference": "ComparatorChallenges/EqualityExamples.lean",
+    "reference_hash": "6c853a5582f5ff4d6fa9b7385283113082d222be4aa91eb623a86f428c97e1d3",
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "outcome": "A maximal matching has ten edges where equality would require eleven.",
+    "result_type": "Counterexample",
+    "proof_date": "2026-12-03"
+  },
+  "068": {
+    "family": "068",
+    "subject": "Graph theory",
+    "title": "Two-independence and cuts in the high-degree core: Graffiti.pc 449",
+    "proof": "NT/GraphTheory/Graffiti449.lean",
+    "line": 201,
+    "main": "W449.alphaTwo_bound",
+    "scope": "Formal proof of the exact Graffiti.pc 449 catalogue bound, with the induced-edge count and ceiling, plus the stronger max-cut version. This is a known affirmative result, not a new disproof.",
+    "coverage": "full-result",
+    "article": "../preprints/delavina-2012-graffiti-449/paper.pdf",
+    "module": "NT.GraphTheory.Graffiti449",
+    "toolchain": "leanprover/lean4:v4.29.1",
+    "reference": "ComparatorChallenges/Graffiti449.lean",
+    "reference_hash": "897e1890c57cc400525a0947be8ac1ebe2fcbb61035958f28e29d11f556b6acc",
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "outcome": "The published inequality follows from a stronger cut bound.",
+    "result_type": "Known result",
+    "proof_date": "2026-12-03",
+    "related_declarations": [
+      {
+        "theorem": "W449.alphaTwo_maxcut_bound",
+        "file": "NT/GraphTheory/Graffiti449.lean",
+        "line": 215,
+        "label": "Stronger maximum-cut statement",
+        "context_lines": [
+          8,
+          9
+        ]
+      }
+    ],
+    "context_lines": [
+      8,
+      9
+    ]
+  }
+}

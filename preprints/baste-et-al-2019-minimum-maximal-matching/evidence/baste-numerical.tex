@@ -1,0 +1,92 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1.12in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\title{A counterexample to the proposed upper bound\\for the smallest maximal matching}
+\author{}
+\date{}
+\begin{document}
+\maketitle
+
+\begin{theorem}
+There is a connected simple \(24\)-regular graph on \(7{,}105\) vertices in
+which every maximal matching has at least \(3{,}479\) edges. This disproves
+the numerical part of Baste--Fürst--Henning--Mohr--Rautenbach Conjecture~1:
+its upper bound on this graph is \(3{,}479-\frac1{96}\).
+\end{theorem}
+
+\begin{proof}
+Take twelve groups of twelve indices each and one additional index \(h\).
+In each group distinguish one index. Form a directed relation on these
+indices by allowing all ordered pairs within each group except the loop
+at the distinguished index. Also include both directions between \(h\)
+and each distinguished index. There is no loop at \(h\). Every index has
+twelve arcs out and twelve arcs in.
+
+At each index place a block of \(24\) row vertices and \(25\) column
+vertices. Of the columns, \(23\) are ordinary and two are ports, labeled
+\(+\) and \(-\). Each ordinary column is adjacent to every row. Split
+the rows into two sets of twelve and join each set to its respective
+port. For every allowed arc \(u\to v\) add the undirected edge from the
+plus port at \(u\) to the minus port at \(v\). A loop in the relation
+joins two distinct ports. The result is simple and \(24\)-regular:
+a row has \(23+1\) neighbors, an ordinary column has \(24\), and a port
+has \(12+12\). Each block is connected, and the port edges connect all
+blocks through the distinguished indices and \(h\). There are
+\(145\cdot49=7{,}105\) vertices.
+
+Fix a maximal matching. Its unmatched vertices are independent.
+In a block \(j\), write \(r_j,c_j\) for the numbers of unmatched rows
+and columns and \(o_j,i_j\in\{0,1\}\) for the numbers of matched port
+edges directed out and in. Pairing the matched rows with their matched
+columns gives
+\[
+  c_j+o_j+i_j=r_j+1.
+\]
+If \(r_j>0\), an unmatched row forbids every column but its one
+nonadjacent port from being unmatched. Thus \(c_j\le 1\), and if
+\(c_j=1\) that column is an unused port. If \(r_j=0\), the same bound
+on \(c_j\) follows from the displayed count.
+
+Set \(e_j=r_j+c_j-1\). For \(o_j+i_j=0\) or \(2\), the count and the
+unmatched-column condition give \(e_j=0\). For \(o_j+i_j=1\), either
+\(r_j=c_j=0\) and \(e_j=-1\), or \(r_j=c_j=1\) and \(e_j=1\), with the
+unused port unmatched. It follows that
+\[
+\begin{aligned}
+ e_j&\le o_j-i_j &&\text{if the plus port is matched},\\
+ e_j&\le i_j-o_j &&\text{if the minus port is matched},\\
+ e_j+o_j+i_j&\le 2 &&\text{in all cases}.
+\end{aligned}
+\]
+An individual block has at most one unmatched port. Distinct indices
+in the same group have all their inter-index arcs, so a group cannot
+have unmatched ports of both signs.
+
+Give a group weight \(+1\) if it has no unmatched plus port, and
+\(-1\) otherwise. Write \(w_j\) for the group weight at \(j\ne h\)
+and \(w_h=0\). Then
+\[
+ \sum_{j\ne h}e_j
+ \le \sum_j w_j(o_j-i_j)
+ = \sum_{\substack{u\to v\\\text{matched port edge}}}(w_u-w_v)
+ \le o_h+i_h.
+\]
+The last bound holds because every arc not incident to \(h\) lies
+in one group and contributes zero, while each incident arc contributes
+at most one. Adding the hub bound gives \(\sum_j e_j\le 2\).
+
+There are therefore at most \(145+2=147\) unmatched vertices, and the
+matching has at least \((7{,}105-147)/2=3{,}479\) edges. But
+\[
+ \frac{(2\cdot24-1)\,7{,}105}{4\cdot24}+\frac12
+   =3{,}479-\frac1{96}.
+\]
+\end{proof}
+
+\paragraph{Scope.}
+This is the smaller recorded witness. The numerical result is separate
+from the conjecture's characterization of equality. No claim of
+minimum counterexample order or degree is made.
+\end{document}

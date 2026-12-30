@@ -1,0 +1,64 @@
+{
+  "number": "046",
+  "title": "Unbounded degrees of freedom at the last two-variable Lasso fit",
+  "source": "source/main.tex",
+  "pdf": "../paper.pdf",
+  "source_sha256": "8e34ee91657a4e6d61e3f48ab2f09cbbf683b8b8b22f1d757d2618a64717cb33",
+  "pdf_sha256": "468f23086b53eb5c911f2f27c35bb0ad5ce8dbfc6c88e2b5a7c1d387561f6c55",
+  "compiler": "Tectonic 0.17.0",
+  "source_reference": "https://doi.org/10.1214/009053604000000067",
+  "locator": "Printed p. 426, §4, immediately before §4.1; the displayed approximation at the last Lasso model of size k; Gaussian model and covariance Eq. (4.4) on pp. 423–424",
+  "evidence": [
+    {
+      "file": "20261205-phase-c-harder-ten-efron-lars-unbounded-df.md",
+      "sha256": "e7d5de632f3083f1e5a3947216aa3d03eb30b04278df07919d76b45bcf81436f"
+    },
+    {
+      "file": "20261205-phase-c-harder-ten-efron-lars-last-model-admission.md",
+      "sha256": "ad371887e1e7def7b0199d744d34a647e718b783860d1d93985c27f5cacb3fe3"
+    },
+    {
+      "file": "20261205-phase-c-harder-ten-efron-lars-last-model-audit.md",
+      "sha256": "eaa87b804e76d8cf2b764e8ba5b649a9a33499d14613c4b6fe74ba2913b21a2e"
+    }
+  ],
+  "pages": 4,
+  "archive_source_sha256": "0c3b5dce7f35e4f765ccb1c7563423e24a6ec1a07f6b2ece6f4dadf73c0ac9a5",
+  "archive_pdf_sha256": "ef1990ae973044f69cb320cffd87b986af4650007c1a2041a6cc5b518dd4f270",
+  "proof_summary": {
+    "source": "../../../reasoning_traces/last-lasso-knot.tex",
+    "source_sha256": "e80fd6a23bd12c4b193e7620de87cc5004a83b42ce3e46cef7a37d14eedf581a",
+    "pdf": "../../../reasoning_traces/last-lasso-knot.pdf",
+    "pdf_sha256": "869b0d4265bf048f9ff570afd9ae8e0467bda84cfe55718cc26b56e4d8a2ac43",
+    "research_record": "../evidence/20261205-phase-c-harder-ten-efron-lars-unbounded-df.md",
+    "declaration": "LastLasso.lars_lastTwo_source_result"
+  },
+  "proof_sources": {
+    "file": "proof-sources.json",
+    "sha256": "2e5bd3ced8bd3fa7a49c2a362e689dec509e7ff868eeb9a4d2fcfda1f896eaea",
+    "count": 29
+  },
+  "authors": [
+    "Najam Tariq"
+  ],
+  "subject": "Statistics and learning",
+  "abstract": "The last Lasso knot with two nonzero coefficients can have arbitrarily large covariance degrees of freedom. For a full-rank design with four centered predictors, two neighboring response regions select different affine fits. Their jump has a nonzero normal component. Gaussian means approaching the switching plane give an unbounded covariance ratio although ties have probability zero. A finite example exceeds 25,000 degrees of freedom.",
+  "question": "Can the covariance degrees of freedom at the last Lasso knot of a given model size be estimated by the number of nonzero predictors?",
+  "outcome": "A two-predictor fit can have unbounded degrees of freedom.",
+  "result_type": "Counterexample",
+  "source_name": "Efron, Hastie, Johnstone and Tibshirani (2004), Section 4",
+  "citations": {
+    "citation.bib": "e5acbf5f0b58e83a842ca3ee32244533b22d7c3b7f04a8a7ca67fbe79da3d7ce",
+    "citation.ris": "3321067b4dc40d2ff32f57ee7347d8419d8b6841df4da95c64d38216325418ff"
+  },
+  "proof_date": "2026-12-05",
+  "date_record": {
+    "date": "2026-12-05",
+    "basis": "recorded proof edit",
+    "source": "../evidence/20261205-phase-c-harder-ten-efron-lars-unbounded-df.md",
+    "note": "Dated proof manuscript.",
+    "record_timestamp": "2026-12-05T21:59:03-08:00",
+    "scope": "Historical record of the argument, not a publication date or an independent timestamp certification."
+  },
+  "coverage": "full-result"
+}

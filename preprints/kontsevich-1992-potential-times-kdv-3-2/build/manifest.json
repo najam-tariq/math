@@ -1,0 +1,65 @@
+{
+  "number": "019",
+  "title": "A Gaussian obstruction to the KdV identity in Kontsevich’s potential times",
+  "source": "source/main.tex",
+  "pdf": "../paper.pdf",
+  "source_sha256": "2376ff8a46c61e261e4b8098521e0866233eee3fa6b4dfcf2702cd5e3e7fcda7",
+  "pdf_sha256": "c9b17b599712302d94b51f434a3e849961b6038effe7dbc9a3c63160ea731d66",
+  "compiler": "Tectonic 0.17.0",
+  "source_reference": "https://www.ihes.fr/~maxim/TEXTS/Intersection%20theory%20and%20Airy%20function.pdf#page=12",
+  "locator": "p. 12, §3.4, Conjecture 3.2; §3.3 specifies the Gaussian representation",
+  "evidence": [
+    {
+      "file": "20261205-new-1001-kontsevich-potential-kdv-proof.md",
+      "sha256": "e3d51ae742f2f603ab05b8458a49dce75067232a3ce1f521f9324ccaff074f53"
+    },
+    {
+      "file": "20261205-new-1001-kontsevich-airy-source.md",
+      "sha256": "ae1e26774b31046124c9558577fdd0262636d6f1154397528892a073e8cfbdcb"
+    },
+    {
+      "file": "20261205-new-1001-kontsevich-airy-prior-art.md",
+      "sha256": "fe11b87794165aa6f1c4017d27d2b93679c7908a91805372d44dd0ed6ec775ee",
+      "archive_digest": "b9f9e6adfb3893097a41b2618e65feed9a8e431333228536dcfb59fe4e55ae65"
+    }
+  ],
+  "pages": 1,
+  "archive_source_sha256": "9b83abed0e4700d36251f18e3373b5667b784f0a302ad1a1a81e36081bed990d",
+  "archive_pdf_sha256": "45ef1e9a037819ac05a87174cea5ee4ae1123f38313217d1c8d5092bb9017b5f",
+  "proof_summary": {
+    "source": "../../../reasoning_traces/potential-times.tex",
+    "source_sha256": "214f18138992d0ba1aad0741324b7f3cf465b05cec8e9c03414feacf62f8d6ef",
+    "pdf": "../../../reasoning_traces/potential-times.pdf",
+    "pdf_sha256": "378ed8826740cf3b7296c64bf2c27ab64fe3730131f4bf14d7a2af82a72d85c1",
+    "research_record": "../evidence/20261205-new-1001-kontsevich-potential-kdv-proof.md",
+    "declaration": "KontsevichPotential.diagonalPotentialConjecture_false"
+  },
+  "proof_sources": {
+    "file": "proof-sources.json",
+    "sha256": "d220e2472d5d40b95540f3b15e9bab3668f7b7d7096a90a27f6aae76b899b006",
+    "count": 11
+  },
+  "authors": [
+    "Najam Tariq"
+  ],
+  "subject": "Mathematical physics",
+  "abstract": "We test the first bilinear KdV equation for the matrix Airy series in the potential variables. The scalar Gaussian integral satisfies the constant term of the identity but fails at the next even coefficient. In arbitrary positive dimension the residual coefficient is six times the trace of the inverse cube of the precision matrix. It is nonzero for every positive diagonal precision.",
+  "question": "With external parameters fixed, does the matrix Airy series satisfy the KdV hierarchy in the potential variables?",
+  "outcome": "A Gaussian coefficient violates the first KdV identity.",
+  "result_type": "Counterexample",
+  "source_name": "Maxim Kontsevich (1992), Conjecture 3.2",
+  "citations": {
+    "citation.bib": "926216855571e6f72c574bde812b03430c08afad1aee7cd6aaf60a2664023328",
+    "citation.ris": "c4ea4d10b419ece188285e295683a30d5567dbdceac21c51db6587f3048bade5"
+  },
+  "proof_date": "2026-12-05",
+  "date_record": {
+    "date": "2026-12-05",
+    "basis": "recorded proof edit",
+    "source": "../evidence/20261205-new-1001-kontsevich-potential-kdv-proof.md",
+    "note": "Dated proof manuscript.",
+    "record_timestamp": "2026-12-05T00:37:55-08:00",
+    "scope": "Historical record of the argument, not a publication date or an independent timestamp certification."
+  },
+  "coverage": "full-result"
+}

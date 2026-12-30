@@ -1,0 +1,48 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\hypersetup{unicode=true,
+  pdftitle={Proof summary: Quadratic tangency changes the Feigenbaum parameter-gap ratio},
+  pdfsubject={Quadratic contact gives a limiting parameter-gap ratio below three.},
+  pdfkeywords={Dynamical systems, mathematics, Lean 4}}
+\title{Quadratic contact changes the parameter ratio}
+\author{}
+\date{Proof summary for manuscript 047}
+\begin{document}
+\maketitle
+
+A transverse crossing of a renormalization leaf converts a geometric
+scale directly into a parameter scale. A quadratic contact instead
+converts it by a square root. If a displacement is proportional to
+$\lambda^{-n}$ and the leading parameter term is quadratic, the
+corresponding distance is proportional to $\lambda^{-n/2}$.
+
+\paragraph{Making this a dynamical example.}
+The substantial step is to realize the contact using literal
+multiplication of one smooth shape. The construction cancels the
+linear term, fixes the sign of the quadratic term, and keeps a
+stable seed. The return estimates locate successive first new
+superstable zeros of least periods $r\,2^n$.
+
+Within each gap the old multiplier crosses $-1$ once, with negative
+derivative, and the attracting doubled cycle meets it there. These
+checks prevent a subsequence of unrelated zeros from supplying the
+apparent scaling. The certified value
+$4.669201609101\leq\lambda\leq4.669201609105$ gives limiting gap
+ratio $\sqrt\lambda<3$. The example concerns parameter scaling
+without a transversality assumption.
+
+\medskip
+\noindent\emph{Source.} \href{../preprints/feigenbaum-1978-multiplicative-parameter-quadratic-tangency/paper.pdf}{Quadratic tangency changes the Feigenbaum parameter-gap ratio}.
+\end{document}

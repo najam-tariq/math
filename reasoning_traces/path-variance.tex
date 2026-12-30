@@ -1,0 +1,52 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\hypersetup{unicode=true,
+  pdftitle={Proof summary: Linear growth of normalized asymptotic variance in a bootstrap particle filter},
+  pdfsubject={The worst normalized asymptotic variance grows linearly in the horizon.},
+  pdfkeywords={Statistics and learning, mathematics, Lean 4}}
+\title{Linear growth of normalized asymptotic variance}
+\author{}
+\date{Proof summary for manuscript 036}
+\begin{document}
+\maketitle
+
+In the finite-state model a static binary parameter affects the hidden
+transition probabilities. Observations contain a signal about that
+parameter and a separate noisy observation of the current hidden bit.
+Each path receives an independent draw from its exact conditional
+parameter law before propagation and resampling.
+
+\paragraph{An upper bound.}
+For tests with $|f|\leq 1$ the raw variance is at most one. At fixed
+horizon $T$, take the limit of $N$ times the conditional variance as
+the particle count $N$ tends to infinity. Decompose this normalized
+asymptotic variance into the incremental contributions
+from propagation, weighting and multinomial resampling. Uniform
+transition bounds control the state dependence of the future
+likelihood. The informative parameter observations control the
+remaining posterior contribution almost surely. Summing the
+normalized increments gives an upper bound of order $T$.
+
+\paragraph{Why that order is attained.}
+Test the first bit of the path. Its conditional probability stays
+away from both zero and one. Each of the $T$ resampling stages
+contributes at least $(3/14)^2$ to this normalized variance. This
+matches the linear upper order for joint path tests in this particular
+bootstrap filter. A statistic of the parameter alone can behave
+differently.
+
+\medskip
+\noindent\emph{Source.} \href{../preprints/andrieu-doucet-holenstein-2010-bootstrap-gibbs-linear-path-variance/paper.pdf}{Linear growth of normalized asymptotic variance in a bootstrap particle filter}.
+\end{document}

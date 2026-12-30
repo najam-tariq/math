@@ -1,0 +1,14 @@
+{
+  "challenge_module": "ComparatorChallenges.Magnetization",
+  "solution_module": "NT.QuantumInformation.Magnetization.TwoPulseScope",
+  "theorem_names": [
+    "MagnetizationPulse.two_label_test_does_not_certify_quantum_input"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

@@ -1,0 +1,49 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\hypersetup{unicode=true,
+  pdftitle={Proof summary: A Bézout matrix entry that fails Hurwitz stability},
+  pdfsubject={A Bézout entry can have a zero with positive real part.},
+  pdfkeywords={Polynomial theory, mathematics, Lean 4}}
+\title{An unstable entry of a B\'ezout matrix}
+\author{}
+\date{Proof summary for manuscript 010}
+\begin{document}
+\maketitle
+
+Two different half-planes occur in the question. For the inputs, joint
+nonvanishing is required when both variables have positive imaginary
+part. For an entry of the matrix, the forbidden zeros have positive
+real part. Real symmetric determinant representations in the paper
+verify the input condition by strict positivity of the imaginary part
+of the associated quadratic forms.
+
+\paragraph{Extracting one entry.}
+Write $f=x^2+bx+c$ and $g=f+5x+d$, where
+\[
+ b=6+10y,\qquad c=5+30y+9y^2,\qquad d=9+9y.
+\]
+The common quadratic part cancels in the alternating numerator.
+Dividing by $u-v$ gives
+\[
+ \frac{f(v)g(u)-f(u)g(v)}{u-v}
+   =(5c-bd)-d(u+v)-5uv.
+\]
+The constant entry is $-29+6y-45y^2$. Its roots
+$(1\pm12i)/15$ both have positive real part. One such entry suffices
+to disprove the proposed stability of the whole list of entries.
+
+\medskip
+\noindent\emph{Source.} \href{../preprints/fisk-2006-bezout/paper.pdf}{A Bézout matrix entry that fails Hurwitz stability}.
+\end{document}

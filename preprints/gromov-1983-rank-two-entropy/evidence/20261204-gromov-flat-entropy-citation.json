@@ -1,0 +1,18 @@
+{
+  "retrieved_date": "2026-12-04",
+  "index": "OpenAlex",
+  "work_id": "W1630072945",
+  "cited_by_count": 1013,
+  "title": "Filling Riemannian manifolds",
+  "author": "Mikhael Gromov",
+  "doi": "10.4310/jdg/1214509283",
+  "record": "https://api.openalex.org/works/https://doi.org/10.4310/jdg/1214509283?select=id,display_name,doi,cited_by_count,type",
+  "journal": "Journal of Differential Geometry",
+  "volume_issue": "18(1)",
+  "published": "1983",
+  "article_pages": "1–147",
+  "printed_conjecture_page": 98,
+  "definition_and_hypotheses_pages": "97–98",
+  "publication_type": "peer-reviewed original research article",
+  "source": "20261204-gromov-flat-entropy-source.md"
+}

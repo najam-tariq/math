@@ -1,0 +1,14 @@
+{
+  "challenge_module": "ComparatorChallenges.SparseBranches",
+  "solution_module": "NT.MetricGeometry.SparseBranches.CheegerCounterexample",
+  "theorem_names": [
+    "SparseBranching.cheeger_4_65_squareBranching_counterexample"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

@@ -1,0 +1,9 @@
+TY  - UNPB
+AU  - Tariq, Najam
+TI  - A disconnected local minimum of Olfati-Saber’s flocking potential
+PY  - 2026
+DA  - 2026/12/05
+AB  - We exhibit a planar configuration of thirty agents in a rigid ring and one isolated agent at the center. With strictly positive quadratic feedback, the ring moves inward without acquiring a central edge. Energy estimates show local minimality against general planar perturbations. They also give an open set of initial conditions for which trajectories remain disconnected throughout their forward intervals of existence.
+KW  - Network science
+N1  - Manuscript 041 in najam-tariq/math
+ER  -

@@ -1,0 +1,9 @@
+TY  - UNPB
+AU  - Tariq, Najam
+TI  - Equal interaction blocks can reverse May’s stability prediction
+PY  - 2026
+DA  - 2026/12/05
+AB  - We compare centered Gaussian interaction matrices with the same population, connectance and damping. The probability of stability tends to one under three unstructured support laws but to zero for a suitable family of equal blocks. A determinant bound controls the unstructured case. In the block model a rare positive block becomes likely somewhere among many independent copies.
+KW  - Network science
+N1  - Manuscript 034 in najam-tariq/math
+ER  -

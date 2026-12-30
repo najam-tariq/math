@@ -1,0 +1,323 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\usepackage{longtable,booktabs,array,calc}
+\usepackage{graphicx,fvextra}
+\usepackage{xurl}
+\newsavebox{\ArchiveBox}
+\newcommand{\ArchiveFit}[1]{%
+  \sbox{\ArchiveBox}{$\displaystyle #1$}%
+  \ifdim\wd\ArchiveBox>\linewidth
+    \resizebox{0.98\linewidth}{!}{\usebox{\ArchiveBox}}%
+  \else\usebox{\ArchiveBox}\fi}
+\providecommand{\passthrough}[1]{#1}
+\makeatletter
+\providecommand*\pandocbounded[1]{#1}
+\makeatother
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\hypersetup{unicode=true,
+  pdftitle={Arbitrarily many cascade windows in Watts’s threshold model},
+  pdfauthor={Najam Tariq},
+  pdfsubject={A threshold law can have any positive number of cascade windows.},
+  pdfkeywords={Network science, mathematics, Lean 4}}
+\title{Arbitrarily many cascade windows in Watts’s threshold model}
+\author{Najam Tariq}
+\date{December 5, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+The transition equation for a Poisson random graph need not have only two
+positive roots or none. A smooth threshold law can produce exactly two cascade
+windows, and a family of laws gives any prescribed positive number. A Poisson
+tail representation controls the crossings. We also distinguish the
+probabilities of a large cascade from a uniform seed on the two sides of each
+transition.
+\end{abstract}
+
+\paragraph{Question.}
+As mean degree varies, must the cascade equation have either two positive transition points or none?
+
+An explicit fixed, smooth threshold density gives exactly four simple transition points. More generally, for each integer \(r\ge1\) there is a smooth threshold density, positive throughout \((0,1)\), giving exactly \(r\) disjoint cascade windows. All examples use the same ordinary one-layer \(G(n,z/n)\) model as the paper, a threshold law independent of the graph, \(n\), and \(z\), and a single uniformly random initiating vertex.
+
+\section{The criterion for a fixed threshold
+law}\label{the-criterion-for-a-fixed-threshold-law}
+
+The limiting degree law for each fixed \(z>0\) is Poisson with mean
+\(z\). Divide Watts's Eq. (5) by \(z\), shift the Poisson index by two,
+and let \(Y_z\) be Poisson with mean \(z\): \[\ArchiveFit{
+R_f(z):=\frac1z\sum_{k\ge2} k(k-1)p_k(z)\rho_k
+=z\sum_{j\ge0}\rho_{j+2}e^{-z}\frac{z^j}{j!}
+=z\,\mathbb E[\rho_{Y_z+2}],\qquad
+\rho_k=\Pr_f(\phi\le1/k).
+}\] The positive transition equation is \(R_f(z)=1\). Its strict
+supercritical set is \(R_f(z)>1\). For any integer \(K\ge2\), a smooth
+probability bump supported in \((1/(K+1),1/K)\) gives
+\(\rho_k={\bf1}_{k\le K}\) for positive degrees. Write
+\(B_K(z)=\Pr(Y_z\le K-2)\). A fixed mixture with positive weights
+\(w_i\) summing to one on these bumps therefore gives \[
+R(z)=z\sum_{i=1}^{r}w_i B_{K_i}(z),\qquad 2\le K_1<\cdots<K_r.
+\] In particular the \(\rho_k\) remain nonincreasing. Being inside the
+disjoint open threshold bands makes every integer cutoff strict; ties at
+fractional thresholds play no role.
+
+\section{Five strict inequalities give four transition
+points}\label{five-strict-inequalities-give-four-transition-points}
+
+Put weight \(99/100\) on \(K=8\) and \(1/100\) on \(K=1000\). Optional
+full support, used in the concrete example below: give weight
+\(1-\beta\) to this mixture and weight \(\beta=1/100000\) to the density
+\(3\phi^2\) on \([0,1]\). That density contributes \(\rho_k=1/k^3\), so
+the final \(R_f(z)\) differs from \(R(z)\) by at most \(\beta z\). Both
+densities are fixed while \(z\) varies.
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.5000}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.5000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Mean degree \(z\)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Hand check for \(R(z)\) before adding the background
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\(1/2\) & \(R(z)\le z=1/2\), since the terms in the average are
+probabilities. \\
+\(2\) & Markov gives \(\Pr(Y_2\ge7)\le2/7\), so
+\(R(2)\ge(99/100)\,2(1-2/7)=99/70>1\). \\
+\(20\) & Markov applied to \(2^{-Y_{20}}\) gives
+\(B_8(20)\le 2^6 e^{-10}<1/64\), using \(e^{10}>2^{12}\), which follows
+from \(e>5/2\) and \((5/2)^5>2^6\). The other tail probability is at
+most one, so \(R(20)<20(1/64+1/100)=41/80<1\). \\
+\(200\) & \(\Pr(Y_{200}\ge999)\le200/999\), so
+\(R(200)\ge(1/100)\,200(1-200/999)=1598/999>1\). \\
+\(4000\) & Both lower tails are at most \(2^{998}e^{-2000}<2^{-1002}\),
+using \(e>2\); hence \(R(4000)<2^{-990}<1/2\). \\
+\end{longtable}
+
+The change \(\beta z\) is at most \(1/25\) even at the largest test
+point; at all five points the signs persist for \(R_f-1\). By continuity
+the equation has at least four distinct positive roots. In particular
+there are cascade parameters near 2 and 200 separated by a non-cascade
+interval around 20. This is not a double root at a tangency or a change
+of the threshold law during the degree sweep.
+
+\section{Exact number of windows, with no fixed upper
+bound}\label{exact-number-of-windows-with-no-fixed-upper-bound}
+
+\paragraph{Upper bound for \(r\) bands.}
+The positive roots are the zeros
+of \(e^z(R_f(z)-1)\), whose constant coefficient is \(-1\). For
+\(n\ge1\), its coefficient of \(z^n\) is \(1/n!\) times \[
+ n(1-\beta)\sum_{i:K_i\ge n+1}w_i+\frac{\beta n}{(n+1)^3}-1.
+\] Without a background take \(\beta=0\). With a background choose
+\(\beta>0\) so small that \((1-\beta)\min_i w_i>\beta\); the displayed
+concrete two-band example satisfies this. On each of the \(r\) integer
+plateaus where the sum is positive and constant, the expression is
+strictly increasing in \(n\): on \(x\ge1\) the absolute derivative of
+\(x/(x+1)^3\) is at most one, whereas the positive linear slope exceeds
+\(\beta\). After the last plateau the expression is negative, since
+\(\beta n/(n+1)^3<1\). There are at most \(r\) positive sign blocks
+after deleting zero coefficients, hence at most \(2r\) sign changes.
+
+For completeness, the following elementary extension of Descartes'
+argument applies to the entire real power series here. A series whose
+nonzero coefficients have one sign has no positive root. Otherwise let
+\(j\) be the last index of the first sign block. If
+\(F(z)=\sum a_nz^n\), the coefficients of \(z^{j+1}(z^{-j}F(z))'\) are
+\((n-j)a_n\). This deletes the \(j\)-th coefficient, reverses the signs
+of the earlier ones and leaves the later signs unchanged, so it removes
+one sign change. Multiplication by powers of \(z\) is nonvanishing on
+the positive axis. Rolle's theorem, with multiplicity, then gives by
+induction that the number of positive zeros of \(F\) is at most its
+number of sign changes. The same argument applied to any finite
+collection of roots precludes an infinite collection. Thus there are at
+most \(2r\) positive roots, counting multiplicity. In the two-band
+example the four witnessed crossings are all the roots and all are
+simple.
+
+\paragraph{Attainment for every \(r\).}
+One band at \(K=8\) alone has tests
+with signs \(-,+,-\) at \(1/2,2\), and a sufficiently large final \(z\),
+because \(zB_8(z)\to0\). Suppose an \(r\)-band example (without a
+background) has \(2r+1\) strictly alternating sign tests, ending in a
+negative one. Give its entire density weight \(1-\epsilon\) and reserve
+weight \(\epsilon>0\) for an added bump at a higher \(K\). The
+difference at each previous test is at most \(\epsilon z\), uniformly in
+the added \(K\), so take \(\epsilon\) small enough to retain all signs
+and to put \(b=2/\epsilon\) beyond the last test. Choose the new \(K\)
+larger than the old ones and with \(K-1>4b\). Its contribution at \(b\)
+alone exceeds \(2(1-b/(K-1))>3/2\) by Markov; this gives a new positive
+test. Farther to the right the new finite mixture tends to zero again,
+giving a negative test. Induction gives \(2r\) distinct crossings for an
+\(r\)-band density. At the end, add a sufficiently small background
+\(\beta\) as above, preserving all \(2r+1\) signs and the coefficient
+upper bound. The result is a \(C^\infty\) density positive at every
+interior threshold and has exactly \(2r\) simple crossings, hence
+exactly \(r\) bounded open intervals of \(R_f>1\).
+
+\section{The signs describe the actual single-seed random graph
+regimes}\label{the-signs-describe-the-actual-single-seed-random-graph-regimes}
+
+The equation counterexample itself does not require any result about
+finite-\(n\) dynamics. The interpretation in the original model can
+nevertheless be checked directly using
+\href{https://arxiv.org/pdf/1012.2062\#page=22}{Lelarge, \emph{Diffusion
+and cascading behavior in random networks}, Theorem 11, Eq. (7)},
+published as \href{https://doi.org/10.1016/j.geb.2012.03.009}{DOI
+10.1016/j.geb.2012.03.009}. In his convention the activation number is
+required to exceed the integer threshold \(K(d)\). For a positive degree
+\(d\) take \(K(d)=\lceil d\phi\rceil-1\), so \(\Pr(K(d)=0)=\rho_d\). The
+degree-zero convention does not affect propagation. Take his bond
+retention parameter equal to one; thresholds are independent conditional
+on degrees because the fractional thresholds are independent. His degree
+conditions hold for each fixed Poisson mean in \(G(n,z/n)\), by
+conditioning on the degrees as discussed after Conditions 1 and 2 of his
+paper. Thus if \(R_f(z)>1\) a positive fraction of vertices are pivotal
+with high probability, and starting from a uniform vertex gives a
+macroscopic cascade with probability bounded away from zero. If
+\(R_f(z)<1\) the same single-seed cascade is \(o_p(n)\). This confirms
+that the open supercritical intervals in the construction are physically
+different regimes of the mathematical model; no assertion at the
+critical points themselves is needed. The related vulnerable-cluster
+criterion is fully respected.
+
+\subsection{Direct finite-graph proof}
+
+Let \(N\) be the vertex count, \(p=z/N\), and \(A_N\) the final active
+set. For every fixed \(z>0\), we prove the following strict alternatives:
+if \(R_f(z)<1\), then \(\Pr(|A_N|\ge\epsilon N)\to0\) for every
+\(\epsilon>0\); if \(R_f(z)>1\), there are \(\epsilon,c>0\) such that
+\(\Pr(|A_N|\ge\epsilon N)\ge c\) for all sufficiently large \(N\).
+The bounds below are uniform over the label of the seed.
+
+\textbf{Below the threshold.}
+Fix \(m\). For a prescribed simple rooted path of length \(m+1\), the
+\(m\) interior vertices each have two forced path neighbors. The counts
+of edges from these vertices to the vertices outside the path are
+independent \(\operatorname{Bin}(N-m-2,p)\) variables and are independent
+of the path edges. Ignoring chords only increases the chance that an
+interior vertex is vulnerable. Thus the probability that the path exists
+and every interior vertex is vulnerable is at most
+\[
+p^{m+1}\bigl(\mathbb E[\rho_{2+\operatorname{Bin}(N-m-2,p)}]\bigr)^m.
+\]
+Summing over rooted labelings gives a limiting upper bound \(zR_f(z)^m\).
+Here the binomial averages converge to the Poisson average: each
+fixed count converges, and the tail is uniformly bounded by the
+binomial mean divided by the tail cutoff.
+
+For fixed \(m\), the probability of two distinct simple paths of
+length at most \(m+1\) from the seed to the same vertex is \(O(N^{-1})\).
+Indeed their union contains a cycle; each of the finitely many rooted
+shapes has \(v\) vertices, \(e\ge v\) edges, and an expected rooted count
+bounded by \(N^{v-1}p^e\). In the absence of this event, any vertex
+first activated by time \(m+1\) has at most one previously active
+neighbor when it first activates. Otherwise two paths through earlier
+activations reach it. Inductively these paths can be chosen with
+increasing activation times, so they are simple and have length at most
+\(m+1\). Thus a new activation at time \(m+1\) would give a path of the
+kind bounded above: its length cannot be shorter, since one active
+neighbor suffices along every vulnerable vertex of the path. If there
+is no such path, activation has stabilized inside the radius-\(m\) ball.
+The expected size of this ball is at most \(\sum_{j=0}^{m}z^j\), by
+counting simple paths. Markov's inequality, followed by \(m\to\infty\),
+gives the subcritical conclusion.
+
+\textbf{Above the threshold.}
+Initialize a queue by inspecting seed edges in a fixed order until
+finding the first positive edge. This yields one queued vertex with
+the seed as its known active parent, with probability
+\(1-(1-p)^{N-1}\). At every later step a queued vertex has exactly
+one known positive edge to an already active parent. A label is
+blocked if it has been tested or has any known positive edge; in
+particular queued labels are blocked. All other labels are fresh.
+Every inspected edge touches a tested vertex, so all edges from the
+current candidate to fresh labels are unqueried.
+
+For the current candidate, inspect its still unqueried incident
+edges, stopping at the first positive edge to a blocked label or
+at the \((K+1)\)-st positive edge to a fresh label. Here \(K\) is a
+fixed cap chosen below. Discard any other queued label hit by a
+positive inspected edge. If the edge scan runs through and has
+\(k\le K\) fresh hits, compare its mark to \(1/(k+1)\), using the
+one known parent and the now exact degree. On success the candidate
+is active in the original cascade, and all \(k\) fresh hits enter
+the queue with this candidate as their only known parent. After
+either outcome block every newly hit label. A failed early scan
+need not expose any more edges. Consequently after \(t\) tests
+there are at most \(2+(K+1)t\) blocked labels. A history fixes only
+the inspected edge outcomes and, for any tested mark, one threshold
+comparison. The unqueried edges and marks therefore retain their
+independent input laws on every history with positive probability.
+
+\pagebreak
+
+For a fixed history, let \(m,r,d\) be the numbers of unqueried edges
+to fresh labels, other queued labels, and other blocked labels,
+respectively. In a hypothetical full scan their positive counts
+\(X,Y,Z\) are independent binomials of sizes \(m,r,d\) and parameter
+\(p\). The stopped scan produces the same number of children as
+the full scan screened by \(Y=Z=0\) and \(X\le K\). It discards at most
+as many old queued labels as the full scan. If the current queue has
+size \(q>0\), its next size is therefore at least \(q-1-Y+J\), with
+\(J=X\) on passing both screens and the mark test, and \(J=0\) otherwise.
+For \(0<s<1\) this bounds the conditional expected next queue power
+by \(s^{q-1}M(s)\), where
+\[
+M(s)=(1+p(s^{-1}-1))^r
+ -(1-p)^{r+d}\sum_{k=0}^{K}\Pr(X=k)\rho_{k+1}(1-s^k).
+\]
+Indeed the first term is the expectation of \(s^{-Y}\); reproduction
+changes this only when \(Y=Z=0\), in which case \(Y=0\).
+
+The Poisson identity \(\sum_{k\ge0}k\,\Pr(Y_z=k)\rho_{k+1}=R_f(z)\)
+lets us choose \(K\) so the capped mean at \(z\) is greater than one.
+The finite sum \(\sum_{k=0}^K k\Pr(X=k)\rho_{k+1}\) is then at least
+\(1+\eta\) for some \(\eta>0\) whenever \(m\) is large and \(mp\) is
+sufficiently close to \(z\). For this joint limit, if \(m\to\infty\)
+and \(mp\to z\), each of the finitely many binomial probabilities
+converges to its Poisson value by the binomial coefficient formula
+and \(m\log(1-p)\to-z\). Choose \(s<1\) near enough to one that
+\(s^K(1+\eta)>1\). Since \(1-s^k\ge(1-s)ks^K\) for \(k\le K\),
+the sum in \(M(s)\) is at least \(D=(1-s)s^K(1+\eta)>1-s\).
+If \((r+d)p\le b\), then
+\[
+M(s)\le \exp\bigl(b(s^{-1}-1)\bigr)-(1-b)D < s
+\]
+for all sufficiently small \(b>0\), by the exponential and Bernoulli
+inequalities and continuity at \(b=0\).
+
+Choose \(\alpha>0\) sufficiently small that these estimates apply
+whenever at most \(\alpha N\) labels are blocked: then
+\(m\ge(1-\alpha)N\), \(|mp-z|\le\alpha z\), and \((r+d)p\le\alpha z\).
+This budget holds through \(t=\lfloor\gamma N\rfloor\) tests for
+sufficiently small fixed \(\gamma>0\). The empty queue is absorbing.
+The expected queue power \(s^q\) therefore never increases up to time
+\(t\), and is one on the empty event. Its initial expectation is
+\(1-(1-s)(1-(1-p)^{N-1})\). Hence the chance that the queue is
+nonempty at time \(t\) is at least
+\((1-s)(1-(1-p)^{N-1})\), which tends to a positive number.
+On this event the \(t\) tests have consumed \(t\) candidates but
+started with only one. Each successful test added at most \(K\) children,
+so the number of successful tests is at least \((t-1)/K\). These are
+distinct true activations, proving the claim for a fixed seed label
+and hence also for the independent uniform seed.
+
+\paragraph{Source.} \href{https://snap.stanford.edu/class/cs224w-readings/watts02randomnetworks.pdf\#page=3}{Duncan Watts (2002), equation 5}.
+\href{../../reasoning_traces/cascade-windows.pdf}{One-page proof summary.}
+
+\end{document}

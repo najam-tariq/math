@@ -1,0 +1,64 @@
+{
+  "number": "042",
+  "title": "Saturation, number variance and periodic rigidity in a four-dimensional packing",
+  "source": "source/main.tex",
+  "pdf": "../paper.pdf",
+  "source_sha256": "6c2cf36536c906cf70587d8540b9ce17eba421122434eeaad70a42f3cf979430",
+  "pdf_sha256": "4bcffa80c874af9fd585492e4e61aed9bcd90a1b659894fc96bdd369068dad0c",
+  "compiler": "Tectonic 0.17.0",
+  "source_reference": "https://doi.org/10.1103/PhysRevE.68.041113",
+  "locator": "Printed p. 041113-17, section V.A before V.B, strict-jamming and saturation hyperuniformity postulate",
+  "evidence": [
+    {
+      "file": "20261205-phase-c-harder-ten-torquato-stillinger-four-dimensional-stack.md",
+      "sha256": "438888b024110606c7c1a736ce8f09f29389fcc80384e66052e788c3e00a33a2"
+    },
+    {
+      "file": "20261205-phase-c-harder-ten-torquato-stillinger-stack-audit.md",
+      "sha256": "9b6ed960f196dee8b79b4c8cf5d9a51f5e31dbf0bbb4d9ee1819694060a23658"
+    },
+    {
+      "file": "20261205-phase-c-harder-ten-torquato-stillinger-boundary-check.md",
+      "sha256": "c5e6344af5036907189ca7347b9dcf538c666a61e52b8cd8f68870386545e5c8"
+    }
+  ],
+  "pages": 5,
+  "archive_source_sha256": "af43ee7307d0e8e47965c1f693e88b79d9d257b94b3dea934d4a3722b22f413a",
+  "archive_pdf_sha256": "94cd24661b96dfe9265b37b839a670750e17b5fe7eaeb772da6372454ba662ff",
+  "proof_summary": {
+    "source": "../../../reasoning_traces/random-stack.tex",
+    "source_sha256": "b7a6399fb10b45d336fd7baade662b1514b9f7464fe6073153788b1226be4f67",
+    "pdf": "../../../reasoning_traces/random-stack.pdf",
+    "pdf_sha256": "5a01f4515ac463c2896b9f32ee071e448d835156d2d90d28afbde3301c6e2a65",
+    "research_record": "../evidence/20261205-phase-c-harder-ten-torquato-stillinger-four-dimensional-stack.md",
+    "declaration": "TSStack.verified_stack_results"
+  },
+  "proof_sources": {
+    "file": "proof-sources.json",
+    "sha256": "d449afb7e6a3394b123e35dbada44aea437cd0d6b2c6515067a415fef4f24ae0",
+    "count": 66
+  },
+  "authors": [
+    "Najam Tariq"
+  ],
+  "subject": "Discrete geometry",
+  "abstract": "Two interlocking rules give a saturated four-dimensional ball packing with random layer spacing. Under a stationary ergodic law the number variance in balls of radius R is bounded below by a positive constant times the seventh power of R. Every periodic supercell satisfies a local strict-jamming test. This does not establish global strict jamming of the infinite aperiodic packing and therefore does not settle the full hyperuniformity postulate.",
+  "question": "How much of the strict-jamming hypothesis can be verified for a saturated random stack with large number variance?",
+  "outcome": "Local strict jamming holds in every periodic supercell of the stack.",
+  "result_type": "Restricted theorem",
+  "source_name": "Torquato and Stillinger (2003), Section V.A",
+  "citations": {
+    "citation.bib": "7a27c7c559ee444b34e47a79e765c650517df2b4de8e8ada70dc27cff6707286",
+    "citation.ris": "d1e1e5e6a02f553719ea549647e1e5361165da1ed08b0e1d4a81e11dba594759"
+  },
+  "proof_date": "2026-12-05",
+  "date_record": {
+    "date": "2026-12-05",
+    "basis": "recorded proof edit",
+    "source": "../evidence/20261205-phase-c-harder-ten-torquato-stillinger-four-dimensional-stack.md",
+    "note": "Dated proof manuscript.",
+    "record_timestamp": "2026-12-05T17:13:30-08:00",
+    "scope": "Historical record of the argument, not a publication date or an independent timestamp certification."
+  },
+  "coverage": "full-result"
+}

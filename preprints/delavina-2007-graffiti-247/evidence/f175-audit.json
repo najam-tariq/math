@@ -1,0 +1,24 @@
+{
+  "captured": "2026-12-04T02:13:14.045534+00:00",
+  "intent": {
+    "id": "i177",
+    "from": [
+      "origin"
+    ],
+    "to": "f175",
+    "description": "W247 — Request one cold referee independent of the curator to try to invalidate the 37-vertex witness to Graffiti.pc Conjecture 247 (23 February 2007). Use the admitted statement γ_t(G)≥2p(G) for simple connected regular graphs, with open-neighborhood total domination and a minimum cover of all vertices by vertex-disjoint paths.\n\nTake four disjoint copies H_i of K₉, delete one edge a_i b_i in each, and add a vertex z adjacent exactly to the eight endpoints of the deleted edges. Each port loses one neighbor and gains z; every other clique vertex retains degree eight, and z has degree eight. The four blocks remain connected and each meets z, so the graph is simple, connected and 8-regular.\n\nCheck the two bounds needed for a strict violation independently. First, D={z,a₁,a₂,a₃,a₄} totally dominates: z has a₁ as a neighbor, every port (including each selected a_i) has z as a neighbor, and every nonport of H_i has a_i as a neighbor. Thus γ_t≤5. Second, deleting z from any cover by k vertex-disjoint paths leaves at most k+1 nonempty paths: only the path containing z can split. These paths must cover all four nonempty components of G−z, so k+1≥4 and p≥3. These bounds alone give γ_t≤5<6≤2p.\n\nAs a check on the stated parameter values, a total dominating set containing z needs a vertex in every block to dominate its nonports. One omitting z needs at least two vertices per block, since a sole selected vertex there would have no selected neighbor. For the upper bound on p under the ordinary path convention, traverse each block in the order a_i, its seven nonports, b_i; join the first two traversals by b₁,z,a₂ and leave the other two separate. Ask the referee to check the path convention against the dated card, distinguishing what is needed for p=3 from what is needed for the strict violation. Return a specific failed hypothesis or inference, or an independent paper certificate. Keep M83 and H12 running; do not infer minimality of the witness or priority.",
+    "creator": "native-astra-b",
+    "worker": "native-astra-b",
+    "last_heartbeat_at": "2026-12-04T02:05:07Z",
+    "created_at": "2026-12-04T02:04:33Z",
+    "concluded_at": "2026-12-04T02:05:07Z"
+  },
+  "fact": {
+    "id": "f175",
+    "description": "[W247; candidate] The 37-vertex graph refutes the admitted Graffiti.pc Conjecture 247 (23 February 2007): it has γ_t(G)=5 and p(G)=3. The strict violation needs only γ_t(G)≤5 and p(G)≥3.\n\nConstruction. For i=1,2,3,4, take a block H_i on vertices a_i,b_i,x_i1,…,x_i7 with all edges except a_i b_i. Add one vertex z adjacent to a_i and b_i for every i, and no other edges. Each x_ij has eight neighbors in its block; each a_i and b_i has seven there and one at z. The eight neighbors of z are distinct. Thus G is simple and 8-regular on 4·9+1=37 vertices. Each block is connected and meets a neighbor of z, so G is connected. Its degree is outside the degree-at-most-three case noted on the card.\n\nTotal domination. Take D={z,a₁,a₂,a₃,a₄}. Every x_ij has neighbor a_i in D, both ports in each block have neighbor z in D, and z has neighbor a₁ in D. Thus even the selected vertices have a neighbor in D; none is counted as dominating itself. Conversely, every total dominating set must meet every block, since x_i1 has no neighbor outside H_i. A set containing z therefore has size at least five. A set omitting z needs at least two vertices per block: a sole selected vertex in H_i would have no selected neighbor. Hence γ_t(G)=5.\n\nPath cover. Consider any cover of all vertices by k vertex-disjoint paths. Exactly one path contains z. Removing z from its vertex sequence leaves at most two nonempty pieces, counting a singleton as a piece; the other k−1 paths are unchanged. Each piece or unchanged path lies in one component of G−z. All four components H_i must be met, so 4≤2+(k−1), proving p(G)≥3. This already gives γ_t(G)≤5<6≤2p(G).\n\nFor equality, the dated card specifies paths, with no induced-path requirement. Under the ordinary convention let P_i be the sequence a_i,x_i1,…,x_i7,b_i. Every consecutive pair is adjacent. Concatenate P₁, z, P₂ using the edges b₁z and za₂. This path, P₃ and P₄ partition the vertices, so p(G)≤3. Chords in these paths matter only if one imposes an induced-path convention: that would invalidate this upper-bound certificate, not the four-component lower bound or the strict violation. No claim of minimum witness order or priority follows. M83 and H12 are unchanged."
+  },
+  "dispatcher_log": [
+    "2026-12-03 18:04:36,596 INFO dispatched explore project=proj_001 intent=i177 worker=native-astra-b",
+    "2026-12-03 18:05:07,904 INFO intent concluded project=proj_001 intent=i177 worker=native-astra-b source=explore_execute phase_ms=31300 total_ms=31305"
+  ]
+}

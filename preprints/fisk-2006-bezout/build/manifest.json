@@ -1,0 +1,80 @@
+{
+  "number": "010",
+  "title": "A Bézout matrix entry that fails Hurwitz stability",
+  "source": "source/main.tex",
+  "pdf": "../paper.pdf",
+  "source_sha256": "c79d49d7a3f0494c8230cc964a1fec60dda436c14eeb4e2300788f259fd9670c",
+  "pdf_sha256": "7df50668d47612538b901f5033be097c537c937c25bd72a7f308cbb268dfc1e4",
+  "compiler": "Tectonic 0.17.0",
+  "source_reference": "https://arxiv.org/abs/math/0612833",
+  "locator": "arXiv v1, Question 210; v2, Question 190, printed p. 742",
+  "evidence": [
+    {
+      "file": "counterexample.md",
+      "sha256": "b373e77f1a55c612cdbf121749b17b4a3f6d19ea5f5c46a35029ac49633be298",
+      "archive_digest": "89c9137be37bccd54ee04f0e3caae5b44bbefacb12f186304c233b8f6b6fae82"
+    },
+    {
+      "file": "source-and-prior-art.md",
+      "sha256": "bb691719e40e123d6cad9a8714b75264836192018c6a7dcae584d647b548c2c5",
+      "archive_digest": "e512feb1ad5e722eb1391d55524116fb3a718f8ea9aed458c3669113205db1d8"
+    },
+    {
+      "file": "lean-verification.json",
+      "sha256": "d35f2e72bb10a4ebafe4cdca82cd31feb6a7a12c0663fb79c920480668126fa4",
+      "archive_digest": "f21923c21b02f90ed894abd77efe3e7453ab30a57f06c41a2da20394f3130c48"
+    },
+    {
+      "file": "citation-receipt.json",
+      "sha256": "869f9fc72a49865e3c8ed77788381d640d698403601b513fece9fec85ccb63a7"
+    },
+    {
+      "file": "FiskBezout.lean",
+      "sha256": "efe7383681eb2d6fc604c4928970feb17080041dbcb8b79b7c1df5c06ec9d403"
+    },
+    {
+      "file": "source-edition.json",
+      "sha256": "b5a02a744de66a96594590000f5b30ca2d25aef0b3e847550a13513e978907f9",
+      "description": "Edition and page of the original work"
+    }
+  ],
+  "pages": 2,
+  "archive_source_sha256": "9fa37ba3ed504d2554e4e7d90c1b4f2f2df969ad10b09c5087c2b712e32be29a",
+  "archive_pdf_sha256": "35e7e6e37b68ff9a47a046affb3685e9058d5e683a5864af5a166c62ff46cb8b",
+  "proof_summary": {
+    "source": "../../../reasoning_traces/bezout-entry.tex",
+    "source_sha256": "77c7a0e0f4d73fb1f589a258255dbf2f7946786e06e6a4a5cf1db9684e8acc3b",
+    "pdf": "../../../reasoning_traces/bezout-entry.pdf",
+    "pdf_sha256": "a886f0f783bd1a13b51cc9351cbeac8d701eb3b1d5821ffeaca7a2f4eef4c8b5",
+    "research_record": "../evidence/counterexample.md",
+    "declaration": "FiskBezout.question210_false"
+  },
+  "proof_sources": {
+    "file": "proof-sources.json",
+    "sha256": "4fb838069962c2a2dd19902be0667dd27f95de63cd0b1e89eb4ec2b843c2c6b2",
+    "count": 5
+  },
+  "authors": [
+    "Najam Tariq"
+  ],
+  "subject": "Polynomial theory",
+  "abstract": "We give two positive-coefficient bivariate quadratics satisfying the required real-slice and upper-half-plane conditions. The constant entry of their Bézout matrix has two zeros with real part 1/15. The construction separates stability of the input polynomials from Hurwitz stability of individual matrix entries and answers Fisk’s question in the negative.",
+  "question": "Is every entry of the Bézout matrix of two admissible positive bivariate polynomials Hurwitz stable?",
+  "outcome": "A Bézout entry can have a zero with positive real part.",
+  "result_type": "Counterexample",
+  "source_name": "Steve Fisk, Question 210 (2006) and Question 190 (2008)",
+  "citations": {
+    "citation.bib": "70411b153996ba9cecd44c4fb5f050b304d53b7733550de048f17a5f78203dca",
+    "citation.ris": "49c0b28166453f003a7679aafd1bfd39781e41790f2398c8508719156fcd02c4"
+  },
+  "proof_date": "2026-12-04",
+  "date_record": {
+    "date": "2026-12-04",
+    "basis": "recorded proof edit",
+    "source": "../evidence/counterexample.md",
+    "note": "Dated proof manuscript.",
+    "record_timestamp": "2026-12-04T05:07:41-08:00",
+    "scope": "Historical record of the argument, not a publication date or an independent timestamp certification."
+  },
+  "coverage": "full-result"
+}

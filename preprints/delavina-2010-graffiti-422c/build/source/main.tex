@@ -1,0 +1,85 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\usepackage{longtable,booktabs,array,calc}
+\usepackage{graphicx,fvextra}
+\usepackage{xurl}
+\newsavebox{\ArchiveBox}
+\newcommand{\ArchiveFit}[1]{%
+  \sbox{\ArchiveBox}{$\displaystyle #1$}%
+  \ifdim\wd\ArchiveBox>\linewidth
+    \resizebox{0.98\linewidth}{!}{\usebox{\ArchiveBox}}%
+  \else\usebox{\ArchiveBox}\fi}
+\providecommand{\passthrough}[1]{#1}
+\makeatletter
+\providecommand*\pandocbounded[1]{#1}
+\makeatother
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\hypersetup{unicode=true,
+  pdftitle={Independent domination above half degree: Graffiti.pc 422c},
+  pdfauthor={Najam Tariq},
+  pdfsubject={Three vertices are needed where the bound predicts two.},
+  pdfkeywords={Graph theory, mathematics, Lean 4}}
+\title{Independent domination above half degree: Graffiti.pc 422c}
+\author{Najam Tariq}
+\date{December 3, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We construct a connected graph on 49 vertices in which the six vertices of
+degree greater than half the order form an independent set. Removing them leaves
+two disjoint cliques. The vertices of the two cliques have degree 24, just below
+the threshold. A count of compatible class labels gives independent domination
+number three rather than the predicted upper bound two.
+\end{abstract}
+
+\paragraph{Question.}
+Does the proposed independent domination bound hold when the vertices of degree greater than half the order span no edges?
+
+\section{A threshold between degrees 24 and 25}
+For a graph of order $n$, let $L=\{v:\deg v>n/2\}$. The bound proposed
+in Graffiti.pc 422c uses the maximum degree of the induced graph on
+$L$. When $L$ is independent it predicts
+$i(G)\leq\alpha(G-L)$, where $i(G)$ denotes the independent domination
+number. We make precisely the six vertices of an independent set
+lie above the threshold.
+
+Divide a clique of order 22 into two classes of size eleven and a
+disjoint clique of order 21 into three classes of size seven. Add one
+vertex for each ordered pair of classes, one from each clique. Join
+it to all clique vertices except those in the named classes. Use no
+other edges beyond these and the original clique edges.
+
+\paragraph{The induced graph.}
+The new vertices have degree $11+14=25$. In the first clique the
+degree is $21+3=24$ and in the second it is $20+4=24$. The graph is
+connected and has order 49, so $L$ consists exactly of the six
+pair vertices. They span no edges. Removing them leaves two cliques,
+whence $\alpha(G-L)=2$.
+
+\paragraph{Independent domination.}
+At most one vertex from each clique can be selected. Selecting both
+representatives forces the addition of their matching pair, and these
+three vertices form an independent dominating set. Selecting only
+one representative forces every pair agreeing in its coordinate:
+there are at least two such pairs. Selecting none forces all six
+pair vertices. Thus $i(G)=3$, violating the proposed inequality.
+
+The companion construction for Graffiti.pc 422a concerns vertices of
+maximum degree and uses three equal cliques instead.
+
+\paragraph{Source.} \href{https://www.uhd.edu/documents/academics/sciences/dpw-cn2011.pdf}{DeLaViña (2010), Graffiti.pc 422c}.
+\href{../../reasoning_traces/high-degree-cliques.pdf}{One-page proof summary.}
+
+\end{document}

@@ -1,0 +1,64 @@
+{
+  "number": "067",
+  "title": "A degree-four counterexample to equality for minimum maximal matchings",
+  "source": "source/main.tex",
+  "pdf": "../paper.pdf",
+  "source_sha256": "fbbebec887276a5c232445fc546a6e2eb4951a525a663e63983813f1b189b6ec",
+  "pdf_sha256": "7a27e049088caa299533e6911f71a5b1b92ca7238258cf6b1181485669db2f97",
+  "compiler": "Tectonic 0.17.0",
+  "source_reference": "https://arxiv.org/pdf/1905.12241v1#page=2",
+  "locator": "Conjecture 1 (2019), equality clause",
+  "evidence": [
+    {
+      "file": "baste-equality.tex",
+      "sha256": "6e0319ae8a54f41e703dd5d7750ec9d15eaa8a26b06c9aaefed914592fc68ef0"
+    },
+    {
+      "file": "PRIORITY.md",
+      "sha256": "643f9ecd46f149ca678a5084bc5664b607bdf0578e343a3ce20c41727be26114"
+    },
+    {
+      "file": "witness.json",
+      "sha256": "de6762f4e7a762c1ebcd0adaa316da82ee188cea820394ba47363270a84f0d9e"
+    }
+  ],
+  "pages": 1,
+  "archive_source_sha256": "f51d2f71addd8e83f3e5475bc42badeb360a57c19778d49d2ccbd9e7073af9bb",
+  "archive_pdf_sha256": "27d52900125c152235fea8f964b0903008279bd4bdaf440a7a6aba880ba2425c",
+  "proof_summary": {
+    "source": "../../../reasoning_traces/matching-equality.tex",
+    "source_sha256": "5fdc133e2a7d80a7dea88d4de73e8fbc576c5205863e1831b05a28329192bca1",
+    "pdf": "../../../reasoning_traces/matching-equality.pdf",
+    "pdf_sha256": "59ca2828d4daeed4e46b63e8aa1561c33e36caab0a5dbc1514a95eb52d729b97",
+    "research_record": "../evidence/baste-equality.tex",
+    "declaration": "BasteMatchingEquality.conjecture1_equality_false"
+  },
+  "proof_sources": {
+    "file": "proof-sources.json",
+    "sha256": "4975b6892db99283d7e267347692685b5ff6e649b495f88346dbb0d0d2122e60",
+    "count": 2
+  },
+  "authors": [
+    "Najam Tariq"
+  ],
+  "subject": "Graph theory",
+  "abstract": "We give a connected four-regular graph on 24 vertices that contains the proposed spanning pattern for equality but admits a maximal matching of size ten instead of eleven. Three modified complete bipartite blocks provide the graph. The four vertices left unmatched are independent, which certifies maximality. This example concerns the equality clause, for which an earlier cubic counterexample is also known.",
+  "question": "Does the proposed spanning pattern force equality in the bound for the smallest maximal matching?",
+  "outcome": "A maximal matching has ten edges where equality would require eleven.",
+  "result_type": "Counterexample",
+  "source_name": "Baste, Fürst, Henning, Mohr and Rautenbach (2019), Conjecture 1",
+  "citations": {
+    "citation.bib": "5a171ffaaa99a59d2981655b84a602d952927be6339ab2f38d4ab55f2131fede",
+    "citation.ris": "4cb351b90e3dbb0bf1a99e284aa2dd5610b7ab8fff8fcf9e682ec0073f39abc1"
+  },
+  "proof_date": "2026-12-03",
+  "date_record": {
+    "date": "2026-12-03",
+    "basis": "dated mathematical record",
+    "source": "../evidence/witness.json",
+    "note": "The matching on the 24-vertex graph. An earlier cubic counterexample is credited in the paper.",
+    "record_timestamp": "2026-12-03T15:05:57Z",
+    "scope": "Historical record of the argument, not a publication date or an independent timestamp certification."
+  },
+  "coverage": "full-result"
+}

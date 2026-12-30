@@ -1,0 +1,14 @@
+{
+  "challenge_module": "ComparatorChallenges.BellFraction",
+  "solution_module": "NT.QuantumInformation.BellFraction.CutScope",
+  "theorem_names": [
+    "FixedFractionBell.fixed_fraction_does_not_control_subhalf"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

@@ -1,0 +1,49 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\hypersetup{unicode=true,
+  pdftitle={Proof summary: Superexponential decay of separable-state volume in balanced dimensions},
+  pdfsubject={Balanced separability probability decays faster than exponentially.},
+  pdfkeywords={Quantum information, mathematics, Lean 4}}
+\title{A flat tail or a separating observable}
+\author{}
+\date{Proof summary for manuscript 022}
+\begin{document}
+\maketitle
+
+Let $N=d^2$. Sample the spectrum uniformly from the simplex and the
+eigenbasis independently from Haar measure. At least $3N/4$
+eigenvalues are at most $4/N$. On that set $J$, let $\bar\lambda$ be
+their mean and put $\delta=\sum_{j\in J}|\lambda_j-\bar\lambda|$.
+
+\paragraph{The spectral alternative.}
+If $\delta\leq N^{-1/8}$, at least half the coordinates must lie
+in an interval of length $O(N^{-1-1/8})$. Simplex volume bounds make
+this event superexponentially rare.
+
+\paragraph{The geometric alternative.}
+Otherwise, center the signs of the deviations $\lambda_j-\bar\lambda$
+and place them on the corresponding eigenvectors. This observable
+has expectation $\delta$ in the sampled state. In a separable state
+some product vector must attain at least that expectation. Conditional
+Haar concentration, applied on a net of product vectors, bounds the
+chance of this second event.
+
+Together the bounds give $P_{d,d}\leq\exp(-cN\log N)$ for large $d$.
+The conclusion depends on both the balanced dimensions and the
+specified sampling law.
+
+\medskip
+\noindent\emph{Source.} \href{../preprints/zyczkowski-horodecki-sanpera-lewenstein-1998-separable-volume-rate/paper.pdf}{Superexponential decay of separable-state volume in balanced dimensions}.
+\end{document}

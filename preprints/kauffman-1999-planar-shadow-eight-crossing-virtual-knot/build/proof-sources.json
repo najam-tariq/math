@@ -1,0 +1,113 @@
+{
+  "number": "040",
+  "declaration": "Kauffman.planar_shadow_conjecture_false",
+  "toolchain": "leanprover/lean4:v4.29.1",
+  "archive_build_sha256": "3f44272cfa5cacd84e402bcf6aa349fae1ff68b6dc25fd6163e3b2dc76406e4e",
+  "archive_statement_note_sha256": "d93b61230cefd8483869cd323870669e490636ed367cb0e6da8d7270a265b37d",
+  "archive_exit_code": 0,
+  "archive_markers": {
+    "sorry": 0,
+    "admit": 0,
+    "Admitted": 0,
+    "axiom_declarations": 0
+  },
+  "source_root": "../../../lean",
+  "current_receipt": "build-receipt.json",
+  "sources": {
+    "Witness/ClosedPolygon.lean": {
+      "archive_sha256": "3e93805897aeba9b8a4920488ac63161ebd4d203b459e7f7e7bd090738b31611",
+      "file": "NT/KnotTheory/PlanarShadow/ClosedPolygon.lean",
+      "note_lines": [
+        7
+      ]
+    },
+    "Witness/Components.lean": {
+      "archive_sha256": "c9498d622fe98b70ab2fa7b72f58e9e95c18315589d082ae8c1889943fbc62d3",
+      "file": "NT/KnotTheory/PlanarShadow/Components.lean"
+    },
+    "Witness/CyclicCut.lean": {
+      "archive_sha256": "9081be4ae415b857b6df7f5a1f6db0a414df1765038e0e164203f1c1ec6c50cd",
+      "file": "NT/KnotTheory/PlanarShadow/CyclicCut.lean",
+      "note_lines": [
+        12
+      ]
+    },
+    "Witness/CyclicMoves.lean": {
+      "archive_sha256": "8839f93932dd6f8e958ec0f40d33dfdb8c3a22021ab0fb2c5322be3c21d69f27",
+      "file": "NT/KnotTheory/PlanarShadow/CyclicMoves.lean",
+      "note_lines": [
+        12
+      ]
+    },
+    "Witness/Diagram.lean": {
+      "archive_sha256": "c32dd055ab1b2e3912a8f64ad78e51fbe2a969a299390c7952f3f5a001390868",
+      "file": "NT/KnotTheory/PlanarShadow/Diagram.lean"
+    },
+    "Witness/Flat.lean": {
+      "archive_sha256": "c1712fd75581f58facb24ce9da0b72df893d74246557748bcfcadfaaf8ef37c1",
+      "file": "NT/KnotTheory/PlanarShadow/Flat.lean"
+    },
+    "Witness/Jones.lean": {
+      "archive_sha256": "0acbfd41e1ff29ed1f7872c4dea64fdffe7fccf77c3f219a85d665a0130da89d",
+      "file": "NT/KnotTheory/PlanarShadow/Jones.lean"
+    },
+    "Witness/OriginalConjecture.lean": {
+      "archive_sha256": "7eda0c0ec7a7a4bb6ee6ea60a25cd3d1fcf2d13aa8d8e12024931a6ced069384",
+      "file": "NT/KnotTheory/PlanarShadow/OriginalConjecture.lean",
+      "note_lines": [
+        13
+      ]
+    },
+    "Witness/PlanarBraid.lean": {
+      "archive_sha256": "6abb77841af50b2fad830db2f8a4988745a2a905556b0297995eb1f36b9e65ef",
+      "file": "NT/KnotTheory/PlanarShadow/PlanarBraid.lean",
+      "note_lines": [
+        7
+      ]
+    },
+    "Witness/PlaneSegments.lean": {
+      "archive_sha256": "3487b76590d24e422ff9c7422e1c80f194a883b03d086a4070391ea3423f72cf",
+      "file": "NT/KnotTheory/PlanarShadow/PlaneSegments.lean",
+      "note_lines": [
+        7
+      ]
+    },
+    "Witness/Polygon.lean": {
+      "archive_sha256": "f24505119061d192d2cb8acf1d41eeb7c7b5d11170c4bdb09a4aca067a215331",
+      "file": "NT/KnotTheory/PlanarShadow/Polygon.lean"
+    },
+    "Witness/RealShadow.lean": {
+      "archive_sha256": "8ab986a21884ef4afc188b34bdf7ba0516016e6a607127d519dd3ffc2a289364",
+      "file": "NT/KnotTheory/PlanarShadow/RealShadow.lean",
+      "note_lines": [
+        7
+      ]
+    },
+    "Witness/SignedDiagram.lean": {
+      "archive_sha256": "baa40b92307b3cf4257532ad75aca551d995e016e263212edb0ecbc0485cf546",
+      "file": "NT/KnotTheory/PlanarShadow/SignedDiagram.lean",
+      "note_lines": [
+        11
+      ]
+    },
+    "Witness/Statement.lean": {
+      "archive_sha256": "a2bfdb85f30ba85bf13cd7dbaf43a0c290c28823b4c1ad4efbe84cc086254210",
+      "file": "NT/KnotTheory/PlanarShadow/Statement.lean"
+    },
+    "Witness/UnorientedKnot.lean": {
+      "archive_sha256": "ce7d7d0b54e26c56917d4feb50e97b68c51241bcac5860e6f8df23aa802c4062",
+      "file": "NT/KnotTheory/PlanarShadow/UnorientedKnot.lean",
+      "note_lines": [
+        12
+      ]
+    },
+    "Witness/Wirtinger.lean": {
+      "archive_sha256": "c3ec0d609f13e5c35b812ebff399828e3f95a4d8ac63cf0a53c47f179a360c5d",
+      "file": "NT/KnotTheory/PlanarShadow/Wirtinger.lean"
+    },
+    "Witness.lean": {
+      "archive_sha256": "f3bf3eeb5f83defe217833160e07ce936742eb626181ead3a5f9d091f6cae08d",
+      "file": "NT/KnotTheory/PlanarShadow.lean"
+    }
+  }
+}

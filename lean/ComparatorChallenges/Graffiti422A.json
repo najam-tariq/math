@@ -1,0 +1,14 @@
+{
+  "challenge_module": "ComparatorChallenges.Graffiti422A",
+  "solution_module": "NT.GraphTheory.Graffiti422A",
+  "theorem_names": [
+    "W422.A.conjecture422a_false"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

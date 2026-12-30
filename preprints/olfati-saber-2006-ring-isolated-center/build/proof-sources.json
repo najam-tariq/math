@@ -1,0 +1,91 @@
+{
+  "number": "041",
+  "declaration": "Flock.disconnected_local_minimum_and_open_basin",
+  "toolchain": "leanprover/lean4:v4.29.1",
+  "archive_build_sha256": "9f6318d708b1c0e5f0cd042cb674024c1e40b922124a658b48928e184d7a20c9",
+  "archive_statement_note_sha256": "08ebee0160c521c052c6a04f204161e8c0e05f5a53f067763f7f852fb75b9ce1",
+  "archive_exit_code": 0,
+  "archive_markers": {
+    "sorry": 0,
+    "admit": 0,
+    "Admitted": 0,
+    "axiom_declarations": 0
+  },
+  "source_root": "../../../lean",
+  "current_receipt": "build-receipt.json",
+  "sources": {
+    "Witness/Aggregate.lean": {
+      "archive_sha256": "29830aefc1abef6b3819be8f4813ff9a2083f630ec36668c52393fab942dd378",
+      "file": "NT/NetworkScience/IsolatedCenter/Aggregate.lean",
+      "note_lines": [
+        6
+      ]
+    },
+    "Witness/Centering.lean": {
+      "archive_sha256": "a93df99b3d929011c2fe7e2e8191f31a5791d1b990d02266d5ba70bfb35e6b36",
+      "file": "NT/NetworkScience/IsolatedCenter/Centering.lean",
+      "note_lines": [
+        8
+      ]
+    },
+    "Witness/Confinement.lean": {
+      "archive_sha256": "c1e1b9aa80459953e4826b9041e379d34ef59fd5ae0999cc6a11725a56ac97c6",
+      "file": "NT/NetworkScience/IsolatedCenter/Confinement.lean",
+      "note_lines": [
+        8
+      ]
+    },
+    "Witness/Dynamics.lean": {
+      "archive_sha256": "5ba007caf445df6fc7c64354b117111e02a4fdebcf61d0f27b96c7fe87af62b8",
+      "file": "NT/NetworkScience/IsolatedCenter/Dynamics.lean",
+      "note_lines": [
+        8
+      ]
+    },
+    "Witness/LocalFlow.lean": {
+      "archive_sha256": "8fd3de9b29be67600e8da8cdd29e2f202414a7abd047b10976698285613de80d",
+      "file": "NT/NetworkScience/IsolatedCenter/LocalFlow.lean",
+      "note_lines": [
+        8
+      ]
+    },
+    "Witness/Mesh.lean": {
+      "archive_sha256": "c39aac986dc45bfe7840c4bfb4ce53a8b1fa676c8708c19d9aa41112f6649309",
+      "file": "NT/NetworkScience/IsolatedCenter/Mesh.lean"
+    },
+    "Witness/MeshData.lean": {
+      "archive_sha256": "5672093ae1eda99ef1140f29b09cbbb9814909db18820c9ddc0749767ee15007",
+      "file": "NT/NetworkScience/IsolatedCenter/MeshData.lean"
+    },
+    "Witness/Potential.lean": {
+      "archive_sha256": "ebb83b1fcfabad281c48143d15366ebba2e6441ffd627f9a14178c700b385f65",
+      "file": "NT/NetworkScience/IsolatedCenter/Potential.lean",
+      "note_lines": [
+        5
+      ]
+    },
+    "Witness/Result.lean": {
+      "archive_sha256": "9ed78c805eec383c2e3a0cf02505a2efe045afd986aa5867737004a306d8c5b8",
+      "file": "NT/NetworkScience/IsolatedCenter/Result.lean",
+      "note_lines": [
+        7
+      ]
+    },
+    "Witness/Rigidity.lean": {
+      "archive_sha256": "b3dda0e82b5e5cc57fd2b0faf5c8f12ece18b3d164f4b873a7e1b2babea32307",
+      "file": "NT/NetworkScience/IsolatedCenter/Rigidity.lean"
+    },
+    "Witness/Triangle.lean": {
+      "archive_sha256": "fb110deb32638ea14e2448d251e663a9bab6dbba9447baf55090faa32ad9fa94",
+      "file": "NT/NetworkScience/IsolatedCenter/Triangle.lean"
+    },
+    "Witness/Tube.lean": {
+      "archive_sha256": "49ae73a7abcc5411be8f4523d155a3044bdd4bb95a135e6fd1ba76ffa0b7f61c",
+      "file": "NT/NetworkScience/IsolatedCenter/Tube.lean"
+    },
+    "Witness.lean": {
+      "archive_sha256": "d9b9f995b7d9396ca3b2454288d4bf6ef55193f43ee4305b6bcc64ac27ba540e",
+      "file": "NT/NetworkScience/IsolatedCenter.lean"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "challenge_module": "ComparatorChallenges.MaximalMatching",
+  "solution_module": "NT.GraphTheory.MaximalMatching",
+  "theorem_names": [
+    "BasteMatching.conjecture1_numerical_false"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

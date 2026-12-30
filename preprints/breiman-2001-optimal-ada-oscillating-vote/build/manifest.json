@@ -1,0 +1,68 @@
+{
+  "number": "030",
+  "title": "A nonconvergent AdaBoost vote with weight-dependent tie breaking",
+  "source": "source/main.tex",
+  "pdf": "../paper.pdf",
+  "source_sha256": "c3d439a430f0ee10dba7b942415c20dc44feaa81bcd320e66a47e460f058f378",
+  "pdf_sha256": "dd0dd6753e27cae53d0d74d4c9fcce17b6f96c90bc57269ee06e1d97ecb1a9ee",
+  "compiler": "Tectonic 0.17.0",
+  "source_reference": "https://www.eecis.udel.edu/~shatkay/Course/papers/BreimanRandomForests2001.pdf#page=16",
+  "locator": "§7, printed p. 20, operator conjecture and vote-limit paragraph following Eq. (10)",
+  "evidence": [
+    {
+      "file": "20261205-ten-distinct-papers-breiman-optimal-ada-disproof.md",
+      "sha256": "76687d49e35e9fc2ee0123662be9442c7d69705a1e458150d7c1d0e4c5ba8256"
+    },
+    {
+      "file": "20261205-ten-distinct-papers-breiman-scope.md",
+      "sha256": "e8b55eb8b919c753ddf11ea61b63f680257bbf37fe72905ef1f71dfd4adb5c3b"
+    },
+    {
+      "file": "20261205-ten-distinct-papers-breiman-optimal-ada-audit.md",
+      "sha256": "fd43db17b7f783357d69ddd611e05ef9f25cc5e2ad69e2fe9c8418cdbccb2142"
+    },
+    {
+      "file": "20261205-ten-distinct-papers-breiman-vote-oscillation.md",
+      "sha256": "7953d8a8a9e5120e78596c04f3bf1f955f2377b671143e5cdbe4e3cdafbe1148"
+    }
+  ],
+  "pages": 3,
+  "archive_source_sha256": "9c7cae2c1ddfe92bf98964a9ecc18a51f787141e8627361117d59ff597a1b0f2",
+  "archive_pdf_sha256": "ac41ff65c9a3ce8f50af7ecc44cd64fda2d9280227441119a4da3582d6c1e0d1",
+  "proof_summary": {
+    "source": "../../../reasoning_traces/oscillating-vote.tex",
+    "source_sha256": "bb9525267887ecdd3420f99161e7cfa8e281b9de2a6826aa6e9f57a9975cc9c8",
+    "pdf": "../../../reasoning_traces/oscillating-vote.pdf",
+    "pdf_sha256": "bdee14629c26c1f50b10dfc31445bcdbfe1c90377923499ddcc2017e27529f0a",
+    "research_record": "../evidence/20261205-ten-distinct-papers-breiman-optimal-ada-disproof.md",
+    "declaration": "Breiman.breiman_counterexample"
+  },
+  "proof_sources": {
+    "file": "proof-sources.json",
+    "sha256": "93fc872d18fe1ca5522d2e9cd6bd3d3cd005a0e0e85d3e660f1f517e0f8d638a",
+    "count": 14
+  },
+  "authors": [
+    "Najam Tariq"
+  ],
+  "subject": "Statistics and learning",
+  "abstract": "We construct a deterministic, weight-dependent rule for breaking ties among exact minimizers of the weighted training error in AdaBoost. With a uniform start on 64 points and twelve fixed stumps, the normalized vote has subsequential limits of one third and two thirds. A polynomial statistic of the empirical weight distribution also fails to converge. The construction does not address fixed tie orders or unique minimizers.",
+  "question": "Does exact minimization of weighted training error force the normalized AdaBoost vote to converge?",
+  "outcome": "A weight-dependent tie rule gives vote limits of 1/3 and 2/3 along subsequences.",
+  "result_type": "Counterexample",
+  "source_name": "Leo Breiman (2001), Section 7",
+  "citations": {
+    "citation.bib": "d612fa3c49094d465a031be88c1124a42dd94504c66e4182dc465f2811f3bfdf",
+    "citation.ris": "3ecc02596b963578594d4020d4497808d71a7b96fc69b32039310d8f06e054ba"
+  },
+  "proof_date": "2026-12-05",
+  "date_record": {
+    "date": "2026-12-05",
+    "basis": "original research note",
+    "source": "../evidence/20261205-ten-distinct-papers-breiman-optimal-ada-disproof.md",
+    "note": "Dated proof manuscript.",
+    "record_timestamp": "2026-12-05T06:16:47-08:00",
+    "scope": "Historical record of the argument, not a publication date or an independent timestamp certification."
+  },
+  "coverage": "full-result"
+}

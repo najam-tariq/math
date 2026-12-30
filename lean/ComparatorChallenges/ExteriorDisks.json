@@ -1,0 +1,14 @@
+{
+  "challenge_module": "ComparatorChallenges.ExteriorDisks",
+  "solution_module": "NT.PolynomialTheory.ExteriorDisks",
+  "theorem_names": [
+    "FiskExteriorDisk.fisk_conjecture_19_75_false"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

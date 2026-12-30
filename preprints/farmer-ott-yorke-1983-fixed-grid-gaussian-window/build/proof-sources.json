@@ -1,0 +1,394 @@
+{
+  "number": "045",
+  "declaration": "FOY.geometric_conjecture4_counterexample",
+  "toolchain": "leanprover/lean4:v4.29.1",
+  "archive_build_sha256": "13a3a67d6711146453ac043e9201ce098f5f3a378f4a211e8c5285e8d96d31c1",
+  "archive_statement_note_sha256": "0b2aa0a9ed037c35c91e9334b8460552aa7a84b0411dfb6ed17201450f7cfef5",
+  "archive_exit_code": 0,
+  "archive_markers": {
+    "sorry": 0,
+    "admit": 0,
+    "Admitted": 0,
+    "axiom_declarations": 0
+  },
+  "source_root": "../../../lean",
+  "current_receipt": "build-receipt.json",
+  "sources": {
+    "Witness/AddressCylinders.lean": {
+      "archive_sha256": "e9e2c1580c3c07bf069d9285d536f0bac22f7a0d1db07be4c1643207d5a20c8f",
+      "file": "NT/DynamicalSystems/InformationDimension/AddressCylinders.lean",
+      "note_lines": [
+        12
+      ]
+    },
+    "Witness/AddressLaw.lean": {
+      "archive_sha256": "dffe959499f26433a1fc3efd5a1305dfd323de49cc55568dfd00e373473aa755",
+      "file": "NT/DynamicalSystems/InformationDimension/AddressLaw.lean",
+      "note_lines": [
+        12
+      ]
+    },
+    "Witness/AngularFootprint.lean": {
+      "archive_sha256": "84e93b5084b704832430ab4c59792972d617b7b318e43f365945858be235bd85",
+      "file": "NT/DynamicalSystems/InformationDimension/AngularFootprint.lean",
+      "note_lines": [
+        9
+      ]
+    },
+    "Witness/AnnularComparison.lean": {
+      "archive_sha256": "7f78682809c3cb96876020399387eff73bae7f5c60dfc0f2f7443140b0a0b52c",
+      "file": "NT/DynamicalSystems/InformationDimension/AnnularComparison.lean",
+      "note_lines": [
+        16
+      ]
+    },
+    "Witness/AnnularCount.lean": {
+      "archive_sha256": "91ec75cf4669982da43014e2c0c7c8b27c4a2920194f30eeb242bb8f1cce4c94",
+      "file": "NT/DynamicalSystems/InformationDimension/AnnularCount.lean",
+      "note_lines": [
+        9
+      ]
+    },
+    "Witness/AnnularLaw.lean": {
+      "archive_sha256": "4cab15627ec4111c7904e0f33cf2f72d55c1e16189a94642bd988d678d74e1e5",
+      "file": "NT/DynamicalSystems/InformationDimension/AnnularLaw.lean",
+      "note_lines": [
+        13
+      ]
+    },
+    "Witness/BakerAttractor.lean": {
+      "archive_sha256": "425a5afb13abfb428fdbdec3b31ee7d3b240cca28a3966ae3f2a1efba271efb7",
+      "file": "NT/DynamicalSystems/InformationDimension/BakerAttractor.lean",
+      "note_lines": [
+        20
+      ]
+    },
+    "Witness/BakerErgodic.lean": {
+      "archive_sha256": "6e6f46edb62e076f7c24785d4e023f3a9ad8c7c84f9c27fd4ca9168d071e0827",
+      "file": "NT/DynamicalSystems/InformationDimension/BakerErgodic.lean",
+      "note_lines": [
+        20
+      ]
+    },
+    "Witness/BakerTrap.lean": {
+      "archive_sha256": "ce54803c02ce5945c330f9a821d32e99e2c8bd315a5fa224af1f065d0e145765",
+      "file": "NT/DynamicalSystems/InformationDimension/BakerTrap.lean",
+      "note_lines": [
+        17
+      ]
+    },
+    "Witness/BranchRates.lean": {
+      "archive_sha256": "d328e76351d87c6ae836fe14791bab08fbb92e62a0d69a191aa90177660596da",
+      "file": "NT/DynamicalSystems/InformationDimension/BranchRates.lean",
+      "note_lines": [
+        20
+      ]
+    },
+    "Witness/CellError.lean": {
+      "archive_sha256": "58ac8b52c8e7b92b62ab45702c39b8c2bddcedc3c3f655cc4283526e02af1122",
+      "file": "NT/DynamicalSystems/InformationDimension/CellError.lean",
+      "note_lines": [
+        10
+      ]
+    },
+    "Witness/ChartInformation.lean": {
+      "archive_sha256": "39801770a070a7c683342fbf8b33fd01b4fb47e406f9930c34896d244da6bcba",
+      "file": "NT/DynamicalSystems/InformationDimension/ChartInformation.lean",
+      "note_lines": [
+        15
+      ]
+    },
+    "Witness/ChartMoments.lean": {
+      "archive_sha256": "09b6babaf64b13c7df5d94b583f4176fdfcbdf7f64056dbdabce268a7bc979df",
+      "file": "NT/DynamicalSystems/InformationDimension/ChartMoments.lean",
+      "note_lines": [
+        15
+      ]
+    },
+    "Witness/ChartRareBin.lean": {
+      "archive_sha256": "b3ea2c6fd3a0f2e89c8a965cc3bda76c567aa8784eb9be081a297eae303dae06",
+      "file": "NT/DynamicalSystems/InformationDimension/ChartRareBin.lean",
+      "note_lines": [
+        15
+      ]
+    },
+    "Witness/ChartStationary.lean": {
+      "archive_sha256": "50cd3d148e10a64c2296fac6548de12cb391cff9863358b20511da1691a9d2dd",
+      "file": "NT/DynamicalSystems/InformationDimension/ChartStationary.lean",
+      "note_lines": [
+        20
+      ]
+    },
+    "Witness/Conjecture4.lean": {
+      "archive_sha256": "f9638d3ae4d99fd16599a33892f38c11d9e1c6bd813f5139be1ebadb5ffb2926",
+      "file": "NT/DynamicalSystems/InformationDimension/Conjecture4.lean",
+      "note_lines": [
+        22
+      ]
+    },
+    "Witness/CubicWindow.lean": {
+      "archive_sha256": "e8ea291a6c388cd507488c87556bf4d5dd5310b715f236cc4264849aaaca08af",
+      "file": "NT/DynamicalSystems/InformationDimension/CubicWindow.lean",
+      "note_lines": [
+        7
+      ]
+    },
+    "Witness/CylinderError.lean": {
+      "archive_sha256": "1c2af00d89dd1df25a45eeafe367d594198987c37eec5ccb7da91cbda831b23f",
+      "file": "NT/DynamicalSystems/InformationDimension/CylinderError.lean",
+      "note_lines": [
+        13
+      ]
+    },
+    "Witness/CylinderGrid.lean": {
+      "archive_sha256": "f91123cfca9f2b18cd880cb4194bfccccc7e7c4dc0f41bdd7baa4308cc545918",
+      "file": "NT/DynamicalSystems/InformationDimension/CylinderGrid.lean",
+      "note_lines": [
+        9
+      ]
+    },
+    "Witness/CylinderInformation.lean": {
+      "archive_sha256": "4bc03d619c43be7ded2c800d19f5edd2d7952b559c43fe2806133069440ae555",
+      "file": "NT/DynamicalSystems/InformationDimension/CylinderInformation.lean",
+      "note_lines": [
+        13
+      ]
+    },
+    "Witness/CylinderReadout.lean": {
+      "archive_sha256": "efdd257a3e601ef43000c48b0831965d00a96bab2ee9c0fb4f90b9c2e71628f1",
+      "file": "NT/DynamicalSystems/InformationDimension/CylinderReadout.lean",
+      "note_lines": [
+        13
+      ]
+    },
+    "Witness/FiniteReadout.lean": {
+      "archive_sha256": "920f4d4c4cfe18f4f2a0ea64c4ee87d67e033cfba3844a97492487e9fd644fd2",
+      "file": "NT/DynamicalSystems/InformationDimension/FiniteReadout.lean",
+      "note_lines": [
+        13
+      ]
+    },
+    "Witness/FirstHit.lean": {
+      "archive_sha256": "d3bfe2293088a4ff603516b10c0e1c533777415916d1c841568bf1db9a8a3684",
+      "file": "NT/DynamicalSystems/InformationDimension/FirstHit.lean",
+      "note_lines": [
+        12
+      ]
+    },
+    "Witness/GaussianComparison.lean": {
+      "archive_sha256": "d594fc7f3158c636ebe8ee5ece2d11eefbd4bd966cb4f02ab792c4158b0991f0",
+      "file": "NT/DynamicalSystems/InformationDimension/GaussianComparison.lean",
+      "note_lines": [
+        10
+      ]
+    },
+    "Witness/GenericParameters.lean": {
+      "archive_sha256": "37f66bdb051cb7370c9d831891f452af6312fd9990a7d50b97845249d7f18cdf",
+      "file": "NT/DynamicalSystems/InformationDimension/GenericParameters.lean",
+      "note_lines": [
+        16
+      ]
+    },
+    "Witness/GeometricBaker.lean": {
+      "archive_sha256": "7cc4621cc13ecc7e2213d01f7f54a3ce9a0ed14a543bdf200d232821cb6da6a2",
+      "file": "NT/DynamicalSystems/InformationDimension/GeometricBaker.lean"
+    },
+    "Witness/GeometricComparison.lean": {
+      "archive_sha256": "dc0f86439e7bf3b41708b2838e7405dc62e0c9ddf5bcd063ae64a264ed030875",
+      "file": "NT/DynamicalSystems/InformationDimension/GeometricComparison.lean",
+      "note_lines": [
+        16
+      ]
+    },
+    "Witness/GridGeometry.lean": {
+      "archive_sha256": "2e54933b6b1175610c6a29b939bb03d0156ea0ec51ef16cfe53e69070aa67081",
+      "file": "NT/DynamicalSystems/InformationDimension/GridGeometry.lean",
+      "note_lines": [
+        9
+      ]
+    },
+    "Witness/MomentTransfer.lean": {
+      "archive_sha256": "fc6750f2b1dbaf8030b01d4b950531c4a8640486e9bfc2911a20f21b43dc6c95",
+      "file": "NT/DynamicalSystems/InformationDimension/MomentTransfer.lean",
+      "note_lines": [
+        10
+      ]
+    },
+    "Witness/Nondegenerate.lean": {
+      "archive_sha256": "824262f435a334718122f825b543c386d7682407fcc28f700662b6bb9aba43c6",
+      "file": "NT/DynamicalSystems/InformationDimension/Nondegenerate.lean",
+      "note_lines": [
+        7
+      ]
+    },
+    "Witness/ObservedWindow.lean": {
+      "archive_sha256": "95b7576f5ebb92ad36275f7bfc77cd57023aff22180fe8805b0678455256288c",
+      "file": "NT/DynamicalSystems/InformationDimension/ObservedWindow.lean",
+      "note_lines": [
+        10
+      ]
+    },
+    "Witness/OrbitWindows.lean": {
+      "archive_sha256": "e432c5181bb92945d207c3f62bb35a4789d5bccc883991fc767031fde70adcf3",
+      "file": "NT/DynamicalSystems/InformationDimension/OrbitWindows.lean",
+      "note_lines": [
+        19
+      ]
+    },
+    "Witness/PhaseBernoulli.lean": {
+      "archive_sha256": "3bb720cd0a98124bf27f42f7e6ba1e2b12aa3232ceb9621a95f5b2199fbd9d1d",
+      "file": "NT/DynamicalSystems/InformationDimension/PhaseBernoulli.lean",
+      "note_lines": [
+        17
+      ]
+    },
+    "Witness/PhaseDynamics.lean": {
+      "archive_sha256": "4174c16bad3035a87b9ebe722ef97816cb80df12d4d5c781761512649c448525",
+      "file": "NT/DynamicalSystems/InformationDimension/PhaseDynamics.lean",
+      "note_lines": [
+        17
+      ]
+    },
+    "Witness/PhysicalBasin.lean": {
+      "archive_sha256": "a37837187287045aab422c76ff9fdbc36665297d8418c12c0d80395076cfb5ef",
+      "file": "NT/DynamicalSystems/InformationDimension/PhysicalBasin.lean",
+      "note_lines": [
+        19
+      ]
+    },
+    "Witness/PhysicalErgodicity.lean": {
+      "archive_sha256": "aa053b94067b200aa0d66ebc1113fe6be76229d7662e1472f63e626b9d6e5c88",
+      "file": "NT/DynamicalSystems/InformationDimension/PhysicalErgodicity.lean",
+      "note_lines": [
+        20
+      ]
+    },
+    "Witness/PlanarBaker.lean": {
+      "archive_sha256": "cd0614e0cf294d4cccbf51c0e14152f0cf3c5c9701f9178896c4ecb6c4979423",
+      "file": "NT/DynamicalSystems/InformationDimension/PlanarBaker.lean",
+      "note_lines": [
+        20
+      ]
+    },
+    "Witness/PlanarBasin.lean": {
+      "archive_sha256": "0fca6489a2afda766b3fb20a17d7bd06ed209af214b0d48876bd1ff345882346",
+      "file": "NT/DynamicalSystems/InformationDimension/PlanarBasin.lean",
+      "note_lines": [
+        20
+      ]
+    },
+    "Witness/PolarChart.lean": {
+      "archive_sha256": "76df29a6d9bbe7a1fca1ff35f1ca3a9f86095543faf175bfa21d8bb233a0c909",
+      "file": "NT/DynamicalSystems/InformationDimension/PolarChart.lean",
+      "note_lines": [
+        20
+      ]
+    },
+    "Witness/PrefixReadout.lean": {
+      "archive_sha256": "27b9553245b5843f1d6e4cae6a4b1eafcff27e34329424ae94eb2e88ec1576fb",
+      "file": "NT/DynamicalSystems/InformationDimension/PrefixReadout.lean"
+    },
+    "Witness/RadialExtension.lean": {
+      "archive_sha256": "491c4c0fbb5f98506d2424ba0d16926e53391fe829f9575b4460d7bd0e1376cd",
+      "file": "NT/DynamicalSystems/InformationDimension/RadialExtension.lean",
+      "note_lines": [
+        20
+      ]
+    },
+    "Witness/Rates.lean": {
+      "archive_sha256": "1a88ab181a7727e93aedf60d6a00f2fbf8c5130a5d3f2f1b197c64d869400131",
+      "file": "NT/DynamicalSystems/InformationDimension/Rates.lean",
+      "note_lines": [
+        7
+      ]
+    },
+    "Witness/RoundedAddress.lean": {
+      "archive_sha256": "789cd4d2f1baa7db9df226ebba43d4871d08b3de3124a7d6f8cb0adbef312640",
+      "file": "NT/DynamicalSystems/InformationDimension/RoundedAddress.lean",
+      "note_lines": [
+        13
+      ]
+    },
+    "Witness/Rounding.lean": {
+      "archive_sha256": "c47b657b8ad44c24697dea24cb1ae373a73309b7671a4b7f044595b0ef607849",
+      "file": "NT/DynamicalSystems/InformationDimension/Rounding.lean",
+      "note_lines": [
+        7
+      ]
+    },
+    "Witness/SlidingFrequency.lean": {
+      "archive_sha256": "792200bb96ef395afd3df7763ffa7ead4ba80336d83fb6741180c02a3f5e2e2a",
+      "file": "NT/DynamicalSystems/InformationDimension/SlidingFrequency.lean",
+      "note_lines": [
+        19
+      ]
+    },
+    "Witness/SmallScales.lean": {
+      "archive_sha256": "4e105b07b5694277e7bea236f331c72cb959d8ede7a01af58f92ec72f50df2c3",
+      "file": "NT/DynamicalSystems/InformationDimension/SmallScales.lean",
+      "note_lines": [
+        22
+      ]
+    },
+    "Witness/StableCode.lean": {
+      "archive_sha256": "45688cb4fc3465a0033d340aa321a85342c99d9115a9efb8ea91a21864d7ddd1",
+      "file": "NT/DynamicalSystems/InformationDimension/StableCode.lean",
+      "note_lines": [
+        13
+      ]
+    },
+    "Witness/StoppedMoments.lean": {
+      "archive_sha256": "3b8887871026ba7d92f350fdb7aa5149052db26ea83b994f5f4ae03bd985d54a",
+      "file": "NT/DynamicalSystems/InformationDimension/StoppedMoments.lean",
+      "note_lines": [
+        12
+      ]
+    },
+    "Witness/StoppedPartition.lean": {
+      "archive_sha256": "dda30f8bf2e7cfa9c4c93aa4937842a2df37ec0ab3e92471565f974d91c91327",
+      "file": "NT/DynamicalSystems/InformationDimension/StoppedPartition.lean",
+      "note_lines": [
+        15
+      ]
+    },
+    "Witness/StoppingCylinders.lean": {
+      "archive_sha256": "6dee51143b80105c963a6c7863e69a574765a00e2cb668ee53158960ff36074a",
+      "file": "NT/DynamicalSystems/InformationDimension/StoppingCylinders.lean",
+      "note_lines": [
+        9
+      ]
+    },
+    "Witness/WindowConclusion.lean": {
+      "archive_sha256": "aaa605eff42b4bc363e0eda6768524f929a81ca4a80444b1b85562024f86b11f",
+      "file": "NT/DynamicalSystems/InformationDimension/WindowConclusion.lean",
+      "note_lines": [
+        10
+      ]
+    },
+    "Witness/WindowExpectation.lean": {
+      "archive_sha256": "cee075006556d753642f08744dbef1829ae76e0372f0f3ad696d617dda245409",
+      "file": "NT/DynamicalSystems/InformationDimension/WindowExpectation.lean",
+      "note_lines": [
+        19
+      ]
+    },
+    "Witness/WordFrequency.lean": {
+      "archive_sha256": "22d3599f30e60f96f4596230ba2013f3441a63453cc18d72359379d15adfff4b",
+      "file": "NT/DynamicalSystems/InformationDimension/WordFrequency.lean",
+      "note_lines": [
+        19
+      ]
+    },
+    "Witness/WordMass.lean": {
+      "archive_sha256": "c4ae9d795b41dd665bfcc06981761c9c82f4f568441f9f77c9a42d8be1d7d19d",
+      "file": "NT/DynamicalSystems/InformationDimension/WordMass.lean",
+      "note_lines": [
+        8
+      ]
+    },
+    "Witness.lean": {
+      "archive_sha256": "91345682b8cada01e11a85152d63588feb7cd720a67b0ad94d95af5b6ea9d982",
+      "file": "NT/DynamicalSystems/InformationDimension.lean"
+    }
+  }
+}

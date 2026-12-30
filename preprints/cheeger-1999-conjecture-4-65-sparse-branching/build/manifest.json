@@ -1,0 +1,65 @@
+{
+  "number": "027",
+  "title": "Sparse branching and the failure of Cheeger’s Conjecture 4.65",
+  "source": "source/main.tex",
+  "pdf": "../paper.pdf",
+  "source_sha256": "82c966d4945fc2d483cea956d25aa52653600749e0719ead5b70a2e91aa8d89f",
+  "pdf_sha256": "683c85c5aeced6fb0b52672d2d3509c97f54df2de74ab22c230c1d70e2170ce7",
+  "compiler": "Tectonic 0.17.0",
+  "source_reference": "https://www.math.stonybrook.edu/~schul/past_teaching/mat678-fall11/Cheeger_DiffLipFuncs-1999-GAFA.pdf#page=36",
+  "locator": "p. 463, Conjecture 4.65; the definition of dim is on the same page",
+  "evidence": [
+    {
+      "file": "20261205-ten-distinct-papers-cheeger-sparse-branching-disproof.md",
+      "sha256": "4dc6454bccc149837aaa6a65c58fc6d30f11c889ef7acc110e31698cbacd2e1f"
+    },
+    {
+      "file": "20261205-ten-distinct-papers-cheeger-admission.md",
+      "sha256": "abf839ee4b5584d0bf8d94b275fabcce7530a30bd844c5a979779fb0f9a78a78",
+      "archive_digest": "bca2bf4edd548c6b12b0f224dca4d13f0b791b17516daa745ae5bca52a876e34"
+    },
+    {
+      "file": "20261205-ten-distinct-papers-cheeger-prior-art.md",
+      "sha256": "e18daa93a57aaa15652779377774407ec596ff00f7d4f83ddf504d7c7a9173fe"
+    }
+  ],
+  "pages": 3,
+  "archive_source_sha256": "71ffadf4b864f54628b9077ffddedeab709aa5da35f34039d6b13c66fe18e1e7",
+  "archive_pdf_sha256": "2d44505993192e3a1b5d8da442e7c52eb645af258ac826336ce8c6ed8347936d",
+  "proof_summary": {
+    "source": "../../../reasoning_traces/sparse-branching.tex",
+    "source_sha256": "85cf082ca85bfb84c429c60053d018e1422a20f2901e5986177d298210156b22",
+    "pdf": "../../../reasoning_traces/sparse-branching.pdf",
+    "pdf_sha256": "1925246e1e79bddb1547120da085763858c9d74e39d24696dc7582a161e79306",
+    "research_record": "../evidence/20261205-ten-distinct-papers-cheeger-sparse-branching-disproof.md",
+    "declaration": "SparseBranching.cheeger_4_65_squareBranching_counterexample"
+  },
+  "proof_sources": {
+    "file": "proof-sources.json",
+    "sha256": "036447b6c088fff30ac7349f0f17fcef49b430748f313ec97d96105d98cc29ac",
+    "count": 63
+  },
+  "authors": [
+    "Najam Tariq"
+  ],
+  "subject": "Metric geometry",
+  "abstract": "We construct a geodesic doubling space of Hausdorff dimension one with a weak Poincaré inequality and a one-dimensional differentiability chart. Doubling sheets only at square subdivision levels preserves dimension but leaves visible branches in selected blow-ups at every point. The space has non-normed measured tangents, and every countable union of Lipschitz curves has reference measure zero.",
+  "question": "Does agreement of analytic and Hausdorff dimensions force normed tangents and rectifiability under doubling and a weak Poincaré inequality?",
+  "outcome": "Sparse branching defeats both conclusions in dimension one.",
+  "result_type": "Counterexample",
+  "source_name": "Jeff Cheeger (1999), Conjecture 4.65",
+  "citations": {
+    "citation.bib": "8e9aa55570796dca780144e462e55b5e419bb662a2c2ba36ede83cd0428b1e5f",
+    "citation.ris": "1a50c2dc0970620cea9671831aebda92afe2e3675a0f3d27485029fc9309c530"
+  },
+  "proof_date": "2026-12-05",
+  "date_record": {
+    "date": "2026-12-05",
+    "basis": "recorded proof edit",
+    "source": "../evidence/20261205-ten-distinct-papers-cheeger-sparse-branching-disproof.md",
+    "note": "Dated proof manuscript.",
+    "record_timestamp": "2026-12-05T03:09:31-08:00",
+    "scope": "Historical record of the argument, not a publication date or an independent timestamp certification."
+  },
+  "coverage": "full-result"
+}

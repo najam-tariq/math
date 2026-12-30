@@ -1,0 +1,101 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\usepackage{longtable,booktabs,array,calc}
+\usepackage{graphicx,fvextra}
+\usepackage{xurl}
+\newsavebox{\ArchiveBox}
+\newcommand{\ArchiveFit}[1]{%
+  \sbox{\ArchiveBox}{$\displaystyle #1$}%
+  \ifdim\wd\ArchiveBox>\linewidth
+    \resizebox{0.98\linewidth}{!}{\usebox{\ArchiveBox}}%
+  \else\usebox{\ArchiveBox}\fi}
+\providecommand{\passthrough}[1]{#1}
+\makeatletter
+\providecommand*\pandocbounded[1]{#1}
+\makeatother
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\hypersetup{unicode=true,
+  pdftitle={Positive definite matrix coefficients and a Hurwitz-unstable determinant},
+  pdfauthor={Najam Tariq},
+  pdfsubject={The determinant can vanish in the right half-plane.},
+  pdfkeywords={Polynomial theory, mathematics, Lean 4}}
+\title{Positive definite matrix coefficients and a Hurwitz-unstable determinant}
+\author{Najam Tariq}
+\date{December 4, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We form a matrix polynomial from two noncommuting positive definite matrices and
+two real-rooted cubics with positive coefficients. Its determinant factors into
+two explicit scalar cubics. One factor contains a quadratic with both roots of
+real part one. Thus the input hypotheses in Fisk's matrix-polynomial question do
+not prevent a zero in the open right half-plane.
+\end{abstract}
+
+\paragraph{Question.}
+Is the determinant of a sum of positive definite matrices weighted by real-rooted polynomials with positive coefficients Hurwitz stable?
+
+Fisk asks whether \(\det(\sum_{j=1}^{n}g_j(x)M_j)\) is Hurwitz stable
+whenever the inputs \(g_j\) are in his \(\mathcal P^{\rm pos}(r)\) and
+\(M_j\) are positive-definite matrices. Here all the polynomials must be
+real-rooted of the same degree \(r\), with every coefficient positive;
+the determinant being Hurwitz stable requires no zero in the open right
+half-plane.
+
+Take \(n=2,r=3\), and set \[
+ g(x)=(x+1)(x+2)(x+3),\qquad
+ h(x)=(x+29)(x+41)(x+65).
+\] Both have degree three and all coefficients strictly positive (each
+comes from products of strictly positive coefficients of linear
+factors); the six listed zeros are distinct real negative numbers. Take
+\[\ArchiveFit{
+ M_1=\begin{pmatrix}72&72\\72&73\end{pmatrix},
+ \qquad M_2=\begin{pmatrix}1&1\\1&2\end{pmatrix}.
+}\] For a real vector \((u,v)\), the quadratic forms are
+\(72(u+v)^2+v^2\) and \((u+v)^2+v^2\). Both are strictly positive off
+the origin, so the real symmetric matrices are positive definite. Their
+\((1,2)\) entries in the products \(M_1M_2\) and \(M_2M_1\) are 216 and
+145, respectively, so this witness also uses noncommuting matrices.
+
+Expand the determinant: \[\ArchiveFit{
+ \det(gM_1+hM_2)=(72g+h)(73g+2h)-(72g+h)^2
+                 =(72g+h)(g+h).
+}\] The first factor is \[\ArchiveFit{
+\begin{aligned}
+ 72g(x)+h(x)
+   &=73x^3+567x^2+6531x+77717\\
+   &=(73x+713)(x^2-2x+109).
+\end{aligned}
+}\] The quadratic has roots \(1\pm6i\sqrt{3}\), since
+\(x^2-2x+109=(x-1)^2+108\). Both have real part \(1\), so the
+determinant is not Hurwitz stable. This gives the exact negation with no
+zeros or matrix eigenvalues on a relevant boundary.
+
+The \href{evidence/FiskMatrixSum.lean}{Lean check} verifies the six
+input roots through the real-negative root predicates, the input
+coefficient signs and expansions, strict positivity of the two matrix
+forms, the determinant identity, and the exhibited zero with strictly
+positive real part. See the
+\href{evidence/lean-verification.json}{compiler receipt}.
+
+This does not reuse the Bézout witness. That distinct question used two
+bivariate inputs and failed for a divided-difference coefficient; here
+both inputs are univariate and the full determinant of a
+positive-definite matrix combination fails.
+
+\paragraph{Source.} \href{https://arxiv.org/abs/math/0612833}{Steve Fisk, Question 213 (2006) and Question 193 (2008)}.
+\href{../../reasoning_traces/matrix-polynomial.pdf}{One-page proof summary.}
+
+\end{document}

@@ -1,0 +1,7 @@
+# Gao–Han: the general conjecture and the repeated-pattern claim
+
+Verified against the DOI-bearing typeset copy of [Gao–Han, Implementing the Nelder–Mead simplex algorithm with adaptive parameters](https://doi.org/10.1007/s10589-010-9329-3), §2, PDF p. 8, and the reflection acceptance rule in §1, step 2. The same text is available in this [publisher-typeset PDF mirror](https://saulius-grazulis.lt/~saulius/paskaitos/VU/bioinformatika-III/med%C5%BEiaga/studentams/straipsniai/bioinformatika/by-author/G/Gao/2010_Gao_259.pdf#page=8).
+
+The unnumbered paragraph immediately following Example 2.3 conjectures that a continuous **convex** objective with a bounded sublevel set at the initial worst vertex can have only finitely many consecutive ordinary reflections. The following argument assumes that after some finite step the reflection matrices repeat in a fixed block. Under that additional assumption the numbered Claim 2.4 supplies a recurrence assertion. It is not the unnumbered general conjecture. The dossier targets the general conjecture and does not assert that periodic reflections can continue indefinitely.
+
+For dimension three and ordinary reflection coefficient one, the discarded vertex is reflected across the centroid of the other three. The direct branch accepts when the candidate's cost is at least the best cost and strictly below the second-worst cost. Strict inequalities on both sides imply acceptance without expansion.

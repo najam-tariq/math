@@ -1,0 +1,9 @@
+# Source receipt: Fock–Goncharov's Lagrangian-submanifold assertion
+
+December 5, 2026, America/Los_Angeles. Vladimir Fock and Alexander Goncharov, [*Moduli spaces of local systems and higher Teichmüller theory*](https://www.numdam.org/articles/10.1007/s10240-006-0039-4/), *Publications Mathématiques de l’IHÉS* **103**, 1–211 (2006), DOI [10.1007/s10240-006-0039-4](https://doi.org/10.1007/s10240-006-0039-4). Original research in a [peer-reviewed journal](https://pmihes.centre-mersenne.org/page/about/). The [exact DOI record](https://api.openalex.org/works/https://doi.org/10.1007/s10240-006-0039-4?select=id,doi,display_name,cited_by_count,publication_year,primary_location,type), **OpenAlex W1977026965**, returned **1,087** citations, year 2006, journal article, and primary location `publishedVersion` on the date above.
+
+[Published p. 108, Conjecture 7.3, immediately after (7.17)](https://www.numdam.org/article/PMIHES_2006__103__1_0.pdf#page=108):
+
+> Its image is a Lagrangian submanifold in \(\mathcal Q_{G(\mathbb C),S_\Gamma}\).
+
+“Its” refers to the end-restriction map from \(\mathcal K_{G(\mathbb C),M_\Gamma}\). The hypotheses and spaces are defined across [pp. 106–108](https://www.numdam.org/article/PMIHES_2006__103__1_0.pdf#page=106): \(G\) is split semisimple with trivial center; \(M_\Gamma\) is geometrically finite and incompressible for a torsion-free non-elementary Kleinian group; and discreteness and faithfulness are for the whole \(G(\mathbb C)\) representation in the indicated principal deformation interior. The ensuing paragraph applies this submanifold claim to the proposed hyperbolic field theory. This is a global smoothness claim about the image, separate from injectivity, generic smoothness, and the usual cohomological isotropy statement. The witness uses smooth ambient points.

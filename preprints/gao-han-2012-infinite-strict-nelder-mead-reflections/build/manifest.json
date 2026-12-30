@@ -1,0 +1,72 @@
+{
+  "number": "048",
+  "title": "Endless Nelder–Mead reflections on a smooth strongly convex function",
+  "source": "source/main.tex",
+  "pdf": "../paper.pdf",
+  "source_sha256": "9b23de664a37a8f244e2d0736fd0941ca5679a1589902a104475a48e4042bfdd",
+  "pdf_sha256": "488c39a5a5056658164bb4713a29935aafbb600505644e544fd560719ced8366",
+  "compiler": "Tectonic 0.17.0",
+  "source_reference": "https://doi.org/10.1007/s10589-010-9329-3",
+  "locator": "§2, unnumbered paragraph after Example 2.3 and before Claim 2.4 (PDF p. 8); §1, step 2",
+  "evidence": [
+    {
+      "file": "20261207-phase-d-frontier-ten-gao-han-disproof.md",
+      "sha256": "01acf11a2b03343418a507a0b7a9b54aee30de43ad8a5ef76d1233878973777d"
+    },
+    {
+      "file": "20261207-phase-d-frontier-ten-gao-han-audit.md",
+      "sha256": "729ea18fc8af6e9ba0e8e427c9107d086dbfd4c005d98d5af30dcb90d0183ed8"
+    },
+    {
+      "file": "20261207-phase-d-frontier-ten-gao-han-openalex-receipt.json",
+      "sha256": "4dfb1af0714995a4622bb5245446d6146e464a9005d3d76305566b4b282cc0d7"
+    },
+    {
+      "file": "gao-han-claim-location.md",
+      "sha256": "d3ed837849bc21982e4fdfcd0e72f675a40c0db618a0451792aa0a34d39c8a1d"
+    },
+    {
+      "file": "20261207-phase-d-frontier-ten-gao-han-admission.md",
+      "sha256": "6aedc3f11eab8cbd643fab378446c5f1c106f08becbbdda18eccd75d164a05ee"
+    }
+  ],
+  "pages": 4,
+  "archive_source_sha256": "a57e826c94490b1149f80414e1e8cca48a5ab1db25451ce8ff751e516c3bc876",
+  "archive_pdf_sha256": "a68098f918544eee19ea2a03e612e627f41c2d1fa233c1d7e3668f32895fd420",
+  "proof_summary": {
+    "source": "../../../reasoning_traces/endless-reflections.tex",
+    "source_sha256": "5c27524ab5e4011ec01444d590d0d72005d37cba7bf5749463be0f33d7adb954",
+    "pdf": "../../../reasoning_traces/endless-reflections.pdf",
+    "pdf_sha256": "fd26aaf8f11eaa16986e044934f4821fa2c95251b45b3960aa6833f252a5dc60",
+    "research_record": "../evidence/20261207-phase-d-frontier-ten-gao-han-disproof.md",
+    "declaration": "GaoHan.gao_han_convex_finiteness_false"
+  },
+  "proof_sources": {
+    "file": "proof-sources.json",
+    "sha256": "249fe3d728e6d4090a4755f470331104ad025a6d86396f2983a6932094d82f76",
+    "count": 21
+  },
+  "authors": [
+    "Najam Tariq"
+  ],
+  "subject": "Optimization",
+  "abstract": "A regular tetrahedron in three dimensions can follow the direct reflection branch of the ordinary Nelder–Mead method forever. We choose a sequence of face reflections whose visited vertices are isolated in the visited set. Disjoint smooth perturbations realize the strict comparisons without destroying strong convexity. The simplex retains diameter one, its best vertex stays fixed, and the objective has nonzero gradient at that vertex.",
+  "question": "Can ordinary Nelder–Mead iterations reflect forever on a smooth strongly convex objective with bounded sublevel sets?",
+  "outcome": "A strongly convex objective permits infinitely many strict reflections.",
+  "result_type": "Counterexample",
+  "source_name": "Gao and Han (2012), conjecture following Example 2.3",
+  "citations": {
+    "citation.bib": "41deda525cb47c8dc88780c796a0926b746301029f559cda1658fa19a3f28be7",
+    "citation.ris": "ef7b9a5d918ee1c424b3b749277c450a7d760c3bbbcbd75c77fe0d70958eaf74"
+  },
+  "proof_date": "2026-12-06",
+  "date_record": {
+    "date": "2026-12-06",
+    "basis": "recorded proof edit",
+    "source": "../evidence/20261207-phase-d-frontier-ten-gao-han-disproof.md",
+    "note": "Dated proof manuscript.",
+    "record_timestamp": "2026-12-06T17:11:27-08:00",
+    "scope": "Historical record of the argument, not a publication date or an independent timestamp certification."
+  },
+  "coverage": "full-result"
+}

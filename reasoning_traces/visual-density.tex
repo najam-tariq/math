@@ -1,0 +1,51 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\hypersetup{unicode=true,
+  pdftitle={Proof summary: Local density can exceed visual length in hyperbolic three-space},
+  pdfsubject={Local density can exceed the normalized visual length.},
+  pdfkeywords={Geometry, mathematics, Lean 4}}
+\title{Two local sheets and three ideal circles}
+\author{}
+\date{Proof summary for manuscript 004}
+\begin{document}
+\maketitle
+
+A complete spherical catenoid in hyperbolic three-space ends on two
+circles. Reflect it so that one ideal circle is shared and the other
+is moved to a disjoint circle. Add the geodesic plane bounded by the
+shared circle. Its role is to supply the spanning condition at infinity.
+
+\paragraph{Local count.}
+At the selected transverse intersection of the two catenoids, each
+smooth sheet contributes one to the density. Their common curve has
+zero two-dimensional measure. The added plane misses the intersection,
+so the total density there is two. The first variations of the minimal
+pieces vanish separately.
+
+\paragraph{Visual count.}
+The boundary is a set of three circles. In particular the shared circle
+occurs just once. Radial projection from a point at distance $d$ from
+a circle's geodesic plane gives normalized length $1/\cosh d$.
+The choice of reflection and crossing makes the sum of these three
+lengths strictly smaller than two. The distinction between counting
+sheets at a crossing and counting distinct boundary circles is essential.
+
+\paragraph{Formal scope.}
+The Lean proof is conditional. It assumes the stated geometric area formulas
+and a homotopy-invariant functor vanishing on a point.
+
+\medskip
+\noindent\emph{Source.} \href{../preprints/gromov-1983-visual-density/paper.pdf}{Local density can exceed visual length in hyperbolic three-space}.
+\end{document}

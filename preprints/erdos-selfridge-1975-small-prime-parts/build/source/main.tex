@@ -1,0 +1,165 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\hypersetup{unicode=true,
+  pdftitle={Sixteen consecutive integers and the Erdős–Selfridge small-prime product problem},
+  pdfauthor={Najam Tariq},
+  pdfsubject={Two different blocks each give 136 distinct unordered products, including squares.},
+  pdfkeywords={Number theory, mathematics, Lean 4}}
+\title{Sixteen consecutive integers and the Erdős–Selfridge small-prime product problem}
+\author{Najam Tariq}
+\date{December 4, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+For sixteen consecutive integers, take the largest divisor of each supported
+on primes below sixteen. We use simultaneous congruences with exponent eight
+to make all 136 unordered products of two such divisors distinct, including
+squares. The Lean proof verifies the same conclusion with a different block,
+starting at 22126933374. Both disprove the proposed threshold of sixteen.
+\end{abstract}
+
+\paragraph{Question.}
+Among sixteen consecutive integers, must two unordered products of their small-prime parts be equal?
+
+In their 1975 paper \emph{The product of consecutive integers is
+never a power}, Erd\H{o}s and Selfridge, p.~301, let \(a_i\) be the
+largest divisor of \(n+i\) with all prime factors less than \(k\).
+They assert a bound for \(k\ge30000\), and suggest that it might
+hold already for \(k\ge16\): for every \(n\ge0\), the products
+\(a_i a_j\) cannot all be distinct. Their Lemma~1 on p.~293 uses
+nondecreasing indices in products, allowing repeated indices.
+Here there is a counterexample at \(k=16\) even in that stronger
+sense: all 136 products with \(1\le i\le j\le16\) are distinct.
+
+\paragraph{An explicit integer.}
+Let \(\mathcal P=\{2,3,5,7,11,13\}\), and assign the indices
+\[
+\begin{array}{c|rrrrrr}
+p&2&3&5&7&11&13\\ \hline
+j_p&3&4&2&8&5&1
+\end{array}.
+\]
+Choose \(n\) by
+\[
+             n\equiv p^8-j_p \pmod{p^9}\qquad(p\in\mathcal P).
+\]
+The moduli are pairwise coprime. For a literal positive integer
+given by a closed expression, put \(M=\prod_{p\in\mathcal P}p^9\),
+\(M_p=M/p^9\), and take
+\[
+             n=\sum_{p\in\mathcal P}(p^8-j_p) M_p^{\,p^8(p-1)} .
+\]
+For each \(p\), Euler's theorem makes its own power of \(M_p\)
+equal to 1 modulo \(p^9\); all other summands vanish modulo
+\(p^9\). Every summand is positive. In fact every nonnegative
+solution of the congruences works.
+
+\paragraph{The smooth parts.}
+By construction \(v_p(n+j_p)=8\). If \(i\ne j_p\) then
+\(v_p(n+i)=v_p(i-j_p)\) since \(0<|i-j_p|\le15<p^8\). This
+determines every \(a_i\) directly:
+\[
+\begin{array}{c|l@{\quad}c|l}
+i&a_i&i&a_i\\ \hline
+1&42\cdot13^8& 9&2\\
+2&5^8&10&3\\
+3&2^8&11&8\\
+4&3^8&12&5\\
+5&2\cdot11^8&13&18\\
+6&1&14&13\\
+7&60&15&28\\
+8&7^8&16&33
+\end{array}
+\]
+No primality claim about any full integer \(n+i\) is needed.
+All primes less than 16 are exactly those in \(\mathcal P\).
+
+\paragraph{Product certificate.}
+Each \(p\) occurs to exponent 8 at exactly one of the selected
+indices \(j_p\), and to exponent at most 3 elsewhere. From
+\(v_p(a_i a_j)\) one therefore reads the multiplicity of
+\(j_p\) in the pair: it is zero for exponents at most 6, one
+for exponents from 8 through 11, and two for exponent 16.
+Once those indices are read and their factors cancelled,
+it remains only to test the ten entries at unselected indices.
+Their values form
+\[
+               \{1,2,3,5,8,13,18,28,33,60\}.
+\]
+Within this set the primes 7, 11, and 13 occur in exactly
+one entry each, namely 28, 33, and 13, respectively. The
+exponents of those primes in a product determine and allow
+cancellation of those entries, with repetitions. Entries
+remaining after this cancellation lie in
+\[
+                 D\cup\{5,60\},\qquad D=\{1,2,3,8,18\}.
+\]
+There are three separate cases, distinguished by the exponent
+of 5. With none, the unordered products in \(D\), including
+squares, are the following fifteen distinct numbers:
+\[
+\begin{array}{rrrrr}
+1&2&3&8&18\\
+ &4&6&16&36\\
+ & &9&24&54\\
+ & & &64&144\\
+ & & & &324
+\end{array}.
+\]
+With one factor of 5, divide by 5. The possibilities are \(D\) and \(12D=\{12,24,36,96,216\}\), which are
+disjoint. With two factors of 5, divide by 25; the quotients
+are 1, 12, and 144. All remaining individual values are
+distinct as well, which handles equality tests with one
+uncancelled factor. This proves injectivity of the full
+unordered product list, including repeated indices.
+
+\clearpage
+\paragraph{Scope.}
+This refutes the suggested \(k\ge16\) threshold for the
+small-prime parts on p.~301. It does not refute any theorem
+in the paper, specify the optimal larger threshold, or give
+a perfect-power product of consecutive integers or of an
+arithmetic progression. In particular the separate conjecture
+on p.~300 about sufficiently long progressions for each fixed
+step has different quantifiers.
+
+The authors' length-15 example motivates the separated valuations above. Every square is included in the count.
+
+\paragraph{Comparison with the Lean witness.}
+For example, the least nonnegative simultaneous solution of the six
+congruences above is
+\[
+ n=335755118530987077350746447735887109373.
+\]
+Reducing this integer modulo each $p^9$ gives the specified residue
+$p^8-j_p$. The formal proof uses a different block:
+\[
+ n=22126933373,\qquad n+1\leq n+i\leq n+16.
+\]
+In order of increasing $i$, the sixteen small-prime parts in that
+block are
+\[
+ (546,125,128,243,242,1,60,49,2,3,8,5,18,13,28,33).
+\]
+For example, the first term is $546$ rather than $42\cdot13^8$.
+The Lean proof verifies that each listed part divides $n+i$, that the
+remaining factor is coprime to $30030$, and that the 136 products are
+distinct. It proves the same threshold claim false without formalizing
+the exponent-eight construction.
+
+\paragraph{Source.} \href{https://doi.org/10.1215/ijm/1256050816}{Erdős and Selfridge (1975), Section 4}.
+\href{../../reasoning_traces/small-prime-parts.pdf}{One-page proof summary.}
+
+\end{document}

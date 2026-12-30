@@ -1,0 +1,3665 @@
+{
+  "number": "043",
+  "declaration": "BasinCrisis.CoupledNewtonData.grebogi_ott_yorke_symmetry_necessity_counterexample",
+  "toolchain": "leanprover/lean4:v4.29.1",
+  "archive_build_sha256": "2e60d1f89b17944b044587eda42a84c7a75d8047af37b79689612e5092af9ee5",
+  "archive_statement_note_sha256": "69714d00d4cd077b8d459853dd2f310839202c775b1e58329dbdebdd45870a7a",
+  "archive_exit_code": 0,
+  "archive_markers": {
+    "sorry": 0,
+    "admit": 0,
+    "Admitted": 0,
+    "axiom_declarations": 0
+  },
+  "source_root": "../../../lean",
+  "current_receipt": "build-receipt.json",
+  "sources": {
+    "Witness/ActualBarrierBudgetFromLocalJets.lean": {
+      "archive_sha256": "ce249bd6760de90a8602700a5707bcd7f2d77ba9d61fe28d109306474dfd7b3c",
+      "file": "NT/DynamicalSystems/BasinCrisis/ActualBarrierBudgetFromLocalJets.lean",
+      "note_lines": [
+        147
+      ]
+    },
+    "Witness/ActualMovingBasinBoundary.lean": {
+      "archive_sha256": "43c1ffa445da9a361b6e3abc02ae4f65f32f4548ae31c7cd97a292ac24944b21",
+      "file": "NT/DynamicalSystems/BasinCrisis/ActualMovingBasinBoundary.lean",
+      "note_lines": [
+        141
+      ]
+    },
+    "Witness/ActualMovingUpperPhysicalLaw.lean": {
+      "archive_sha256": "1eb3476d70a8e862d90241dbc561a1eb384042c01457725d15550534fca1b8eb",
+      "file": "NT/DynamicalSystems/BasinCrisis/ActualMovingUpperPhysicalLaw.lean",
+      "note_lines": [
+        145
+      ]
+    },
+    "Witness/ActualNormalizedCenterFold.lean": {
+      "archive_sha256": "62d560951664e573d43c102f421170e5feb1a1f35eca0dc00f4edc6976b83a45",
+      "file": "NT/DynamicalSystems/BasinCrisis/ActualNormalizedCenterFold.lean",
+      "note_lines": [
+        137
+      ]
+    },
+    "Witness/ActualNormalizedCriticalTrapping.lean": {
+      "archive_sha256": "56b9ed596720d817da3b6c338d0f4697420f505dfad107701c90cd916733ccea",
+      "file": "NT/DynamicalSystems/BasinCrisis/ActualNormalizedCriticalTrapping.lean",
+      "note_lines": [
+        135,
+        157
+      ]
+    },
+    "Witness/ActualNormalizedFullLiftTrapping.lean": {
+      "archive_sha256": "485b06222ad05c07163d41ba09528c4a290aae755d0920a1b100e32aef7bf947",
+      "file": "NT/DynamicalSystems/BasinCrisis/ActualNormalizedFullLiftTrapping.lean",
+      "note_lines": [
+        135
+      ]
+    },
+    "Witness/ActualNormalizedMovingBarrier.lean": {
+      "archive_sha256": "444df0ff1b216612286b9fbf347a4f01e38cc538e3fb1655cdbb1098ebc9aecc",
+      "file": "NT/DynamicalSystems/BasinCrisis/ActualNormalizedMovingBarrier.lean",
+      "note_lines": [
+        133
+      ]
+    },
+    "Witness/ActualPostcriticalLowCapture.lean": {
+      "archive_sha256": "142eff5e134e607f0d9e65d2dd2e1204673d15b65f0a66cf9f1eb3b25011256a",
+      "file": "NT/DynamicalSystems/BasinCrisis/ActualPostcriticalLowCapture.lean",
+      "note_lines": [
+        139
+      ]
+    },
+    "Witness/ActualPostcriticalPhysicalCoordinates.lean": {
+      "archive_sha256": "8488f389a422f1175d38c3483a03eb9c4f3c123711f44198d4c0fa49e46f8ade",
+      "file": "NT/DynamicalSystems/BasinCrisis/ActualPostcriticalPhysicalCoordinates.lean",
+      "note_lines": [
+        139
+      ]
+    },
+    "Witness/ActualPrecriticalFullLift.lean": {
+      "archive_sha256": "0d8f84eb04198baf3981378777ed86e9fef8c05b36d424e38b8e45c72ffccdf7",
+      "file": "NT/DynamicalSystems/BasinCrisis/ActualPrecriticalFullLift.lean",
+      "note_lines": [
+        137
+      ]
+    },
+    "Witness/ActualSmallMovingBarrier.lean": {
+      "archive_sha256": "ad0586f903589ab8813eab458c234b4dfa0bd5883bb0bfb0a9a5445755f9e340",
+      "file": "NT/DynamicalSystems/BasinCrisis/ActualSmallMovingBarrier.lean",
+      "note_lines": [
+        145
+      ]
+    },
+    "Witness/ActualSupportFoldApproach.lean": {
+      "archive_sha256": "f1fa3ace70b000c74b2d6fb4966c1602aa9e5968d3251cb654fc75b1d033566a",
+      "file": "NT/DynamicalSystems/BasinCrisis/ActualSupportFoldApproach.lean",
+      "note_lines": [
+        145
+      ]
+    },
+    "Witness/AdaptedCenterNorm.lean": {
+      "archive_sha256": "bdae0c9549aa5f6e976c3ca9b54dd031016ea16e21d919333ae8398e4f7ad078",
+      "file": "NT/DynamicalSystems/BasinCrisis/AdaptedCenterNorm.lean",
+      "note_lines": [
+        28
+      ]
+    },
+    "Witness/AnalyticStripAffine.lean": {
+      "archive_sha256": "5b39ce6adc3704610910470b240f958a5b3cb29c256a83fc638f238a9f771c56",
+      "file": "NT/DynamicalSystems/BasinCrisis/AnalyticStripAffine.lean",
+      "note_lines": [
+        51
+      ]
+    },
+    "Witness/AnalyticStripFixedPoint.lean": {
+      "archive_sha256": "61f62670a99878b510b1b7dbbb4f19c63de750fffd6e422da2e5ae4a9747defd",
+      "file": "NT/DynamicalSystems/BasinCrisis/AnalyticStripFixedPoint.lean",
+      "note_lines": [
+        51
+      ]
+    },
+    "Witness/AngularChartCarry.lean": {
+      "archive_sha256": "0530370aac3574b185edac984d9673403403f4a5a04766b46d6bda2720ccb24e",
+      "file": "NT/DynamicalSystems/BasinCrisis/AngularChartCarry.lean",
+      "note_lines": [
+        23
+      ]
+    },
+    "Witness/AngularSlopeCone.lean": {
+      "archive_sha256": "85d3ac26e02ba45be8de41b462d09ae9ae383c6f6e05a2fb5c1fa64e9389f313",
+      "file": "NT/DynamicalSystems/BasinCrisis/AngularSlopeCone.lean",
+      "note_lines": [
+        23
+      ]
+    },
+    "Witness/BackwardPlaqueAverages.lean": {
+      "archive_sha256": "85bb0c1b5951032ee098dc4cfbbb1e453a3a6f16b8d7a6df6912a539f75daa1a",
+      "file": "NT/DynamicalSystems/BasinCrisis/BackwardPlaqueAverages.lean",
+      "note_lines": [
+        21
+      ]
+    },
+    "Witness/BandUnstablePrefixLaw.lean": {
+      "archive_sha256": "c0800414bf61e2a696c17f41eb2969197e2fdb2c061437299e3216d71604bcdc",
+      "file": "NT/DynamicalSystems/BasinCrisis/BandUnstablePrefixLaw.lean",
+      "note_lines": [
+        42
+      ]
+    },
+    "Witness/Barrier.lean": {
+      "archive_sha256": "dc3bbcb44b85ffc39bd2697d1f098a5855d063ee65e7ee561bab3a376ade6d85",
+      "file": "NT/DynamicalSystems/BasinCrisis/Barrier.lean",
+      "note_lines": [
+        12
+      ]
+    },
+    "Witness/BarrierSign.lean": {
+      "archive_sha256": "b60f1e5befad4f9da9b30993e1a421a089390677e1ccf5323c5cc8d8795e336f",
+      "file": "NT/DynamicalSystems/BasinCrisis/BarrierSign.lean",
+      "note_lines": [
+        48
+      ]
+    },
+    "Witness/BasinBracketTopology.lean": {
+      "archive_sha256": "fb4089a0216035401c3735ea785d9f4b3219492925035a3a40d5c16b66f2cfa7",
+      "file": "NT/DynamicalSystems/BasinCrisis/BasinBracketTopology.lean"
+    },
+    "Witness/BasinFullLiftedPlaque.lean": {
+      "archive_sha256": "2521e146e499125b9ee2fe16f0e78e251ff76b61e4f1d040a1558364cfc8b1a2",
+      "file": "NT/DynamicalSystems/BasinCrisis/BasinFullLiftedPlaque.lean",
+      "note_lines": [
+        45
+      ]
+    },
+    "Witness/BoundedSubadditiveErgodic.lean": {
+      "archive_sha256": "c9d98bd93c487c1295a72d45e717e24cd58f73c54d95a0e90626bf4dd730fbc4",
+      "file": "NT/DynamicalSystems/BasinCrisis/BoundedSubadditiveErgodic.lean"
+    },
+    "Witness/CenterBlockProducts.lean": {
+      "archive_sha256": "8863488a3d98d1ebc609d265077c65342f013e5059f064e1ac492addce48ece1",
+      "file": "NT/DynamicalSystems/BasinCrisis/CenterBlockProducts.lean"
+    },
+    "Witness/CenterFieldConvergence.lean": {
+      "archive_sha256": "533197c6b8cd8a72766c8aa256044b34a1253523b8727ba3e08925b2b2ad3c64",
+      "file": "NT/DynamicalSystems/BasinCrisis/CenterFieldConvergence.lean",
+      "note_lines": [
+        24
+      ]
+    },
+    "Witness/CenterSubadditiveRate.lean": {
+      "archive_sha256": "db19f4e52a38f3a2b9fa7d08fbcc33475d130fc66fcdb1a0dd10af8ef336a3c4",
+      "file": "NT/DynamicalSystems/BasinCrisis/CenterSubadditiveRate.lean"
+    },
+    "Witness/CentreBasinConnection.lean": {
+      "archive_sha256": "56ddeb7cb07cd8fffe156863e9a8f81f10911a3f5f38f20faf3e36c19fdc8f10",
+      "file": "NT/DynamicalSystems/BasinCrisis/CentreBasinConnection.lean",
+      "note_lines": [
+        141
+      ]
+    },
+    "Witness/Certificate.lean": {
+      "archive_sha256": "722729bc5c29457d0bb763988ba5040614e597d48d3215c7c45b743234b4cac0",
+      "file": "NT/DynamicalSystems/BasinCrisis/Certificate.lean"
+    },
+    "Witness/CirclePlaqueCenter.lean": {
+      "archive_sha256": "04a527d91d9374bc7b1a189175b44f70330adb57780c7925b875c5db36b45f35",
+      "file": "NT/DynamicalSystems/BasinCrisis/CirclePlaqueCenter.lean",
+      "note_lines": [
+        23
+      ]
+    },
+    "Witness/CommonCriticalParameterWindow.lean": {
+      "archive_sha256": "a511319a3ec374cf4038d6daf762c22c8a354a2bdc38e19f7748cee826625a6b",
+      "file": "NT/DynamicalSystems/BasinCrisis/CommonCriticalParameterWindow.lean",
+      "note_lines": [
+        147
+      ]
+    },
+    "Witness/CommonPhysicalJetBudget.lean": {
+      "archive_sha256": "80580db2b49c11a1f9c90bcdb1576fd4814c8821f60ea772e63d78a4dd1ce108",
+      "file": "NT/DynamicalSystems/BasinCrisis/CommonPhysicalJetBudget.lean",
+      "note_lines": [
+        147
+      ]
+    },
+    "Witness/CompletePrecriticalBasin.lean": {
+      "archive_sha256": "cffb52bda5ed23cc8f0f11abb82467848d595661bf92c4e3ce2e280fe7e7659e",
+      "file": "NT/DynamicalSystems/BasinCrisis/CompletePrecriticalBasin.lean",
+      "note_lines": [
+        45
+      ]
+    },
+    "Witness/ConcaveHeightDrift.lean": {
+      "archive_sha256": "f6726d77dbfce3c1e7dacecf7308f56ac2f058dc85e4ea55c0943d6e74f18df8",
+      "file": "NT/DynamicalSystems/BasinCrisis/ConcaveHeightDrift.lean"
+    },
+    "Witness/ConcretePrecriticalCenter.lean": {
+      "archive_sha256": "eae59e1efc94c45193dda4d26265e777a8d35bde02f2398ace24d10bcc8ab462",
+      "file": "NT/DynamicalSystems/BasinCrisis/ConcretePrecriticalCenter.lean",
+      "note_lines": [
+        25,
+        43
+      ]
+    },
+    "Witness/ConditionalCriticalPhysicalContact.lean": {
+      "archive_sha256": "add1658a457dd7b80ede16793c06bb129b438848287626ea1a8a9fc543095e50",
+      "file": "NT/DynamicalSystems/BasinCrisis/ConditionalCriticalPhysicalContact.lean",
+      "note_lines": [
+        46
+      ]
+    },
+    "Witness/ConditionalPlaqueDensity.lean": {
+      "archive_sha256": "11998d76369e2188206a6bd2fb24ddd7c029e0d446bc73dcc7c9e3dfc7280e52",
+      "file": "NT/DynamicalSystems/BasinCrisis/ConditionalPlaqueDensity.lean",
+      "note_lines": [
+        22
+      ]
+    },
+    "Witness/ConePlaqueBasinTransport.lean": {
+      "archive_sha256": "72cbd4b2bf5a7978444f4696d3b3a27460b5b51ae94118d7ab0d78a8aad381d8",
+      "file": "NT/DynamicalSystems/BasinCrisis/ConePlaqueBasinTransport.lean",
+      "note_lines": [
+        44
+      ]
+    },
+    "Witness/ContinuedQuarterSaddle.lean": {
+      "archive_sha256": "e33e516e9b175a35b3160a26881ff5a110387eb157e3697e68d2b2fc9de87c6e",
+      "file": "NT/DynamicalSystems/BasinCrisis/ContinuedQuarterSaddle.lean",
+      "note_lines": [
+        35
+      ]
+    },
+    "Witness/ContinuedQuarterSheets.lean": {
+      "archive_sha256": "2de54b653be783ffe2095fe9aaaa37483e52690474ddd9daf191ca9c11a83850",
+      "file": "NT/DynamicalSystems/BasinCrisis/ContinuedQuarterSheets.lean",
+      "note_lines": [
+        36
+      ]
+    },
+    "Witness/ContinuedSaddleUnstableGraph.lean": {
+      "archive_sha256": "c8f480a7ad2f425aacdb2de5d86f33890ed1d9680cb4b6ce4f4a9be44590d7a5",
+      "file": "NT/DynamicalSystems/BasinCrisis/ContinuedSaddleUnstableGraph.lean",
+      "note_lines": [
+        40
+      ]
+    },
+    "Witness/ContinuedZeroSheet.lean": {
+      "archive_sha256": "ef89531688757c7071c7b1082d57071d9f84571d5ff3c793eabed0aa5d857d2a",
+      "file": "NT/DynamicalSystems/BasinCrisis/ContinuedZeroSheet.lean",
+      "note_lines": [
+        46
+      ]
+    },
+    "Witness/CoupledBlockTransfer.lean": {
+      "archive_sha256": "c7e5c126ac99a676a4d1ebeaae855814502647945c308e0b8ad648c03e63dec9",
+      "file": "NT/DynamicalSystems/BasinCrisis/CoupledBlockTransfer.lean",
+      "note_lines": [
+        24
+      ]
+    },
+    "Witness/CoupledCocycleRateTransfer.lean": {
+      "archive_sha256": "20a9d3b6f6d69417ad88b8a5e00a2bb918babb74c5c30c2ec1bd822e5724fe31",
+      "file": "NT/DynamicalSystems/BasinCrisis/CoupledCocycleRateTransfer.lean",
+      "note_lines": [
+        24
+      ]
+    },
+    "Witness/CoupledErgodicHistory.lean": {
+      "archive_sha256": "0bfaaec8da09f4bcc0469a660fc8c850337550691be0761a3b318a74da628fa0",
+      "file": "NT/DynamicalSystems/BasinCrisis/CoupledErgodicHistory.lean",
+      "note_lines": [
+        22,
+        38
+      ]
+    },
+    "Witness/CoupledEscapeCone.lean": {
+      "archive_sha256": "523afdf768338063bfd8e079ed162caf77ac54e916004c589f9b3b43c702731e",
+      "file": "NT/DynamicalSystems/BasinCrisis/CoupledEscapeCone.lean",
+      "note_lines": [
+        13
+      ]
+    },
+    "Witness/CoupledEscapeDistortion.lean": {
+      "archive_sha256": "7d2d5e000e80c1861fbb4f5a07a22eec5de59445f101834e3640adcb1bbc316a",
+      "file": "NT/DynamicalSystems/BasinCrisis/CoupledEscapeDistortion.lean",
+      "note_lines": [
+        13
+      ]
+    },
+    "Witness/CoupledLocalInverse.lean": {
+      "archive_sha256": "96e94d1a3d6f930d5e74904a6272a7b90b776fb8a6ae6d18f827da168eb7f74c",
+      "file": "NT/DynamicalSystems/BasinCrisis/CoupledLocalInverse.lean",
+      "note_lines": [
+        27
+      ]
+    },
+    "Witness/CoupledNewtonAlgebra.lean": {
+      "archive_sha256": "843dbb9fb0b36775cb050fcb93a81fc33c62a379e43eb1c8dc356c796bba2163",
+      "file": "NT/DynamicalSystems/BasinCrisis/CoupledNewtonAlgebra.lean",
+      "note_lines": [
+        52
+      ]
+    },
+    "Witness/CoupledNewtonBudget.lean": {
+      "archive_sha256": "9ecfd04159a1baaa8701698a2b243e08d2302accd8644275304a2286a18ef2b2",
+      "file": "NT/DynamicalSystems/BasinCrisis/CoupledNewtonBudget.lean",
+      "note_lines": [
+        57
+      ]
+    },
+    "Witness/CoupledNewtonCorrectionBound.lean": {
+      "archive_sha256": "969770248d93ccbc836c4b00bb8b63e7546b8c14278584bb6389f741ecc98676",
+      "file": "NT/DynamicalSystems/BasinCrisis/CoupledNewtonCorrectionBound.lean",
+      "note_lines": [
+        57
+      ]
+    },
+    "Witness/CoupledNewtonFixedTangentPivot.lean": {
+      "archive_sha256": "30dac0ec37bd864662f501ddab887d403d9fb099e8efe3532ad6f5be4226192b",
+      "file": "NT/DynamicalSystems/BasinCrisis/CoupledNewtonFixedTangentPivot.lean",
+      "note_lines": [
+        57
+      ]
+    },
+    "Witness/CoupledNewtonFrame.lean": {
+      "archive_sha256": "642d01eb1019ff82412ece126dfe1f50309e9b2dffdaee4be1b02f5d4896a812",
+      "file": "NT/DynamicalSystems/BasinCrisis/CoupledNewtonFrame.lean",
+      "note_lines": [
+        53
+      ]
+    },
+    "Witness/CoupledNewtonFreeDirection.lean": {
+      "archive_sha256": "8b5304de09350caf2e72fe85eb710971aeb0271578a1878d20bc647bb030c9a4",
+      "file": "NT/DynamicalSystems/BasinCrisis/CoupledNewtonFreeDirection.lean",
+      "note_lines": [
+        58
+      ]
+    },
+    "Witness/CoupledNewtonFreeInterior.lean": {
+      "archive_sha256": "a53335d9c7ae8ca0a204a0777e69110ff28e6f93ab591aac08c2adf17cf0532d",
+      "file": "NT/DynamicalSystems/BasinCrisis/CoupledNewtonFreeInterior.lean",
+      "note_lines": [
+        58
+      ]
+    },
+    "Witness/CoupledNewtonFreeTransfer.lean": {
+      "archive_sha256": "09626d4a3daa664027ba0fc2ed6ccd5a73c16ee39bd8c69a08553881c2c13404",
+      "file": "NT/DynamicalSystems/BasinCrisis/CoupledNewtonFreeTransfer.lean",
+      "note_lines": [
+        58
+      ]
+    },
+    "Witness/CoupledNewtonNaturality.lean": {
+      "archive_sha256": "106ba7e646513265dfbb1ca2eb4243d0983c1abe436abcd4fe716b0d3478b0f5",
+      "file": "NT/DynamicalSystems/BasinCrisis/CoupledNewtonNaturality.lean",
+      "note_lines": [
+        52
+      ]
+    },
+    "Witness/CoupledNewtonPivotBounds.lean": {
+      "archive_sha256": "7ded213cba5a6d287ee937409613fb91ccd41cb5f4f7b14fe8287d582da6548c",
+      "file": "NT/DynamicalSystems/BasinCrisis/CoupledNewtonPivotBounds.lean",
+      "note_lines": [
+        52
+      ]
+    },
+    "Witness/CoupledNewtonPolynomialCost.lean": {
+      "archive_sha256": "eec97226fbf151da9663341fbf1491dcbdcf31a07d0944680219853f96282b93",
+      "file": "NT/DynamicalSystems/BasinCrisis/CoupledNewtonPolynomialCost.lean",
+      "note_lines": [
+        57
+      ]
+    },
+    "Witness/CoupledNewtonQuantified.lean": {
+      "archive_sha256": "d5c304475a59d5de61a06c5876e0f3c3ca89f5fcc2806eb41270ee1b29b43d9a",
+      "file": "NT/DynamicalSystems/BasinCrisis/CoupledNewtonQuantified.lean",
+      "note_lines": [
+        57,
+        93
+      ]
+    },
+    "Witness/CoupledNewtonReference.lean": {
+      "archive_sha256": "1a07c32e7c512e8123485c9bebe0bd23afb96fdef19fbbce39d81c4b7aa3a242",
+      "file": "NT/DynamicalSystems/BasinCrisis/CoupledNewtonReference.lean",
+      "note_lines": [
+        52
+      ]
+    },
+    "Witness/CoupledNewtonResidual.lean": {
+      "archive_sha256": "8a9605826fd6172ed8592b4a236da4cf1f7df877b547f940d79cac2dbc4b1906",
+      "file": "NT/DynamicalSystems/BasinCrisis/CoupledNewtonResidual.lean",
+      "note_lines": [
+        53
+      ]
+    },
+    "Witness/CoupledNewtonStageBudgets.lean": {
+      "archive_sha256": "8b5070ce65aeeadbbee3db762687dfae9cbab8a28915f1e8cd1a39afe8b8b046",
+      "file": "NT/DynamicalSystems/BasinCrisis/CoupledNewtonStageBudgets.lean",
+      "note_lines": [
+        57
+      ]
+    },
+    "Witness/CoupledNewtonStep.lean": {
+      "archive_sha256": "26ff64285ea6a977c32cfc5b7e908e08a15b3ee155e07a0d88ad3b9edc368fb6",
+      "file": "NT/DynamicalSystems/BasinCrisis/CoupledNewtonStep.lean",
+      "note_lines": [
+        53
+      ]
+    },
+    "Witness/CoupledNewtonStrip.lean": {
+      "archive_sha256": "74647ddc0b2159afb78942b54224be38612fce4eb83d86a2525e8d880ab85988",
+      "file": "NT/DynamicalSystems/BasinCrisis/CoupledNewtonStrip.lean",
+      "note_lines": [
+        52
+      ]
+    },
+    "Witness/CoupledPlaqueSamples.lean": {
+      "archive_sha256": "6742c50d9a28e6242dec878fb4b6d9746b8818b27e520bd05a8bed6af780cd4e",
+      "file": "NT/DynamicalSystems/BasinCrisis/CoupledPlaqueSamples.lean",
+      "note_lines": [
+        19,
+        38
+      ]
+    },
+    "Witness/CriticalLawContact.lean": {
+      "archive_sha256": "17546a7783f303170e1326bdbd5ddb9702cdb3029e3c021408596d7353ab5d2c",
+      "file": "NT/DynamicalSystems/BasinCrisis/CriticalLawContact.lean",
+      "note_lines": [
+        161
+      ]
+    },
+    "Witness/CriticalMovingContact.lean": {
+      "archive_sha256": "dde896592f949a5e4f9cfa1637151157e0118d7150c6d03e0bacd67f5a6492c0",
+      "file": "NT/DynamicalSystems/BasinCrisis/CriticalMovingContact.lean",
+      "note_lines": [
+        141
+      ]
+    },
+    "Witness/CubicPhysicalChartJets.lean": {
+      "archive_sha256": "afda87e12cc225f8f9c4de87487bc2f2ea9f79bde148f7944395f6a3ac7183e6",
+      "file": "NT/DynamicalSystems/BasinCrisis/CubicPhysicalChartJets.lean",
+      "note_lines": [
+        147
+      ]
+    },
+    "Witness/DescendedBandDerivative.lean": {
+      "archive_sha256": "940929b3ba7eb222b152a586e01d76e741784692f1589a67724e0e3df0559aaa",
+      "file": "NT/DynamicalSystems/BasinCrisis/DescendedBandDerivative.lean",
+      "note_lines": [
+        25
+      ]
+    },
+    "Witness/DiophantineAngles.lean": {
+      "archive_sha256": "c07e055f73c1102bffd7e2426024b43d3e290b0caf4eeb5a3d323588ee041c04",
+      "file": "NT/DynamicalSystems/BasinCrisis/DiophantineAngles.lean",
+      "note_lines": [
+        49
+      ]
+    },
+    "Witness/DiophantineParameterTransfer.lean": {
+      "archive_sha256": "9024f0f353786abba0a74fab57cc71ad4de35f0d1a13990624206299fada038a",
+      "file": "NT/DynamicalSystems/BasinCrisis/DiophantineParameterTransfer.lean",
+      "note_lines": [
+        49
+      ]
+    },
+    "Witness/DominatedCenterGraph.lean": {
+      "archive_sha256": "4a0201685c6a4505f99efcc94878a69a9bc324e79fe54cc1ccf5c2bdac240271",
+      "file": "NT/DynamicalSystems/BasinCrisis/DominatedCenterGraph.lean",
+      "note_lines": [
+        24
+      ]
+    },
+    "Witness/EnlargedUpperCone.lean": {
+      "archive_sha256": "b10bc40c34b7f187173d9520b20be1d6052de5f976fa5862e7358064d42292a7",
+      "file": "NT/DynamicalSystems/BasinCrisis/EnlargedUpperCone.lean",
+      "note_lines": [
+        32
+      ]
+    },
+    "Witness/ErgodicPlaqueLaws.lean": {
+      "archive_sha256": "9cf2f1cd0cbebe4f89f8115e9327f4842e413568cf1f81e369e9fbd78d7dd3af",
+      "file": "NT/DynamicalSystems/BasinCrisis/ErgodicPlaqueLaws.lean",
+      "note_lines": [
+        22
+      ]
+    },
+    "Witness/ExactNearbyDeck.lean": {
+      "archive_sha256": "fa8079f88f3e6625cc02966b82c73e74ae80f5413c99a79f66b6ad777cef2430",
+      "file": "NT/DynamicalSystems/BasinCrisis/ExactNearbyDeck.lean",
+      "note_lines": [
+        36
+      ]
+    },
+    "Witness/ExactPhysicalQuotient.lean": {
+      "archive_sha256": "01c13b1f0a2eed66035ddb67a55bb774c8577694a9d987dc226518d34fa495ca",
+      "file": "NT/DynamicalSystems/BasinCrisis/ExactPhysicalQuotient.lean"
+    },
+    "Witness/ExpandingEntropy.lean": {
+      "archive_sha256": "511f08e7bdeae1f8c0d2de1cc214f7c3de937b36d16eb2e8823cdc3bcf1eb5e6",
+      "file": "NT/DynamicalSystems/BasinCrisis/ExpandingEntropy.lean",
+      "note_lines": [
+        143
+      ]
+    },
+    "Witness/ExpandingFactor.lean": {
+      "archive_sha256": "34585e4d68a814b5f143bd8d779f7f63de2002086409b569915d304d695b8995",
+      "file": "NT/DynamicalSystems/BasinCrisis/ExpandingFactor.lean",
+      "note_lines": [
+        12
+      ]
+    },
+    "Witness/ExpandingSheetRoot.lean": {
+      "archive_sha256": "633c418e3da179f46385198629afd698f4b63e533fc91a9d97d4855aa4d997d6",
+      "file": "NT/DynamicalSystems/BasinCrisis/ExpandingSheetRoot.lean",
+      "note_lines": [
+        36
+      ]
+    },
+    "Witness/ExpandingSheetTransform.lean": {
+      "archive_sha256": "6060502e7f8a150daa8282881ff38b77a7b75e170111753d89a0fa7ea663ee44",
+      "file": "NT/DynamicalSystems/BasinCrisis/ExpandingSheetTransform.lean",
+      "note_lines": [
+        36
+      ]
+    },
+    "Witness/ExplicitFeedbackLoss.lean": {
+      "archive_sha256": "120add7e4a372c0f4f7a14b2a5125e61475ed67dfc426929cdde9102cd041b50",
+      "file": "NT/DynamicalSystems/BasinCrisis/ExplicitFeedbackLoss.lean",
+      "note_lines": [
+        14
+      ]
+    },
+    "Witness/ExplicitSmoothInvariantSheet.lean": {
+      "archive_sha256": "e9be3054e0a7d0e815eaea618097efb0d70754eb1b4c72d85a580b4fcfbe8869",
+      "file": "NT/DynamicalSystems/BasinCrisis/ExplicitSmoothInvariantSheet.lean",
+      "note_lines": [
+        121,
+        129
+      ]
+    },
+    "Witness/ExplicitSmoothSheetTransform.lean": {
+      "archive_sha256": "d4d602948027181b5655f61e97544d5f5037cf657068a084dad864587572f89a",
+      "file": "NT/DynamicalSystems/BasinCrisis/ExplicitSmoothSheetTransform.lean",
+      "note_lines": [
+        121
+      ]
+    },
+    "Witness/FiniteUnstableItinerary.lean": {
+      "archive_sha256": "afa0e4a4609094954a8f99e38b2e8e4acec506d7169e51c80b9a01caf3b6292a",
+      "file": "NT/DynamicalSystems/BasinCrisis/FiniteUnstableItinerary.lean",
+      "note_lines": [
+        45
+      ]
+    },
+    "Witness/FixedDisplacementPersistence.lean": {
+      "archive_sha256": "73a7da70b42119e7516fb4fbda77ea23e2be89909d03f79be35b1ee2ea682037",
+      "file": "NT/DynamicalSystems/BasinCrisis/FixedDisplacementPersistence.lean",
+      "note_lines": [
+        35
+      ]
+    },
+    "Witness/ForwardPlaqueGenericity.lean": {
+      "archive_sha256": "6651705869389ee90388d8f2900a6ec2968a20fca72dae9f8ee8329faf52caa1",
+      "file": "NT/DynamicalSystems/BasinCrisis/ForwardPlaqueGenericity.lean",
+      "note_lines": [
+        26
+      ]
+    },
+    "Witness/FourierAnalyticVariation.lean": {
+      "archive_sha256": "9d839fb6b6f2cedbb5abe4c78103695bb322feba9ea69c3f5e3d468b744a7550",
+      "file": "NT/DynamicalSystems/BasinCrisis/FourierAnalyticVariation.lean",
+      "note_lines": [
+        50
+      ]
+    },
+    "Witness/FourierContour.lean": {
+      "archive_sha256": "0b3a9e38da3724d715020fce30d1cf5319daa3150bd129c673723bbb9eb6f516",
+      "file": "NT/DynamicalSystems/BasinCrisis/FourierContour.lean",
+      "note_lines": [
+        50
+      ]
+    },
+    "Witness/FourierParameter.lean": {
+      "archive_sha256": "966eba2452102ad34e8bc61ce5b244182bd0194a4bb160c44ba6ece0a31a87c4",
+      "file": "NT/DynamicalSystems/BasinCrisis/FourierParameter.lean",
+      "note_lines": [
+        50
+      ]
+    },
+    "Witness/FourierPhysicalExpandingOrbit.lean": {
+      "archive_sha256": "593c676ad509d02158f1568f6454b5bac8e589240932cb0c0f3e385d4cb7d5a7",
+      "file": "NT/DynamicalSystems/BasinCrisis/FourierPhysicalExpandingOrbit.lean",
+      "note_lines": [
+        161
+      ]
+    },
+    "Witness/FourierReconstruction.lean": {
+      "archive_sha256": "54790fc4fc695bdc8610585e7254f8e3bfe85b735228ed2276b315475cc277ff",
+      "file": "NT/DynamicalSystems/BasinCrisis/FourierReconstruction.lean",
+      "note_lines": [
+        50
+      ]
+    },
+    "Witness/FourierStrip.lean": {
+      "archive_sha256": "f94473a4a17be63c69b6755c3fc5115a1ab823024456ff7e54fe91347cb8e91a",
+      "file": "NT/DynamicalSystems/BasinCrisis/FourierStrip.lean",
+      "note_lines": [
+        50
+      ]
+    },
+    "Witness/FrozenBandCubicBounds.lean": {
+      "archive_sha256": "d7816c6ef29596b922b8e61f506701f2bc47266d5e27dd2e9631578ad7da97f9",
+      "file": "NT/DynamicalSystems/BasinCrisis/FrozenBandCubicBounds.lean",
+      "note_lines": [
+        147
+      ]
+    },
+    "Witness/FrozenReferenceParameters.lean": {
+      "archive_sha256": "3def7bd75ffd007ee92f24f7f82a2224aa1a238257c5fa7363e5f2e4677ce715",
+      "file": "NT/DynamicalSystems/BasinCrisis/FrozenReferenceParameters.lean"
+    },
+    "Witness/FullBasinFromPlaqueFractions.lean": {
+      "archive_sha256": "6fcbb958acb25d60daff1974aebc97fa1bf87fff560ac34be3658a83a301d7a1",
+      "file": "NT/DynamicalSystems/BasinCrisis/FullBasinFromPlaqueFractions.lean",
+      "note_lines": [
+        33
+      ]
+    },
+    "Witness/FullFeedbackPostcritical.lean": {
+      "archive_sha256": "0cdcbc70ace3d955839de72a623d83151f5c4d47621a15258898ae7bb58cbee5",
+      "file": "NT/DynamicalSystems/BasinCrisis/FullFeedbackPostcritical.lean",
+      "note_lines": [
+        13
+      ]
+    },
+    "Witness/FullPlaqueCut.lean": {
+      "archive_sha256": "f1094b8b4c0644ce9dc62fcfe87486c7a02d0ea9a7e72f8c484a72f3f5cd1ad3",
+      "file": "NT/DynamicalSystems/BasinCrisis/FullPlaqueCut.lean",
+      "note_lines": [
+        17,
+        38
+      ]
+    },
+    "Witness/FullPlaqueDecomposition.lean": {
+      "archive_sha256": "668a87b6ff77e4cda580b9fb038f7768e34c892e0228eb8d269c634971491651",
+      "file": "NT/DynamicalSystems/BasinCrisis/FullPlaqueDecomposition.lean",
+      "note_lines": [
+        17,
+        38
+      ]
+    },
+    "Witness/FullPlaqueLaw.lean": {
+      "archive_sha256": "95e802a7c726957f6adf3ff71f774f42304223c9dcb02ee32b1e3c2f224c2b11",
+      "file": "NT/DynamicalSystems/BasinCrisis/FullPlaqueLaw.lean",
+      "note_lines": [
+        17
+      ]
+    },
+    "Witness/FullyCoupledAperiodicBasinLoss.lean": {
+      "archive_sha256": "fa2a9b90219e15c8f6bcdd127c4779e1c88d02a98c84a1888f1ed996f6219d3c",
+      "file": "NT/DynamicalSystems/BasinCrisis/FullyCoupledAperiodicBasinLoss.lean",
+      "note_lines": [
+        5
+      ]
+    },
+    "Witness/HistoryExtension.lean": {
+      "archive_sha256": "bddc2388100a1f762f4f4d2b7216df249fa09794d0368dcb6e6cca80d962aa7c",
+      "file": "NT/DynamicalSystems/BasinCrisis/HistoryExtension.lean",
+      "note_lines": [
+        20
+      ]
+    },
+    "Witness/InvariantPlaqueLaw.lean": {
+      "archive_sha256": "0088af79839f492c8148423b16ea8e1a3abb98ae82009661182aa26dfee51e6d",
+      "file": "NT/DynamicalSystems/BasinCrisis/InvariantPlaqueLaw.lean",
+      "note_lines": [
+        19,
+        38
+      ]
+    },
+    "Witness/InvariantSheetBoundedOrbit.lean": {
+      "archive_sha256": "f53d1ff78fe083a41ed23622b87d58e176f791bf394d1c607aace09c97818508",
+      "file": "NT/DynamicalSystems/BasinCrisis/InvariantSheetBoundedOrbit.lean",
+      "note_lines": [
+        121
+      ]
+    },
+    "Witness/InversePhaseJets.lean": {
+      "archive_sha256": "8214948b978ba6d0f9e6132accb459592bd8bb47f7897f27a8cd70aaacbd8489",
+      "file": "NT/DynamicalSystems/BasinCrisis/InversePhaseJets.lean",
+      "note_lines": [
+        131
+      ]
+    },
+    "Witness/JointPlaqueMixtures.lean": {
+      "archive_sha256": "f14ecd48f373f175c74f751da9e9f733f0cff285cb59b28771e606fd678c435b",
+      "file": "NT/DynamicalSystems/BasinCrisis/JointPlaqueMixtures.lean"
+    },
+    "Witness/LiftProjectionVolume.lean": {
+      "archive_sha256": "cd19128931ba5fb401aac35ee0a2eeee8df7519a391232e9c642508a72e2e481",
+      "file": "NT/DynamicalSystems/BasinCrisis/LiftProjectionVolume.lean",
+      "note_lines": [
+        32
+      ]
+    },
+    "Witness/LiftedExpansionCoordinateTransfer.lean": {
+      "archive_sha256": "f88bb2e42e85ec44f0295c32385396a7e133a751236a47193986565fd4317f1f",
+      "file": "NT/DynamicalSystems/BasinCrisis/LiftedExpansionCoordinateTransfer.lean",
+      "note_lines": [
+        161
+      ]
+    },
+    "Witness/LiftedJacobianComparison.lean": {
+      "archive_sha256": "0c2608922cdeb984dad785fe9fd1bcc4201ab6616441eca2760d8bd7977995d7",
+      "file": "NT/DynamicalSystems/BasinCrisis/LiftedJacobianComparison.lean",
+      "note_lines": [
+        30
+      ]
+    },
+    "Witness/LiftedOrbitSplitting.lean": {
+      "archive_sha256": "f7def6f808abc527b58ed28807463ac17d8c6905a673705ae45134d1d0d5a183",
+      "file": "NT/DynamicalSystems/BasinCrisis/LiftedOrbitSplitting.lean",
+      "note_lines": [
+        29
+      ]
+    },
+    "Witness/LiftedSecantCone.lean": {
+      "archive_sha256": "822d5aaccb097036ef1d5f31ffbd4f5b0296bcb80b9cbaac6abe2a222920c8bc",
+      "file": "NT/DynamicalSystems/BasinCrisis/LiftedSecantCone.lean",
+      "note_lines": [
+        31
+      ]
+    },
+    "Witness/LiftedSecantWidths.lean": {
+      "archive_sha256": "6944c8ac742481af52fa1763070fcbc85987163a4bf05cfc73f3d3f9df9b4762",
+      "file": "NT/DynamicalSystems/BasinCrisis/LiftedSecantWidths.lean",
+      "note_lines": [
+        31
+      ]
+    },
+    "Witness/LiftedStableGraph.lean": {
+      "archive_sha256": "a4d525b402f3cacf4650a7921aad3629daa990e9b0d72b51097532736ea8ef30",
+      "file": "NT/DynamicalSystems/BasinCrisis/LiftedStableGraph.lean",
+      "note_lines": [
+        29
+      ]
+    },
+    "Witness/LiftedTaylorRemainder.lean": {
+      "archive_sha256": "6f2757a26ea10d90c79441fc93aa2a87aaf18717ad5a45fb6eec96a018403fbb",
+      "file": "NT/DynamicalSystems/BasinCrisis/LiftedTaylorRemainder.lean",
+      "note_lines": [
+        29
+      ]
+    },
+    "Witness/LiteralMovingBarrierTrapping.lean": {
+      "archive_sha256": "7e692e7f6887030c31ffe45630de1594ba666abe5fbf288ad0f51b9bbea669ab",
+      "file": "NT/DynamicalSystems/BasinCrisis/LiteralMovingBarrierTrapping.lean",
+      "note_lines": [
+        135,
+        157
+      ]
+    },
+    "Witness/LiteralSeedPivotObstruction.lean": {
+      "archive_sha256": "465cb855eb3889a19abbca6c2bf2bbcae59c80517247ed77dd7a529384cefd6c",
+      "file": "NT/DynamicalSystems/BasinCrisis/LiteralSeedPivotObstruction.lean",
+      "note_lines": [
+        149
+      ]
+    },
+    "Witness/LocalForwardGraph.lean": {
+      "archive_sha256": "539f21f8a9dcdfe2eb2bb82705a4ea3a92db424767205f2e049726c9e7671a5b",
+      "file": "NT/DynamicalSystems/BasinCrisis/LocalForwardGraph.lean",
+      "note_lines": [
+        40
+      ]
+    },
+    "Witness/LocalPlaqueLift.lean": {
+      "archive_sha256": "31dcf5ed87fa13781f2814c10bf464cfd4e0d2440bc4920036b3a1ec47ca7e04",
+      "file": "NT/DynamicalSystems/BasinCrisis/LocalPlaqueLift.lean",
+      "note_lines": [
+        32
+      ]
+    },
+    "Witness/LongPlaqueLimit.lean": {
+      "archive_sha256": "08d46c53c12f301b04caa845748ab3dbb5f6a4b46b1c939006453cc00d56cde6",
+      "file": "NT/DynamicalSystems/BasinCrisis/LongPlaqueLimit.lean",
+      "note_lines": [
+        18
+      ]
+    },
+    "Witness/MatchedSliceVolume.lean": {
+      "archive_sha256": "87b5ff3a90230548e91d96381341ae68aa5e374657609c04bfd80b5b2f7e2b3e",
+      "file": "NT/DynamicalSystems/BasinCrisis/MatchedSliceVolume.lean",
+      "note_lines": [
+        31
+      ]
+    },
+    "Witness/MeasurablePlaqueHoles.lean": {
+      "archive_sha256": "fb95c827f6409e76c68fa4b20bb9e2d16fcf6e7231a5a61077da688152ea9f61",
+      "file": "NT/DynamicalSystems/BasinCrisis/MeasurablePlaqueHoles.lean",
+      "note_lines": [
+        33
+      ]
+    },
+    "Witness/MixedOrbitBox.lean": {
+      "archive_sha256": "261c4b3475476d22201055071436f5b89486982da4695ef9227701136b3ffb03",
+      "file": "NT/DynamicalSystems/BasinCrisis/MixedOrbitBox.lean",
+      "note_lines": [
+        29
+      ]
+    },
+    "Witness/MovingBarrierAxisCoefficients.lean": {
+      "archive_sha256": "f3c01043669646b39361fb7851390eaa88c826290b9a82000c5e4e018946f723",
+      "file": "NT/DynamicalSystems/BasinCrisis/MovingBarrierAxisCoefficients.lean"
+    },
+    "Witness/MovingBarrierAxisCurvature.lean": {
+      "archive_sha256": "dbd174cb82bd508aed8686a6d03f77f8f711152ddee669b1638719cf9a3c680c",
+      "file": "NT/DynamicalSystems/BasinCrisis/MovingBarrierAxisCurvature.lean"
+    },
+    "Witness/MovingBarrierContact.lean": {
+      "archive_sha256": "416246665b719e5d90b2a7adc955c86541e5705a5481af41b9a82f2c022669aa",
+      "file": "NT/DynamicalSystems/BasinCrisis/MovingBarrierContact.lean"
+    },
+    "Witness/MovingBarrierCriticalTrapping.lean": {
+      "archive_sha256": "cebfbcfeeb6169b04d2cacbd129d4924650672464f7bfe77e0f08ae603540fd4",
+      "file": "NT/DynamicalSystems/BasinCrisis/MovingBarrierCriticalTrapping.lean"
+    },
+    "Witness/MovingBarrierFullLiftTrapping.lean": {
+      "archive_sha256": "a414a4f7e0869ccc86ace9bddaf4130336fcb66ec6cd859178761701ecc4a696",
+      "file": "NT/DynamicalSystems/BasinCrisis/MovingBarrierFullLiftTrapping.lean"
+    },
+    "Witness/MovingBarrierJetComparison.lean": {
+      "archive_sha256": "88fccf2f4b1a29211c717de20db17ac66a870d672423c9cd62804d99f31f9005",
+      "file": "NT/DynamicalSystems/BasinCrisis/MovingBarrierJetComparison.lean",
+      "note_lines": [
+        145
+      ]
+    },
+    "Witness/MovingBarrierLawTransport.lean": {
+      "archive_sha256": "fabaa87925a7ce0001fdd340ce1f69e69171be9c56dc8618755b327fccf34fdd",
+      "file": "NT/DynamicalSystems/BasinCrisis/MovingBarrierLawTransport.lean"
+    },
+    "Witness/MovingBarrierLocalQuadratic.lean": {
+      "archive_sha256": "b8aa0aeb623ae40747f88f705ae9ada2eadded369b91ed0fb4991febe09c77bd",
+      "file": "NT/DynamicalSystems/BasinCrisis/MovingBarrierLocalQuadratic.lean"
+    },
+    "Witness/MovingBarrierQuotient.lean": {
+      "archive_sha256": "d53c632b3b68c8b9419913af810fa29c462ab9289bb043541f23b0d682a1a0fc",
+      "file": "NT/DynamicalSystems/BasinCrisis/MovingBarrierQuotient.lean"
+    },
+    "Witness/MovingBarrierReferenceMargins.lean": {
+      "archive_sha256": "01c28e620ac75ced35a9d34e3425d530d616effcd18f1d8737fdc28d5daaf6cb",
+      "file": "NT/DynamicalSystems/BasinCrisis/MovingBarrierReferenceMargins.lean",
+      "note_lines": [
+        135
+      ]
+    },
+    "Witness/MovingBarrierSecondBand.lean": {
+      "archive_sha256": "555474b0b1b8c29cee884281a596d653775b42ad479920a32da03703f3e4d850",
+      "file": "NT/DynamicalSystems/BasinCrisis/MovingBarrierSecondBand.lean"
+    },
+    "Witness/MovingBarrierSecondContact.lean": {
+      "archive_sha256": "82262279c50f8645e46d98f1612ae577756b0509e9d0bda9256774f561706cef",
+      "file": "NT/DynamicalSystems/BasinCrisis/MovingBarrierSecondContact.lean",
+      "note_lines": [
+        133
+      ]
+    },
+    "Witness/MovingBarrierSlopeSeries.lean": {
+      "archive_sha256": "8db534a68672a0343233b5e6a0950e12cd98aa6c1e710fa951250e23ae78ec5a",
+      "file": "NT/DynamicalSystems/BasinCrisis/MovingBarrierSlopeSeries.lean",
+      "note_lines": [
+        119
+      ]
+    },
+    "Witness/MovingBarrierSlopeSeriesJets.lean": {
+      "archive_sha256": "dcd57a6544cd390ec097b8259a53ae7d582829e86e8f2216414bf8b1d04efeea",
+      "file": "NT/DynamicalSystems/BasinCrisis/MovingBarrierSlopeSeriesJets.lean"
+    },
+    "Witness/MovingBarrierSmallAxis.lean": {
+      "archive_sha256": "de7f6aef8734b66ef341cedfaa9b0f8ced26e1090e5b4f725fb824f743d7ffc8",
+      "file": "NT/DynamicalSystems/BasinCrisis/MovingBarrierSmallAxis.lean"
+    },
+    "Witness/MovingBarrierSmallSlope.lean": {
+      "archive_sha256": "42e5db362cff18b86a83af4b3c3dcc63c4f86a190bf32bda876bab2435a3eba4",
+      "file": "NT/DynamicalSystems/BasinCrisis/MovingBarrierSmallSlope.lean"
+    },
+    "Witness/MovingBarrierTrappingBudgets.lean": {
+      "archive_sha256": "70120985fc29d5ee5b69d5717b07cc9939815750865753c2f550f52fa9db4b34",
+      "file": "NT/DynamicalSystems/BasinCrisis/MovingBarrierTrappingBudgets.lean",
+      "note_lines": [
+        135
+      ]
+    },
+    "Witness/MovingBarrierUniformCurvature.lean": {
+      "archive_sha256": "b9793f09fc5886232baa05b3f5b364c09475018bf0d9889c437887b995f744f0",
+      "file": "NT/DynamicalSystems/BasinCrisis/MovingBarrierUniformCurvature.lean",
+      "note_lines": [
+        135
+      ]
+    },
+    "Witness/MovingCoreFixedPoint.lean": {
+      "archive_sha256": "4768e1942fea0179a1811f38f9d3359d2740f3c63bf115bdacebf636a1bffea9",
+      "file": "NT/DynamicalSystems/BasinCrisis/MovingCoreFixedPoint.lean",
+      "note_lines": [
+        143
+      ]
+    },
+    "Witness/MovingFrameAmbient.lean": {
+      "archive_sha256": "a433528db6b9c5bac6327ac904f4569a0293a086e8c23b3fb84b94797e3bd625",
+      "file": "NT/DynamicalSystems/BasinCrisis/MovingFrameAmbient.lean",
+      "note_lines": [
+        55
+      ]
+    },
+    "Witness/MovingFrameQuotient.lean": {
+      "archive_sha256": "3a3842646fa9d1904ccf753051de7e3ca43600ab5510b9729f91ebe536d383ed",
+      "file": "NT/DynamicalSystems/BasinCrisis/MovingFrameQuotient.lean",
+      "note_lines": [
+        55
+      ]
+    },
+    "Witness/MovingFrameScale.lean": {
+      "archive_sha256": "fcf22eb8e4e2994c6d2858a55ea8b873f32a84e68bff5cf568ecb104bef8d9c9",
+      "file": "NT/DynamicalSystems/BasinCrisis/MovingFrameScale.lean",
+      "note_lines": [
+        55
+      ]
+    },
+    "Witness/MovingNormalBlock.lean": {
+      "archive_sha256": "26252b70d84aa9ca70c312ee6d6d73a26321a0bff128cd286055d265b2b2ce55",
+      "file": "NT/DynamicalSystems/BasinCrisis/MovingNormalBlock.lean",
+      "note_lines": [
+        55
+      ]
+    },
+    "Witness/MovingPlaqueLimit.lean": {
+      "archive_sha256": "aefda0f4595a9d046d4957904627de07d870071496442e74a8de1f9d0bada331",
+      "file": "NT/DynamicalSystems/BasinCrisis/MovingPlaqueLimit.lean"
+    },
+    "Witness/MovingUpperPhysicalLaw.lean": {
+      "archive_sha256": "7c088eb745303ddf9dd2caad4d7a28a33243ef0ff46a77b5c69bea696858e228",
+      "file": "NT/DynamicalSystems/BasinCrisis/MovingUpperPhysicalLaw.lean",
+      "note_lines": [
+        161
+      ]
+    },
+    "Witness/NearbyFiniteQuarterEntry.lean": {
+      "archive_sha256": "1013524a3c70852e88c72dad96805659f2e1cc44655c5fabddb11b85eac3ffa1",
+      "file": "NT/DynamicalSystems/BasinCrisis/NearbyFiniteQuarterEntry.lean",
+      "note_lines": [
+        35
+      ]
+    },
+    "Witness/NewtonActiveNeighborhood.lean": {
+      "archive_sha256": "6286a30398d631ef9b45a877fd4600ce83e629ad05cfdb765b8bd9041a028afa",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonActiveNeighborhood.lean"
+    },
+    "Witness/NewtonActivePairedMesh.lean": {
+      "archive_sha256": "81cb6e4259fe49cdb9a4c83cd03f2a3aac6bc5170cfcea2dd22b931a3b217deb",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonActivePairedMesh.lean"
+    },
+    "Witness/NewtonActiveStripState.lean": {
+      "archive_sha256": "b7ddd04162d05db88a7df6fa363fc2f07433b582dc80b2567136461b04e4529c",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonActiveStripState.lean"
+    },
+    "Witness/NewtonActiveThirdPivot.lean": {
+      "archive_sha256": "01ae7ac019bff7b8758e3f134fd03c6b973a3eac5e745fca9467731560bc60f1",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonActiveThirdPivot.lean",
+      "note_lines": [
+        58
+      ]
+    },
+    "Witness/NewtonActiveThirdPivotTransfer.lean": {
+      "archive_sha256": "7d1e9bbd1e55afbe1b05ab822c125a969a0837a79b5a289305be2349f146cf01",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonActiveThirdPivotTransfer.lean"
+    },
+    "Witness/NewtonActualFourRowSolve.lean": {
+      "archive_sha256": "6f100be4c2b3920c2b36ffae53ebbddfb0d08dd520a220d91f2b49dac0263e62",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonActualFourRowSolve.lean",
+      "note_lines": [
+        93
+      ]
+    },
+    "Witness/NewtonActualLimitColumns.lean": {
+      "archive_sha256": "fa3219e6938c5a7154b907aaeac137420c23beea5c4536aa8708b82c0be4ea9e",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonActualLimitColumns.lean"
+    },
+    "Witness/NewtonActualMeshLinearComparison.lean": {
+      "archive_sha256": "91c90a2d6932c6ea6d8367327aefae9dc489048c1c93fa3377a944d923c54f23",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonActualMeshLinearComparison.lean",
+      "note_lines": [
+        113
+      ]
+    },
+    "Witness/NewtonActualMeshMovement.lean": {
+      "archive_sha256": "09c1d0992a882f4be9a7f639861795df5e1e1ea2fa4ab61bbff3fc442c54ad86",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonActualMeshMovement.lean",
+      "note_lines": [
+        115
+      ]
+    },
+    "Witness/NewtonActualMixedConjugacy.lean": {
+      "archive_sha256": "dda3ca7c5a8dc46969ec19d4d74562164a42169fdf68d2f6d46ba116858c412e",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonActualMixedConjugacy.lean",
+      "note_lines": [
+        115
+      ]
+    },
+    "Witness/NewtonActualMixedScale.lean": {
+      "archive_sha256": "021568afabc2d4bc2e77dd7fea486bbfced899487e31e24c3a805c703a3dd6fe",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonActualMixedScale.lean",
+      "note_lines": [
+        117
+      ]
+    },
+    "Witness/NewtonActualNextConjugacy.lean": {
+      "archive_sha256": "eec7fd098d6c6bcfbca6a293bbedf4efef8f0d324a95dfceed3e903e78469568",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonActualNextConjugacy.lean"
+    },
+    "Witness/NewtonActualNormalErrorMixed.lean": {
+      "archive_sha256": "fcc060a63088e9e14ab824f3e492e37c388eb44dd79cc5c3f4fb7d959ba90223",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonActualNormalErrorMixed.lean",
+      "note_lines": [
+        99
+      ]
+    },
+    "Witness/NewtonActualPairedNonlinearStep.lean": {
+      "archive_sha256": "18bb0a25aed3676dd900acd7143284015274ded383eda8695aea091e8f397dc0",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonActualPairedNonlinearStep.lean",
+      "note_lines": [
+        117
+      ]
+    },
+    "Witness/NewtonActualRetainedPairInputs.lean": {
+      "archive_sha256": "6973dab3c771f7310ffa38852897cc951fa5f63e3cb7ddcc818b1f9c5bbcb1c8",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonActualRetainedPairInputs.lean",
+      "note_lines": [
+        105
+      ]
+    },
+    "Witness/NewtonActualScaleAmbientErrors.lean": {
+      "archive_sha256": "7a465f6ea34b2ae1dbbabdf620f49e7201f1e9ef1f2bcba39e2e05863eb0bfd6",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonActualScaleAmbientErrors.lean",
+      "note_lines": [
+        117
+      ]
+    },
+    "Witness/NewtonActualScaleData.lean": {
+      "archive_sha256": "eaf1cddc8f27c7ad8084b4451ad5504dee9bb963b58ba3173e306b28f9a49f4c",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonActualScaleData.lean"
+    },
+    "Witness/NewtonActualScaleFrameBudget.lean": {
+      "archive_sha256": "395d9fba656e9cae540ac549c607a6626becc8794c1103d6f4ac5597a4c67550",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonActualScaleFrameBudget.lean"
+    },
+    "Witness/NewtonActualScaleLimit.lean": {
+      "archive_sha256": "4d8773c9daf48a597cccef52cc5a48d7b97f7db80d70bca2daf8cd29ab406fd0",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonActualScaleLimit.lean"
+    },
+    "Witness/NewtonActualScaleMixed.lean": {
+      "archive_sha256": "a27eb2693e3856dccea9fcc902333ab567b2aba9a96215e28d72547da7b7c8f0",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonActualScaleMixed.lean",
+      "note_lines": [
+        95
+      ]
+    },
+    "Witness/NewtonActualScalePredictedColumns.lean": {
+      "archive_sha256": "a63520f416e6a1e4207f238de323191a2b2402084a2ccb0fcd3f98730151ee67",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonActualScalePredictedColumns.lean"
+    },
+    "Witness/NewtonActualScalePredictedFrame.lean": {
+      "archive_sha256": "244a7e4cf0b14a27c9a5651684efe542a2b4becc1ede86029383b6f6faf0648c",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonActualScalePredictedFrame.lean",
+      "note_lines": [
+        115
+      ]
+    },
+    "Witness/NewtonActualScalePredictedTangent.lean": {
+      "archive_sha256": "0e0a5da58141011e6a4426f66b2618f249176b728b40f499b192897a3b7e7d39",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonActualScalePredictedTangent.lean"
+    },
+    "Witness/NewtonActualScaleResidualTransfer.lean": {
+      "archive_sha256": "5ffc484373eae61ae7cbe5bd884b2315befafea22a5dc28eb77cb94f5214ad3e",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonActualScaleResidualTransfer.lean",
+      "note_lines": [
+        115
+      ]
+    },
+    "Witness/NewtonActualScaleRestriction.lean": {
+      "archive_sha256": "588736011df572b9477e8f6bffca9f2f8b82738965366726959ce64aaf0edb30",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonActualScaleRestriction.lean"
+    },
+    "Witness/NewtonActualSolveBudgetTransfer.lean": {
+      "archive_sha256": "23187f4b043124784db0e89e21dbdbcc1839c3cf420dfbd86b5fd7c50dab1d1b",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonActualSolveBudgetTransfer.lean",
+      "note_lines": [
+        107
+      ]
+    },
+    "Witness/NewtonActualStageFrameComparison.lean": {
+      "archive_sha256": "23971f80a6cb01b453fdd45b3bfd820788a7aba672dd047e00bb07bc52e5877c",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonActualStageFrameComparison.lean",
+      "note_lines": [
+        105
+      ]
+    },
+    "Witness/NewtonAdmitCorrectedPath.lean": {
+      "archive_sha256": "74966497730b5452f59fd760d3b27363733a782ad52e90f6118efd33359dd372",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonAdmitCorrectedPath.lean"
+    },
+    "Witness/NewtonAdmittedAnalyticLimit.lean": {
+      "archive_sha256": "79d41bf04a6dc05b8a7fe6ec573eac8da6a6a2939e74fdc34131715408f0b03b",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonAdmittedAnalyticLimit.lean"
+    },
+    "Witness/NewtonAmbientBlockErrorMixed.lean": {
+      "archive_sha256": "d6fd9bc7723a85a08077375ea373971b19373779836f0a77043c0ca228674666",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonAmbientBlockErrorMixed.lean",
+      "note_lines": [
+        99
+      ]
+    },
+    "Witness/NewtonAmbientColumnErrorMixed.lean": {
+      "archive_sha256": "e56eaec7be4da8196c0cf9632ac8090e9b23fdda1327bb417408f289165ee18f",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonAmbientColumnErrorMixed.lean",
+      "note_lines": [
+        99
+      ]
+    },
+    "Witness/NewtonAmbientLogBounds.lean": {
+      "archive_sha256": "18e9cc14c97c1b6d50600721856ca5494e4431a2eb5d32017875199f479b5202",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonAmbientLogBounds.lean",
+      "note_lines": [
+        56
+      ]
+    },
+    "Witness/NewtonAmbientLogOperator.lean": {
+      "archive_sha256": "b1c85f14906c49eb08c2208aa3a4996eb5804fc4ab679eb43a236726140ef239",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonAmbientLogOperator.lean",
+      "note_lines": [
+        56
+      ]
+    },
+    "Witness/NewtonAmbientLogPairBudget.lean": {
+      "archive_sha256": "7b4d214402146ee8c8a1b56b2133f71a3999dc758d16fe744ab47b53b181f6fd",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonAmbientLogPairBudget.lean",
+      "note_lines": [
+        111
+      ]
+    },
+    "Witness/NewtonAmbientLogRestriction.lean": {
+      "archive_sha256": "4a8c8925b0326a59b16987024d83a650f6a2310c1c26ca4d05b03134e7c08294",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonAmbientLogRestriction.lean",
+      "note_lines": [
+        58
+      ]
+    },
+    "Witness/NewtonAmbientMixedRemainders.lean": {
+      "archive_sha256": "127d5a018fcc16c2791f2ec3f0aef34e96d2d83b5a6b3476171c626c664c3c7d",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonAmbientMixedRemainders.lean",
+      "note_lines": [
+        95
+      ]
+    },
+    "Witness/NewtonAmbientReflection.lean": {
+      "archive_sha256": "e42e884b0c739b64b6bcab36b2ae09ffa48d5a1a619a77257e09dff61df220f1",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonAmbientReflection.lean"
+    },
+    "Witness/NewtonAmbientSampling.lean": {
+      "archive_sha256": "0c1e792f56c670014cd49f22341cb0f5c611e466244205189d51392853db196a",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonAmbientSampling.lean",
+      "note_lines": [
+        62
+      ]
+    },
+    "Witness/NewtonAmbientStep.lean": {
+      "archive_sha256": "3c413ae540cfe23d9197180b09b5a45f31d88baba5af5d087a2939779aacd7ec",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonAmbientStep.lean",
+      "note_lines": [
+        53
+      ]
+    },
+    "Witness/NewtonAmbientTaylor.lean": {
+      "archive_sha256": "d177ef1d3b154eed558b3e8ab491035c54789761f915b7d771404559e63e3db4",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonAmbientTaylor.lean",
+      "note_lines": [
+        53
+      ]
+    },
+    "Witness/NewtonAnalyticAffineInverse.lean": {
+      "archive_sha256": "d8c621b4d9826f2fe661da254eaf201c92cce4e4cb71a6ec093da23a7ad38156",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonAnalyticAffineInverse.lean",
+      "note_lines": [
+        56
+      ]
+    },
+    "Witness/NewtonAnalyticDerivative.lean": {
+      "archive_sha256": "05e40775f633af9e23b53152753e30d6d37d797ff3a206f7410bada97be7378a",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonAnalyticDerivative.lean",
+      "note_lines": [
+        56
+      ]
+    },
+    "Witness/NewtonAnalyticPhaseTubeInverse.lean": {
+      "archive_sha256": "4a6eb1f040ecd32e3133538e88bd93981234a5ae77117d4b2fecea3211f68eb9",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonAnalyticPhaseTubeInverse.lean"
+    },
+    "Witness/NewtonAnalyticStrip.lean": {
+      "archive_sha256": "d3daa383f5fd87ab2ec0d6cb4d8dfb7f90dd0e09f230cb1c653f51fec6b9297a",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonAnalyticStrip.lean",
+      "note_lines": [
+        52
+      ]
+    },
+    "Witness/NewtonAnalyticTraceLimit.lean": {
+      "archive_sha256": "e76ac8f88cb4fad9b36b2712e590514f9cb605c5de40ca25d3881aa858c18cd8",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonAnalyticTraceLimit.lean"
+    },
+    "Witness/NewtonAngleFamilyLimitGeometry.lean": {
+      "archive_sha256": "d2a2ca2cb0ad3c49a2530d4c54bee3b6a7b30831e65e03dc47b0e25538eeaf03",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonAngleFamilyLimitGeometry.lean"
+    },
+    "Witness/NewtonAngularMeshLimit.lean": {
+      "archive_sha256": "c42841ed58265acfc5c8c9ce7b2836513536fd7fe61fc0c47ccbcc0cb32e674b",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonAngularMeshLimit.lean",
+      "note_lines": [
+        101
+      ]
+    },
+    "Witness/NewtonAssembledReality.lean": {
+      "archive_sha256": "93d0c974aad4185a1eed6c3008766121744eeb02db46ddb47d6c94cfb28a0cd7",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonAssembledReality.lean"
+    },
+    "Witness/NewtonBoundedSolveFromKernel.lean": {
+      "archive_sha256": "7d9d8289003d4e0dde48beef764048c9fb8da8125840c658c303e96829157a7a",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonBoundedSolveFromKernel.lean",
+      "note_lines": [
+        109
+      ]
+    },
+    "Witness/NewtonCanonicalActiveStep.lean": {
+      "archive_sha256": "cd51cf0c721799f9fb07563531f1812c133d54978baaf05b50ea062eea8f3ac1",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonCanonicalActiveStep.lean"
+    },
+    "Witness/NewtonCanonicalPhysicalScaleReads.lean": {
+      "archive_sha256": "12949ce7c939d495fdfdb2722c7e183b3024c5adfe2e2cd1f74f3aa75cef0146",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonCanonicalPhysicalScaleReads.lean"
+    },
+    "Witness/NewtonCanonicalPredictedColumns.lean": {
+      "archive_sha256": "a1c797e3e7989b005638daead1a5d525fcda2b2ba4e9fb9804e16e56d499d41b",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonCanonicalPredictedColumns.lean"
+    },
+    "Witness/NewtonCanonicalScaleCosts.lean": {
+      "archive_sha256": "b100e75a764f01210d13235ff3e5bcd98f0eb2b2c6649badcbde724f35cdcd03",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonCanonicalScaleCosts.lean"
+    },
+    "Witness/NewtonCanonicalScaleEquations.lean": {
+      "archive_sha256": "5313ebe5ebeefbbed8b925d583bc2ca52212d87da7cb20c9e4ef6cb421e29c68",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonCanonicalScaleEquations.lean"
+    },
+    "Witness/NewtonCanonicalScaleResidual.lean": {
+      "archive_sha256": "8ef53184af9c801cf896241dc49e08b0ce1af1ea982612b9dd3b68c0823b65dc",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonCanonicalScaleResidual.lean"
+    },
+    "Witness/NewtonCauchy.lean": {
+      "archive_sha256": "448f73567eb9dcb49675febed38a727345efcdb1dedf24048cb0bcfa5e9bfc36",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonCauchy.lean",
+      "note_lines": [
+        53
+      ]
+    },
+    "Witness/NewtonCenteredStageInputs.lean": {
+      "archive_sha256": "057f4919462b417eef9ba3baa644fb47c69dcfdea612a7f1ae1d886e181b38e5",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonCenteredStageInputs.lean",
+      "note_lines": [
+        101
+      ]
+    },
+    "Witness/NewtonChooseMeshBudgets.lean": {
+      "archive_sha256": "6b5cabf1c470250e16c2fe5a15fc021ebababb00321a1c79f15a929eb774aa26",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonChooseMeshBudgets.lean"
+    },
+    "Witness/NewtonCoefficientSampling.lean": {
+      "archive_sha256": "1c8a92dbfe701c1c02fec1767ee90aef572105075648891887c919330bdab105",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonCoefficientSampling.lean",
+      "note_lines": [
+        62
+      ]
+    },
+    "Witness/NewtonCohomologyLoss.lean": {
+      "archive_sha256": "749cebf35ebc9a237d039320e0d184169db5153e1a07fb19b35864484dec59a8",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonCohomologyLoss.lean",
+      "note_lines": [
+        56
+      ]
+    },
+    "Witness/NewtonCohomologyRotationBounds.lean": {
+      "archive_sha256": "0b4af56b69b57362e32cfec8ac8fb8029105dff271c504be61e7c261baf5e2b3",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonCohomologyRotationBounds.lean",
+      "note_lines": [
+        85
+      ]
+    },
+    "Witness/NewtonCohomologyUniqueness.lean": {
+      "archive_sha256": "f861749f821a7d33ddb0d2f60326f51840c6def4865504e85a741afda75088ca",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonCohomologyUniqueness.lean",
+      "note_lines": [
+        57
+      ]
+    },
+    "Witness/NewtonCommonSeedStep.lean": {
+      "archive_sha256": "1ff144f9d994cb59ca94906b25cda52486db04bdb295c701ba155b05c6ac7297",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonCommonSeedStep.lean",
+      "note_lines": [
+        103
+      ]
+    },
+    "Witness/NewtonCompactAngleSeedJets.lean": {
+      "archive_sha256": "ffd9dd6941b6868c95f907a5fd136f85c94cf9fdc981ec9ade110b312ca9d869",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonCompactAngleSeedJets.lean",
+      "note_lines": [
+        119
+      ]
+    },
+    "Witness/NewtonCompactPhysicalAngleFamily.lean": {
+      "archive_sha256": "685da61dfba5fdcc6d0d057cde7edcb2b7140ed6f61bdb25a6b4b442988906a7",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonCompactPhysicalAngleFamily.lean",
+      "note_lines": [
+        119
+      ]
+    },
+    "Witness/NewtonConjugacyMixedBound.lean": {
+      "archive_sha256": "a7c2bd6e1ea5d4f4cff680a84c0c340656378fc2e3b80e34d4da2afb8f8ce621",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonConjugacyMixedBound.lean",
+      "note_lines": [
+        95
+      ]
+    },
+    "Witness/NewtonConjugacyRemainderSplit.lean": {
+      "archive_sha256": "52af6036143d8c2eb9955d1bed145273f0605ec3059ae62cf0130d1512397e14",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonConjugacyRemainderSplit.lean",
+      "note_lines": [
+        95
+      ]
+    },
+    "Witness/NewtonConjugacyResidualPowers.lean": {
+      "archive_sha256": "b3f8a6b78aeee7ee9f21486e96f42cc12a4b340add325058aeed950b2b37227e",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonConjugacyResidualPowers.lean"
+    },
+    "Witness/NewtonConstructedConjugacy.lean": {
+      "archive_sha256": "576e8d70f38c7692bbc12ac33d6a88538edb6e9053fcac02ad4f0784cad8a241",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonConstructedConjugacy.lean",
+      "note_lines": [
+        62
+      ]
+    },
+    "Witness/NewtonConstructedResidualRestriction.lean": {
+      "archive_sha256": "38a243e8c39de2daba149040f350d4c4a380a0357df4415de0c914951cb1b8d7",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonConstructedResidualRestriction.lean"
+    },
+    "Witness/NewtonDependentStripIteration.lean": {
+      "archive_sha256": "e41147ae9700b0dad806e62d0f2441bd61161fd051dc9ce554ca4988a95bed7c",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonDependentStripIteration.lean"
+    },
+    "Witness/NewtonDifferenceSolveWidths.lean": {
+      "archive_sha256": "314d3cdcf7feb6caa88efec207d0e6467280efe6f24d60ee555660484b29b712",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonDifferenceSolveWidths.lean",
+      "note_lines": [
+        109
+      ]
+    },
+    "Witness/NewtonDirectionAssemblyRotation.lean": {
+      "archive_sha256": "4ac274d185cce28c98f5f194a319c7a1e729b32d55bff468808a81b19ad1f6a3",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonDirectionAssemblyRotation.lean",
+      "note_lines": [
+        93
+      ]
+    },
+    "Witness/NewtonDirectionColumns.lean": {
+      "archive_sha256": "0d593a2ff8028cfa2f054340fc1f0012e441740cb120f0622d435e54db99316e",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonDirectionColumns.lean",
+      "note_lines": [
+        56
+      ]
+    },
+    "Witness/NewtonExactDifferenceSolve.lean": {
+      "archive_sha256": "027ccfdda9c34bde560b4c1faf552ec86fb16cb8bd381b0bbef1e190a12ad8af",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonExactDifferenceSolve.lean",
+      "note_lines": [
+        109
+      ]
+    },
+    "Witness/NewtonFastToSlowRotation.lean": {
+      "archive_sha256": "e319336cdd4d260e0ee74e7d7a7e2642472a1ca80bb4a24f05620f2e7654ee42",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonFastToSlowRotation.lean",
+      "note_lines": [
+        91
+      ]
+    },
+    "Witness/NewtonFiveStripMesh.lean": {
+      "archive_sha256": "74d44e0d98ff10a82febd2aac6eb5d218789e0c3c9e083e7017a2783134bcf35",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonFiveStripMesh.lean"
+    },
+    "Witness/NewtonFixedLiteralThirdPivot.lean": {
+      "archive_sha256": "415868aa10ee119eb69a70772569abdc9cd63af0eef0f664b9ce52eb60c7c4f7",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonFixedLiteralThirdPivot.lean"
+    },
+    "Witness/NewtonFixedLogPivot.lean": {
+      "archive_sha256": "4687a0f3de32a46e2bbb496c7cedc333af9f167fa38ad84b58a37055d1d81a71",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonFixedLogPivot.lean",
+      "note_lines": [
+        58
+      ]
+    },
+    "Witness/NewtonFixedPivotWidths.lean": {
+      "archive_sha256": "9afbed57b0c146310cd32d0c47c7e755f0def60534683b2ce2673e11290564b3",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonFixedPivotWidths.lean"
+    },
+    "Witness/NewtonFixedToActiveProvider.lean": {
+      "archive_sha256": "bb27beca4475dcd508e14063c05ea2dbe5affc8c0914ba32587cc38900a3872e",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonFixedToActiveProvider.lean"
+    },
+    "Witness/NewtonFourRowUniqueness.lean": {
+      "archive_sha256": "734274e65487745044090305846f70b57fcfc611d00b98b37fc85aef9b6891f8",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonFourRowUniqueness.lean",
+      "note_lines": [
+        107
+      ]
+    },
+    "Witness/NewtonFourierApproachingSupports.lean": {
+      "archive_sha256": "964af6a379dbb7948a2c7fb466a02d7318e8a6a366e9c7c0809e3ca956874346",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonFourierApproachingSupports.lean",
+      "note_lines": [
+        161
+      ]
+    },
+    "Witness/NewtonFourierBasinConsequences.lean": {
+      "archive_sha256": "d0a5542a047adfcc945403901d99d3c430b596558abc3b5fb6cb34c420698a64",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonFourierBasinConsequences.lean"
+    },
+    "Witness/NewtonFourierCoefficientModes.lean": {
+      "archive_sha256": "7c695bd64fcb94a040e8b00592ff2bc7f665b342730ab6ad78bdc8c45b83460c",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonFourierCoefficientModes.lean",
+      "note_lines": [
+        153
+      ]
+    },
+    "Witness/NewtonFourierCoefficientNeighborhood.lean": {
+      "archive_sha256": "d3f1b3795bad29e9846f163d1955454dba4aba2bb92ec03ef116a5d33da283c4",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonFourierCoefficientNeighborhood.lean",
+      "note_lines": [
+        153
+      ]
+    },
+    "Witness/NewtonFourierCriticalLaw.lean": {
+      "archive_sha256": "66647ca8323a5eec1c95270b7ea5eade8ba402cc4894df04a5f5d12e718b5833",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonFourierCriticalLaw.lean",
+      "note_lines": [
+        161
+      ]
+    },
+    "Witness/NewtonFourierCriticalSheets.lean": {
+      "archive_sha256": "b4713cd1f6a0e86c59bb5941bc838365bc3a72c1aadac43a7b93ebea54685ace",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonFourierCriticalSheets.lean",
+      "note_lines": [
+        157
+      ]
+    },
+    "Witness/NewtonFourierCriticalTraps.lean": {
+      "archive_sha256": "4b146376960af0bd3b24c58f6f53e7c4eee8f58e814e6e65042a6410824857fe",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonFourierCriticalTraps.lean",
+      "note_lines": [
+        157
+      ]
+    },
+    "Witness/NewtonFourierFeedback.lean": {
+      "archive_sha256": "87bdb635c4a6a27f039711de2eb716bc593f42f153c9331244d34dcb98add688",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonFourierFeedback.lean"
+    },
+    "Witness/NewtonFourierLocalFold.lean": {
+      "archive_sha256": "236683314c0b7899643693d914c15699e2a7955674b2d46e58444a9d42b40714",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonFourierLocalFold.lean",
+      "note_lines": [
+        159
+      ]
+    },
+    "Witness/NewtonFourierMovingBarriers.lean": {
+      "archive_sha256": "aef945e00a1a55b4fad557b5e532f39aabaafae798cb3ce4b4408c29737fd91f",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonFourierMovingBarriers.lean",
+      "note_lines": [
+        157
+      ]
+    },
+    "Witness/NewtonFourierParameterJets.lean": {
+      "archive_sha256": "246d602e38ea5a3185dad31c1e9384b2391dee59b07c749d0d2be6fb5c1c64f9",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonFourierParameterJets.lean",
+      "note_lines": [
+        159
+      ]
+    },
+    "Witness/NewtonFourierPhysicalBasin.lean": {
+      "archive_sha256": "da2fbb0821da590ac0f5253149ee3af999837ac38b034ab3bd1a48051abfef36",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonFourierPhysicalBasin.lean",
+      "note_lines": [
+        159
+      ]
+    },
+    "Witness/NewtonFourierPhysicalLaw.lean": {
+      "archive_sha256": "e7ecbc5fa136ff34614f9735532644f81074771e23f35b8d6e33894cb1862f51",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonFourierPhysicalLaw.lean",
+      "note_lines": [
+        159
+      ]
+    },
+    "Witness/NewtonFourierPrecriticalTrap.lean": {
+      "archive_sha256": "6f8a0a008741866d65a16f9e25d85ffff3f17c24255355e663dafd40e4aad6b4",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonFourierPrecriticalTrap.lean",
+      "note_lines": [
+        159
+      ]
+    },
+    "Witness/NewtonFourierRestoredFamily.lean": {
+      "archive_sha256": "decc855d0b43fb4fe603dbbf754b871fb087835e16c172e81891ea4b7bb09160",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonFourierRestoredFamily.lean",
+      "note_lines": [
+        153
+      ]
+    },
+    "Witness/NewtonFrameSampling.lean": {
+      "archive_sha256": "3f928d71cea0a362639efa6f70330ebb028cf0153df8de1ad85f9409ace1b1a2",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonFrameSampling.lean",
+      "note_lines": [
+        62
+      ]
+    },
+    "Witness/NewtonFreeDirectionOverlap.lean": {
+      "archive_sha256": "8f8b791b3ba0f16511be714fdd47464059987f2434c5c14c0cc2e92593e5e0b9",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonFreeDirectionOverlap.lean"
+    },
+    "Witness/NewtonGaugeCorrectedRead.lean": {
+      "archive_sha256": "e37dc73b2011bb5c2da82290763c670aff5cfcd544d700696566e8835944d56f",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonGaugeCorrectedRead.lean",
+      "note_lines": [
+        155
+      ]
+    },
+    "Witness/NewtonGaugeLocalSlabHeight.lean": {
+      "archive_sha256": "03f1758368fe310325a633bc4ed402ec4e98e0761f5a9aea78b44e31ddc5f964",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonGaugeLocalSlabHeight.lean",
+      "note_lines": [
+        155
+      ]
+    },
+    "Witness/NewtonGaugePerturbedAmbient.lean": {
+      "archive_sha256": "e868e39ce1f453d2ca01f52a0d169f755e2e0194391f3accd92b625cbdbf5cfd",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonGaugePerturbedAmbient.lean",
+      "note_lines": [
+        151
+      ]
+    },
+    "Witness/NewtonGaugePhaseZeroScale.lean": {
+      "archive_sha256": "33cd681e26526f547c76be46d3d564333f5e2184fa9b23d363cc44caafac84e4",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonGaugePhaseZeroScale.lean",
+      "note_lines": [
+        155
+      ]
+    },
+    "Witness/NewtonGaugePhysicalNeutral.lean": {
+      "archive_sha256": "c10eaeef932350a85e688a9d7b196df8d1abec9eae9f4a397e52146e5c3cd2ed",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonGaugePhysicalNeutral.lean",
+      "note_lines": [
+        155
+      ]
+    },
+    "Witness/NewtonGaugePositiveAngleFamily.lean": {
+      "archive_sha256": "c205eaf9ab59fd0c42e045a6b961e18f41ab89d0f24f6be6b872781f313655a7",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonGaugePositiveAngleFamily.lean",
+      "note_lines": [
+        153
+      ]
+    },
+    "Witness/NewtonGaugeReferenceAmbient.lean": {
+      "archive_sha256": "273019a3cec8940f5749a3164f3bde15a51c0782e65f549d8566ecfc86c78819",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonGaugeReferenceAmbient.lean",
+      "note_lines": [
+        149
+      ]
+    },
+    "Witness/NewtonGaugeReferenceGerm.lean": {
+      "archive_sha256": "c4863d3abfa8d569b848d87d9b17f8294a4781fdb3ff63393537d47e6ee0e653",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonGaugeReferenceGerm.lean",
+      "note_lines": [
+        149
+      ]
+    },
+    "Witness/NewtonGaugeRestoredAnalyticRead.lean": {
+      "archive_sha256": "acc9f5781f6f21fc4cb67806c8c03d3d1db32af6b3d017971df832df2127ad4a",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonGaugeRestoredAnalyticRead.lean",
+      "note_lines": [
+        153
+      ]
+    },
+    "Witness/NewtonGaugeRestoredReadUniform.lean": {
+      "archive_sha256": "6179ced9f320af05b5b7c265a01c5a00559981f6181d1755ccd743f429c74ba5",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonGaugeRestoredReadUniform.lean",
+      "note_lines": [
+        153
+      ]
+    },
+    "Witness/NewtonGaugeSeedTests.lean": {
+      "archive_sha256": "b997baa9318ba206bbe5fec482d4ccbe634f11600682941e0b037d798893cdfd",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonGaugeSeedTests.lean",
+      "note_lines": [
+        151
+      ]
+    },
+    "Witness/NewtonGaugeTransportLimit.lean": {
+      "archive_sha256": "bbbd3097f58b87f4bb491738aa2a721cbfa3620b3feec7a2adcae2a779c53dc7",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonGaugeTransportLimit.lean",
+      "note_lines": [
+        151
+      ]
+    },
+    "Witness/NewtonGaugeUniformDomain.lean": {
+      "archive_sha256": "59375840ffbc76bbed42d6b68840275ba13c4815ee9d812dc0805a285480f0c7",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonGaugeUniformDomain.lean",
+      "note_lines": [
+        151
+      ]
+    },
+    "Witness/NewtonGaugeUniformMeshInput.lean": {
+      "archive_sha256": "1019fbac5b56213b5f82270213550770389b31d06223b09e8f96f011317fbbf7",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonGaugeUniformMeshInput.lean",
+      "note_lines": [
+        151
+      ]
+    },
+    "Witness/NewtonGaugeUniformPhaseFactor.lean": {
+      "archive_sha256": "42f2a6b503a2d7bf98b20186e581c4855817de957b48127800b36caf5c7ade5d",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonGaugeUniformPhaseFactor.lean",
+      "note_lines": [
+        155
+      ]
+    },
+    "Witness/NewtonGaugeUniformSeedPerturbation.lean": {
+      "archive_sha256": "f997d310aa1082f26b2f79602153501ae50b1cba53f680cfa7db7b06a206dbdd",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonGaugeUniformSeedPerturbation.lean"
+    },
+    "Witness/NewtonHeightDifferenceForcing.lean": {
+      "archive_sha256": "aa84ab2bee3d1c2b45afe043621229f5b628d9e2c4d166c8dcf3e6c6ebcb370f",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonHeightDifferenceForcing.lean",
+      "note_lines": [
+        107
+      ]
+    },
+    "Witness/NewtonHessianOperatorBounds.lean": {
+      "archive_sha256": "626bfad2a520b884d3e1e3342f69227b0fb1f9b20e5fff7650973b3c1f7037e2",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonHessianOperatorBounds.lean"
+    },
+    "Witness/NewtonKernelFromPivotTests.lean": {
+      "archive_sha256": "9306c333845ce49463553c313c9c4612159cacd045b4945777ab4c23c7cda7f4",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonKernelFromPivotTests.lean"
+    },
+    "Witness/NewtonKernelFromTopTrace.lean": {
+      "archive_sha256": "96b8da4a552bc1a73de06ce8fd2893c97d1f85f407868d4658fb0865cf2e7a4d",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonKernelFromTopTrace.lean",
+      "note_lines": [
+        107
+      ]
+    },
+    "Witness/NewtonKernelRestriction.lean": {
+      "archive_sha256": "a45cbe448ccaa912337678f67019e0c9a48ede54ed1b1fb75fb10c3f323c15c8",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonKernelRestriction.lean",
+      "note_lines": [
+        107,
+        109
+      ]
+    },
+    "Witness/NewtonLimitColumnReads.lean": {
+      "archive_sha256": "fbb172a230ea9b72252531f1c9503cc1c150e13aea78f86f10430328bdbf686c",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonLimitColumnReads.lean"
+    },
+    "Witness/NewtonLimitPhaseGraph.lean": {
+      "archive_sha256": "8536cab9d430a037bc2b9d2ae41c4882baacd5a6cee0505c4dd434e59c6a0d81",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonLimitPhaseGraph.lean"
+    },
+    "Witness/NewtonLiteralAmbientLogMismatch.lean": {
+      "archive_sha256": "e019f27db161543d4b17341597cda5b55a236ff01400e868aa4e8d9e8858516e",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonLiteralAmbientLogMismatch.lean",
+      "note_lines": [
+        111
+      ]
+    },
+    "Witness/NewtonLiteralAnalyticSequence.lean": {
+      "archive_sha256": "9027a4455a8deeba5635c5e2b2f499799120e20b789b94d31939a79b70675f5f",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonLiteralAnalyticSequence.lean",
+      "note_lines": [
+        103
+      ]
+    },
+    "Witness/NewtonLiteralConjugacyLimit.lean": {
+      "archive_sha256": "c966e6670b77bc9ff239bb5052b1228bbf9627f397adaf14ef6371441757ccf0",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonLiteralConjugacyLimit.lean"
+    },
+    "Witness/NewtonLiteralConjugacyTransport.lean": {
+      "archive_sha256": "05f28105ac5ebb6cc31c6bf93fe36717c4b68049c24cf92517efe5ed4b18a695",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonLiteralConjugacyTransport.lean"
+    },
+    "Witness/NewtonLiteralDeckAmbient.lean": {
+      "archive_sha256": "5c674c11f05eea4557010873e8698c493ace5e2a41bbb7e630ef1b5fe3195473",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonLiteralDeckAmbient.lean",
+      "note_lines": [
+        62
+      ]
+    },
+    "Witness/NewtonLiteralHeightForcingBudget.lean": {
+      "archive_sha256": "52f659164de29217c8a946d1eb86561e038d6216055fd0112773593bbaf1cdee",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonLiteralHeightForcingBudget.lean",
+      "note_lines": [
+        111
+      ]
+    },
+    "Witness/NewtonLiteralHeightTransport.lean": {
+      "archive_sha256": "964f2b963e660d88a040ee1f180274932d459997a1e943b5bec870bc2a6eb855",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonLiteralHeightTransport.lean"
+    },
+    "Witness/NewtonLiteralHessianTables.lean": {
+      "archive_sha256": "5da02263969459e16a0ef69146d5e00672f6728cc956f9300a40945af1cca850",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonLiteralHessianTables.lean"
+    },
+    "Witness/NewtonLiteralKernelFromTube.lean": {
+      "archive_sha256": "44a287013bd7da9433664ef31d9c5322ba91b0ab77d4fc148ac8e7f0e6d3ae06",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonLiteralKernelFromTube.lean",
+      "note_lines": [
+        113
+      ]
+    },
+    "Witness/NewtonLiteralLinearInputs.lean": {
+      "archive_sha256": "868724cba6f98a44a8e45c98df6af9a35fb26c934792666f0646756b8ffce571",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonLiteralLinearInputs.lean"
+    },
+    "Witness/NewtonLiteralMeshBudgets.lean": {
+      "archive_sha256": "207218a328f7a276e4efca35ea62c429ecc75417435cbef8301361240be82d4c",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonLiteralMeshBudgets.lean"
+    },
+    "Witness/NewtonLiteralMeshHeightForcing.lean": {
+      "archive_sha256": "548cf2fc54bed96f5f3636f9bb689eb0226b0e8d46a9a480cd5624bf53f486ae",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonLiteralMeshHeightForcing.lean",
+      "note_lines": [
+        113
+      ]
+    },
+    "Witness/NewtonLiteralMeshLimit.lean": {
+      "archive_sha256": "5f3445b16a02fa400df9d3ac86a77ca223ef7f4e70e91280f167126a30505f28",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonLiteralMeshLimit.lean"
+    },
+    "Witness/NewtonLiteralMeshSolver.lean": {
+      "archive_sha256": "f7d4ac0bc890ad40659371c76080d427853ad131a478a20b9c15c5f8f39d4593",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonLiteralMeshSolver.lean"
+    },
+    "Witness/NewtonLiteralMeshStep.lean": {
+      "archive_sha256": "671232411a03e834ee9138c19d1446e23c67692a80e97669c12c2d32c914c9a0",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonLiteralMeshStep.lean"
+    },
+    "Witness/NewtonLiteralMultiplierBounds.lean": {
+      "archive_sha256": "c15a5eb789c79ffa2027331631d07544ba37603a2f7bc961d7a20fbf038b45c4",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonLiteralMultiplierBounds.lean",
+      "note_lines": [
+        117
+      ]
+    },
+    "Witness/NewtonLiteralNeighborhood.lean": {
+      "archive_sha256": "8b9aaf0fcb54a017a447a84287d1444ad238ee36470884162062f5bc7c9e1c20",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonLiteralNeighborhood.lean",
+      "note_lines": [
+        59
+      ]
+    },
+    "Witness/NewtonLiteralPairedResiduals.lean": {
+      "archive_sha256": "254a5b9fff9063b1c428717692295fc8e8f47c84fc5d941ebf12d8b5c8b0db4b",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonLiteralPairedResiduals.lean"
+    },
+    "Witness/NewtonLiteralPhysicalCorrection.lean": {
+      "archive_sha256": "8e7eb3cf7aa9f869b0eb49d8a78da715754e6f962b65b63f552d8fb4e40c2ef5",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonLiteralPhysicalCorrection.lean"
+    },
+    "Witness/NewtonLiteralPivotSolve.lean": {
+      "archive_sha256": "83ee5a4c7a481a8f7cb7d9784e9e2bdb1be9775f4e9c01e2b063a94387cfb992",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonLiteralPivotSolve.lean"
+    },
+    "Witness/NewtonLiteralReference.lean": {
+      "archive_sha256": "28c845bf47c3689eb512a051e79715a206d783215b85826b8058be680afe7624",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonLiteralReference.lean",
+      "note_lines": [
+        59
+      ]
+    },
+    "Witness/NewtonLiteralReferenceJet.lean": {
+      "archive_sha256": "f41c96dfbf54659172e75aee3a4650b4da992618efaea5f45794d0eee9169fe7",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonLiteralReferenceJet.lean",
+      "note_lines": [
+        59
+      ]
+    },
+    "Witness/NewtonLiteralScaledLimit.lean": {
+      "archive_sha256": "0fcd80821baf183002d3288d63501821694e47c36146ecb9a1226865279af499",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonLiteralScaledLimit.lean"
+    },
+    "Witness/NewtonLiteralSeedState.lean": {
+      "archive_sha256": "5ecf11105a069c91db59e8de61e1311fac030577ae5773b5e7e8acea8cb044d4",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonLiteralSeedState.lean"
+    },
+    "Witness/NewtonLiteralShiftedSlowPair.lean": {
+      "archive_sha256": "9a82c32628c5080cd145768ab1b2b8280855ef39f58bc7d462f22037d25be633",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonLiteralShiftedSlowPair.lean"
+    },
+    "Witness/NewtonLiteralThirdPivotSolve.lean": {
+      "archive_sha256": "b884201abd699da9c1b83a79f647c813f4a95dcfb31e4ed66bcee38e7a7fdedb",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonLiteralThirdPivotSolve.lean"
+    },
+    "Witness/NewtonLiteralTopForcing.lean": {
+      "archive_sha256": "e1fa9d3b074dcf62460ea9178b7454dae22b35eecd6d80cbbfdbd19fdcdd5205",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonLiteralTopForcing.lean",
+      "note_lines": [
+        113
+      ]
+    },
+    "Witness/NewtonLiteralTopSolve.lean": {
+      "archive_sha256": "39ff76c091c15f318f8056b0dd7c8bd7ac1c444e34eb0fa329d7acc9efa90840",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonLiteralTopSolve.lean"
+    },
+    "Witness/NewtonLiteralTubeData.lean": {
+      "archive_sha256": "9d7a0e17029ff56a1f76e4d5258d443ca0e896ffd42bfa8caef05bb7bd028937",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonLiteralTubeData.lean"
+    },
+    "Witness/NewtonLocalBarrierQuadratic.lean": {
+      "archive_sha256": "89e3c358997454195afb573ae6082fd59fcdd062a99ea412e5e75c1b77d71057",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonLocalBarrierQuadratic.lean",
+      "note_lines": [
+        133
+      ]
+    },
+    "Witness/NewtonLogBlockOperator.lean": {
+      "archive_sha256": "f713b050e6126a22c4c5718657ebd88dcfec24fd967f181146dc12643a93d0c7",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonLogBlockOperator.lean",
+      "note_lines": [
+        56
+      ]
+    },
+    "Witness/NewtonLogBudgetFromTube.lean": {
+      "archive_sha256": "4c8b1c3ff221ca88c1821c70b44ebc9dae2831b7acfca4b96902de0c568090f3",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonLogBudgetFromTube.lean"
+    },
+    "Witness/NewtonLogMixedTaylor.lean": {
+      "archive_sha256": "e65b9eb4c86da1796aee31b0cdc3f79c4c93e8f5b18cf58b9097ca3add4558de",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonLogMixedTaylor.lean",
+      "note_lines": [
+        95
+      ]
+    },
+    "Witness/NewtonLogPivot.lean": {
+      "archive_sha256": "11145309f4529d50002552d886e0b0483df8e17e39f65d17bf280239ce8fd70f",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonLogPivot.lean",
+      "note_lines": [
+        56
+      ]
+    },
+    "Witness/NewtonLogRestriction.lean": {
+      "archive_sha256": "3dc6b35d562bf04c058586ddf27627004ca6fabc3e5afb13478e1aeb4eaa18e8",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonLogRestriction.lean",
+      "note_lines": [
+        58
+      ]
+    },
+    "Witness/NewtonLogRotationEstimate.lean": {
+      "archive_sha256": "3dd659fc8f88d1d3e29c0fdec38b0bfc81fe36ff4253a4646da54556048091f0",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonLogRotationEstimate.lean",
+      "note_lines": [
+        87
+      ]
+    },
+    "Witness/NewtonLogRotationInputs.lean": {
+      "archive_sha256": "f69a3152618480fe076a58a2cc3ff26f1e6e4724d41dc7458a6a39cf516bfeaa",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonLogRotationInputs.lean",
+      "note_lines": [
+        87
+      ]
+    },
+    "Witness/NewtonMeanPivotVariation.lean": {
+      "archive_sha256": "7150ccbdacdd9bfd318e517b55668aafe977b870a992f91ea96f02e0be3a8284",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonMeanPivotVariation.lean",
+      "note_lines": [
+        85
+      ]
+    },
+    "Witness/NewtonMesh.lean": {
+      "archive_sha256": "746b3dea78e89dcd89eae8223dacb7b3dab87bf5ded03281a3e7d5c4d19585bb",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonMesh.lean",
+      "note_lines": [
+        60
+      ]
+    },
+    "Witness/NewtonMeshHeightRead.lean": {
+      "archive_sha256": "de5fbd3ea0909d14b25d123f4cccc0ea640c2f9528b5709d778f53d8b90f1443",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonMeshHeightRead.lean"
+    },
+    "Witness/NewtonMixedMeshSchedule.lean": {
+      "archive_sha256": "cb1901bff02f8077d4f5442fba45634bb412c2b1238c27404d66a0a75760a6c2",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonMixedMeshSchedule.lean",
+      "note_lines": [
+        101
+      ]
+    },
+    "Witness/NewtonMixedScaleOnRefinedStrip.lean": {
+      "archive_sha256": "3d1b2eba16b4607a7a68ffdbb1b82acdb08690134141f4c86c107de855e778f3",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonMixedScaleOnRefinedStrip.lean",
+      "note_lines": [
+        117
+      ]
+    },
+    "Witness/NewtonMixedTaylor.lean": {
+      "archive_sha256": "60d0aab7a5f11ba16835b41071f76d579e0707f9d7153357cdb4bda232c42a37",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonMixedTaylor.lean",
+      "note_lines": [
+        95
+      ]
+    },
+    "Witness/NewtonMovingBarrierAxis.lean": {
+      "archive_sha256": "550c42b2d7160774ee5a356ff7e86e2f7f6bdb0d891408c8c4f1c69634dd5172",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonMovingBarrierAxis.lean",
+      "note_lines": [
+        133
+      ]
+    },
+    "Witness/NewtonMovingBarrierBandTransfer.lean": {
+      "archive_sha256": "8ff48fb8aea7a1e277b4308929134b2af90e61bd342af18efb52e3eceae93a34",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonMovingBarrierBandTransfer.lean"
+    },
+    "Witness/NewtonMovingFrameMixed.lean": {
+      "archive_sha256": "4b15cf0f3209b3c66b5c01dca96d6e632c69ef678ce1204e5c240a05919a22b1",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonMovingFrameMixed.lean",
+      "note_lines": [
+        99
+      ]
+    },
+    "Witness/NewtonMovingNormalNeighborhood.lean": {
+      "archive_sha256": "b0caed14b78cdecdec22d95382a0e2982486fdf89557e2650bf60602983247aa",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonMovingNormalNeighborhood.lean"
+    },
+    "Witness/NewtonMultiplierPredictionMixedBound.lean": {
+      "archive_sha256": "a608dbe9885dc9eaf310c5ce33831bec0182dd4322a1cbb6c35b83fa488d39bd",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonMultiplierPredictionMixedBound.lean",
+      "note_lines": [
+        97
+      ]
+    },
+    "Witness/NewtonNearbyFrameBounds.lean": {
+      "archive_sha256": "1af346c60818b5601fac86d18aa34ec3bb6ba8ef535a0b31c1943ca31260a199",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonNearbyFrameBounds.lean",
+      "note_lines": [
+        59
+      ]
+    },
+    "Witness/NewtonNormalBlockLimit.lean": {
+      "archive_sha256": "f914ddf8e3882b58e45a228e6fcc8509bd420af5bee8b8e70643a806cb7f744f",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonNormalBlockLimit.lean"
+    },
+    "Witness/NewtonNormalPredictionVariation.lean": {
+      "archive_sha256": "337be8c27598a728792c2f7cce7e1e014d33808012b86db877152a8c14d5944f",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonNormalPredictionVariation.lean",
+      "note_lines": [
+        89
+      ]
+    },
+    "Witness/NewtonNormalizedCubicComparison.lean": {
+      "archive_sha256": "a6bfc7bc8794474aa58f5799ed9df59cf8f1d2124e3a23caf971353ddd5710e8",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonNormalizedCubicComparison.lean",
+      "note_lines": [
+        147
+      ]
+    },
+    "Witness/NewtonNormalizedPhysicalComparison.lean": {
+      "archive_sha256": "949b3f348bd909619d76c5b8f66af70b39ea93aeb5a679ab0c9e81be0f6f586c",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonNormalizedPhysicalComparison.lean",
+      "note_lines": [
+        131
+      ]
+    },
+    "Witness/NewtonOldStateSampling.lean": {
+      "archive_sha256": "9d44df8d5fb01de9dd2665ad58d69568a15994ec96f53cb331c78a14f30737dd",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonOldStateSampling.lean",
+      "note_lines": [
+        62
+      ]
+    },
+    "Witness/NewtonPaddedMeshSchedule.lean": {
+      "archive_sha256": "80ae0c496cd06174163c2cde3aa06440fab2f6b29b039f8b10485049bee8b75d",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonPaddedMeshSchedule.lean"
+    },
+    "Witness/NewtonPairErrorBudget.lean": {
+      "archive_sha256": "5b47accdae436cf3989f8908ba6bd1d8904fd8a8a29b57b828b2a11583d2fb53",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonPairErrorBudget.lean",
+      "note_lines": [
+        61
+      ]
+    },
+    "Witness/NewtonPairedLiteralSeed.lean": {
+      "archive_sha256": "1bb0d000f93b4a5a95d17650234af759d6400e79a77484672e5c09ad3ab337d3",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonPairedLiteralSeed.lean",
+      "note_lines": [
+        119
+      ]
+    },
+    "Witness/NewtonPairedMesh.lean": {
+      "archive_sha256": "d93dd1a291175cff925613274fe096f64d0b6e0341c7560024828dd6889aee59",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonPairedMesh.lean",
+      "note_lines": [
+        61
+      ]
+    },
+    "Witness/NewtonPairedStepBudget.lean": {
+      "archive_sha256": "60392658b180726da4a360b2f542986b64119ab881bb2c6fbb1c1a8c5663cfed",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonPairedStepBudget.lean",
+      "note_lines": [
+        119
+      ]
+    },
+    "Witness/NewtonPathRestriction.lean": {
+      "archive_sha256": "24ff1c42f43837f9b4f3007d810dfb9945722f13c1f3b1217e73313531401a9a",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonPathRestriction.lean"
+    },
+    "Witness/NewtonPeriodicBounds.lean": {
+      "archive_sha256": "49939c4de7aa6ec4d30b851ce09c3fc51de3d56d57134974d125126675f17f5d",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonPeriodicBounds.lean",
+      "note_lines": [
+        62
+      ]
+    },
+    "Witness/NewtonPhysicalDirectionVariation.lean": {
+      "archive_sha256": "4ae3eebb8162272200c166c5ab65898648d1655f45c6db0731894bf7b537dff7",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonPhysicalDirectionVariation.lean",
+      "note_lines": [
+        89
+      ]
+    },
+    "Witness/NewtonPhysicalLogPairData.lean": {
+      "archive_sha256": "e3f2f2d5e5f1da74a8db4b5ec7dbb6f422e9212e2856d9db58f95e3004cb3390",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonPhysicalLogPairData.lean",
+      "note_lines": [
+        111
+      ]
+    },
+    "Witness/NewtonPhysicalPhaseHeightChart.lean": {
+      "archive_sha256": "f1fd0ab19da2d1c8d3bc1334996e09251de9f03f8ccca5aa482ff1deedffde1f",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonPhysicalPhaseHeightChart.lean",
+      "note_lines": [
+        131
+      ]
+    },
+    "Witness/NewtonPivotOverlap.lean": {
+      "archive_sha256": "b3c1162aa15681df489252610fccc87137b4a154e1e017b340810b986d2f76b6",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonPivotOverlap.lean",
+      "note_lines": [
+        62
+      ]
+    },
+    "Witness/NewtonPrecriticalParameterTransfer.lean": {
+      "archive_sha256": "817d081afc628df26e6ea9aa717f61f7f64f9e4a10952087ed4d567fe42c3520",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonPrecriticalParameterTransfer.lean",
+      "note_lines": [
+        137
+      ]
+    },
+    "Witness/NewtonPredictedHessianVariation.lean": {
+      "archive_sha256": "de7e60a03813100a820149a69f856b1a3cbfaffeb01c9f242603fc76d14460e4",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonPredictedHessianVariation.lean",
+      "note_lines": [
+        89
+      ]
+    },
+    "Witness/NewtonPredictedJetVariation.lean": {
+      "archive_sha256": "67d65ef09d4df7b7bb1d67c947e6e7ccde9d6613747c51c4e8d23b02d1bac463",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonPredictedJetVariation.lean",
+      "note_lines": [
+        89
+      ]
+    },
+    "Witness/NewtonProjectedHigherJets.lean": {
+      "archive_sha256": "f3d0dd8cea8e73e984c38679f298caaad1f6efda347a24bf70c074c341625455",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonProjectedHigherJets.lean",
+      "note_lines": [
+        99
+      ]
+    },
+    "Witness/NewtonPureSlowColumns.lean": {
+      "archive_sha256": "b21174c8c9b37e9054766faad7c0b18afc6e59b8b2350083b54fcc1c7b986b11",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonPureSlowColumns.lean",
+      "note_lines": [
+        58
+      ]
+    },
+    "Witness/NewtonPureSlowPivotBounds.lean": {
+      "archive_sha256": "020122545e89904b80d213cab0d27187cb0e229f6b3f34e05d57db59bb8c0e5c",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonPureSlowPivotBounds.lean",
+      "note_lines": [
+        58
+      ]
+    },
+    "Witness/NewtonQuantitativeKernelTrace.lean": {
+      "archive_sha256": "fb953b3b592af0cf5743c1770ee3357c975b133ffa99852db7315f567e7d6201",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonQuantitativeKernelTrace.lean"
+    },
+    "Witness/NewtonRawAngleVariation.lean": {
+      "archive_sha256": "68c933b9cbbfc33707789e685f4bd31e27a6dd495ee44a6d583a0001c34ae603",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonRawAngleVariation.lean",
+      "note_lines": [
+        87
+      ]
+    },
+    "Witness/NewtonReadAnalyticLimit.lean": {
+      "archive_sha256": "8189df7c9c0bfb7c4dd1c8ac67790cdc9487d30ea0b609ed31b71a0edb625df5",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonReadAnalyticLimit.lean"
+    },
+    "Witness/NewtonRealAxisJets.lean": {
+      "archive_sha256": "aea2491d5b407148a7b48ec02540304dff7fac714be7e4692cd895965a9f5edd",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonRealAxisJets.lean",
+      "note_lines": [
+        131
+      ]
+    },
+    "Witness/NewtonRealCorrection.lean": {
+      "archive_sha256": "39681dc7df1b139ba58b0c5426f1a532fa773c943c8204894ba8f9f70b9faead",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonRealCorrection.lean"
+    },
+    "Witness/NewtonRealLimit.lean": {
+      "archive_sha256": "52b9bad488a22a5e352a9bb000c1d5f3dea3107670887e551404d1bfffed692f",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonRealLimit.lean"
+    },
+    "Witness/NewtonRealMeshRowSolve.lean": {
+      "archive_sha256": "2adcb14dc08960eaad4ce96ecddf8855ed6bb7176111bc57bfed7193aad936ea",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonRealMeshRowSolve.lean"
+    },
+    "Witness/NewtonRealPhaseChart.lean": {
+      "archive_sha256": "220c4bb25b275dfb52c181b4d36998969f0c2a9ed7d12ce870cee592f42dda25",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonRealPhaseChart.lean",
+      "note_lines": [
+        119
+      ]
+    },
+    "Witness/NewtonRealRotationTransfer.lean": {
+      "archive_sha256": "8dc1d24b6d614d828f5cd013582a0a07ac0cb6717e24a09bce40206cdf27ce1e",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonRealRotationTransfer.lean",
+      "note_lines": [
+        93
+      ]
+    },
+    "Witness/NewtonRealScaleJets.lean": {
+      "archive_sha256": "8f7c2d612cb79d4147a3c55a64d34eaa13bedc21f34633f6cb7d5a15fb43a630",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonRealScaleJets.lean",
+      "note_lines": [
+        131
+      ]
+    },
+    "Witness/NewtonRealSlowResponse.lean": {
+      "archive_sha256": "9017981139856f5db172131aebbd1ac8afc7bc9af9c7dbc02cae3137175bd605",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonRealSlowResponse.lean"
+    },
+    "Witness/NewtonRealSolvedStep.lean": {
+      "archive_sha256": "bc49698f0e7fcc0734b26b02e5fb60018b15a73ef261922290aaeba42dc25b3b",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonRealSolvedStep.lean"
+    },
+    "Witness/NewtonRealUpdate.lean": {
+      "archive_sha256": "9a99fbc38bc5c0a858697dcccb195f1ba55f4e55af2d3eadb06ca3cdd688383c",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonRealUpdate.lean"
+    },
+    "Witness/NewtonRealizedAngleFamily.lean": {
+      "archive_sha256": "239801013c00f4e9ba120d26f18b16de6dd77abacf0694a305ea6ad3d810ab4c",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonRealizedAngleFamily.lean"
+    },
+    "Witness/NewtonRealizedAngleRecurrence.lean": {
+      "archive_sha256": "901ac9ed1d826712d8df66849babc54c838da20b372ec212909d2873dc733f50",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonRealizedAngleRecurrence.lean",
+      "note_lines": [
+        101
+      ]
+    },
+    "Witness/NewtonRealizedLiteralStage.lean": {
+      "archive_sha256": "9ecff4ac21999c9df4659cf781d837df06b4785e76e23f662546772137ade97d",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonRealizedLiteralStage.lean"
+    },
+    "Witness/NewtonRealizedMeshSequence.lean": {
+      "archive_sha256": "87a3ed4bccb37fab7dcbd03c73242efe059e3c1e90c4b5be4996aa5eaf112c39",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonRealizedMeshSequence.lean"
+    },
+    "Witness/NewtonReducedRowVariation.lean": {
+      "archive_sha256": "7a4fe434492aab8ed4ea106181afae1cc22cb9e63ffbc695611d5d3056692cf6",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonReducedRowVariation.lean",
+      "note_lines": [
+        91
+      ]
+    },
+    "Witness/NewtonReferenceGaugeTube.lean": {
+      "archive_sha256": "785d2a892d4a2c5fad6d17033f5d0369a9ddf868edef43734b7505fc8d8fded2",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonReferenceGaugeTube.lean",
+      "note_lines": [
+        149
+      ]
+    },
+    "Witness/NewtonReferenceSeed.lean": {
+      "archive_sha256": "65f30772e280c04954f0895e570bbb664b0cf25123d880f7cb5e49e0f58ee2bb",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonReferenceSeed.lean",
+      "note_lines": [
+        59
+      ]
+    },
+    "Witness/NewtonReferenceShearGauge.lean": {
+      "archive_sha256": "f8a27901f0957e28f8a57a8a9936bf093c40fa3ed4301d1dd74f4b5e3655af02",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonReferenceShearGauge.lean",
+      "note_lines": [
+        149
+      ]
+    },
+    "Witness/NewtonRefinedAngleMesh.lean": {
+      "archive_sha256": "eeaf91924ca15455fb8cd45dfa8eff40b6894739f4a6319f162c2b9bf4de4ec2",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonRefinedAngleMesh.lean",
+      "note_lines": [
+        101
+      ]
+    },
+    "Witness/NewtonRefinedCorrectionTransport.lean": {
+      "archive_sha256": "5b34489aaa717feecb9752c00556620e377705311b3891bc48d726bf72a41532",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonRefinedCorrectionTransport.lean",
+      "note_lines": [
+        115
+      ]
+    },
+    "Witness/NewtonRefinedHeightBudget.lean": {
+      "archive_sha256": "66a5b6dcb6c80c4666c003956ee29ebb553c1695b0a6967f0eb55ec09289993d",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonRefinedHeightBudget.lean",
+      "note_lines": [
+        109
+      ]
+    },
+    "Witness/NewtonRefinedLogCost.lean": {
+      "archive_sha256": "1e8af845c054ec5d36bc31395106f1b4a68566f2dded68568f5f83f73a720fbf",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonRefinedLogCost.lean",
+      "note_lines": [
+        113
+      ]
+    },
+    "Witness/NewtonRefinedPairMovement.lean": {
+      "archive_sha256": "51309a0312a42d0af45e89753f6f174026019c83ead1a32d577eeaa0ed64b877",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonRefinedPairMovement.lean"
+    },
+    "Witness/NewtonRestartAdmittedStep.lean": {
+      "archive_sha256": "d345db4b992b8ae72b358bb7034a25b4da981e3630522decb5f8337abb2e04c2",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonRestartAdmittedStep.lean"
+    },
+    "Witness/NewtonRestartBudget.lean": {
+      "archive_sha256": "1e0f803844da7a47b8ea15defae441f67245de350fffdf62fe0044b479d9858f",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonRestartBudget.lean"
+    },
+    "Witness/NewtonRetainedCoefficientRestriction.lean": {
+      "archive_sha256": "9f0ae5609e7d356858e4b9ddd9899d2964b07bf5506f834b1a17475429162e66",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonRetainedCoefficientRestriction.lean",
+      "note_lines": [
+        105
+      ]
+    },
+    "Witness/NewtonRetainedInputsFromSeedTube.lean": {
+      "archive_sha256": "1a5e734591b2fdb391f774b92d797f634b8c304ed8ce4367a0dc7021dad2d252",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonRetainedInputsFromSeedTube.lean",
+      "note_lines": [
+        105
+      ]
+    },
+    "Witness/NewtonRetainedPairLossBudget.lean": {
+      "archive_sha256": "22abc57baff795ee11b1ab9383e824fc01b69c8d287eb0c08d0b1725ca63a74c",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonRetainedPairLossBudget.lean",
+      "note_lines": [
+        105
+      ]
+    },
+    "Witness/NewtonRetainedReadVariation.lean": {
+      "archive_sha256": "6f55c6b5fe594d09e256f5e7d3055f22c94324d5dabcf507b7cc40cbaa3b3ee4",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonRetainedReadVariation.lean",
+      "note_lines": [
+        91
+      ]
+    },
+    "Witness/NewtonRotationInverseBounds.lean": {
+      "archive_sha256": "e0b5eac7152c06c0dc3255155c40c08c7140e0f6bc1430c5b976c30ba2ffb180",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonRotationInverseBounds.lean",
+      "note_lines": [
+        85
+      ]
+    },
+    "Witness/NewtonRowsRealized.lean": {
+      "archive_sha256": "5bd3293dee0c27711bded887d98e5131cdcd0cf9ee6cdb28afa479c3aabe23e5",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonRowsRealized.lean",
+      "note_lines": [
+        61
+      ]
+    },
+    "Witness/NewtonSameWidthHeightBudget.lean": {
+      "archive_sha256": "94e10733694f52bcf8c24ea8203c85b3de4ae5ef31d3fb73becea5c05c37d50b",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonSameWidthHeightBudget.lean"
+    },
+    "Witness/NewtonSampledNeighborhood.lean": {
+      "archive_sha256": "0993801e1428c30265f572c16b6cb5243f807567f7e4ef9ec96b361e66923113",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonSampledNeighborhood.lean",
+      "note_lines": [
+        59
+      ]
+    },
+    "Witness/NewtonSampledNormalRotation.lean": {
+      "archive_sha256": "6fed33376d54a7ceee4113105cdd52f37df8e3f580736469a54815abef8d1780",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonSampledNormalRotation.lean",
+      "note_lines": [
+        87
+      ]
+    },
+    "Witness/NewtonSampledReality.lean": {
+      "archive_sha256": "8be6b2c928a721c1560f77d1fa82c5a0be7dd63fe3cc39ce57230c345b7c3c41",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonSampledReality.lean"
+    },
+    "Witness/NewtonSampledRestriction.lean": {
+      "archive_sha256": "89ed111f6e3bff75e744914b1f2a2c644ae091ddaf5870e1d710bf1e928461bd",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonSampledRestriction.lean"
+    },
+    "Witness/NewtonSampledUpdate.lean": {
+      "archive_sha256": "510c342c0a6bd8955625d46b9113ff793674bb32d24081f5703b838e9ba9dc73",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonSampledUpdate.lean",
+      "note_lines": [
+        62
+      ]
+    },
+    "Witness/NewtonSavedOldScaleFrames.lean": {
+      "archive_sha256": "e846b26e79571b6002ed3a59bf87db9d92d6cf17816b77ef48082019224e7e9c",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonSavedOldScaleFrames.lean"
+    },
+    "Witness/NewtonScaleLimitContinuity.lean": {
+      "archive_sha256": "a001eeffb290638be129122f550fb63e70dfa0dfd44ff323b53b774b1440c4bf",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonScaleLimitContinuity.lean"
+    },
+    "Witness/NewtonScaleMultiplierScalarBudget.lean": {
+      "archive_sha256": "b924ae291506e5b564413410722dff90a956e7ce619ccc427900225843782c49",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonScaleMultiplierScalarBudget.lean"
+    },
+    "Witness/NewtonScaleNormalActualPair.lean": {
+      "archive_sha256": "1d4778d39b98c8299f19acff2b8b5fc7892ce0270154a40f050444a52e056afa",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonScaleNormalActualPair.lean"
+    },
+    "Witness/NewtonScaleNormalPairRestriction.lean": {
+      "archive_sha256": "c9f733b95653d11526a4cb5ef5820475d8304d649f884bc23fc8adbe16605690",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonScaleNormalPairRestriction.lean",
+      "note_lines": [
+        117
+      ]
+    },
+    "Witness/NewtonScaleNormalPowers.lean": {
+      "archive_sha256": "f08e8465de1eb9b460da62eca8da7780d2498075d74244ee4c6c8c8d87ebc464",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonScaleNormalPowers.lean"
+    },
+    "Witness/NewtonScalePredictionRefined.lean": {
+      "archive_sha256": "9fb2b3cd65718899d0d74a609c42f7a793fa971690ad801dde5b64200294554f",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonScalePredictionRefined.lean",
+      "note_lines": [
+        115
+      ]
+    },
+    "Witness/NewtonScaleRowsRealized.lean": {
+      "archive_sha256": "9ada22d2db0656d3eab11ffe8041d247d7114ae8f0153958519379872f031f55",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonScaleRowsRealized.lean",
+      "note_lines": [
+        61
+      ]
+    },
+    "Witness/NewtonScaleSolveRotation.lean": {
+      "archive_sha256": "dd1a355b1515c92f418dd8d787fb60ecc92eb7b48f7ff2acd998fdf7a96c1aed",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonScaleSolveRotation.lean",
+      "note_lines": [
+        93
+      ]
+    },
+    "Witness/NewtonScaledSlowTransport.lean": {
+      "archive_sha256": "620aa7528599f4753abbeb481fc9f514d680be0bcc3c1db735e0a8b8f9979ec7",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonScaledSlowTransport.lean",
+      "note_lines": [
+        125
+      ]
+    },
+    "Witness/NewtonSeedAngularDefect.lean": {
+      "archive_sha256": "13226ff80a3fa7c9aac906f0d68ac69be39ad43d3ef438462d2d4da672f4dd10",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonSeedAngularDefect.lean",
+      "note_lines": [
+        101
+      ]
+    },
+    "Witness/NewtonSeedBoundsFromCubicJets.lean": {
+      "archive_sha256": "daa99b05f1cc11ba967b67a824976c1c1a943dc93c1a064df081f9216b4f9473",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonSeedBoundsFromCubicJets.lean"
+    },
+    "Witness/NewtonSeedHessianNeighborhood.lean": {
+      "archive_sha256": "692a7e5a6bbc51667e3b144066763262aaef96f4f2a73386a6f3b1407306028f",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonSeedHessianNeighborhood.lean"
+    },
+    "Witness/NewtonSeedScaleAngularDefect.lean": {
+      "archive_sha256": "765923f7fce70324645fcdd6bdd55ef3ab08aa8897b59d89f12a580e6dec4564",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonSeedScaleAngularDefect.lean",
+      "note_lines": [
+        103
+      ]
+    },
+    "Witness/NewtonSeedTubeNeighborhood.lean": {
+      "archive_sha256": "616c245632c32ab85780a4657d24d8215cb46dfc37895d2008f8a61e80a02a96",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonSeedTubeNeighborhood.lean"
+    },
+    "Witness/NewtonShiftedSlowPair.lean": {
+      "archive_sha256": "f465e6623771cd60f934515b0e81d67ad7ccdda86b7d7108f76d051e39dfbe6e",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonShiftedSlowPair.lean"
+    },
+    "Witness/NewtonSlopeResponseRotationBounds.lean": {
+      "archive_sha256": "c8760508c4ff22489170254c45d330d547dc906b8275acdf089a14485be5b89a",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonSlopeResponseRotationBounds.lean",
+      "note_lines": [
+        85
+      ]
+    },
+    "Witness/NewtonSlowFiniteVariation.lean": {
+      "archive_sha256": "39612d161cb9832d29fa4f0fad33e2cca3fdac5454a7cf4c6b08d935eb02034e",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonSlowFiniteVariation.lean",
+      "note_lines": [
+        97
+      ]
+    },
+    "Witness/NewtonSlowMultiplierRemainderRotation.lean": {
+      "archive_sha256": "d3a6eb75a87512203ef26754b894ccb3b8ded74dbd5ab18112a093f33659fdd6",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonSlowMultiplierRemainderRotation.lean",
+      "note_lines": [
+        97
+      ]
+    },
+    "Witness/NewtonSlowPivotRotation.lean": {
+      "archive_sha256": "423d3b0bfc8003867c39f732746648d321d8996e5b1cb58a87c89eb9f95af4f4",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonSlowPivotRotation.lean",
+      "note_lines": [
+        91
+      ]
+    },
+    "Witness/NewtonSlowQuadraticForcingVariation.lean": {
+      "archive_sha256": "b4cc7fad7bfaaa2bb873e41ca4d8e69015495cad461772b920d21aba47f12da3",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonSlowQuadraticForcingVariation.lean",
+      "note_lines": [
+        97
+      ]
+    },
+    "Witness/NewtonSlowQuadraticRotation.lean": {
+      "archive_sha256": "018567b4463c2370f705d98c2e917d63f47fe23ef5a6c7d4f6915521937d9ebd",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonSlowQuadraticRotation.lean",
+      "note_lines": [
+        97
+      ]
+    },
+    "Witness/NewtonSlowRotationBounds.lean": {
+      "archive_sha256": "279e76202a4ae0f5de387c2fad1cc46d0a895c0e8420fff7e2c9ecc87d052dd4",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonSlowRotationBounds.lean",
+      "note_lines": [
+        85
+      ]
+    },
+    "Witness/NewtonSmallScaleReadComparison.lean": {
+      "archive_sha256": "3f4fe02652349a83c1e1dc35697562d0c3f52f75c59b12c3fa5763524fda9ff4",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonSmallScaleReadComparison.lean",
+      "note_lines": [
+        105
+      ]
+    },
+    "Witness/NewtonStageLimitConjugacy.lean": {
+      "archive_sha256": "2930f315f49481064b40cc88009c89f4b30bdc102d035151e03d6ad433d85c62",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonStageLimitConjugacy.lean"
+    },
+    "Witness/NewtonStageRawPairBounds.lean": {
+      "archive_sha256": "c5ec8fb4319f0535a765cf2263c59cc6f0576bd9665580f7f78dd5580fe17721",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonStageRawPairBounds.lean",
+      "note_lines": [
+        105
+      ]
+    },
+    "Witness/NewtonStartingRoom.lean": {
+      "archive_sha256": "f31a2db1083dbdeaae273fff186df2f2b8b056582b0bce0eb3248303c2cb3016",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonStartingRoom.lean",
+      "note_lines": [
+        60
+      ]
+    },
+    "Witness/NewtonStepLosses.lean": {
+      "archive_sha256": "bc689064fba9ad37ff03b8afbf47987637bacfbeb43367809e11354cf1d0c835",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonStepLosses.lean",
+      "note_lines": [
+        61
+      ]
+    },
+    "Witness/NewtonStrip.lean": {
+      "archive_sha256": "e67b2f3b2b3b173b420bfac11bf4b805ba2acc87fb722f75aa2b85336b7e5776",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonStrip.lean",
+      "note_lines": [
+        52
+      ]
+    },
+    "Witness/NewtonStripReflection.lean": {
+      "archive_sha256": "179f3133d3d071d8f64a915796c91aa8a9cebc415fe230369e0ffb975ff987e0",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonStripReflection.lean"
+    },
+    "Witness/NewtonStripSampling.lean": {
+      "archive_sha256": "50412fba83ef893ebc48f3f2a1ad0047d5179a53edcb695063d8aea31f8dd388",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonStripSampling.lean",
+      "note_lines": [
+        62
+      ]
+    },
+    "Witness/NewtonTangentPivotRotation.lean": {
+      "archive_sha256": "c0e03d5a5ef3d21ca6c5c77cd0796725dfdd115aece2237afd6628bea513a04c",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonTangentPivotRotation.lean",
+      "note_lines": [
+        91
+      ]
+    },
+    "Witness/NewtonTopCoefficientVariation.lean": {
+      "archive_sha256": "ced33f8e78b30f1978dc8cc2dbc1fbef851307d719d8b1e61314bb0e3565329b",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonTopCoefficientVariation.lean",
+      "note_lines": [
+        91
+      ]
+    },
+    "Witness/NewtonTopCohomologyAssembly.lean": {
+      "archive_sha256": "91863b1898a70323a8dc0ce0838b80bf269803459efea90f3d4b066f786668a1",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonTopCohomologyAssembly.lean",
+      "note_lines": [
+        93
+      ]
+    },
+    "Witness/NewtonTopCohomologyTrace.lean": {
+      "archive_sha256": "f4d1ad4ba1f5f2dad50f3d401a8822e4087f127c301c3c27a1d12f5f8da63f9b",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonTopCohomologyTrace.lean",
+      "note_lines": [
+        93
+      ]
+    },
+    "Witness/NewtonTopDifferenceForcing.lean": {
+      "archive_sha256": "491cfd4e6d6403c4fb327c8637a443c0101d9a15ae4ec10df523a5d24331cccc",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonTopDifferenceForcing.lean",
+      "note_lines": [
+        107
+      ]
+    },
+    "Witness/NewtonTopRowKernel.lean": {
+      "archive_sha256": "68f3d42d96d0feaec225a898903266fd65599119ca5f84873839326928dd9284",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonTopRowKernel.lean",
+      "note_lines": [
+        107
+      ]
+    },
+    "Witness/NewtonTraceConjugacyLimit.lean": {
+      "archive_sha256": "1a066cb8fd2cc41e71b1d180e1392747564710465f7463f21e425061c316fe90",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonTraceConjugacyLimit.lean"
+    },
+    "Witness/NewtonTubeCauchyJets.lean": {
+      "archive_sha256": "4792dc7849984099a0e2f219c7ecb37424bdbb9bc4e3b8818a4694783d8a7251",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonTubeCauchyJets.lean",
+      "note_lines": [
+        151
+      ]
+    },
+    "Witness/NewtonTubeIteration.lean": {
+      "archive_sha256": "0f0b850baefbc076fbec62ebc33a5addab2cfdf947e3990eecd76aad142c107a",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonTubeIteration.lean",
+      "note_lines": [
+        60
+      ]
+    },
+    "Witness/NewtonUniformConjugacy.lean": {
+      "archive_sha256": "3aa483a6b82a8c28937550750ca8649beb68827cb5e9a8b3cd064e064475ef4a",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonUniformConjugacy.lean",
+      "note_lines": [
+        61
+      ]
+    },
+    "Witness/NewtonUniformOldState.lean": {
+      "archive_sha256": "d7f0a5c10d11dd603deb96a0b291502f4f951b00a84c528af9ff3bf929235331",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonUniformOldState.lean"
+    },
+    "Witness/NewtonUniformPivotRoom.lean": {
+      "archive_sha256": "f393586de5e2a25cb1e2cc0abe1fe05eedd5a70a6601a96e410b7b7f3bc11521",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonUniformPivotRoom.lean"
+    },
+    "Witness/NewtonUniformScale.lean": {
+      "archive_sha256": "918f9d9525ae3b3f4c3757130afb583a7878771c8d275514270ddb20d2b2f229",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonUniformScale.lean",
+      "note_lines": [
+        61
+      ]
+    },
+    "Witness/NewtonUniformScaleColumnError.lean": {
+      "archive_sha256": "8ab4f82b5ce0958be5b37d29392baa2bf93e05d763bdc4208b9ce76d416dd26e",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonUniformScaleColumnError.lean"
+    },
+    "Witness/NewtonUniformSeedJets.lean": {
+      "archive_sha256": "eecc118c42ff4564323f7aaf7959450bdeec08a840064e177565e46b3451e15a",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonUniformSeedJets.lean"
+    },
+    "Witness/NewtonUniformSmallSeedAngleFamily.lean": {
+      "archive_sha256": "52254ef2eefb3e6c4cebacf183febb4b8d41a286d209dae2d2aedfb0b5453ef8",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonUniformSmallSeedAngleFamily.lean"
+    },
+    "Witness/NewtonUniformThirdPivotData.lean": {
+      "archive_sha256": "46148d31610d34f2f217b0c04d974d73920f3bba9d36cfad269b192bc43d08d5",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonUniformThirdPivotData.lean"
+    },
+    "Witness/NewtonVariableRoomMesh.lean": {
+      "archive_sha256": "07525e248ec473dae0d32924a4395a2ecf89b9300b9132fed07d38b6034f82d1",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonVariableRoomMesh.lean",
+      "note_lines": [
+        153
+      ]
+    },
+    "Witness/NewtonWitnessedDifferenceSolve.lean": {
+      "archive_sha256": "b74f381b8dced73ebf8408e721dd49efd455883caf820518ad9d9fbab967a40b",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonWitnessedDifferenceSolve.lean",
+      "note_lines": [
+        109
+      ]
+    },
+    "Witness/NewtonWitnessedHeightBudget.lean": {
+      "archive_sha256": "bff558517805f50d057a46141b4d2727185522327509b92e5d6f8d131dafc7b9",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonWitnessedHeightBudget.lean",
+      "note_lines": [
+        113
+      ]
+    },
+    "Witness/NewtonWitnessedLinearComparison.lean": {
+      "archive_sha256": "2cd02fb00863a20d63504ff19194f20f1c5dc107836492eab3bc8113f88f6dc7",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonWitnessedLinearComparison.lean",
+      "note_lines": [
+        113
+      ]
+    },
+    "Witness/NewtonWitnessedMeshComparison.lean": {
+      "archive_sha256": "eb34c0e4377038a866c71e079f7a2abe52d0b44e31ca6d0d27102095e4673e44",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonWitnessedMeshComparison.lean",
+      "note_lines": [
+        113
+      ]
+    },
+    "Witness/NewtonWitnessedMeshKernel.lean": {
+      "archive_sha256": "284ba6723782354f2208ba34318b88b232627773c83a14b6a511316e4214b6c4",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonWitnessedMeshKernel.lean",
+      "note_lines": [
+        113
+      ]
+    },
+    "Witness/NewtonWitnessedPhysicalBudget.lean": {
+      "archive_sha256": "275e9a4d349a32ec7010bb99c8ec7b1b4800e4a279bcc3bee0a8c61f226f1468",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonWitnessedPhysicalBudget.lean",
+      "note_lines": [
+        115
+      ]
+    },
+    "Witness/NewtonWitnessedRefinedLogCost.lean": {
+      "archive_sha256": "3c0ee52ca50a562af78da6b4dd5c5b718c9942e190a8841fc87fbdb277508f8c",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonWitnessedRefinedLogCost.lean",
+      "note_lines": [
+        113
+      ]
+    },
+    "Witness/NewtonWitnessedResidualTransport.lean": {
+      "archive_sha256": "40519300c0363e1aa9ec9f65b8856aa6abd36017fbe763c48eccbc004d817989",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonWitnessedResidualTransport.lean",
+      "note_lines": [
+        103
+      ]
+    },
+    "Witness/NewtonWitnessedScaleInputs.lean": {
+      "archive_sha256": "ae82ded965cf5f967ef55ba730fcb1f551e4203ded883ce9ec55aba1f0786b55",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonWitnessedScaleInputs.lean",
+      "note_lines": [
+        115
+      ]
+    },
+    "Witness/NewtonWitnessedScaleNormalPair.lean": {
+      "archive_sha256": "d97e5fe701284b78bb725910e01f2270639babbe7cd6c8c0430db1d1abe53e9f",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonWitnessedScaleNormalPair.lean",
+      "note_lines": [
+        117
+      ]
+    },
+    "Witness/NewtonWitnessedStageMovement.lean": {
+      "archive_sha256": "90874823a827d7bbd25dbceff7c38f22490ff0ab86a632a9367273aa1c66c583",
+      "file": "NT/DynamicalSystems/BasinCrisis/NewtonWitnessedStageMovement.lean",
+      "note_lines": [
+        103
+      ]
+    },
+    "Witness/NoRotationFactor.lean": {
+      "archive_sha256": "b5478e16fdbeb8309d1e408cac378c4495fc2fc72fe69d3af6448042cc73ecff",
+      "file": "NT/DynamicalSystems/BasinCrisis/NoRotationFactor.lean",
+      "note_lines": [
+        11
+      ]
+    },
+    "Witness/NormalizedPostcriticalLift.lean": {
+      "archive_sha256": "f26e4deca7953afa4894573cc451745e11f442aec5adc483c9442b58838010ad",
+      "file": "NT/DynamicalSystems/BasinCrisis/NormalizedPostcriticalLift.lean"
+    },
+    "Witness/OrbitBoxFixedPoint.lean": {
+      "archive_sha256": "eea97fe7d0fb9712c3fddf5ec2df9db59c7c0edff83695fedaaa069f8886f5d1",
+      "file": "NT/DynamicalSystems/BasinCrisis/OrbitBoxFixedPoint.lean",
+      "note_lines": [
+        29
+      ]
+    },
+    "Witness/PairedConeDistortion.lean": {
+      "archive_sha256": "b2024c6bbdd9461419a1afedd427565a3111aa72e70da1c8b39b1443846e22c6",
+      "file": "NT/DynamicalSystems/BasinCrisis/PairedConeDistortion.lean",
+      "note_lines": [
+        30
+      ]
+    },
+    "Witness/PerturbedPlaqueAttraction.lean": {
+      "archive_sha256": "a2cfbeb77e6913840649d623cb42aab1ff226339e3f24cef35e5ce0b0618033e",
+      "file": "NT/DynamicalSystems/BasinCrisis/PerturbedPlaqueAttraction.lean",
+      "note_lines": [
+        37,
+        40,
+        44
+      ]
+    },
+    "Witness/PerturbedQuarterPhase.lean": {
+      "archive_sha256": "cd24f19035881bb2d7195fb16be3bc8f99765bb3d87daf1c95f364dfc0608d01",
+      "file": "NT/DynamicalSystems/BasinCrisis/PerturbedQuarterPhase.lean",
+      "note_lines": [
+        37,
+        44
+      ]
+    },
+    "Witness/PhaseHeightChartBounds.lean": {
+      "archive_sha256": "fe33bcf02ac8f3cc2ea32242b1969557baea5bf6163f1ba003a95fed3612b5b4",
+      "file": "NT/DynamicalSystems/BasinCrisis/PhaseHeightChartBounds.lean",
+      "note_lines": [
+        131
+      ]
+    },
+    "Witness/PhysicalBarrierAxisBudgets.lean": {
+      "archive_sha256": "afcf4eaa955beabedf748105d925478fb6c5c651dbfffc7b6cb58a4ffe35ce88",
+      "file": "NT/DynamicalSystems/BasinCrisis/PhysicalBarrierAxisBudgets.lean",
+      "note_lines": [
+        133
+      ]
+    },
+    "Witness/PhysicalBarrierAxisCurvature.lean": {
+      "archive_sha256": "1b3f61292725271db17121e0eb8099b0af84bcae46cc61c0b8293b0bef9a32fb",
+      "file": "NT/DynamicalSystems/BasinCrisis/PhysicalBarrierAxisCurvature.lean",
+      "note_lines": [
+        133
+      ]
+    },
+    "Witness/PhysicalBasinContactTransport.lean": {
+      "archive_sha256": "2d4d1b6e072f6a739e3c7c6dc46bb28666ae79bf06fe8f48432282374615c85b",
+      "file": "NT/DynamicalSystems/BasinCrisis/PhysicalBasinContactTransport.lean"
+    },
+    "Witness/PhysicalBasinMeasurable.lean": {
+      "archive_sha256": "26829a14431f63273edca9a6b298a0501cc7423a5794c489af1ef2ba1cae4f84",
+      "file": "NT/DynamicalSystems/BasinCrisis/PhysicalBasinMeasurable.lean",
+      "note_lines": [
+        31
+      ]
+    },
+    "Witness/PhysicalBracketApproach.lean": {
+      "archive_sha256": "53d077d57138979a6a5a871c90d60b89450b8ec869348519f348eab12335b4c9",
+      "file": "NT/DynamicalSystems/BasinCrisis/PhysicalBracketApproach.lean",
+      "note_lines": [
+        141
+      ]
+    },
+    "Witness/PhysicalCenterFoldComparisons.lean": {
+      "archive_sha256": "2e81a60a07166d87eaa81ffb38fdf6b8bba05424234d3bdfa19086ec8a153545",
+      "file": "NT/DynamicalSystems/BasinCrisis/PhysicalCenterFoldComparisons.lean"
+    },
+    "Witness/PhysicalCenterFoldJets.lean": {
+      "archive_sha256": "6990847451518170a4f7f229607bcc757f89e8bc900486fec71fed57dc16ba33",
+      "file": "NT/DynamicalSystems/BasinCrisis/PhysicalCenterFoldJets.lean",
+      "note_lines": [
+        137
+      ]
+    },
+    "Witness/PhysicalChartJetBounds.lean": {
+      "archive_sha256": "2ebcaca26db2f1cb7ee03a0a8be1069aaa5a0fa52c1065e1baebaa420f6c4438",
+      "file": "NT/DynamicalSystems/BasinCrisis/PhysicalChartJetBounds.lean",
+      "note_lines": [
+        129
+      ]
+    },
+    "Witness/PhysicalContactLimit.lean": {
+      "archive_sha256": "5ac15375518e8d18833f4d33f1f17d6bb9b05946f5138e61d66b796c30198198",
+      "file": "NT/DynamicalSystems/BasinCrisis/PhysicalContactLimit.lean",
+      "note_lines": [
+        47
+      ]
+    },
+    "Witness/PhysicalFamilyContinuity.lean": {
+      "archive_sha256": "b4e728e69fdcf5985db46c0b26204cfb157ee2a2717aca2a2963861f632c9aac",
+      "file": "NT/DynamicalSystems/BasinCrisis/PhysicalFamilyContinuity.lean",
+      "note_lines": [
+        143
+      ]
+    },
+    "Witness/PhysicalNeutralRepresentative.lean": {
+      "archive_sha256": "3f86e54e1ea4b8ff5b79a7a538fe4c57ac8003fde9536a018c5d243ddb8bb688",
+      "file": "NT/DynamicalSystems/BasinCrisis/PhysicalNeutralRepresentative.lean",
+      "note_lines": [
+        155
+      ]
+    },
+    "Witness/PhysicalNewtonDifferential.lean": {
+      "archive_sha256": "65ac213b5f69d0af45a7460a6f919b44f5d6068fbc703b23ebf9d8fa6394ad40",
+      "file": "NT/DynamicalSystems/BasinCrisis/PhysicalNewtonDifferential.lean",
+      "note_lines": [
+        125
+      ]
+    },
+    "Witness/PhysicalNewtonNeutral.lean": {
+      "archive_sha256": "c3410339a27e60160ebf319909f78f5bc453f35e5ea0e0abfae8fe70559dd58d",
+      "file": "NT/DynamicalSystems/BasinCrisis/PhysicalNewtonNeutral.lean",
+      "note_lines": [
+        125
+      ]
+    },
+    "Witness/PhysicalNormalizedHeight.lean": {
+      "archive_sha256": "d5b6f4c52707d5ab6f3e4f05513e71457d87cf751c2f14d89f594f8f01c2bc7f",
+      "file": "NT/DynamicalSystems/BasinCrisis/PhysicalNormalizedHeight.lean"
+    },
+    "Witness/PhysicalSheetCoordinates.lean": {
+      "archive_sha256": "6a2f2df503000240aba84f747ff5bac31eef863bd0a2b47586ef5cbc94a16579",
+      "file": "NT/DynamicalSystems/BasinCrisis/PhysicalSheetCoordinates.lean",
+      "note_lines": [
+        36
+      ]
+    },
+    "Witness/PhysicalSheetCriticalCircle.lean": {
+      "archive_sha256": "e60a42943d31695417c7a5f49a7a626984a5a8b3d551578c48501b204c0f4020",
+      "file": "NT/DynamicalSystems/BasinCrisis/PhysicalSheetCriticalCircle.lean",
+      "note_lines": [
+        123
+      ]
+    },
+    "Witness/PhysicalSheetHeightCurvature.lean": {
+      "archive_sha256": "9f0926f787fd478909d684cf760d53853f91a75d67a154d5b23cb6a5ac48f750",
+      "file": "NT/DynamicalSystems/BasinCrisis/PhysicalSheetHeightCurvature.lean",
+      "note_lines": [
+        129
+      ]
+    },
+    "Witness/PhysicalSheetQuotient.lean": {
+      "archive_sha256": "c6fa37789c75c6ae8af17ed5579a018b0cecb1930ebb3fd231e53250d5eca5d0",
+      "file": "NT/DynamicalSystems/BasinCrisis/PhysicalSheetQuotient.lean",
+      "note_lines": [
+        125
+      ]
+    },
+    "Witness/PhysicalSheetReferenceJets.lean": {
+      "archive_sha256": "8db8b91ecca5e89269874b81e66beaa89dd26f039b93d0b7bc388992d90ad8ed",
+      "file": "NT/DynamicalSystems/BasinCrisis/PhysicalSheetReferenceJets.lean",
+      "note_lines": [
+        123
+      ]
+    },
+    "Witness/PhysicalSheetTangent.lean": {
+      "archive_sha256": "f8d7be58d9295deffd05cb64dbf56b5174ecc167451d08d5e6ff501a51cc658f",
+      "file": "NT/DynamicalSystems/BasinCrisis/PhysicalSheetTangent.lean",
+      "note_lines": [
+        123
+      ]
+    },
+    "Witness/PhysicalSlabCutoff.lean": {
+      "archive_sha256": "354c097985e5db490c87235312614f6d354a03dba5d4cb5b4dfc193d87d2518f",
+      "file": "NT/DynamicalSystems/BasinCrisis/PhysicalSlabCutoff.lean",
+      "note_lines": [
+        127
+      ]
+    },
+    "Witness/PhysicalSlabExtension.lean": {
+      "archive_sha256": "a9cbee2ed80cb97556d6e0969d9fd72ed692175e15d9acd22135084360e97705",
+      "file": "NT/DynamicalSystems/BasinCrisis/PhysicalSlabExtension.lean",
+      "note_lines": [
+        127
+      ]
+    },
+    "Witness/PhysicalSlabGaugeNeutral.lean": {
+      "archive_sha256": "c82b17736ce1a65e2cf432d99b90fdc0aa9cb1dd34fe9db668fb4a6bcb155fa0",
+      "file": "NT/DynamicalSystems/BasinCrisis/PhysicalSlabGaugeNeutral.lean",
+      "note_lines": [
+        155
+      ]
+    },
+    "Witness/PhysicalSlabLocalSheet.lean": {
+      "archive_sha256": "2d054cc1172fe2da405592405e6a1baea4e54e4a3cd2ff9f80a31a0829584113",
+      "file": "NT/DynamicalSystems/BasinCrisis/PhysicalSlabLocalSheet.lean",
+      "note_lines": [
+        127
+      ]
+    },
+    "Witness/PhysicalSlabNeutral.lean": {
+      "archive_sha256": "2d727f14bc7d382c547394eaf6f4a248697b7a36d2be82d16d7c1144082c27ab",
+      "file": "NT/DynamicalSystems/BasinCrisis/PhysicalSlabNeutral.lean",
+      "note_lines": [
+        127
+      ]
+    },
+    "Witness/PhysicalSmoothZeroSheet.lean": {
+      "archive_sha256": "e47cbab2e479846476b36004507b31ccc9ceb92abbf432c9d8f8ab90a502ab0b",
+      "file": "NT/DynamicalSystems/BasinCrisis/PhysicalSmoothZeroSheet.lean",
+      "note_lines": [
+        123
+      ]
+    },
+    "Witness/PhysicalSupportCenterContact.lean": {
+      "archive_sha256": "7165c5c722ab7b9c5b03d947e8889551ee6995020fc74ea853941232d886a5cd",
+      "file": "NT/DynamicalSystems/BasinCrisis/PhysicalSupportCenterContact.lean",
+      "note_lines": [
+        46
+      ]
+    },
+    "Witness/PhysicalSupportFoldApproach.lean": {
+      "archive_sha256": "1f607ab8213e642f3353727ac5bd04fdf5a6beef0b4de575feee6730b4f0f59a",
+      "file": "NT/DynamicalSystems/BasinCrisis/PhysicalSupportFoldApproach.lean"
+    },
+    "Witness/PhysicalSupportInfinite.lean": {
+      "archive_sha256": "ce5ca845acfeb3587ce6c73d07d6bcf03e9225e860edd5d8507053e5169b2de8",
+      "file": "NT/DynamicalSystems/BasinCrisis/PhysicalSupportInfinite.lean"
+    },
+    "Witness/PhysicalSupportPlaques.lean": {
+      "archive_sha256": "9a0a8b4981a422a9a9b7b1a2c120e2d5e95620818a8529e6efa76263af84a8ab",
+      "file": "NT/DynamicalSystems/BasinCrisis/PhysicalSupportPlaques.lean",
+      "note_lines": [
+        46
+      ]
+    },
+    "Witness/PlaqueAverages.lean": {
+      "archive_sha256": "42e510941c57136f2f88a8df64e2fa32df23b713b276f24c0de401f1fcf3d3bf",
+      "file": "NT/DynamicalSystems/BasinCrisis/PlaqueAverages.lean"
+    },
+    "Witness/PlaqueBirkhoff.lean": {
+      "archive_sha256": "996f4052d4c0977414f7b25c9086ebfa4225ce55e6c2f3dc46c5dd8c985eb955",
+      "file": "NT/DynamicalSystems/BasinCrisis/PlaqueBirkhoff.lean",
+      "note_lines": [
+        21
+      ]
+    },
+    "Witness/PlaqueComponentPrinciple.lean": {
+      "archive_sha256": "6f692eee9d7115f22ab157956adce6568456c2a35de3c58b80943a6f2c66c30b",
+      "file": "NT/DynamicalSystems/BasinCrisis/PlaqueComponentPrinciple.lean"
+    },
+    "Witness/PlaqueContractionSeed.lean": {
+      "archive_sha256": "27e527e24758e9ec0ed186ca54fd9ec16fc4cb538711dd35e8418c8d6b7bb4a9",
+      "file": "NT/DynamicalSystems/BasinCrisis/PlaqueContractionSeed.lean",
+      "note_lines": [
+        26
+      ]
+    },
+    "Witness/PlaqueDensity.lean": {
+      "archive_sha256": "c67b45fc4345eafdaadf2f697827e66ae16158bcd817c507598071b37f66ef86",
+      "file": "NT/DynamicalSystems/BasinCrisis/PlaqueDensity.lean",
+      "note_lines": [
+        16
+      ]
+    },
+    "Witness/PlaqueEmpiricalSelector.lean": {
+      "archive_sha256": "ddcce1ecdf6fc021008f93f855f1bfa79a868bbcf62a432ef568ef1bbe95a2d6",
+      "file": "NT/DynamicalSystems/BasinCrisis/PlaqueEmpiricalSelector.lean",
+      "note_lines": [
+        21
+      ]
+    },
+    "Witness/PlaqueErgodicComponents.lean": {
+      "archive_sha256": "f4acb912d595a86a88b60b5c728e579f064aef1de569c574eb47518673d8435e",
+      "file": "NT/DynamicalSystems/BasinCrisis/PlaqueErgodicComponents.lean",
+      "note_lines": [
+        21
+      ]
+    },
+    "Witness/PlaqueHistories.lean": {
+      "archive_sha256": "6dc4bd7cc8a84dfde7f24e834fcb12820cca1e982df43bbd41cd719397ced271",
+      "file": "NT/DynamicalSystems/BasinCrisis/PlaqueHistories.lean",
+      "note_lines": [
+        17
+      ]
+    },
+    "Witness/PlaqueHistoryObservation.lean": {
+      "archive_sha256": "392c1a73054ba67004c97f0c85cad5ecd1414c46d2eec93735de7bb5c6563ecd",
+      "file": "NT/DynamicalSystems/BasinCrisis/PlaqueHistoryObservation.lean"
+    },
+    "Witness/PlaqueLawLimit.lean": {
+      "archive_sha256": "c580b20ec5c2a067eb0078ce7d63d72bb556276d1f155d2245318309d7ebb53f",
+      "file": "NT/DynamicalSystems/BasinCrisis/PlaqueLawLimit.lean",
+      "note_lines": [
+        18
+      ]
+    },
+    "Witness/PlaqueMaximalIntegral.lean": {
+      "archive_sha256": "c3613d9288a7eb7ff30d5729857101ab37f4787bd0d56f228da692dc0bbada12",
+      "file": "NT/DynamicalSystems/BasinCrisis/PlaqueMaximalIntegral.lean"
+    },
+    "Witness/PlaqueSelectorRestriction.lean": {
+      "archive_sha256": "8c587cc814f6dd50bba9de27906790da4dbb5a24f37eca1a967748539ef5cb61",
+      "file": "NT/DynamicalSystems/BasinCrisis/PlaqueSelectorRestriction.lean"
+    },
+    "Witness/Postcritical.lean": {
+      "archive_sha256": "f8426bb5ba176ac183db824ba9c7775ead33de51e657c4247e869fa7d8dd87b9",
+      "file": "NT/DynamicalSystems/BasinCrisis/Postcritical.lean",
+      "note_lines": [
+        10
+      ]
+    },
+    "Witness/PostcriticalCoordinateMeasure.lean": {
+      "archive_sha256": "d76749e29f736bd68df38b5ec2d561c27479b734b1936f296616096b33fad044",
+      "file": "NT/DynamicalSystems/BasinCrisis/PostcriticalCoordinateMeasure.lean"
+    },
+    "Witness/PostcriticalLowBandCapture.lean": {
+      "archive_sha256": "cda57621cc5d7a7b28939f678a64802173899a860106a228a6cff166fd322f48",
+      "file": "NT/DynamicalSystems/BasinCrisis/PostcriticalLowBandCapture.lean",
+      "note_lines": [
+        139
+      ]
+    },
+    "Witness/PostcriticalOuterMargins.lean": {
+      "archive_sha256": "351e2e4b4b2b30df093cc85637be11e633ede68d520eb2ad8b0961e7b5a30595",
+      "file": "NT/DynamicalSystems/BasinCrisis/PostcriticalOuterMargins.lean",
+      "note_lines": [
+        139
+      ]
+    },
+    "Witness/PrecriticalBasinBrackets.lean": {
+      "archive_sha256": "28f938e3d4c01894f94ff6c12e79e702ef14e5f7448b2d6fbcf4aa6fad3b1246",
+      "file": "NT/DynamicalSystems/BasinCrisis/PrecriticalBasinBrackets.lean"
+    },
+    "Witness/PrecriticalCenterNeighborhood.lean": {
+      "archive_sha256": "2fb9f5e5bdd18a57214fbb955754d7b47c23e4a49b4a82fd116a8d9d331f831f",
+      "file": "NT/DynamicalSystems/BasinCrisis/PrecriticalCenterNeighborhood.lean",
+      "note_lines": [
+        25,
+        43
+      ]
+    },
+    "Witness/PrecriticalCentreCore.lean": {
+      "archive_sha256": "53da9fdb7c96e8577bceb9725e001ab8e97669c89cc95a3bb43a382be9302917",
+      "file": "NT/DynamicalSystems/BasinCrisis/PrecriticalCentreCore.lean",
+      "note_lines": [
+        141
+      ]
+    },
+    "Witness/PrecriticalMovingBoundary.lean": {
+      "archive_sha256": "33e131aeb8f19e7fa043d5ace1fde8cbf9da6e8021f2c6b88bd2ed9af565cf99",
+      "file": "NT/DynamicalSystems/BasinCrisis/PrecriticalMovingBoundary.lean",
+      "note_lines": [
+        141
+      ]
+    },
+    "Witness/PrecriticalPositiveBasin.lean": {
+      "archive_sha256": "bb465d93475daedd5d04bd06ee7264fad8117437dc94d7f3dc4cdc518bc25380",
+      "file": "NT/DynamicalSystems/BasinCrisis/PrecriticalPositiveBasin.lean",
+      "note_lines": [
+        32
+      ]
+    },
+    "Witness/PrecriticalShiftedParameterTrapping.lean": {
+      "archive_sha256": "c64e09cdf2695275f2c4485cb5116db0791b5aa07e6782b4d4b09d70a0b6d334",
+      "file": "NT/DynamicalSystems/BasinCrisis/PrecriticalShiftedParameterTrapping.lean"
+    },
+    "Witness/PrecriticalStablePlaque.lean": {
+      "archive_sha256": "5f427a0188fa646b17d4c795a3a062ae2d7f9c0a34dec066a39bd14e6758c30e",
+      "file": "NT/DynamicalSystems/BasinCrisis/PrecriticalStablePlaque.lean",
+      "note_lines": [
+        29
+      ]
+    },
+    "Witness/PrefixClippedJointSamples.lean": {
+      "archive_sha256": "c2e837c233ca83cfee50f3669bcb93688135f573fc340d18e1f8dc80baa39712",
+      "file": "NT/DynamicalSystems/BasinCrisis/PrefixClippedJointSamples.lean",
+      "note_lines": [
+        41
+      ]
+    },
+    "Witness/PrefixNormalizedExpansion.lean": {
+      "archive_sha256": "463549441c74f0bb0f15fca067b56d87aab16b99aeeda416ce92c981a87421fb",
+      "file": "NT/DynamicalSystems/BasinCrisis/PrefixNormalizedExpansion.lean",
+      "note_lines": [
+        40
+      ]
+    },
+    "Witness/QuarterConeCrop.lean": {
+      "archive_sha256": "eb280ab6525cf2e03a2ae0da0d106223183f0674aca492aa7512aad7c44f2943",
+      "file": "NT/DynamicalSystems/BasinCrisis/QuarterConeCrop.lean",
+      "note_lines": [
+        44
+      ]
+    },
+    "Witness/QuarterSaddleContinuation.lean": {
+      "archive_sha256": "000560852f689a64fb0e1f8c99552bab73da5a4861d89dc34e57745c28fc8e5e",
+      "file": "NT/DynamicalSystems/BasinCrisis/QuarterSaddleContinuation.lean",
+      "note_lines": [
+        35
+      ]
+    },
+    "Witness/QuarterSheetLocalAttraction.lean": {
+      "archive_sha256": "8a09c7998b5b8f50fcfa518d7cde7bd421e0124ae842d1b65c7cd0a9b927b06f",
+      "file": "NT/DynamicalSystems/BasinCrisis/QuarterSheetLocalAttraction.lean",
+      "note_lines": [
+        37,
+        44
+      ]
+    },
+    "Witness/QuarterSheetPlaqueCrossings.lean": {
+      "archive_sha256": "167bf150b1b41ddd387b587ae9763ecddae98a03a8f0c9f578ed56c3b42189e2",
+      "file": "NT/DynamicalSystems/BasinCrisis/QuarterSheetPlaqueCrossings.lean",
+      "note_lines": [
+        36
+      ]
+    },
+    "Witness/RealizedCenterGraph.lean": {
+      "archive_sha256": "65a2806eb32adf1c7e70d5f822ee31d6e74b420fadc08bcc443ac1ccb1d583fc",
+      "file": "NT/DynamicalSystems/BasinCrisis/RealizedCenterGraph.lean",
+      "note_lines": [
+        25
+      ]
+    },
+    "Witness/RealizedCenterNorm.lean": {
+      "archive_sha256": "7567d17f87f5dace290a3b516a39f004f9b25e9d8fdf349c27a2c34e865de6a3",
+      "file": "NT/DynamicalSystems/BasinCrisis/RealizedCenterNorm.lean",
+      "note_lines": [
+        25
+      ]
+    },
+    "Witness/Reference.lean": {
+      "archive_sha256": "ce176e338b75caa758773fc8a8db10dbb203ff9a7cc143932cc4ec5139a92b78",
+      "file": "NT/DynamicalSystems/BasinCrisis/Reference.lean",
+      "note_lines": [
+        9
+      ]
+    },
+    "Witness/ReferenceBlockContraction.lean": {
+      "archive_sha256": "4c3309978862ce29ce92f1c9a5352efcd0c3f1335c49d74177a32585a8c5bf1e",
+      "file": "NT/DynamicalSystems/BasinCrisis/ReferenceBlockContraction.lean",
+      "note_lines": [
+        24
+      ]
+    },
+    "Witness/ReferenceCenterDerivative.lean": {
+      "archive_sha256": "679f98d8754b5870907717a8a760cf6a5f7517fbcf6fe9ab84f3795b528e825e",
+      "file": "NT/DynamicalSystems/BasinCrisis/ReferenceCenterDerivative.lean"
+    },
+    "Witness/ReferenceCenterLaw.lean": {
+      "archive_sha256": "382041f43841fb610feff0e38ec545f2166a67670ef7a81582c71b7c481b4d57",
+      "file": "NT/DynamicalSystems/BasinCrisis/ReferenceCenterLaw.lean",
+      "note_lines": [
+        23
+      ]
+    },
+    "Witness/ReferenceCenterNorm.lean": {
+      "archive_sha256": "e80505d5b1be6c5b571ccaff37a559bd6b3af73f624fd601788d157fafe1e754",
+      "file": "NT/DynamicalSystems/BasinCrisis/ReferenceCenterNorm.lean",
+      "note_lines": [
+        23
+      ]
+    },
+    "Witness/ReferenceCenterRates.lean": {
+      "archive_sha256": "a5868d8ea77d6fe7216d97fc4572d9cca3f4ae88efc190301af4345cab0590a8",
+      "file": "NT/DynamicalSystems/BasinCrisis/ReferenceCenterRates.lean"
+    },
+    "Witness/ReferenceCriticalPhysicalContact.lean": {
+      "archive_sha256": "085d51c2efb104b67d5bdd3fb777a9955ddf746e5f43c0147fde59dd631729ce",
+      "file": "NT/DynamicalSystems/BasinCrisis/ReferenceCriticalPhysicalContact.lean",
+      "note_lines": [
+        46
+      ]
+    },
+    "Witness/ReferenceEscape.lean": {
+      "archive_sha256": "6ff2e6e29d7891198cbe6b9ce3bb58869115209dea5b35927778d63afd0eaa32",
+      "file": "NT/DynamicalSystems/BasinCrisis/ReferenceEscape.lean",
+      "note_lines": [
+        10
+      ]
+    },
+    "Witness/ReferenceHeightParameter.lean": {
+      "archive_sha256": "3600931be8ad432782a014b584699a8445652d7e3536c5af0ec11565e16ce220",
+      "file": "NT/DynamicalSystems/BasinCrisis/ReferenceHeightParameter.lean",
+      "note_lines": [
+        25
+      ]
+    },
+    "Witness/ReferenceHeightStatistics.lean": {
+      "archive_sha256": "3b5d308ad688feb3a023cc6e59aa03512bd53184f889ad0db0d05e3ab714cc65",
+      "file": "NT/DynamicalSystems/BasinCrisis/ReferenceHeightStatistics.lean",
+      "note_lines": [
+        15
+      ]
+    },
+    "Witness/ReferenceHorizontalDefect.lean": {
+      "archive_sha256": "b6e07b4980fa35b11f3a3f1a5b7e96664a4f9771a3f6ca470cab8fe1d454c1f9",
+      "file": "NT/DynamicalSystems/BasinCrisis/ReferenceHorizontalDefect.lean",
+      "note_lines": [
+        23
+      ]
+    },
+    "Witness/ReferenceLiftRobustCone.lean": {
+      "archive_sha256": "bf81cbd335e7c5ba06a3e51ee38e9621be54cc1392fad6e98f7055637659be6c",
+      "file": "NT/DynamicalSystems/BasinCrisis/ReferenceLiftRobustCone.lean",
+      "note_lines": [
+        14
+      ]
+    },
+    "Witness/ReferencePlaqueAccessibility.lean": {
+      "archive_sha256": "47dde2db2b83680e2a89c16158603b470871830f566f6390e68e29efce937f63",
+      "file": "NT/DynamicalSystems/BasinCrisis/ReferencePlaqueAccessibility.lean",
+      "note_lines": [
+        34
+      ]
+    },
+    "Witness/ReferencePlaqueDistribution.lean": {
+      "archive_sha256": "0ffd8c3069ee2e5d01cccbde21a7796c455d91c2c9f05b22f34a6738b64e82af",
+      "file": "NT/DynamicalSystems/BasinCrisis/ReferencePlaqueDistribution.lean",
+      "note_lines": [
+        15
+      ]
+    },
+    "Witness/ReferenceQuarterAttraction.lean": {
+      "archive_sha256": "8fa27e0d97738353ea81d2a187d1246bb9ee11e0387e44a392949901af240368",
+      "file": "NT/DynamicalSystems/BasinCrisis/ReferenceQuarterAttraction.lean",
+      "note_lines": [
+        34
+      ]
+    },
+    "Witness/ReferenceStatistics.lean": {
+      "archive_sha256": "bc7a30492c09db6e8c94413a5522ee3f221d4a685d3c4f2eac3244c9416e8e44",
+      "file": "NT/DynamicalSystems/BasinCrisis/ReferenceStatistics.lean",
+      "note_lines": [
+        11
+      ]
+    },
+    "Witness/ReferenceTrap.lean": {
+      "archive_sha256": "b2ee8ef9ede85ba31b13b7fbf96786794ef55e9e2f365794e41d9c2bb37becee",
+      "file": "NT/DynamicalSystems/BasinCrisis/ReferenceTrap.lean",
+      "note_lines": [
+        10
+      ]
+    },
+    "Witness/ReferenceTwoBranch.lean": {
+      "archive_sha256": "efa0888196ce93a43f0777f86a7740ea64e0e5f32bb6cbc6cca70cfdbd255394",
+      "file": "NT/DynamicalSystems/BasinCrisis/ReferenceTwoBranch.lean",
+      "note_lines": [
+        34
+      ]
+    },
+    "Witness/RescaledLiftOrbit.lean": {
+      "archive_sha256": "7f2eebff41d420ecc62a7effcdb9b38b7156e1514c2cd964bf8319b23d4e02cf",
+      "file": "NT/DynamicalSystems/BasinCrisis/RescaledLiftOrbit.lean",
+      "note_lines": [
+        29
+      ]
+    },
+    "Witness/RotationDivisorVariation.lean": {
+      "archive_sha256": "16a278d34265119a215d8995d9509c1b9fcf1dd3e7e4e28d436c35dd78479087",
+      "file": "NT/DynamicalSystems/BasinCrisis/RotationDivisorVariation.lean",
+      "note_lines": [
+        50
+      ]
+    },
+    "Witness/SaddleSeededPhysicalLaw.lean": {
+      "archive_sha256": "bf2dcaea5cf1530d5f36b6fcdaaaa2f67c9be69cbe72330bff835f8a95986f1b",
+      "file": "NT/DynamicalSystems/BasinCrisis/SaddleSeededPhysicalLaw.lean",
+      "note_lines": [
+        38
+      ]
+    },
+    "Witness/SheetChartJetBounds.lean": {
+      "archive_sha256": "8ee6358346f2b003d023553cdca5cef060ee1445a0eafa53951ed6becda2f09b",
+      "file": "NT/DynamicalSystems/BasinCrisis/SheetChartJetBounds.lean",
+      "note_lines": [
+        129
+      ]
+    },
+    "Witness/SheetChartMapCloseness.lean": {
+      "archive_sha256": "d52b3bf693f5bfd48b86c4507bc2b60667efd8448d87d28809784f626013e031",
+      "file": "NT/DynamicalSystems/BasinCrisis/SheetChartMapCloseness.lean",
+      "note_lines": [
+        129
+      ]
+    },
+    "Witness/SheetJetInterpolation.lean": {
+      "archive_sha256": "f08fef562d5c0aad6e7f8e975e09b857743125ab8e1c73526c411b14b14d5b4c",
+      "file": "NT/DynamicalSystems/BasinCrisis/SheetJetInterpolation.lean"
+    },
+    "Witness/SheetSecondChain.lean": {
+      "archive_sha256": "c94ce0b765a0dad3d22b2bef29cb8e18c40d3aa514330ee2e9cd94fc9fabd3ad",
+      "file": "NT/DynamicalSystems/BasinCrisis/SheetSecondChain.lean"
+    },
+    "Witness/SheetSmoothLimit.lean": {
+      "archive_sha256": "263861db9b965412e5e8deca385e65d083cb51b5e3b81a16c922aed8504ddef4",
+      "file": "NT/DynamicalSystems/BasinCrisis/SheetSmoothLimit.lean",
+      "note_lines": [
+        129
+      ]
+    },
+    "Witness/ShiftedBarrierFeedback.lean": {
+      "archive_sha256": "d1c42a5eb0d7997a4220f3b86874f588096e4fa6a76307f2c16f972fc762bba2",
+      "file": "NT/DynamicalSystems/BasinCrisis/ShiftedBarrierFeedback.lean",
+      "note_lines": [
+        119
+      ]
+    },
+    "Witness/ShiftedCenterCosts.lean": {
+      "archive_sha256": "d3b593ab653ea245ce49d9ea651a8d09f2eb93243618ac9200a13ab3e18d6659",
+      "file": "NT/DynamicalSystems/BasinCrisis/ShiftedCenterCosts.lean",
+      "note_lines": [
+        28
+      ]
+    },
+    "Witness/ShiftedPhysicalParameterDerivative.lean": {
+      "archive_sha256": "6de13f38366eb6351e7c3829b826bfc542ccdbb0f3f129c78967fce7d46835a4",
+      "file": "NT/DynamicalSystems/BasinCrisis/ShiftedPhysicalParameterDerivative.lean",
+      "note_lines": [
+        137
+      ]
+    },
+    "Witness/SlidingBlockBound.lean": {
+      "archive_sha256": "4a990c726ff52a8fe6815b4754bd26b691b34e8761cca6b4af62b6cce47740a7",
+      "file": "NT/DynamicalSystems/BasinCrisis/SlidingBlockBound.lean",
+      "note_lines": [
+        28
+      ]
+    },
+    "Witness/SlowLogResponse.lean": {
+      "archive_sha256": "602820010a20b2319ee96e006fadd96d349516fb3203bce213e54b30f4fd021c",
+      "file": "NT/DynamicalSystems/BasinCrisis/SlowLogResponse.lean",
+      "note_lines": [
+        54
+      ]
+    },
+    "Witness/SlowLogStrip.lean": {
+      "archive_sha256": "658dbb476f4e2bf82514b6dc3a530f964132e361e9d3ba7cf08d1ef23363aa23",
+      "file": "NT/DynamicalSystems/BasinCrisis/SlowLogStrip.lean",
+      "note_lines": [
+        54
+      ]
+    },
+    "Witness/SlowProjectiveEstimates.lean": {
+      "archive_sha256": "ee274841909fe3d34f9c1a002b3cfbf6a1993e6191163b4642e51182b2afdd33",
+      "file": "NT/DynamicalSystems/BasinCrisis/SlowProjectiveEstimates.lean",
+      "note_lines": [
+        51
+      ]
+    },
+    "Witness/SlowProjectiveLine.lean": {
+      "archive_sha256": "7d264bc8c66be2767fe8aacd8a08bd40f14ac3ff182bbc11c2e905158027ceed",
+      "file": "NT/DynamicalSystems/BasinCrisis/SlowProjectiveLine.lean",
+      "note_lines": [
+        51
+      ]
+    },
+    "Witness/SlowProjectiveLinearization.lean": {
+      "archive_sha256": "1eb06ac133340b82eacbf3f2661fa80238859d3e939180183f6ec44c8a7017ea",
+      "file": "NT/DynamicalSystems/BasinCrisis/SlowProjectiveLinearization.lean",
+      "note_lines": [
+        51
+      ]
+    },
+    "Witness/SlowProjectiveRemainder.lean": {
+      "archive_sha256": "52598f94d2261ed768022eab27aade1fe70f6110494a35441a1710d8daa5982e",
+      "file": "NT/DynamicalSystems/BasinCrisis/SlowProjectiveRemainder.lean",
+      "note_lines": [
+        51
+      ]
+    },
+    "Witness/SlowScaleNewton.lean": {
+      "archive_sha256": "321713d11d490b32f8be4abc0be536018faeebb41ee23a57a2a23e1ce7a73838",
+      "file": "NT/DynamicalSystems/BasinCrisis/SlowScaleNewton.lean",
+      "note_lines": [
+        55
+      ]
+    },
+    "Witness/SmoothExpandingSheetRoot.lean": {
+      "archive_sha256": "fd9c5127b28c33962399ff45056bab1e5b1c6e1dea5600d660b2e5f25ef3470f",
+      "file": "NT/DynamicalSystems/BasinCrisis/SmoothExpandingSheetRoot.lean",
+      "note_lines": [
+        121
+      ]
+    },
+    "Witness/SmoothInvariantSheetCoordinates.lean": {
+      "archive_sha256": "bdd4c14b4cb6a69d100aec3c5a1350dbcef0904dbdb321bbaece538833c4c89a",
+      "file": "NT/DynamicalSystems/BasinCrisis/SmoothInvariantSheetCoordinates.lean",
+      "note_lines": [
+        121
+      ]
+    },
+    "Witness/SmoothSheetCurvatureOrbit.lean": {
+      "archive_sha256": "e4a2372369dcc4a9fffa836e80445760cfa9ecd9ca1ca19edb91249b5e24668a",
+      "file": "NT/DynamicalSystems/BasinCrisis/SmoothSheetCurvatureOrbit.lean"
+    },
+    "Witness/SmoothSheetSecondBudget.lean": {
+      "archive_sha256": "c0b20bb8de317c1b0e1ff39930d999cebec2dcc80b794382be5efa8d99c7e8e9",
+      "file": "NT/DynamicalSystems/BasinCrisis/SmoothSheetSecondBudget.lean",
+      "note_lines": [
+        121
+      ]
+    },
+    "Witness/SmoothSheetTransformOrbit.lean": {
+      "archive_sha256": "8714f1db63b775fba0796d1682a059e53426179e4d11d84c1552c63ebf711cda",
+      "file": "NT/DynamicalSystems/BasinCrisis/SmoothSheetTransformOrbit.lean"
+    },
+    "Witness/StableBasinTransport.lean": {
+      "archive_sha256": "3d6dd206191a137b9eaacfde90f38a0e893e84767c3d2d990f97c1ac557f5c07",
+      "file": "NT/DynamicalSystems/BasinCrisis/StableBasinTransport.lean",
+      "note_lines": [
+        27
+      ]
+    },
+    "Witness/StableGraphBasin.lean": {
+      "archive_sha256": "75360f121f2e0e39ec762f02cc965e0f4fe45aff60dca5833b719709bf6fc16f",
+      "file": "NT/DynamicalSystems/BasinCrisis/StableGraphBasin.lean",
+      "note_lines": [
+        30
+      ]
+    },
+    "Witness/StableGraphSliceVolume.lean": {
+      "archive_sha256": "6ce33ed7426ae64b7df1f7212e07ead23c5c97b44a5f4191458c0a3ca8df0643",
+      "file": "NT/DynamicalSystems/BasinCrisis/StableGraphSliceVolume.lean",
+      "note_lines": [
+        31
+      ]
+    },
+    "Witness/StableSecantIntersection.lean": {
+      "archive_sha256": "f849f9c39ac9b3c27dd30b4673a2f013e600a77f32282454194675cd1b84054e",
+      "file": "NT/DynamicalSystems/BasinCrisis/StableSecantIntersection.lean",
+      "note_lines": [
+        44
+      ]
+    },
+    "Witness/StoppedSecantComparison.lean": {
+      "archive_sha256": "c9b9347ea11147831b249a3c809c2c4f9867f20e6765909b17b38d5a43f00be3",
+      "file": "NT/DynamicalSystems/BasinCrisis/StoppedSecantComparison.lean",
+      "note_lines": [
+        31
+      ]
+    },
+    "Witness/StrictPrecriticalBasin.lean": {
+      "archive_sha256": "545d76067914162ab0b264aba26ee1d97e05d2efe68aa9f5f19122e591eec0a6",
+      "file": "NT/DynamicalSystems/BasinCrisis/StrictPrecriticalBasin.lean",
+      "note_lines": [
+        45
+      ]
+    },
+    "Witness/SubadditiveLowerLimit.lean": {
+      "archive_sha256": "2014fbfa2845f4874baff9f001f99b4a2c532fa43be7cbb3a1e74c0f370c53e5",
+      "file": "NT/DynamicalSystems/BasinCrisis/SubadditiveLowerLimit.lean"
+    },
+    "Witness/SubadditiveShortBlocks.lean": {
+      "archive_sha256": "5ab2b1e8c7a57d8808b10119584cf515ac75393c84c30083e430c44a9d2ebf13",
+      "file": "NT/DynamicalSystems/BasinCrisis/SubadditiveShortBlocks.lean"
+    },
+    "Witness/SupportedForwardLimit.lean": {
+      "archive_sha256": "760417f126c4c79b4837c510ca5965741ec562be3f75f7e2dd5a89463c7affb9",
+      "file": "NT/DynamicalSystems/BasinCrisis/SupportedForwardLimit.lean",
+      "note_lines": [
+        33
+      ]
+    },
+    "Witness/SupportedRecurrentExpansion.lean": {
+      "archive_sha256": "bdfd169fa2599d9b9a60d2e3bc826f1aca831c80ccd1aa383f70a215785f376e",
+      "file": "NT/DynamicalSystems/BasinCrisis/SupportedRecurrentExpansion.lean",
+      "note_lines": [
+        161
+      ]
+    },
+    "Witness/SupportedStableTransport.lean": {
+      "archive_sha256": "c3c568179d587b5f0e5111dbe81d1d5305622f9c64a1c42be58f6ca63266eea8",
+      "file": "NT/DynamicalSystems/BasinCrisis/SupportedStableTransport.lean",
+      "note_lines": [
+        39
+      ]
+    },
+    "Witness/TemperedPlaqueContraction.lean": {
+      "archive_sha256": "205db01f1894b2b6d9ed49febcae5d7ec7d6b4f157dfad603bd2513c43a92b76",
+      "file": "NT/DynamicalSystems/BasinCrisis/TemperedPlaqueContraction.lean",
+      "note_lines": [
+        28
+      ]
+    },
+    "Witness/ThirdOrderChartComparison.lean": {
+      "archive_sha256": "1c22526e69612b6b864fff6425a6fda3a8610d856903f392a272d170706a9934",
+      "file": "NT/DynamicalSystems/BasinCrisis/ThirdOrderChartComparison.lean",
+      "note_lines": [
+        147
+      ]
+    },
+    "Witness/TiltedPlaque.lean": {
+      "archive_sha256": "6df0840497c232561193502b55df3697d4e615bc9ae7e9904018d91b0f7e64f2",
+      "file": "NT/DynamicalSystems/BasinCrisis/TiltedPlaque.lean",
+      "note_lines": [
+        15
+      ]
+    },
+    "Witness/TransverseLengthControl.lean": {
+      "archive_sha256": "9aed90bf5bcd859a25e49694f757122e1fcb064bee20a4b4cfecafab6d9b7878",
+      "file": "NT/DynamicalSystems/BasinCrisis/TransverseLengthControl.lean",
+      "note_lines": [
+        31
+      ]
+    },
+    "Witness/TrapCore.lean": {
+      "archive_sha256": "b6cf98385b6fa2dbe7f5c663bfda59646d3d652a56e65de5bb9d649cccba3e80",
+      "file": "NT/DynamicalSystems/BasinCrisis/TrapCore.lean",
+      "note_lines": [
+        10
+      ]
+    },
+    "Witness/TwoSidedChartComparison.lean": {
+      "archive_sha256": "9c75b6eae444e88105c5de203c7a2050e54cdf9e4ad44aa9d897b6ee1acffcf7",
+      "file": "NT/DynamicalSystems/BasinCrisis/TwoSidedChartComparison.lean"
+    },
+    "Witness/UniformCoupledBlocks.lean": {
+      "archive_sha256": "44cd6d672d4d85791bbb49e0cfed3fbbd7b24bf2fe298140b50f042d2f8c4d66",
+      "file": "NT/DynamicalSystems/BasinCrisis/UniformCoupledBlocks.lean",
+      "note_lines": [
+        25
+      ]
+    },
+    "Witness/UniformQuarterEntry.lean": {
+      "archive_sha256": "f4806466b6891c4024255a41c163a1f63bf295297c3b81cbde7ab2cfecf5970b",
+      "file": "NT/DynamicalSystems/BasinCrisis/UniformQuarterEntry.lean",
+      "note_lines": [
+        35
+      ]
+    },
+    "Witness/UniformUnstableItinerary.lean": {
+      "archive_sha256": "3ddf7e2401dfa371077579c9930f867794bb210aab9471421ce4bf9c228fc4fd",
+      "file": "NT/DynamicalSystems/BasinCrisis/UniformUnstableItinerary.lean",
+      "note_lines": [
+        45
+      ]
+    },
+    "Witness/UnstableArcLiftMatch.lean": {
+      "archive_sha256": "a0e51d769f28a30ca8146a7decfec0d3bf3642d3f4148fb6d31a736955664850",
+      "file": "NT/DynamicalSystems/BasinCrisis/UnstableArcLiftMatch.lean",
+      "note_lines": [
+        45
+      ]
+    },
+    "Witness/UnstableArcProvenance.lean": {
+      "archive_sha256": "de63364808a51e6c3f7bf9a3b5fc90990878dae16cbc6565173a097ebcf9a174",
+      "file": "NT/DynamicalSystems/BasinCrisis/UnstableArcProvenance.lean",
+      "note_lines": [
+        42
+      ]
+    },
+    "Witness/UnstableErgodicPlaqueLaw.lean": {
+      "archive_sha256": "5c34b5c04939eba91f66a598e9aede04575994c03e6e55adfb522f9dfb737fad",
+      "file": "NT/DynamicalSystems/BasinCrisis/UnstableErgodicPlaqueLaw.lean",
+      "note_lines": [
+        42
+      ]
+    },
+    "Witness/UnstableGraphSeedPrefixes.lean": {
+      "archive_sha256": "a6fce64a594724b76fb46fb51f61736ffb6932b8eac8bbce8578bf324dc7c5e4",
+      "file": "NT/DynamicalSystems/BasinCrisis/UnstableGraphSeedPrefixes.lean",
+      "note_lines": [
+        40
+      ]
+    },
+    "Witness/UnstableInvariantPlaqueLaw.lean": {
+      "archive_sha256": "487e67d156dbf01b7d50cb6e66bbd3e00c9ab244f9efb7c15e6d3f51e2978e28",
+      "file": "NT/DynamicalSystems/BasinCrisis/UnstableInvariantPlaqueLaw.lean",
+      "note_lines": [
+        42
+      ]
+    },
+    "Witness/UnstablePhysicalBasin.lean": {
+      "archive_sha256": "e09441a5ad4125d46ecc1dbb745f326bb3a32afd5f0ca15c34aaf772718b2642",
+      "file": "NT/DynamicalSystems/BasinCrisis/UnstablePhysicalBasin.lean",
+      "note_lines": [
+        43,
+        44
+      ]
+    },
+    "Witness/UnstablePrefixInputLaw.lean": {
+      "archive_sha256": "941f1d4995723f8c25cf90468c6da0be2a93e8e3e0913308367fa5d1672149ad",
+      "file": "NT/DynamicalSystems/BasinCrisis/UnstablePrefixInputLaw.lean",
+      "note_lines": [
+        41
+      ]
+    },
+    "Witness/UnstablePrefixJointLimit.lean": {
+      "archive_sha256": "d990ebcb303a71f23c94aec8ba56ca092d46562ef1654152305d037a665c96ee",
+      "file": "NT/DynamicalSystems/BasinCrisis/UnstablePrefixJointLimit.lean",
+      "note_lines": [
+        42
+      ]
+    },
+    "Witness/UnstablePrefixSamples.lean": {
+      "archive_sha256": "ea59b54e4826ac2a16e97bd327f0c4bd58b40b49e14711f202007292f1ef7578",
+      "file": "NT/DynamicalSystems/BasinCrisis/UnstablePrefixSamples.lean",
+      "note_lines": [
+        41
+      ]
+    },
+    "Witness/WeakVaryingCharts.lean": {
+      "archive_sha256": "0b2e3b307e7f73fb35e4cf5e9b716d45ead91d0f49c9e6164aaa13e8b1682038",
+      "file": "NT/DynamicalSystems/BasinCrisis/WeakVaryingCharts.lean"
+    },
+    "Witness.lean": {
+      "archive_sha256": "5ad4881b45368cf5847b9aa9cadff1ba878a58629de3fe1ad4d0c7320628ba13",
+      "file": "NT/DynamicalSystems/BasinCrisis.lean"
+    }
+  }
+}

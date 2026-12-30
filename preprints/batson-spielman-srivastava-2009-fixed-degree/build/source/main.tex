@@ -1,0 +1,156 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\usepackage{longtable,booktabs,array,calc}
+\usepackage{graphicx,fvextra}
+\usepackage{xurl}
+\newsavebox{\ArchiveBox}
+\newcommand{\ArchiveFit}[1]{%
+  \sbox{\ArchiveBox}{$\displaystyle #1$}%
+  \ifdim\wd\ArchiveBox>\linewidth
+    \resizebox{0.98\linewidth}{!}{\usebox{\ArchiveBox}}%
+  \else\usebox{\ArchiveBox}\fi}
+\providecommand{\passthrough}[1]{#1}
+\makeatletter
+\providecommand*\pandocbounded[1]{#1}
+\makeatother
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\hypersetup{unicode=true,
+  pdftitle={Weighted clique sparsifiers below the fixed-degree Ramanujan ratio},
+  pdfauthor={Najam Tariq},
+  pdfsubject={Weighted subdivisions beat the proposed fixed-degree ratio.},
+  pdfkeywords={Graph algorithms, mathematics, Lean 4}}
+\title{Weighted clique sparsifiers below the fixed-degree Ramanujan ratio}
+\author{Najam Tariq}
+\date{December 4, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+The proposed fixed-degree lower bound for weighted sparsification fails at
+average degree 6000/2999. We subdivide every edge of a cubic expander and reduce
+the weights at the two ends of each path. A comparison of the path energy with
+the spectral gap of the base graph gives a uniform approximation factor below
+the predicted ratio, for connected simple graphs of arbitrarily large order.
+\end{abstract}
+
+\paragraph{Question.}
+Must every weighted clique sparsifier of a fixed average degree obey the proposed Ramanujan lower bound?
+
+\section{The fixed-degree claim}
+
+Batson, Spielman and Srivastava's \href{https://doi.org/10.1145/1536414.1536451}{STOC 2009 paper}
+asks whether the asymptotic lower bound from Eq.~(2) also holds for
+weighted graphs of ordinary average degree \(d\); see the
+\href{https://arxiv.org/pdf/0808.0163v3#page=17}{authors' text immediately before Proposition 4.2}.
+The bound is
+\[
+ K(d)=\frac{d+2\sqrt{d-1}}{d-2\sqrt{d-1}}.
+\]
+At fixed \(d>2\), the conjecture rules out a \(\kappa\)-approximation
+to the clique for arbitrarily large orders if \(\kappa<K(d)\).
+Here approximation means the two inequalities
+\(L_{K_N}\preceq L_H\preceq \kappa L_{K_N}\) for the combinatorial
+Laplacians. We construct a family at the exact ordinary average degree
+\(6000/2999\), with \(\kappa=35\,792\,000<K(6000/2999)\).
+
+\section{The cubic base tower}
+
+Start at the complete bipartite graph \(K_{3,3}\). For a zero-sum vector
+on its vertices the two side sums are \(a,-a\), so its adjacency
+quadratic form is \(-2a^2\). Thus it is bounded above by
+\(2\sqrt 2\) times the squared norm on zero-sum vectors.
+We use the degree-three case of
+\href{https://arxiv.org/pdf/1304.4132#page=8}{Marcus--Spielman--Srivastava, Theorem 5.3}:
+there is a signing of the edges for which every signed-adjacency
+eigenvalue is at most \(2\sqrt2\). This signing theorem is the
+published existence input. The spectral theorem gives the same
+upper bound on the signed quadratic form divided by the squared norm.
+
+For a signing \(s:E(G)\to\{+1,-1\}\), lift each vertex to two sheets.
+A positive edge joins equal sheets, a negative edge opposite sheets.
+Simplicity, cubic degree and the bipartition are preserved.
+For a function \(F\) on the lift, let \(u,v\) be half the sum and half
+the difference of its sheet values. Write \(A\) and \(A_s\) for the
+ordinary and signed adjacency matrices. The lift has adjacency form
+and squared norm
+\[
+  2\langle u,Au\rangle+2\langle v,A_sv\rangle,\qquad
+  2\bigl(\|u\|^2+\|v\|^2\bigr).
+\]
+A zero-sum \(F\) gives a zero-sum \(u\). The upper bound on the
+zero-sum space therefore passes to the lift. Its ordinary degree
+is three, so the Laplacian form on that space is at least
+\((3-2\sqrt2)\|F\|^2>(171/1000)\|F\|^2\) when \(F\ne0\).
+This also gives connectivity: a centered component indicator would
+have positive norm and zero energy. Induction gives a cubic
+bipartite base at every order \(6\cdot2^r\), with \(9\cdot2^r\) edges.
+
+\section{Weights and energy comparison}
+
+Replace each base edge by its own path of length \(1000\). The first
+and last weights are \(2/3\), and all other weights are \(1\).
+This makes a simple connected graph with \(N=8997\cdot2^r\) vertices
+and \(9000\cdot2^r\) edges. All weighted degrees are at most two,
+so the unscaled energy \(E(f)\) is at most \(4\|f\|^2\) for every \(f\).
+
+Let \(g\) be the restriction of \(f\) to the old vertices.
+Each path has total resistance \(1001\), and its interior vertex
+\(j\) is at resistance \(R_j=j+1/2\) from the first endpoint.
+Decompose \(f=l+h\) into the resistance-linear interpolation of
+\(g\) and a remainder zero at the old vertices.
+The energy cross term telescopes to zero, giving
+\[
+  E(f)=E_{\rm base}(g)/1001+E(h).
+\]
+By convexity of the square and the symmetry of the interior
+positions, \(\|l\|^2\le (2999/2)\|g\|^2\); each old vertex participates
+in three paths. If \(g\) has zero sum, its base gap implies
+\[
+  \|l\|^2\le 8\,780\,000\,E_{\rm base}(g)/1001.
+\]
+For the remainder, apply Cauchy--Schwarz separately on either side
+of \(j\), using its zero values at the endpoints. This gives
+\[
+ h_j^2\le \frac{R_j(1001-R_j)}{1001} E_{\rm path}(h).
+\]
+The sum of the coefficients over \(1\le j\le999\) is below \(168\,000\),
+so \(\|h\|^2\le168\,000 E(h)\).
+For positive \(P,Q\), pointwise weighted Cauchy--Schwarz gives
+\((l+h)^2\le(P+Q)(l^2/P+h^2/Q)\).
+Use \(P=8\,780\,000\), \(Q=168\,000\) to obtain
+\(\|f\|^2\le 8\,948\,000 E(f)\) whenever its old-vertex mean is zero.
+
+For a general \(f\), subtract the old-vertex mean in the lower
+estimate and the whole-graph mean in the upper estimate. Energy
+is translation invariant, and the whole-graph mean minimizes the
+squared norm after translation. The clique form is \(N\) times that
+minimum. Hence scaling all the path weights by \(8\,948\,000N\)
+gives the two required clique inequalities with
+\(\kappa=4\cdot8\,948\,000=35\,792\,000\).
+The ordinary average degree remains \(6000/2999\). At that degree
+\[
+ K(d)=\frac{(\sqrt{d-1}+1)^4}{(d-2)^2}
+    >4\cdot2999^2=35\,976\,004>\kappa .
+\]
+This is a strict defect at arbitrarily large orders.
+
+\paragraph{Formal scope.}
+The Lean proof is conditional. It assumes the cubic good-signing theorem of
+Marcus, Spielman and Srivastava. It verifies the tower, the weighted comparison and the fixed-degree
+negation.
+
+\paragraph{Source.} \href{https://doi.org/10.1145/1536414.1536451}{Batson, Spielman and Srivastava (2009)}.
+\href{../../reasoning_traces/weighted-subdivisions.pdf}{One-page proof summary.}
+
+\end{document}

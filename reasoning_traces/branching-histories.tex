@@ -1,0 +1,47 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\hypersetup{unicode=true,
+  pdftitle={Proof summary: Binary trees maximizing histories with simultaneous branching},
+  pdfsubject={One tree shape maximizes every slot count and uniquely maximizes the total.},
+  pdfkeywords={Combinatorics, mathematics, Lean 4}}
+\title{Preserving every occupied event slot}
+\author{}
+\date{Proof summary for manuscript 063}
+\begin{document}
+\maketitle
+
+A history assigns ordered event slots to internal vertices of a
+rooted binary tree. Ancestors must occur strictly after their
+descendants, and every prescribed slot must be used. Incomparable
+vertices may tie. The aim is to compare trees for each number of
+slots separately.
+
+\paragraph{Moving two subtrees.}
+Temporarily orient the branches. Encode two incomparable subtrees
+by prefix-closed sets $A,B$ of binary paths and replace them by
+$A\cup B,A\cap B$. Positions occurring once move to the union.
+At shared positions sort the two slots. When an edge forces the
+larger values to stay on the same side, orient the linked positions
+together. The resulting injection preserves the occupied slots,
+which is needed for surjectivity.
+
+Repeated comparisons favor the tree formed by expanding an initial
+segment of leaves of a perfect tree. It maximizes the count at each
+slot number. The strict comparison when there are no ties then
+yields uniqueness of the maximizing unordered shape for the total.
+
+\medskip
+\noindent\emph{Source.} \href{../preprints/dickey-rosenberg-2025-conjecture-14/paper.pdf}{Binary trees maximizing histories with simultaneous branching}.
+\end{document}

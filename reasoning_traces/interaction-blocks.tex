@@ -1,0 +1,49 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\hypersetup{unicode=true,
+  pdftitle={Proof summary: Equal interaction blocks can reverse May’s stability prediction},
+  pdfsubject={Equal blocks can make stability unlikely at matched connectance.},
+  pdfkeywords={Network science, mathematics, Lean 4}}
+\title{Rare instabilities in repeated blocks}
+\author{}
+\date{Proof summary for manuscript 034}
+\begin{document}
+\maketitle
+
+Compare the stability of $B-I$ at the same population, connectance
+and centered Gaussian interaction law. Put $\sigma=d^{-3/4}$ for
+the standard deviation. For the unstructured supports a determinant
+estimate controls instability in terms of
+\[
+ a^2=\frac{nd\sigma^2}{n-1}=\frac{n}{n-1}d^{-1/2},
+\]
+which tends to zero.
+
+\paragraph{A sufficient event inside one block.}
+In a block of size $d+1$, all $d(d+1)$ off-diagonal entries exceed
+$2\sigma$ with probability $p^{d(d+1)}$, where $p$ is a standard
+normal upper tail at two. On that event every row sum exceeds
+$2d\sigma>1$ for large $d$. The positive block has an eigenvalue
+above one, defeating the damping.
+
+\paragraph{Repeating the experiment.}
+Use $\lceil p^{-2d(d+1)}\rceil$ independent blocks. The chance that
+none has the sufficient event tends to zero. The entries were still
+sampled from the same centered law. It is the number of opportunities
+for an unstable block that changes the conclusion.
+
+\medskip
+\noindent\emph{Source.} \href{../preprints/may-1972-centered-equal-block-stability-reversal/paper.pdf}{Equal interaction blocks can reverse May’s stability prediction}.
+\end{document}

@@ -1,0 +1,17 @@
+{
+  "retrieved_date": "2026-12-04",
+  "index": "OpenAlex",
+  "index_record": "https://api.openalex.org/works/https://doi.org/10.1090/S0894-0347-99-00299-4?select=id,display_name,doi,cited_by_count,type,publication_date,biblio,primary_location",
+  "work_id": "W1664429083",
+  "cited_by_count": 615,
+  "doi": "10.1090/s0894-0347-99-00299-4",
+  "first_published": "1999-04-13",
+  "journal": "Journal of the American Mathematical Society",
+  "publication_type": "peer-reviewed original research article",
+  "version": "publishedVersion",
+  "volume": "12",
+  "issue": "4",
+  "pages": "1055–1090",
+  "conjecture": "Section 7, unlabeled number, explicitly headed Conjecture",
+  "printed_page": 1085
+}

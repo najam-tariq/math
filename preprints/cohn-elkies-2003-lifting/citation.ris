@@ -1,0 +1,9 @@
+TY  - UNPB
+AU  - Tariq, Najam
+TI  - A Fourier-tail correction in the Cohn–Elkies lifting problem
+PY  - 2026
+DA  - 2026/12/04
+AB  - The Fourier tail of a proposed spline contributes a linear term that removes an apparent contradiction in the lifting argument. We compute its coefficient, derive a necessary identity for the weighted slopes of a lift, and rule out a separate finite-difference construction. The slope identity does not exclude a lift of the spline itself. The general lifting problem remains undecided by these tests.
+KW  - Discrete geometry
+N1  - Manuscript 014 in najam-tariq/math
+ER  -

@@ -1,0 +1,98 @@
+{
+  "number": "053",
+  "declaration": "PermutationPolytope.permutation_polytope_conjecture_5_2_false",
+  "toolchain": "leanprover/lean4:v4.29.1",
+  "archive_build_sha256": "767c89c451c974db9a5df92713d2292946b97fef086ea00da82b7776880ce0b6",
+  "archive_statement_note_sha256": "f0b15ab33fb6fa33627e4d6a39cfdef8814c94ebce16bbc7c26d1fd718933dd2",
+  "archive_exit_code": 0,
+  "archive_markers": {
+    "sorry": 0,
+    "admit": 0,
+    "Admitted": 0,
+    "axiom_declarations": 0
+  },
+  "source_root": "../../../lean",
+  "current_receipt": "build-receipt.json",
+  "sources": {
+    "Witness/AffineDimension.lean": {
+      "archive_sha256": "6d49ba51a72878d7fb038f296c2117363f935a08c302009732ae92d4e5601e4e",
+      "file": "NT/RepresentationTheory/PermutationPolytopes/AffineDimension.lean"
+    },
+    "Witness/CharacterDual.lean": {
+      "archive_sha256": "b9077a07df96010065c754e24a2569ad5dac3721a7baa53bfab5770b58713b91",
+      "file": "NT/RepresentationTheory/PermutationPolytopes/CharacterDual.lean"
+    },
+    "Witness/CharacterRank.lean": {
+      "archive_sha256": "a65a63026a9b7b0905b0673427ffe22aa5d5521f99c2ca7c6edf66bc35071a4b",
+      "file": "NT/RepresentationTheory/PermutationPolytopes/CharacterRank.lean"
+    },
+    "Witness/Faithfulness.lean": {
+      "archive_sha256": "dde0899dcc66fc31de6498ed2b37bd0768978563382c355002c4e2613be5afa3",
+      "file": "NT/RepresentationTheory/PermutationPolytopes/Faithfulness.lean"
+    },
+    "Witness/LargeStatement.lean": {
+      "archive_sha256": "665a5adcea126f093f0f9ebe53fa5d1ac849c163776fd2c6323df666c0ccaf9d",
+      "file": "NT/RepresentationTheory/PermutationPolytopes/LargeStatement.lean"
+    },
+    "Witness/OrbitCharacters.lean": {
+      "archive_sha256": "7f8342eda17ab9a3813c7fad8deb5521f7d2b31bcd0ed1f0e6138c8a01c1f2a0",
+      "file": "NT/RepresentationTheory/PermutationPolytopes/OrbitCharacters.lean"
+    },
+    "Witness/OrbitCost.lean": {
+      "archive_sha256": "bf127320e8217a526852d90485dd7d8b4905e3081eb6582b3a2c2b7448fb1ba8",
+      "file": "NT/RepresentationTheory/PermutationPolytopes/OrbitCost.lean"
+    },
+    "Witness/OrbitFamilies.lean": {
+      "archive_sha256": "19066be6a5b27e054d1b3b41b926a6bba72c0779b035a4b0ea4d14ff924e4e58",
+      "file": "NT/RepresentationTheory/PermutationPolytopes/OrbitFamilies.lean"
+    },
+    "Witness/PermutationOperators.lean": {
+      "archive_sha256": "9b05953fa9717ff47fc164900f29be81099c6563fddad71ac24f8b77b8f1b32b",
+      "file": "NT/RepresentationTheory/PermutationPolytopes/PermutationOperators.lean"
+    },
+    "Witness/PrimeBlockAction.lean": {
+      "archive_sha256": "064d4797408206cde19944ca3b27461835527390544c64341f9c98583bcc36f6",
+      "file": "NT/RepresentationTheory/PermutationPolytopes/PrimeBlockAction.lean"
+    },
+    "Witness/PrimeBlockSupport.lean": {
+      "archive_sha256": "2e8562280c770a00ff4f8cc884c7e60694006016ab73dbabd4b96826a63cefdf",
+      "file": "NT/RepresentationTheory/PermutationPolytopes/PrimeBlockSupport.lean"
+    },
+    "Witness/PrimeRatio.lean": {
+      "archive_sha256": "398554568064572aac00d067e6fbab08f1d097e7b350370b20d712136b7b5181",
+      "file": "NT/RepresentationTheory/PermutationPolytopes/PrimeRatio.lean"
+    },
+    "Witness/PrimeSupportCount.lean": {
+      "archive_sha256": "84bdf97386e64caf5013546255fe959b401ddb3099f88cabcca56b5440cd4d5e",
+      "file": "NT/RepresentationTheory/PermutationPolytopes/PrimeSupportCount.lean"
+    },
+    "Witness/ProductCharacters.lean": {
+      "archive_sha256": "7b9c882838d0a4580f29ad9a41e204a2405c2b31d5c6b37aedf25c26c9e22a06",
+      "file": "NT/RepresentationTheory/PermutationPolytopes/ProductCharacters.lean"
+    },
+    "Witness/SmallAction.lean": {
+      "archive_sha256": "45f55786515982ed5a4b2129bcfd81d136d619853d1da63a04a1f58b97e7c78f",
+      "file": "NT/RepresentationTheory/PermutationPolytopes/SmallAction.lean"
+    },
+    "Witness/SmallStatement.lean": {
+      "archive_sha256": "37f75216561048870d87f058ab64a436f8faba0f97d13f9dca7a1dfd861af959",
+      "file": "NT/RepresentationTheory/PermutationPolytopes/SmallStatement.lean"
+    },
+    "Witness/SmallSupport.lean": {
+      "archive_sha256": "2cc8591033691f78a17861b6b4d6338965b463dfe58bed53972ef9ce012a2fb3",
+      "file": "NT/RepresentationTheory/PermutationPolytopes/SmallSupport.lean"
+    },
+    "Witness/StableRelations.lean": {
+      "archive_sha256": "92fcfc53bdb47d5cd134b358ae7258cca461f32d284745ff189b1534acce7060",
+      "file": "NT/RepresentationTheory/PermutationPolytopes/StableRelations.lean"
+    },
+    "Witness/Statement.lean": {
+      "archive_sha256": "641621fa5af59a20fe0f8f38ace70c37f620c371ea3edb9b5dbe69d2f18906f3",
+      "file": "NT/RepresentationTheory/PermutationPolytopes/Statement.lean"
+    },
+    "Witness.lean": {
+      "archive_sha256": "36879b8d0091852efeda693efb5f73e6f81aa7f981cd7fd716c2fbf9e6191436",
+      "file": "NT/RepresentationTheory/PermutationPolytopes.lean"
+    }
+  }
+}

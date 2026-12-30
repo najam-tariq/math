@@ -1,0 +1,14 @@
+{
+  "challenge_module": "ComparatorChallenges.DiagonalPotentials",
+  "solution_module": "NT.MathematicalPhysics.DiagonalPotentials.Statement",
+  "theorem_names": [
+    "KontsevichPotential.diagonalPotentialConjecture_false"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

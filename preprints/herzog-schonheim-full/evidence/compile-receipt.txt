@@ -1,0 +1,5 @@
+Directory: ${WORKSPACE}/artifacts/rh-coset-review
+Command: ../../herzog-schonheim/mathlib-env.sh "$HOME/.elan/bin/lean" PartitionSum.lean
+Exit code: 0
+PartitionSum.lean: {'sorry': 0, 'admit': 0, 'Admitted': 0, 'axiom': 0}
+Scope: partition sum and norm bound. The subgroup-projection and group application are paper arguments.

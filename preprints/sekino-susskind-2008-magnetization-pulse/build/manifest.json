@@ -1,0 +1,56 @@
+{
+  "number": "050",
+  "title": "Erasing two computational basis states does not certify quantum erasure",
+  "source": "source/main.tex",
+  "pdf": "../paper.pdf",
+  "source_sha256": "94070bad28edd4a13b1a455866f53cef6fddbe3f589a28c3d5e1b660dd332571",
+  "pdf_sha256": "e6235589bf58a7fb0a4aaaf378f02be07372c157336a00349cfbf9a02444f099",
+  "compiler": "Tectonic 0.17.0",
+  "source_reference": "https://doi.org/10.1088/1126-6708/2008/10/065",
+  "locator": "Obstruction to the indicated inference",
+  "evidence": [
+    {
+      "file": "scope-record.json",
+      "sha256": "d6529c4cdb1d69e29be136a78cd1fcb941366fd0fd5011a929f1d907c85f9e4e",
+      "description": "Original scope qualification",
+      "archive_digest": "bb13bb59bbe9e1dcfc1e824938f4ffcf081e1746d5c19192484ebd221abe5784"
+    }
+  ],
+  "pages": 1,
+  "proof_summary": {
+    "source": "../../../reasoning_traces/basis-labels.tex",
+    "source_sha256": "0c33ed8691c8e9bfad21af336c51f11d62be6d376179f6800a4c6439361e8326",
+    "pdf": "../../../reasoning_traces/basis-labels.pdf",
+    "pdf_sha256": "50186c74a8a44c8e3e3515cf9030c7839b15967375f3927a85a7ecc0a84e53fa",
+    "research_record": "../evidence/scope-record.json",
+    "declaration": "MagnetizationPulse.two_label_test_does_not_certify_quantum_input"
+  },
+  "proof_sources": {
+    "file": "proof-sources.json",
+    "sha256": "597b0aa574cb314c9b520f048be0a90918be864ebb357beb0ffde7d39dbddd15",
+    "count": 5
+  },
+  "authors": [
+    "Najam Tariq"
+  ],
+  "subject": "Quantum information",
+  "abstract": "Can a quantum channel erase a classical bit encoded in the computational basis while transmitting another bit perfectly? Averaging the identity and a bit flip sends both computational basis projections to the same state but fixes two orthogonal phase projections. This two-dimensional example isolates the limitation of a two-label erasure test in arguments about quantum scrambling.",
+  "question": "Can identical outputs on the computational basis certify erasure of every qubit state?",
+  "outcome": "Equal outputs on two basis states do not certify erasure.",
+  "result_type": "Obstruction",
+  "source_name": "Sekino and Susskind (2008), local perturbations",
+  "citations": {
+    "citation.bib": "ceacbb6412effa395061aa50c38e71bff98b816b48b781627ef490c739175f7c",
+    "citation.ris": "0f3c66990b46f64bbec3204542e81feed09cbb60320dded3369f60b833534a22"
+  },
+  "proof_date": "2026-12-09",
+  "date_record": {
+    "date": "2026-12-09",
+    "basis": "first explicit counterexample",
+    "source": "../../../lean/NT/QuantumInformation/Magnetization/TwoPulseScope.lean",
+    "note": "The qubit channel counterexample, rather than the earlier two-pulse discussion. The time is from the original local file metadata. The linked file provides the argument or numerical evidence.",
+    "record_timestamp": "2026-12-09T03:47:09-08:00",
+    "scope": "Historical record of the argument, not a publication date or an independent timestamp certification."
+  },
+  "coverage": "full-result"
+}

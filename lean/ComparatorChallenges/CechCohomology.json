@@ -1,0 +1,14 @@
+{
+  "challenge_module": "ComparatorChallenges.CechCohomology",
+  "solution_module": "NT.AlgebraicGeometry.CechCohomology.SerreGlobal",
+  "theorem_names": [
+    "SerreFAC.contreexemple_FAC_29"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

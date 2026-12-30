@@ -1,0 +1,51 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\hypersetup{unicode=true,
+  pdftitle={Proof summary: Local vanishing without global Čech comparison in Serre’s FAC},
+  pdfsubject={Local vanishing can miss a global class in degree three.},
+  pdfkeywords={Algebraic geometry, mathematics, Lean 4}}
+\title{Why local refinements do not suffice}
+\author{}
+\date{Proof summary for manuscript 029}
+\begin{document}
+\maketitle
+
+The distinction is between eliminating a class on each fixed
+intersection and eliminating all its contributions in one global
+refinement. Index the building blocks of a Hausdorff space by unordered
+pairs from an uncountable set. A block contributes a degree-three
+coordinate when both of its endpoint neighborhoods retain it.
+
+\paragraph{What a refinement can remove.}
+On the cofinal covers a refinement either keeps a coordinate with its
+orientation or drops it. For any fixed original intersection the
+allowed exclusions kill the relevant positive-degree classes in the
+limit. The original cover itself has zero third cohomology.
+
+\paragraph{A class that survives.}
+Start with coefficient one in every pair block. Each endpoint can
+exclude only finitely many partners. Choose countably many distinct
+endpoints and then an endpoint outside them and all their exclusion
+lists. It cannot exclude all of the chosen endpoints in return.
+At least one pair survives every refinement. Thus a nonzero global
+\v{C}ech class remains, despite the asserted local vanishing.
+
+\paragraph{Formal scope.}
+The Lean proof is conditional. It assumes the sheaf, annulus, order and
+direct-limit comparison results.
+
+\medskip
+\noindent\emph{Source.} \href{../preprints/serre-1955-fac-cech-b-prime/paper.pdf}{Local vanishing without global Čech comparison in Serre’s FAC}.
+\end{document}

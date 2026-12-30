@@ -1,0 +1,64 @@
+{
+  "number": "018",
+  "declaration": "FGProduct.not_Fock_Goncharov_7_14",
+  "toolchain": "leanprover/lean4:v4.29.1",
+  "archive_build_sha256": "7649ff83a0614390d0d6ced937081f94266d7fcfd1e19a78f9fd3970b7ed3c21",
+  "archive_statement_note_sha256": "38412b9d5cc41d5eb0d5ea610b7538978771cda84f0be5b42cbbafa71a178721",
+  "archive_exit_code": 0,
+  "archive_markers": {
+    "sorry": 0,
+    "admit": 0,
+    "Admitted": 0,
+    "axiom_declarations": 0
+  },
+  "source_root": "../../../lean",
+  "current_receipt": "build-receipt.json",
+  "sources": {
+    "Witness/GIT.lean": {
+      "archive_sha256": "0b79a758dff00e54c72531605f8897070ca816fc87cbeb34f16ae6c0136cfeb6",
+      "file": "NT/GeometryAndTopology/Quasifuchsian/GIT.lean",
+      "note_lines": [
+        10
+      ]
+    },
+    "Witness/Homology.lean": {
+      "archive_sha256": "fdddda8f4a7cc6c36056e83eb4aa8ace162a97b103bb902540ff4216a9b9b274",
+      "file": "NT/GeometryAndTopology/Quasifuchsian/Homology.lean",
+      "note_lines": [
+        9
+      ]
+    },
+    "Witness/Lifting.lean": {
+      "archive_sha256": "14aca651240a95351a58e7b5866baa5d153f21c12ca4177a3b90dba54a96ac43",
+      "file": "NT/GeometryAndTopology/Quasifuchsian/Lifting.lean",
+      "note_lines": [
+        7
+      ]
+    },
+    "Witness/Product.lean": {
+      "archive_sha256": "a65a32012ed74a5d03904f2dc9c5ed7003436ef135bf6701a760448b4902f358",
+      "file": "NT/GeometryAndTopology/Quasifuchsian/Product.lean",
+      "note_lines": [
+        8
+      ]
+    },
+    "Witness/Retraction.lean": {
+      "archive_sha256": "bce48ba41f54e0d93672b82e19b9833b262d6a93d859fbea0cc7447c87f2814b",
+      "file": "NT/GeometryAndTopology/Quasifuchsian/Retraction.lean",
+      "note_lines": [
+        8
+      ]
+    },
+    "Witness/Surface.lean": {
+      "archive_sha256": "56e3e6ba75bb50752d967340888f4b934f70d747457c9f530da3ab1f32c2fe48",
+      "file": "NT/GeometryAndTopology/Quasifuchsian/Surface.lean",
+      "note_lines": [
+        7
+      ]
+    },
+    "Witness.lean": {
+      "archive_sha256": "62883bcb5c161c48b238771907f9008c961c7dd756737f790894d85b34923e83",
+      "file": "NT/GeometryAndTopology/Quasifuchsian.lean"
+    }
+  }
+}

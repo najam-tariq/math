@@ -1,0 +1,77 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\newtheorem{theorem}{Theorem}
+\hypersetup{unicode=true,
+  pdftitle={A degree-four counterexample to equality for minimum maximal matchings},
+  pdfauthor={Najam Tariq},
+  pdfsubject={A maximal matching has ten edges where equality would require eleven.},
+  pdfkeywords={Graph theory, mathematics, Lean 4}}
+\title{A degree-four counterexample to equality for minimum maximal matchings}
+\author{Najam Tariq}
+\date{December 3, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We give a connected four-regular graph on 24 vertices that contains the proposed
+spanning pattern for equality but admits a maximal matching of size ten instead
+of eleven. Three modified complete bipartite blocks provide the graph. The four
+vertices left unmatched are independent, which certifies maximality. This
+example concerns the equality clause, for which an earlier cubic counterexample
+is also known.
+\end{abstract}
+
+\paragraph{Question.}
+Does the proposed spanning pattern force equality in the bound for the smallest maximal matching?
+
+\begin{theorem}
+A connected simple \(4\)-regular graph on \(24\) vertices has a spanning
+union of three copies of \(K_{4,4}\) with one edge deleted from each, but
+it has a maximal matching of size \(10<11\). Thus that spanning
+condition does not imply equality in the conjectured bound.
+\end{theorem}
+
+\begin{proof}
+In each block \(i\in\{1,2,3\}\), label the two parts \(A_{i,j}\)
+and \(B_{i,j}\) for \(0\le j\le3\). Delete \(A_{i,0}B_{i,0}\)
+and add \(B_{i,0}A_{i+1,0}\), with block indices read cyclically.
+The three deleted-edge blocks remain connected, and the three added
+edges connect them and restore degree four. Omitting the added edges
+exhibits the required spanning subgraph.
+
+Use the six edges \(A_{i,j}B_{i,j}\) with \(j\in\{2,3\}\) and also
+\[
+ B_{1,0}A_{2,0},\qquad A_{1,0}B_{1,1},\qquad
+ A_{2,1}B_{2,0},\qquad A_{3,1}B_{3,1}.
+\]
+These are disjoint edges. The unmatched vertices are \(A_{1,1}\),
+\(B_{2,1}\), \(A_{3,0}\), and \(B_{3,0}\). The only pair in the same
+block is the deleted pair in block three. The two marked unmatched
+vertices have their across-block neighbors matched, and the other two
+unmatched vertices have no across-block neighbors. The unmatched set
+is independent, so the matching is maximal. The conjectured equality
+value is \((7\cdot24)/16+1/2=11\), but the minimum is at most \(10\).
+\end{proof}
+
+\paragraph{Prior art.}
+\href{https://arxiv.org/html/2008.01863v3\#S1}{Cames van Batenburg}
+had already refuted this equality implication for cubic graphs. The
+degree-four example is a separate witness to the same failure.
+
+\paragraph{Related result.} See \href{../baste-et-al-2019-minimum-maximal-matching/paper.pdf}{the companion example} for the numerical bound.
+
+\paragraph{Source.} \href{https://arxiv.org/pdf/1905.12241v1\#page=2}{Baste, Fürst, Henning, Mohr and Rautenbach (2019), Conjecture 1}.
+\href{../../reasoning_traces/matching-equality.pdf}{One-page proof summary.}
+
+\end{document}

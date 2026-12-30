@@ -1,0 +1,14 @@
+{
+  "challenge_module": "ComparatorChallenges.LocalRanks",
+  "solution_module": "NT.QuantumInformation.LocalRanks.Statement",
+  "theorem_names": [
+    "SeparableVolume.complete_result"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

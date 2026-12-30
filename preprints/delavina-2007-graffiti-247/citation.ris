@@ -1,0 +1,9 @@
+TY  - UNPB
+AU  - Tariq, Najam
+TI  - Total domination and path covers: a counterexample to Graffiti.pc 247
+PY  - 2026
+DA  - 2026/12/03
+AB  - A connected regular graph can have total domination number less than twice its path-cover number. We join four almost complete graphs to a common hub, obtaining an eight-regular graph on 37 vertices. Direct domination estimates give total domination number five, while removing the hub and joining Hamiltonian paths gives path-cover number three. The argument extends to a family with a variable number of blocks.
+KW  - Graph theory
+N1  - Manuscript 054 in najam-tariq/math
+ER  -

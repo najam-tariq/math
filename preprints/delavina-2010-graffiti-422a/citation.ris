@@ -1,0 +1,9 @@
+TY  - UNPB
+AU  - Tariq, Najam
+TI  - Independent domination and maximum degree: Graffiti.pc 422a
+PY  - 2026
+DA  - 2026/12/03
+AB  - We give a connected 32-vertex graph whose maximum-degree vertices form an independent set. Deleting them leaves three cliques, yet the original graph needs four vertices in every independent dominating set. The added vertices encode binary triples. Each choice of one vertex per clique leaves a matching triple undominated, which accounts for the gap in the proposed bound.
+KW  - Graph theory
+N1  - Manuscript 055 in najam-tariq/math
+ER  -

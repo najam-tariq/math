@@ -1,0 +1,14 @@
+{
+  "challenge_module": "ComparatorChallenges.FixedDegree",
+  "solution_module": "NT.GraphAlgorithms.FixedDegree.Tower",
+  "theorem_names": [
+    "FixedDegree.fixed_degree_false"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

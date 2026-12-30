@@ -1,0 +1,161 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\usepackage{longtable,booktabs,array,calc}
+\usepackage{graphicx,fvextra}
+\usepackage{xurl}
+\newsavebox{\ArchiveBox}
+\newcommand{\ArchiveFit}[1]{%
+  \sbox{\ArchiveBox}{$\displaystyle #1$}%
+  \ifdim\wd\ArchiveBox>\linewidth
+    \resizebox{0.98\linewidth}{!}{\usebox{\ArchiveBox}}%
+  \else\usebox{\ArchiveBox}\fi}
+\providecommand{\passthrough}[1]{#1}
+\makeatletter
+\providecommand*\pandocbounded[1]{#1}
+\makeatother
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\hypersetup{unicode=true,
+  pdftitle={Four equal end restrictions from distinct Kleinian local systems},
+  pdfauthor={Najam Tariq},
+  pdfsubject={Distinct global classes can agree on all four ends.},
+  pdfkeywords={Geometry and topology, mathematics, Lean 4}}
+\title{Four equal end restrictions from distinct Kleinian local systems}
+\author{Najam Tariq}
+\date{December 5, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Two distinct product-group representations of a marked four-page book can have
+the same restriction on every end. We fix a convex-cocompact first projection
+and vary the relative conjugation of nonadjacent pages in the second projection.
+No single end sees both changes. The resulting classes remain in the principal
+deformation interior and disprove the proposed injectivity.
+\end{abstract}
+
+\paragraph{Question.}
+Do the marked restrictions to all the ends determine a Kleinian local system in the principal deformation interior?
+
+\section{The conjecture and the four marked ends}
+
+In \href{https://www.numdam.org/article/PMIHES_2006__103__1_0.pdf#page=108}{Fock--Goncharov,
+Conjecture 7.3, Eq.~(7.17)}, the end restrictions should be
+injective from the principal discrete-faithful deformation
+interior \(\mathcal K\) to the product of the positive-component
+discrete-faithful interiors \(\mathcal Q\). The group may be any
+split semisimple group over \(\mathbb Q\) with trivial center.
+Discrete faithfulness is in \(G(\mathbb C)\) itself. We take
+\(G=PGL_2\times PGL_2\), for which the principal rank-one map is diagonal.
+
+Use four identical genus-two pages with one hole, joined by primitive
+longitudes to a solid torus in cyclic order. The spine identifies the
+four boundary circles. Writing \(c\) for the binding, the book group is
+\[
+\Pi=\langle a_j,b_j,u_j,v_j,c\mid
+   [a_j,b_j][u_j,v_j]=c,\quad j=1,2,3,4\rangle .
+\]
+Each marked end, of genus four, uses its adjacent pair of pages:
+\(12,23,34,41\). Each inclusion is injective: a retraction sends
+both omitted pages to the first retained page, using the identical
+generator names and fixing the binding.
+
+The equal-page convex-cocompact construction of
+\href{https://arxiv.org/pdf/math/9810124#page=13}{Canary--Minsky--Taylor,
+\S4--4.1} supplies a marked rank-one holonomy \(h\).
+Use the same metric with sufficiently short geodesic boundary
+on every page. The four copies meet around the binding at right angles.
+Their marked tuples are conjugates of a single Fuchsian tuple by
+rotations about the common oriented axis, allowing translation along
+the axis to adjust origins. These conjugators have paths to the
+identity in the centralizer of the binding. The group is torsion-free
+and non-elementary and the quotient is convex-cocompact.
+See also the \href{https://dongryulkim.github.io/doc/papers/KimMinskyOh_hdim.pdf#page=19}{equal-page book construction
+of Kim--Minsky--Oh}. Each incompressible end restriction is ordinary
+quasifuchsian and has a path to a Fuchsian point in the ordinary open
+quasifuchsian locus. In this book one can also obtain the path
+by straightening the angle between the adjacent pages to \(\pi\),
+using the short-binding construction with a uniform lower bound
+on the angle. The marked Fuchsian point is positive for the oriented end.
+
+\section{Two second projections}
+
+Use determinant-one matrices
+\[
+ A=\begin{pmatrix}2&0\\0&1/2\end{pmatrix},\qquad
+ D=\begin{pmatrix}2&1\\1&1\end{pmatrix},\qquad
+ P_s=\begin{pmatrix}1&s\\1&1+s\end{pmatrix}.
+\]
+In \(PSL_2(\mathbb C)\), let \(\psi_s\) give page 1 the tuple
+\((A,D,D,A)\), page 3 its conjugate by \(P_s\), and pages 2 and 4
+the identity tuple. The binding is the identity because
+\([A,D][D,A]=1\). Define \(H_s=(h,\psi_s)\).
+Every adjacent pair contains exactly one of the two active pages.
+On an end containing page 1 the second projection is independent
+of \(s\). On an end containing page 3 the change from \(s=1\) to
+\(s=2\) is conjugation by \(P_2P_1^{-1}\) on the entire end; the
+other page and the binding are trivial in this projection.
+Thus the four marked restrictions of \(H_1,H_2\) agree.
+
+For distinction, the second projection of the interior word
+\(a_1a_3\) has determinant-one trace
+\[
+ \operatorname{tr}(A P_s A P_s^{-1})=(17+9s)/4 .
+\]
+The traces \(13/2\) and \(35/4\) have different squares.
+Squared trace is invariant under conjugation and under the central
+sign of the determinant-one lift. These are distinct marked local
+systems in the product.
+
+\section{The two deformation interiors}
+
+Contract the binding-axis conjugators of \(h\) to the identity.
+The second projection then has the same tuple on all four pages.
+Move its four generator images to the identity together. The common
+boundary relation is preserved at every time. Similarly deform the
+identity representation to \(\psi_s\), moving \(A,D\) from the identity
+to their displayed values and keeping the reciprocal commutator
+pattern. The required paths in \(PSL_2(\mathbb C)\) follow from
+factorization into elementary unipotent matrices.
+
+Hold the first projection at \(h\). By the openness of convex
+cocompactness, any second projection paired with this first projection
+is in the interior of the product discrete-faithful locus. Indeed,
+faithfulness follows from the first projection, and the range has
+discrete topology because its first projection embeds it continuously
+and injectively into a discrete group. The same reasoning holds on
+each end with the first projection held at the ordinary quasifuchsian
+restriction. First join the positive Fuchsian pair diagonally to the
+pair of ordinary quasifuchsian restrictions. Then restrict the
+second-factor deformation, keeping the first projection fixed.
+
+For clarity, the paths give actual interior membership in the
+components, not just a connection in the discrete-faithful locus.
+The marked representation spaces are locally path connected by
+\href{https://doi.org/10.1007/3-540-33099-2}{semialgebraic triangulation}:
+lift the finite tuples to \(SL_2(\mathbb C)\), where the relations
+are polynomial up to finitely many sign choices, and pass through
+the open finite quotient. A path component of the open
+discrete-faithful locus is open. Its image under the open conjugation
+quotient map is open and connected and lies in the required component.
+This proves membership in \(\mathcal K\) and in each \(\mathcal Q\).
+
+\paragraph{Formal scope.}
+The Lean proof is conditional. It assumes the book geometry, rank-one end
+paths and local path connectedness. It checks the presentation, marked restrictions, projective separator and
+passage to the two interiors.
+
+\paragraph{Source.} \href{https://www.numdam.org/article/PMIHES_2006__103__1_0.pdf\#page=108}{Fock and Goncharov (2006), Conjecture 7.3}.
+\href{../../reasoning_traces/end-restriction.pdf}{One-page proof summary.}
+
+\end{document}

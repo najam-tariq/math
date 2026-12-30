@@ -1,0 +1,14 @@
+{
+  "challenge_module": "ComparatorChallenges.LiftingGap",
+  "solution_module": "NT.DiscreteGeometry.LiftingGap.Main",
+  "theorem_names": [
+    "CohnElkies.documented_lifting_obstruction"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

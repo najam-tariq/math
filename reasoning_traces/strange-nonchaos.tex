@@ -1,0 +1,47 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\hypersetup{unicode=true,
+  pdftitle={Proof summary: Strange nonchaotic attractors in weakly mixing autonomous flows},
+  pdfsubject={Strange nonchaos occurs on a positive-measure parameter set.},
+  pdfkeywords={Dynamical systems, mathematics, Lean 4}}
+\title{Contraction without a regular invariant surface}
+\author{}
+\date{Proof summary for manuscript 044}
+\begin{document}
+\maketitle
+
+For the projective return map the matrix cocycle has positive top
+exponent on a positive-measure set of twist parameters. This does
+not give a positive exponent in the projective direction. Expansion
+of a representative vector contracts the angle to its line.
+
+\paragraph{Geometry versus typical behavior.}
+Minimality keeps the topological support large even where typical
+projective trajectories contract. A fixed scalar response forces
+the common compact limit to have no locally Lipschitz graph patch
+and no countable cover by regular $C^1$ pieces. The estimates concern
+the whole support, not just one exceptional orbit.
+
+\paragraph{Passing to a flow.}
+A second rotation and a variable return time realize the return
+dynamics in a smooth autonomous family. The return time is chosen
+so that the physical flow has no nonconstant square-integrable
+eigenfunctions. Its largest Lyapunov exponent is zero for almost
+every initial point. The parameter conclusion is positive
+four-dimensional measure in the constructed family.
+
+\medskip
+\noindent\emph{Source.} \href{../preprints/grebogi-ott-pelikan-yorke-1984-autonomous-weakly-mixing-attractor/paper.pdf}{Strange nonchaotic attractors in weakly mixing autonomous flows}.
+\end{document}

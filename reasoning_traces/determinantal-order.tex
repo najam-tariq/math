@@ -1,0 +1,49 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\hypersetup{unicode=true,
+  pdftitle={Proof summary: Determinantal order does not imply Loewner order},
+  pdfsubject={Determinantal comparison need not imply Loewner order.},
+  pdfkeywords={Polynomial theory, mathematics, Lean 4}}
+\title{A sign change invisible to a determinant law}
+\author{}
+\date{Proof summary for manuscript 011}
+\begin{document}
+\maketitle
+
+Consider the positive definite matrices
+\[
+ A=\begin{pmatrix}2&1\\1&2\end{pmatrix},\qquad
+ B=\begin{pmatrix}3&-2\\-2&3\end{pmatrix}.
+\]
+At the vector $(1,1)^T$ the quadratic form of $B-A$ equals $-4$.
+Thus $A$ is not below $B$ in Loewner order.
+
+\paragraph{A second representative.}
+For a diagonal variable matrix $Z$, the polynomial
+$\det(I+BZ)$ is unchanged by conjugating $B$ by $D=\operatorname{diag}(1,-1)$.
+But $DBD=A+J$, where $J$ is the all-ones matrix. This representative
+differs from $A$ by a positive rank-one matrix.
+
+\paragraph{Why one step suffices.}
+For both variables in the upper half-plane, $Z^{-1}$ has negative
+definite imaginary part. Adding $A+\lambda J$ preserves strict negativity
+when $\operatorname{Im}\lambda\leq0$. The resulting nonvanishing test
+gives the required proper position of the determinant polynomials.
+Normalizing at $(1,1)$ gives distinct laws in the claimed order, even
+though the original matrices fail the comparison.
+
+\medskip
+\noindent\emph{Source.} \href{../preprints/bbl-2009-loewner/paper.pdf}{Determinantal order does not imply Loewner order}.
+\end{document}

@@ -1,0 +1,14 @@
+{
+  "challenge_module": "ComparatorChallenges.RankTwoEntropy",
+  "solution_module": "NT.Geometry.RankTwoEntropy.Entropy",
+  "theorem_names": [
+    "GromovEntropy.gromov_1983_rank_two_false"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

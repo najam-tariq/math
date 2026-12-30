@@ -1,0 +1,21 @@
+{
+  "execution_cwd": "${MATHLIB_CACHE}",
+  "command": "lake env lean archive/main-research/20261204-fisk-bezout/FiskBezout.lean",
+  "exit_code": 0,
+  "checked_date": "2026-12-04",
+  "lean": "4.29.1 (f72c35b3f637c8c6571d353742168ab66cc22c00)",
+  "mathlib_commit": "5e932f97dd25535344f80f9dd8da3aab83df0fe6",
+  "theorem": "FiskBezout.fisk_question_210_counterexample",
+  "axiom_closure": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "file_markers": {
+    "sorry": 0,
+    "admit": 0,
+    "Admitted": 0,
+    "added_axiom": 0
+  },
+  "scope": "Numerical witness chosen by hand; kernel verifies nonvanishing of its two inputs in the upper half-plane, their coefficient list, the full Bezout identity, and the exhibited right-half-plane zero. Source identity and priority are documented separately."
+}

@@ -1,0 +1,50 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\hypersetup{unicode=true,
+  pdftitle={Proof summary: A nonanalytic giant-component fraction above the percolation threshold},
+  pdfsubject={The centered second difference quotient at one diverges despite survival at 3/4.},
+  pdfkeywords={Random graphs, mathematics, Lean 4}}
+\title{An accumulation of nearly critical types}
+\author{}
+\date{Proof summary for manuscript 013}
+\begin{document}
+\maketitle
+
+Give type $i$ mass $w_i=2^{-i-1}$. A strongly supercritical type zero
+keeps the survival probability positive already at parameter $3/4$.
+Each other type has diagonal kernel value $1/w_i$ and interacts with
+type zero through a small positive coupling $b_i=2^{-4i-8}$. This
+connects the types while placing their uncoupled transitions at one.
+
+\paragraph{How the curvature accumulates.}
+The scalar survival equations give a uniform lower bound for the
+second derivatives of the individual survival probabilities $R_i$ near
+one. At one their curvature is of order $b_i^{-1/2}$, with positive
+leading coefficient. The mass weighting is too weak to compensate:
+\[
+ w_i/\sqrt{b_i}=2^{i+3}.
+\]
+The extra coupling factor in the feedback to type zero keeps that
+part regular.
+
+\paragraph{Passing to the limit.}
+Apply the uniform lower bound to centered second difference quotients, add a
+constant to make them nonnegative, and take finite partial sums before
+letting the step tend to zero. These sums grow without bound. The
+integrated survival probability is therefore nonanalytic at one.
+
+\medskip
+\noindent\emph{Source.} \href{../preprints/bjr-2007-analyticity/paper.pdf}{A nonanalytic giant-component fraction above the percolation threshold}.
+\end{document}

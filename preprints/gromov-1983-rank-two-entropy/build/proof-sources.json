@@ -1,0 +1,64 @@
+{
+  "number": "003",
+  "declaration": "GromovEntropy.gromov_1983_rank_two_false",
+  "toolchain": "leanprover/lean4:v4.29.1",
+  "archive_build_sha256": "a1e9f6bb0dd494d43d2c2680936491f4e235af2fe595f4c2d02033b1b788d761",
+  "archive_statement_note_sha256": "33e78e173ff476ef9187d1f764b07af1ea2a02b80e2f5f3b87db3a63760f1807",
+  "archive_exit_code": 0,
+  "archive_markers": {
+    "sorry": 0,
+    "admit": 0,
+    "Admitted": 0,
+    "axiom_declarations": 0
+  },
+  "source_root": "../../../lean",
+  "current_receipt": "build-receipt.json",
+  "sources": {
+    "Witness/Axes.lean": {
+      "archive_sha256": "324e2b5b4689d558a35d29b408f49f2365feb29646f626a1fe4896168cb5cb17",
+      "file": "NT/Geometry/RankTwoEntropy/Axes.lean",
+      "note_lines": [
+        7
+      ]
+    },
+    "Witness/Curvature.lean": {
+      "archive_sha256": "9d45316f89c6710bf194e4f4cef5676104768727cc85606d6418b21fc57cef3f",
+      "file": "NT/Geometry/RankTwoEntropy/Curvature.lean",
+      "note_lines": [
+        8
+      ]
+    },
+    "Witness/Entropy.lean": {
+      "archive_sha256": "1e907787d4d24ae4a613db144865d69fa428fde49ccb6dd068efb3e3e6a8273b",
+      "file": "NT/Geometry/RankTwoEntropy/Entropy.lean",
+      "note_lines": [
+        10
+      ]
+    },
+    "Witness/OrbitCount.lean": {
+      "archive_sha256": "5700dfa0c5fa83e5f9c361870b5f7d30726fde2a695ffc343464f1f75f6ad1e4",
+      "file": "NT/Geometry/RankTwoEntropy/OrbitCount.lean",
+      "note_lines": [
+        9
+      ]
+    },
+    "Witness/RankTwo.lean": {
+      "archive_sha256": "a654cb145f7339c76450966bd1b66c680bf7c263ba72cd10dd6083468f85678b",
+      "file": "NT/Geometry/RankTwoEntropy/RankTwo.lean",
+      "note_lines": [
+        7
+      ]
+    },
+    "Witness/Stationary.lean": {
+      "archive_sha256": "6d13f044169b2bc5ccaf9ce1383fbe78005dbe3749ee769c3f7a8a7de3dc6411",
+      "file": "NT/Geometry/RankTwoEntropy/Stationary.lean",
+      "note_lines": [
+        8
+      ]
+    },
+    "Witness.lean": {
+      "archive_sha256": "278fcde3c932ac67ff240b81cf0c36d79b258dae014ad383b00ae6737a156cf8",
+      "file": "NT/Geometry/RankTwoEntropy.lean"
+    }
+  }
+}

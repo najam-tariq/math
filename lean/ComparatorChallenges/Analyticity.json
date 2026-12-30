@@ -1,0 +1,14 @@
+{
+  "challenge_module": "ComparatorChallenges.Analyticity",
+  "solution_module": "NT.RandomGraphs.Analyticity.Conclusion",
+  "theorem_names": [
+    "BJR.author_copy_counterexample"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

@@ -1,0 +1,230 @@
+{
+  "number": "020",
+  "declaration": "KontsevichExternal.kontsevich31_pure_quintic_refutation",
+  "toolchain": "leanprover/lean4:v4.29.1",
+  "archive_build_sha256": "58f3f65fa8b739a772900c3fdecccab7eb54247cf0163715550b47e55d65a896",
+  "archive_statement_note_sha256": "26af61511ebbced0fde654db8d7dbba8d692169d46035ef7bcbbe66c254ce20a",
+  "archive_exit_code": 0,
+  "archive_markers": {
+    "sorry": 0,
+    "admit": 0,
+    "Admitted": 0,
+    "axiom_declarations": 0
+  },
+  "source_root": "../../../lean",
+  "current_receipt": "build-receipt.json",
+  "sources": {
+    "Witness/AllExternalTimes.lean": {
+      "archive_sha256": "abe7f28eb2d0df96002ee99a0260c86910a614394ad06e2304ddf689e8d99c3d",
+      "file": "NT/MathematicalPhysics/ExternalPotentials/AllExternalTimes.lean"
+    },
+    "Witness/Coordinates.lean": {
+      "archive_sha256": "8446188880dcbe596d25ed0798d0e75138b3f8f1efbb8c68b6cda6a586a1003a",
+      "file": "NT/Shared/KontsevichIntegrals/Coordinates.lean"
+    },
+    "Witness/CutJoin.lean": {
+      "archive_sha256": "5edd920b0e90f900f15fa589e6f5114dc7336e78bcda55204c5b03070fc9d0d0",
+      "file": "NT/MathematicalPhysics/ExternalPotentials/CutJoin.lean"
+    },
+    "Witness/DiagonalEntryWick.lean": {
+      "archive_sha256": "b070c802694306f67a52dd8f158a6fdf1be1e2fde6740d1d863299dc591af651",
+      "file": "NT/MathematicalPhysics/ExternalPotentials/DiagonalEntryWick.lean"
+    },
+    "Witness/EntryWick.lean": {
+      "archive_sha256": "e765541e8b5ee435d47bd2c1a7688b2edcda050591215fefef198fd7d68c3969",
+      "file": "NT/MathematicalPhysics/ExternalPotentials/EntryWick.lean"
+    },
+    "Witness/ExternalBridge.lean": {
+      "archive_sha256": "aec693eb305a6aaf868068d85f56b46de451e695649a4ccad792ebc35665beba",
+      "file": "NT/MathematicalPhysics/ExternalPotentials/ExternalBridge.lean"
+    },
+    "Witness/ExternalCoefficient.lean": {
+      "archive_sha256": "13b89c985b4659d0037fb5a563f7d09f55c1ada75ddebdf9a35f6fa1a272ce1f",
+      "file": "NT/MathematicalPhysics/ExternalPotentials/ExternalCoefficient.lean"
+    },
+    "Witness/FaceContraction.lean": {
+      "archive_sha256": "6fcb4e901fd6bbafd0dc4ba631f6a3c5098ccc7cd1832eb40880c0527e9d73fa",
+      "file": "NT/MathematicalPhysics/ExternalPotentials/FaceContraction.lean"
+    },
+    "Witness/FastPolynomialSum.lean": {
+      "archive_sha256": "dc6b551fb925dfb205be90f0e4a28cf1f62760446666225d078d9be7d6c06278",
+      "file": "NT/MathematicalPhysics/ExternalPotentials/FastPolynomialSum.lean"
+    },
+    "Witness/FormalLog.lean": {
+      "archive_sha256": "25b5ea526e9f59ca59d7dcbae1dbb29fe2c309211338b99cede0224e9f526526",
+      "file": "NT/MathematicalPhysics/ExternalPotentials/FormalLog.lean"
+    },
+    "Witness/GaussianWeights.lean": {
+      "archive_sha256": "93309eaf18367b231c452e487b31854651e9c527a9d3ef1dee8a1ff9a5fbd23e",
+      "file": "NT/MathematicalPhysics/ExternalPotentials/GaussianWeights.lean"
+    },
+    "Witness/GraphCompactData.lean": {
+      "archive_sha256": "ba97681a9793624a78d99a0bbbc9ff891fe58c325b49d8fdf2198cf2bc03f5fc",
+      "file": "NT/MathematicalPhysics/ExternalPotentials/GraphCompactData.lean"
+    },
+    "Witness/GraphCovarianceClear.lean": {
+      "archive_sha256": "6e77cbedc52bac2a3d63606cffb971b89e57a692a7c93a987bb4c3fa08236eef",
+      "file": "NT/MathematicalPhysics/ExternalPotentials/GraphCovarianceClear.lean"
+    },
+    "Witness/GraphIdentities.lean": {
+      "archive_sha256": "d368dcb7915fd1e4dd0df257499f5c5bf4c7b0b293b696011442e18aa5f10985",
+      "file": "NT/MathematicalPhysics/ExternalPotentials/GraphIdentities.lean"
+    },
+    "Witness/GraphIdentityCore.lean": {
+      "archive_sha256": "51d179796fd7187a3d7abddac5b1ae42c7154daf3e8a18a9eaaeabc975d155ef",
+      "file": "NT/MathematicalPhysics/ExternalPotentials/GraphIdentityCore.lean"
+    },
+    "Witness/GraphIdentityNumeric.lean": {
+      "archive_sha256": "a5de24e5f0add5bdd841107c1a60b7492eb88a5e6533ed6f73b01ea4f0261292",
+      "file": "NT/MathematicalPhysics/ExternalPotentials/GraphIdentityNumeric.lean"
+    },
+    "Witness/GraphPermutations.lean": {
+      "archive_sha256": "2a7107ff0fe6826b896735a2b0d42809dca6441a0b3bd13cd43769954351c4fd",
+      "file": "NT/MathematicalPhysics/ExternalPotentials/GraphPermutations.lean"
+    },
+    "Witness/GraphPolynomials.lean": {
+      "archive_sha256": "1aa22634e4611cd143e580150aac70eade96d2d91c1814bbaf1e6c1367dc4ee9",
+      "file": "NT/MathematicalPhysics/ExternalPotentials/GraphPolynomials.lean"
+    },
+    "Witness/GraphRationalInterface.lean": {
+      "archive_sha256": "fa0f97dfe0d0ea5db1b24b1cdc1dbecdae2d83059cd643e832f9e45c8a029dd6",
+      "file": "NT/MathematicalPhysics/ExternalPotentials/GraphRationalInterface.lean"
+    },
+    "Witness/GraphRationalProof.lean": {
+      "archive_sha256": "d0df542aed07667d6dc1dca8dc6a66b5bce7bb1ef59ec73d48e8f428b2994113",
+      "file": "NT/MathematicalPhysics/ExternalPotentials/GraphRationalProof.lean"
+    },
+    "Witness/GraphSymmetry.lean": {
+      "archive_sha256": "5c96767a52b5bfc40dd737e80462d8a823d59f987aa3e986a966b767e5d842df",
+      "file": "NT/MathematicalPhysics/ExternalPotentials/GraphSymmetry.lean"
+    },
+    "Witness/Hermitian.lean": {
+      "archive_sha256": "8862262d82ca1b5592fa92c08edd1520a9f47c27d133a17d6b047f39aed44c22",
+      "file": "NT/Shared/KontsevichIntegrals/Hermitian.lean"
+    },
+    "Witness/HermitianDensity.lean": {
+      "archive_sha256": "887561b3f93875fb9446eb3e598d8a7cd2d1514b0c2a518516f6428dc5fbc669",
+      "file": "NT/Shared/KontsevichIntegrals/HermitianDensity.lean"
+    },
+    "Witness/MixedCovariance.lean": {
+      "archive_sha256": "2deedfbf6b90d0d9b048d2aeb2b2e1389e0375ec9e07c09545e227ef93cb73c7",
+      "file": "NT/MathematicalPhysics/ExternalPotentials/MixedCovariance.lean"
+    },
+    "Witness/MixedExternal.lean": {
+      "archive_sha256": "788b82dac719dd106e2fe2e000d1cb9db24b8c2c786c2188367bb1eadaff348d",
+      "file": "NT/MathematicalPhysics/ExternalPotentials/MixedExternal.lean"
+    },
+    "Witness/MixedMoment.lean": {
+      "archive_sha256": "1e03324e33b6fcdde2935e0cd17c77ef5044774f0847301adc6268bb50e100f1",
+      "file": "NT/MathematicalPhysics/ExternalPotentials/MixedMoment.lean"
+    },
+    "Witness/MixedPotential.lean": {
+      "archive_sha256": "d14358ebdb04cf565120687a2bd8ccee3a9355991d12191a0629cc3d74f4e85c",
+      "file": "NT/MathematicalPhysics/ExternalPotentials/MixedPotential.lean"
+    },
+    "Witness/MixedTauIdentity.lean": {
+      "archive_sha256": "799f4c8602ca02d332105d9c7d87118acd351a51ff5ade38759d640b5d4643fd",
+      "file": "NT/MathematicalPhysics/ExternalPotentials/MixedTauIdentity.lean"
+    },
+    "Witness/MixedTrace.lean": {
+      "archive_sha256": "0fb5929be5885fcfcccd022d5417f79b5a6bd37d0b111eff4eb984706bea657e",
+      "file": "NT/MathematicalPhysics/ExternalPotentials/MixedTrace.lean"
+    },
+    "Witness/MixedWords.lean": {
+      "archive_sha256": "23fea11c1801359af66df0869284446b8dd501981d282d154db08daa2a5095aa",
+      "file": "NT/MathematicalPhysics/ExternalPotentials/MixedWords.lean"
+    },
+    "Witness/Moments.lean": {
+      "archive_sha256": "9268e6157de625cc3eb49ce0bb580e82f084faaaf5845714d352a14474e4358c",
+      "file": "NT/Shared/KontsevichIntegrals/Moments.lean"
+    },
+    "Witness/NatPolynomialCheck.lean": {
+      "archive_sha256": "a702e527721d4b08e7f08ef83849aea20114c245157ca8a35fbe23013e535fab",
+      "file": "NT/MathematicalPhysics/ExternalPotentials/NatPolynomialCheck.lean"
+    },
+    "Witness/PairingGraphCodes.lean": {
+      "archive_sha256": "441f533dd298f82a07db528a182315ce7e6c96e8f5bd8a0d1a0e6d916f121936",
+      "file": "NT/MathematicalPhysics/ExternalPotentials/PairingGraphCodes.lean"
+    },
+    "Witness/PairingGraphData.lean": {
+      "archive_sha256": "4855f309221bde55000ff8d57fc9e8f5d6ab4ee22245f592f145a71fc35e7025",
+      "file": "NT/MathematicalPhysics/ExternalPotentials/PairingGraphData.lean"
+    },
+    "Witness/PairingGraphEnumeration.lean": {
+      "archive_sha256": "62c85ff98b579d91c8a836eac4f93f1b996841e87b34b07331f4db57f9f2bf3a",
+      "file": "NT/MathematicalPhysics/ExternalPotentials/PairingGraphEnumeration.lean"
+    },
+    "Witness/ProductDensity.lean": {
+      "archive_sha256": "83e189a9ceb13ea7b973c83707c9d5c1eed1f1e59a6a2f2756c95b0c7a8bcf22",
+      "file": "NT/Shared/KontsevichIntegrals/ProductDensity.lean"
+    },
+    "Witness/PureGraphMoment.lean": {
+      "archive_sha256": "1f85d413fa9f6d02eba8fe95caf4b266f63864f53d4e4f4d75d62c9273458afe",
+      "file": "NT/MathematicalPhysics/ExternalPotentials/PureGraphMoment.lean"
+    },
+    "Witness/PureIndependentJet.lean": {
+      "archive_sha256": "4c09d15c6ab2eaba71fc5d26c54f0ada214ff3d4dd223404e2bc2d2ec0ea3ca0",
+      "file": "NT/MathematicalPhysics/ExternalPotentials/PureIndependentJet.lean"
+    },
+    "Witness/PureWitness.lean": {
+      "archive_sha256": "75647d45a7c62af87c8c7da2b2569dbc482a98b6efc174a042bba455238fe6bf",
+      "file": "NT/MathematicalPhysics/ExternalPotentials/PureWitness.lean"
+    },
+    "Witness/QuinticScaling.lean": {
+      "archive_sha256": "4492df50808093ca309cc076c811f36b47b7c37f27b326fc4b67e001d3b13f1d",
+      "file": "NT/MathematicalPhysics/ExternalPotentials/QuinticScaling.lean"
+    },
+    "Witness/Scalar.lean": {
+      "archive_sha256": "73b54978cff91f942153389b388af1f2ec16bacc28c50bfab6862aca9fea2774",
+      "file": "NT/Shared/KontsevichIntegrals/Scalar.lean"
+    },
+    "Witness/SourceReduction.lean": {
+      "archive_sha256": "8391e8d0812d431aafe2a098fc47545e39e06bcfc91c0e87d4a68d1b46c48987",
+      "file": "NT/MathematicalPhysics/ExternalPotentials/SourceReduction.lean"
+    },
+    "Witness/Statement.lean": {
+      "archive_sha256": "3c824baa94f00cf4417f188798a5bebeab6ebc4581faa8ebbefd850ae56c66d8",
+      "file": "NT/MathematicalPhysics/ExternalPotentials/Statement.lean"
+    },
+    "Witness/SymmetricGraphSums.lean": {
+      "archive_sha256": "d7b0be8ab56a2010151b2413a6e8d909b43471639b17fa33401307bf12846bf2",
+      "file": "NT/MathematicalPhysics/ExternalPotentials/SymmetricGraphSums.lean"
+    },
+    "Witness/TraceDerivative.lean": {
+      "archive_sha256": "1ed200950dc98ce72010327d0563a1fb62b83ba337073d77516a2cc487a9134b",
+      "file": "NT/MathematicalPhysics/ExternalPotentials/TraceDerivative.lean"
+    },
+    "Witness/TraceMoments.lean": {
+      "archive_sha256": "ab8b0715412954c7187c97f944cb825f1e1c30c44f874607135a95afe2db5aea",
+      "file": "NT/MathematicalPhysics/ExternalPotentials/TraceMoments.lean"
+    },
+    "Witness/TracePairingExpansion.lean": {
+      "archive_sha256": "9406e251f0500e3c38baa06753375734540c6a1dc4b54baeb7a1e1bf1d8536aa",
+      "file": "NT/MathematicalPhysics/ExternalPotentials/TracePairingExpansion.lean"
+    },
+    "Witness/WeightFivePolynomial.lean": {
+      "archive_sha256": "a1ae1a552062e9d13a2d465acdee28271a73c760e0c3d4c131bea50f7aca32b9",
+      "file": "NT/MathematicalPhysics/ExternalPotentials/WeightFivePolynomial.lean"
+    },
+    "Witness/WeightedFormalLog.lean": {
+      "archive_sha256": "3eca3863ab2c7fceb1ca377e042d203bfcf7eb98e0eaf1ddbac2b286bc8e4dfb",
+      "file": "NT/MathematicalPhysics/ExternalPotentials/WeightedFormalLog.lean"
+    },
+    "Witness/Wick.lean": {
+      "archive_sha256": "a6ada1f29ac71c2ba183133e25fdbf2e53363b4df8f64c8d220180ab95b3d18f",
+      "file": "NT/Shared/KontsevichIntegrals/Wick.lean"
+    },
+    "Witness/WickMatchings.lean": {
+      "archive_sha256": "0a2abcbd42999a2a7161bd467d8219eefe98ac6b8c7f5fd166f97d4832e78bb5",
+      "file": "NT/MathematicalPhysics/ExternalPotentials/WickMatchings.lean"
+    },
+    "Witness/WickResidual.lean": {
+      "archive_sha256": "c2854f88068982121ba5e265f4398ed6ca0067b048967a7385ccf0e476b237be",
+      "file": "NT/Shared/KontsevichIntegrals/WickResidual.lean"
+    },
+    "Witness.lean": {
+      "archive_sha256": "3a9b25f8640b4925add5dd046d949ad1bdc440f4a23c4dfec42d2c6395a5faf3",
+      "file": "NT/MathematicalPhysics/ExternalPotentials.lean"
+    }
+  }
+}

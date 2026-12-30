@@ -1,0 +1,150 @@
+{
+  "number": "001",
+  "declaration": "Qi.RealConstruction.conjecture5_false",
+  "toolchain": "leanprover/lean4:v4.29.1",
+  "archive_build_sha256": "3808d1811d6e8656ca1b6669fa8bc43aba2c37166824b0cc2bea4108455f2c02",
+  "archive_statement_note_sha256": "eec6345986e89908b806d5fc315340e4ab0f73e46694d2a42e3a5029a4a7f1c5",
+  "archive_exit_code": 0,
+  "archive_markers": {
+    "sorry": 0,
+    "admit": 0,
+    "Admitted": 0,
+    "axiom_declarations": 0
+  },
+  "source_root": "../../../lean",
+  "current_receipt": "build-receipt.json",
+  "sources": {
+    "Witness/AlgebraicBase.lean": {
+      "archive_sha256": "150eaa37d539447241b85b1dadfc043c13da0f9652860a4f29ab861afb16d1c6",
+      "file": "NT/MultilinearAlgebra/RealEigenvectors/AlgebraicBase.lean"
+    },
+    "Witness/AlgebraicPolynomials.lean": {
+      "archive_sha256": "206c8132bf9f90df850fe9973bb18fd7650dc9d71a89351fabe5860877ef5595",
+      "file": "NT/MultilinearAlgebra/RealEigenvectors/AlgebraicPolynomials.lean"
+    },
+    "Witness/AlgebraicTensor.lean": {
+      "archive_sha256": "371aca041b631e483dbb1e6cb1765f161e65fdf4f2f4bae456356f8655cc1338",
+      "file": "NT/MultilinearAlgebra/RealEigenvectors/AlgebraicTensor.lean"
+    },
+    "Witness/Approximation.lean": {
+      "archive_sha256": "5dfdd441f9f3bd45682e7dde51054796196782a886d92ea2b702c417019778ca",
+      "file": "NT/MultilinearAlgebra/RealEigenvectors/Approximation.lean"
+    },
+    "Witness/ApproximationCharts.lean": {
+      "archive_sha256": "7f931ed0e77c7682bd414e7d4fbcf429764e922937f6463c05509ad4eeddc141",
+      "file": "NT/MultilinearAlgebra/RealEigenvectors/ApproximationCharts.lean"
+    },
+    "Witness/ApproximationInput.lean": {
+      "archive_sha256": "ba6c45fc0a0ff307497e03edf7dffffce464f9a161e56ab0e00e6a8d0c1d7971",
+      "file": "NT/MultilinearAlgebra/RealEigenvectors/ApproximationInput.lean"
+    },
+    "Witness/ChartStability.lean": {
+      "archive_sha256": "a01a510a18b6a3ab14d2edec3e29cd7316f41a567ea426207e8344d00bccfa1f",
+      "file": "NT/MultilinearAlgebra/RealEigenvectors/ChartStability.lean"
+    },
+    "Witness/CoefficientMass.lean": {
+      "archive_sha256": "69ec4cdc7b45424d986274fa042a136130be2ee526b58904635e4fb249e917e4",
+      "file": "NT/MultilinearAlgebra/RealEigenvectors/CoefficientMass.lean"
+    },
+    "Witness/Conclusion.lean": {
+      "archive_sha256": "0abfff74aa5a2831ac73534aded7e9be5471e225df7cea484d3317d01f7e9e04",
+      "file": "NT/MultilinearAlgebra/RealEigenvectors/Conclusion.lean"
+    },
+    "Witness/CorrectedConvergence.lean": {
+      "archive_sha256": "2c5063251c4f82fac725141551bf42b854a42ee5db724b45264ce21d4234bb69",
+      "file": "NT/MultilinearAlgebra/RealEigenvectors/CorrectedConvergence.lean"
+    },
+    "Witness/Correction.lean": {
+      "archive_sha256": "479b8684e37cbe4d72f07950cdbe62a379f806c208782c210807466a4764362a",
+      "file": "NT/MultilinearAlgebra/RealEigenvectors/Correction.lean"
+    },
+    "Witness/Critical.lean": {
+      "archive_sha256": "986d7019062334c3cd4953066879921cfdf2406f4d293fb58b90732b94501269",
+      "file": "NT/MultilinearAlgebra/RealEigenvectors/Critical.lean"
+    },
+    "Witness/CriticalCharts.lean": {
+      "archive_sha256": "d1ccdf3b0a887889a3ac0d38c1984171663be6bee9777591f8a195e519f860c6",
+      "file": "NT/MultilinearAlgebra/RealEigenvectors/CriticalCharts.lean"
+    },
+    "Witness/CriticalSet.lean": {
+      "archive_sha256": "f77b71232f400e1f2cb92ce2b670c1ce2e7ba504e215e4847fd94f1831d2e689",
+      "file": "NT/MultilinearAlgebra/RealEigenvectors/CriticalSet.lean"
+    },
+    "Witness/Derivative.lean": {
+      "archive_sha256": "334bc0c2cb833097ad8655675b8664daa1bee62ec84f96f15badf65b6fb1729b",
+      "file": "NT/MultilinearAlgebra/RealEigenvectors/Derivative.lean"
+    },
+    "Witness/Extension.lean": {
+      "archive_sha256": "b1b4934890424f8a517d82bf6b03838617bd883a6218ed73db9bdd97f6227689",
+      "file": "NT/MultilinearAlgebra/RealEigenvectors/Extension.lean"
+    },
+    "Witness/Fermat.lean": {
+      "archive_sha256": "a1493f9753d6bcdd0b27acd4068bfc349d84aa39826f2468fc314c73ce5511f0",
+      "file": "NT/MultilinearAlgebra/RealEigenvectors/Fermat.lean"
+    },
+    "Witness/GeometricBounds.lean": {
+      "archive_sha256": "6929ac09cebd46e9c5eec58fdc3c19858694086908530953834571a115d44fa6",
+      "file": "NT/MultilinearAlgebra/RealEigenvectors/GeometricBounds.lean"
+    },
+    "Witness/Gluing.lean": {
+      "archive_sha256": "0eef25b62c3f51402b5165acf946033b887a4e23afa801c24da41290beda85a7",
+      "file": "NT/MultilinearAlgebra/RealEigenvectors/Gluing.lean"
+    },
+    "Witness/GluingInputs.lean": {
+      "archive_sha256": "406499f6c2dbd7a5605c97b233aeb74a402a3852e270958d1de2dff5f238f2d5",
+      "file": "NT/MultilinearAlgebra/RealEigenvectors/GluingInputs.lean"
+    },
+    "Witness/Homogeneous.lean": {
+      "archive_sha256": "527aaac2eb72af45742e794ebb276a9f25d2178fcd1cc14009c77fd3035a9f25",
+      "file": "NT/MultilinearAlgebra/RealEigenvectors/Homogeneous.lean"
+    },
+    "Witness/Interpolation.lean": {
+      "archive_sha256": "ec440a075b71987b54f5995b59891bad9fe03cbe36aa5a49df4ac284b00098a4",
+      "file": "NT/MultilinearAlgebra/RealEigenvectors/Interpolation.lean"
+    },
+    "Witness/LocalJets.lean": {
+      "archive_sha256": "22d772070d0a8343732dd14c26217f5b4a29bc2dc4c1dd2f7d149f913ab740c5",
+      "file": "NT/MultilinearAlgebra/RealEigenvectors/LocalJets.lean"
+    },
+    "Witness/Localization.lean": {
+      "archive_sha256": "572a784a78f03ec950218c8b7f876703a4ff22b1894b0914006b5d0e074072fa",
+      "file": "NT/MultilinearAlgebra/RealEigenvectors/Localization.lean"
+    },
+    "Witness/Points.lean": {
+      "archive_sha256": "dd399c3354ec114b28fe06815edcfa08a979f4cf3c3f88fbe6d0ac8343908828",
+      "file": "NT/MultilinearAlgebra/RealEigenvectors/Points.lean"
+    },
+    "Witness/ProjectiveConvergence.lean": {
+      "archive_sha256": "fc943d0af1fb6d261ab774437785dd149516a3782f957db692c43a95dd069345",
+      "file": "NT/MultilinearAlgebra/RealEigenvectors/ProjectiveConvergence.lean"
+    },
+    "Witness/Rotation.lean": {
+      "archive_sha256": "f506f09d187857a7627379ac44dbfc14fb933fd3f5b370219e03097ed30c166d",
+      "file": "NT/MultilinearAlgebra/RealEigenvectors/Rotation.lean"
+    },
+    "Witness/SmallCoordinate.lean": {
+      "archive_sha256": "380601e562d4331857f4710b32ab72061b4682f0ae6a86ff5b5789663250cd1a",
+      "file": "NT/MultilinearAlgebra/RealEigenvectors/SmallCoordinate.lean"
+    },
+    "Witness/Statement.lean": {
+      "archive_sha256": "0dd7c677525a2f04daded342c2dad9339041b96acde22302a40ecfef53740c39",
+      "file": "NT/MultilinearAlgebra/RealEigenvectors/Statement.lean"
+    },
+    "Witness/Stationarity.lean": {
+      "archive_sha256": "2d853c955dd3499c0e50f5e417352a4d03d75e41772c8bfb6781b2993e0aac5e",
+      "file": "NT/MultilinearAlgebra/RealEigenvectors/Stationarity.lean"
+    },
+    "Witness/TensorUniqueness.lean": {
+      "archive_sha256": "c662e2958dc57b54f8afc105ec880caacdda1b8c820d751d5c6113cc9ba8a15d",
+      "file": "NT/MultilinearAlgebra/RealEigenvectors/TensorUniqueness.lean"
+    },
+    "Witness/Transport.lean": {
+      "archive_sha256": "c2bd0e70e764077d0c7e327df894d0fcebe2e12a6e5abbc41888a70847c4e67a",
+      "file": "NT/MultilinearAlgebra/RealEigenvectors/Transport.lean"
+    },
+    "Witness.lean": {
+      "archive_sha256": "77a58b4d636d9eea0a8e735c063325066547131213cd6d3395e5a115fba227ab",
+      "file": "NT/MultilinearAlgebra/RealEigenvectors.lean"
+    }
+  }
+}

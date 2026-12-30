@@ -1,0 +1,7 @@
+{
+  "kind": "Historical scope qualification",
+  "source": "20261208-phase-d-frontier-ten-sekino-susskind-bell-scope-audit.md",
+  "source_sha256": "9405b11f8e33b3f464d69d40b90814673ae0c968e58b84f2e09a2ac44376799e",
+  "line": 3,
+  "excerpt": "The first qubit version only proved the pure-state estimate for each fixed fraction below half; that does not cover printed p. 4's largest allowed cut."
+}

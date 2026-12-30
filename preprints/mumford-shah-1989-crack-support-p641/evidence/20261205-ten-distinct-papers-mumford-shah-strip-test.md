@@ -1,0 +1,29 @@
+# The p. 641 crack-location claim holds for strip data at every scale
+
+December 5, 2026. A hand-checked route exclusion for the [admitted location prediction of Mumford and Shah](20261205-ten-distinct-papers-mumford-shah-admission.md). It addresses the contemplated counterexample of two steep transitions separated by a locally shallow valley. The calculation allows arbitrarily close cuts, arbitrary positive scale, and unrestricted two-dimensional competitors on a rectangle. No disproof or priority claim.
+
+**Claim.** Let the domain be \((a_0,b_0)\times (0,h)\), \(g(x,y)=G(x)\) with \(G\) smooth on the closure, and \(\nu_\infty=\mu\nu/2>0\). For the original bulk energy and length penalty, there exists a minimizing pair with vertical cracks, and its interior cracks lie strictly in \(\{|\nabla g|^2>\nu_\infty\}\). This holds for every \(\mu>0\).
+
+**One-cut gain with arbitrary neighbors.** Fix the two neighboring cuts or physical side walls at \(a<b\). Let \(u\) minimize the bulk energy on the uncut interval \((a,b)\), with natural conditions \(u'(a)=u'(b)=0\). Set \(v=u'\), hence \(-v''+\mu^2v=\mu^2G'\) and \(v(a)=v(b)=0\). Adding a cut at \(x\) splits this problem into the two independent Neumann problems. Their differences from \(u\) solve \(w''=\mu^2w\), have derivative \(-v(x)\) at \(x\) on each side and zero derivative at the outer endpoint. In particular, writing \(A=\mu(x-a)\) and \(B=\mu(b-x)\), the traces of the corrections are \(-v(x)\coth A/\mu\) at \(x-\) and \(v(x)\coth B/\mu\) at \(x+\). By stationarity of the split problems, the decrease in optimized bulk energy is exactly the squared energy norm of these corrections. Integrating \(w'^2+\mu^2w^2=(ww')'\) gives the gain
+\[
+ D(x)=\frac{v(x)^2}{\mu}S(x),\qquad S(x)=\coth A+\coth B.
+\]
+Any cut of a globally optimal partition must satisfy \(D(x)\ge\nu\), since deleting it has the opposite effect, and \(x\) must maximize \(D\) in \((a,b)\) since moving just that cut leaves its price unchanged. This argument uses the recomputed global optimum of the bulk term on both pieces, not a fixed-interface approximation.
+
+**Maximum principle with the exact interval weight.** Use dimensionless coordinate \(t=\mu(x-a)\) for the derivatives in this paragraph, let \(l=\coth A,\ r=\coth B\), and write \(q=r-l\). Then \(S'/S=q\), \(q'=r^2+l^2-2\), and the equation is \(-v''+v=G'(x)\), where \(G'\) on the right is the original spatial derivative. Choose \(\sigma=\operatorname{sign}v(x)\) at an optimal cut and put \(p=\sigma v\) so \(p(x)>0\). At the interior maximum of \(p\sqrt S\) we have \(p'=-qp/2\) and \(p''\le(q^2/4-q'/2)p\). Therefore
+\[
+ \sigma G'(x)\ge \left(1+\tfrac12q'-\tfrac14q^2\right)p(x)=\tfrac14 S(x)^2p(x).
+\]
+Now \(D(x)\ge\nu\) yields \(p(x)\ge\sqrt{2\nu_\infty/S(x)}\). Since the two intervals are finite, \(S>2\), and we get the strict estimate
+\[
+ |G'(x)|\ \ge\ \sqrt{\nu_\infty}\,(S(x)/2)^{3/2}\ >\ \sqrt{\nu_\infty}.
+\]
+The sign also agrees with that of the derivative of the unbroken fit at the cut. In particular, the gap between two supercritical peaks cannot host the optimal cut no matter how much both affect the fitted derivative there.
+
+**Existence and comparison with nonvertical competitors.** In one dimension the number of cuts in a minimizer is bounded by the energy of any uncut test divided by \(\nu\). For each fixed count, minimize over the compact ordered simplex of locations, allowing collisions for this compactness argument. The optimized interval bulk energy is continuous in its endpoints: on a positive-length interval, affine rescaling to a fixed interval makes both coefficients positive and continuous and replaces \(G\) by a continuously varying datum; coercivity bounds the minimizing fits uniformly in \(H^1\). For an interval shrinking to a point a constant fit bounds the bulk energy by a quantity tending to zero. A collision or an endpoint cut can be deleted at the same bulk cost and strictly less penalty. Minimizing over the finite list of counts therefore gives a genuine minimizing partition.
+
+For an admissible planar partition, almost every horizontal slice gives a one-dimensional competitor, with cuts wherever the slice meets the crack arcs. The bulk energy dominates the integral of the sliced bulk energies because \(|\nabla f|^2\ge |f_x|^2\). This applies to the bulk fit on each open region, or to piecewise Sobolev competitors by the usual slicing on those regions. The coarea formula along the rectifiable arcs for the projection \((x,y)\mapsto y\) gives \(|\Gamma|\ge \int_0^h \#\Gamma_y\,dy\); tangencies over a null set of heights are immaterial. Hence every planar pair has energy at least \(h\) times the one-dimensional optimum. Extruding the one-dimensional fit and its cut positions vertically attains that bound, with smooth straight interior cracks ending at the sides and differentiable fits on their complements. The estimate above then puts all its interior cracks inside the claimed active-gradient region.
+
+The strict threshold is asymptotically sharp within this family: for affine \(G(x)=dx\) on a fixed interval, the uncut derivative at the midpoint is \(d[1-\operatorname{sech}(\mu(b-a)/2)]\). There \(\mu D(x)\to 2d^2\). If \(d^2>\nu_\infty\), a single midpoint cut improves on the uncut optimum for all sufficiently large \(\mu\); if \(d^2\le\nu_\infty\), the derivative estimate forbids all optimal cuts.
+
+**Disposition.** Park independent strips and valley smoothing. Reopen on an actual planar mechanism, such as a calibrated continued crack through a shallow transverse band with strictly lower energy than all allowed reroutings or terminations. A construction that retunes the datum for each \(\mu\), crosses only a set of threshold equality, or lacks a lower bound on the other competitors does not meet the intended large-parameter claim.

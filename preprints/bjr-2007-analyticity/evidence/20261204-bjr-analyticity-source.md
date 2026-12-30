@@ -1,0 +1,13 @@
+# Bollobás–Janson–Riordan Conjecture 15.6: source receipt
+
+**Current campaign status: provisional.** The wording and page in the version of record have not been verified; see the [reconciliation receipt](20261204-bjr-version-of-record-check.md). The author-copy statement, proof and prior-art work are preserved.
+
+Retrieved 2026-12-04. Béla Bollobás, Svante Janson and Oliver Riordan, [*The phase transition in inhomogeneous random graphs*](https://doi.org/10.1002/rsa.20168), *Random Structures & Algorithms* 31(1), 3–122 (2007). The [Wiley version of record](https://onlinelibrary.wiley.com/doi/10.1002/rsa.20168) lists first publication on June 1, 2007. The [journal's author instructions](https://onlinelibrary.wiley.com/page/journal/10982418/homepage/forauthors.html) describe peer review. This is an original research article proving theorems about a random-graph model and its branching process. The [single exact-DOI OpenAlex article record](https://api.openalex.org/works/https://doi.org/10.1002/rsa.20168?select=id,display_name,doi,cited_by_count,type), [W2950850272](https://openalex.org/W2950850272), returned **910** citations on that date.
+
+The claim is numbered **Conjecture 15.6** in §15. In the [author manuscript, p. 112](https://arxiv.org/pdf/math/0504589#page=112), it reads:
+
+> Conjecture 15.6. Theorem 3.17(i) holds without the condition (3.11), i.e., ρ(c) is always analytic except at c₀.
+
+The exact wording was checked in [the copy that Janson links directly from entry 178 of his published-work index](https://www2.math.uu.se/~svantejs/papers/sj178.pdf#page=112) as well as arXiv v3. Both are the authors' public June 2006 text of this same article. Wiley verifies the publication and its date; the publisher PDF did not expose the inner page in this session, so 112 is the author-copy page and no journal inner-page number is asserted. Theorem 3.17(i) refers to an irreducible nonnegative symmetric kernel \(\kappa\) on a ground space with type measure \(\mu\). Condition (3.11) is a uniform bound on \(\int\kappa(x,y)^2\,d\mu(y)\). The scaling parameter is \(c>0\); \(\rho(c)=\int \rho(c\kappa;x)\,d\mu(x)\) is the integrated Poisson branching-process survival probability, equal to the limiting fraction in the largest component in the graphical setting. The sole permitted nonanalytic point is \(c_0=1/\|T_\kappa\|_{2\to2}\), with the usual zero convention for infinite norm. The precise negation is nonanalyticity at some \(c>0\) distinct from \(c_0\) for an eligible irreducible kernel. This is separate from adjacent Conjecture 15.7, about the right derivative **at** \(c_0\).
+
+[Hand proof](20261204-bjr-analyticity-counterexample.md) · [Exact-claim prior-art screen](20261204-bjr-analyticity-prior-art.md).

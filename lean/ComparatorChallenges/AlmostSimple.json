@@ -1,0 +1,14 @@
+{
+  "challenge_module": "ComparatorChallenges.AlmostSimple",
+  "solution_module": "Bridge.Interval",
+  "theorem_names": [
+    "HS.AlmostSimple.theorem_one"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

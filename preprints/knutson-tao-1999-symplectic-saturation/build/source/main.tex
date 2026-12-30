@@ -1,0 +1,147 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\usepackage{longtable,booktabs,array,calc}
+\usepackage{graphicx,fvextra}
+\usepackage{xurl}
+\newsavebox{\ArchiveBox}
+\newcommand{\ArchiveFit}[1]{%
+  \sbox{\ArchiveBox}{$\displaystyle #1$}%
+  \ifdim\wd\ArchiveBox>\linewidth
+    \resizebox{0.98\linewidth}{!}{\usebox{\ArchiveBox}}%
+  \else\usebox{\ArchiveBox}\fi}
+\providecommand{\passthrough}[1]{#1}
+\makeatletter
+\providecommand*\pandocbounded[1]{#1}
+\makeatother
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\hypersetup{unicode=true,
+  pdftitle={A symplectic counterexample to Knutson–Tao saturation},
+  pdfauthor={Najam Tariq},
+  pdfsubject={Doubling the weights changes the invariant dimension from zero to one.},
+  pdfkeywords={Representation theory, mathematics, Lean 4}}
+\title{A symplectic counterexample to Knutson–Tao saturation}
+\author{Najam Tariq}
+\date{December 4, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We give three dominant weights for the complex symplectic group Sp(8) whose
+tensor product has no invariant vector before scaling and a one-dimensional
+invariant space after doubling. The sum of the weights meets the
+semisimple-centralizer condition in the conjecture of Knutson and Tao. We check
+this condition on the torus and evaluate the two multiplicities using signed
+character sums.
+\end{abstract}
+
+\paragraph{Question.}
+Under the semisimple-centralizer condition, does an invariant at a positive integral scale force an invariant at scale one?
+
+\section{Source and counterexample}
+
+Section 7 of Knutson and Tao's \emph{The honeycomb model of
+\(\mathrm{GL}_n(\mathbb C)\) tensor products I: Proof of the saturation
+conjecture} (1999, printed p.~1085) states an implication for a connected
+complex semisimple group \(G\) with maximal torus \(T\).
+Let \(\lambda,\mu,\nu\) be dominant weights whose sum is trivial on
+every \(t\in T\) with semisimple centralizer. If
+\((V_{N\lambda}\otimes V_{N\mu}\otimes V_{N\nu})^G\ne 0\) for some
+positive \(N\) for which the three scaled weights are defined, the conjecture
+asserts nonvanishing at \(N=1\).
+See the \href{https://arxiv.org/pdf/math/9807160#page=31}{authors' PDF, p.~31}
+and \href{https://doi.org/10.1090/S0894-0347-99-00299-4}{the journal article}.
+
+Set \(G=\operatorname{Sp}_8(\mathbb C)\) and use the usual coordinates on
+its diagonal torus. The dominant weights
+\[
+  \lambda=(4,4,4,3),\qquad \mu=(4,2,1,1),\qquad \nu=(4,4,1,0)
+\]
+satisfy the centralizer hypothesis. The invariant dimensions at scales
+one and two are exactly \(0\) and \(1\), respectively.
+
+\section{The centralizer condition}
+
+Write a torus element as
+\(t=\operatorname{diag}(t_1,\ldots,t_4,t_1^{-1},\ldots,t_4^{-1})\).
+If an eigenvalue \(a\) of \(t\) differs from \(a^{-1}\), scale its
+eigenspace by \(c\in\mathbb C^\times\), the \(a^{-1}\) eigenspace by
+\(c^{-1}\), and all remaining eigenspaces by \(1\).
+The symplectic form pairs an eigenspace only with the inverse eigenspace,
+so these matrices are symplectic. Every matrix commuting with \(t\)
+preserves all its eigenspaces. The scaling therefore belongs to the center
+of the centralizer. Distinct \(c\)'s give distinct matrices, which makes
+that center infinite. In particular, a semisimple centralizer, which has
+finite center, forces each \(t_i=t_i^{-1}\).
+Since \(\lambda+\mu+\nu=(12,10,6,4)\), the sum character is then
+\(t_1^{12}t_2^{10}t_3^6t_4^4=1\).
+
+\section{The rank-four character calculation}
+
+Let \(W\) be the signed permutations of four coordinates,
+\(\varepsilon_w\) their determinant sign, and \(\rho=(4,3,2,1)\).
+The positive roots are \(e_i-e_j,e_i+e_j\) for \(i<j\), and \(2e_i\).
+Let \(P(x)\) count nonnegative root coefficients that sum to \(x\),
+and put \(d_w(a)=a+\rho-w(a+\rho)\).
+For any dominant \(a,b,c\) the multiplicity of \(V_c\) in
+\(V_a\otimes V_b\) is
+\[
+  M(a,b;c)=\sum_{u,v\in W}\varepsilon_u\varepsilon_v\,
+          P\bigl(a+b-c-d_u(a)-d_v(b)\bigr).
+  \tag{1}
+\]
+Indeed, denote the Weyl numerator by
+\(A_b=\sum_{v\in W}\varepsilon_v e^{v(b+\rho)}\).
+By the Weyl formula, multiplying the tensor character by \(A_0\)
+gives \(\operatorname{ch}(V_a)A_b\). In its expansion in the
+\(A_d\)'s, the coefficient of \(e^{c+\rho}\) is precisely the coefficient
+of \(A_c\): a vector with strictly decreasing positive coordinates has
+a unique representative of its signed-permutation orbit in that chamber,
+and has trivial stabilizer. The weight multiplicity formula of Kostant
+for \(\operatorname{ch}(V_a)\) now gives (1).
+The Weyl formula, its denominator, and Kostant's formula are recorded in
+\href{https://ocw.mit.edu/courses/18-745-lie-groups-and-lie-algebras-i-fall-2020/mit18_745_f20_lec26.pdf}{Etingof, Lecture 26}.
+The longest Weyl element acts as \(-1\) in type \(C_4\), so
+\(V_{k\lambda}^*\cong V_{k\lambda}\).
+Thus the invariant dimension is \(M(k\mu,k\nu;k\lambda)\).
+
+For an ordinary coordinate vector \(x\), the simple-root coordinates
+are \((x_1,x_1+x_2,x_1+x_2+x_3,\tfrac12\sum_i x_i)\).
+A negative or nonintegral coordinate gives zero. Otherwise write the
+target as \(D\in\mathbb N^4\). The four simple roots are unit vectors
+in these coordinates. For a list \(L\) of the other twelve roots, compute
+\[
+   P_{\varnothing}(D)=1,\qquad
+   P_{r::L}(D)=\sum_{0\le j,\,jr\le D}P_L(D-jr),
+\]
+where the inequality is coordinatewise. The terminal value is one because
+the four unit-root coefficients are fixed by the residual target.
+The initial simple-root targets \(k(\mu+\nu-\lambda)\) and the signed sums
+are as follows:
+\[
+\begin{array}{c|c|c}
+ k & \text{target coordinates} & M(k\mu,k\nu;k\lambda)\\ \hline
+ 1 & (4,6,4,1) & 0\\
+ 2 & (8,12,8,2) & 1
+\end{array}
+\]
+
+\paragraph{Formal scope.}
+The Lean proof is conditional. It assumes the centralizer criterion and the
+character formulas for tensor multiplicities. It checks the recurrence, both signed sums and the complex matrix
+centralizer argument.
+
+\paragraph{Source.} \href{https://doi.org/10.1090/S0894-0347-99-00299-4}{Knutson and Tao (1999), Section 7}.
+\href{../../reasoning_traces/symplectic-saturation.pdf}{One-page proof summary.}
+
+\end{document}

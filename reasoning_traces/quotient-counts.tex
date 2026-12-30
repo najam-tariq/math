@@ -1,0 +1,48 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\hypersetup{unicode=true,
+  pdftitle={Proof summary: Why quotient counts do not suffice in the Herzog–Schönheim problem},
+  pdfsubject={Exact quotient counts do not guarantee a coset partition.},
+  pdfkeywords={Group theory, mathematics, Lean 4}}
+\title{Exact projected counts can hide an overlap}
+\author{}
+\date{Proof summary for manuscript 062}
+\begin{document}
+\maketitle
+
+A partition by cosets must count every fiber correctly after
+projection. To test the converse, take a product of $A_5$ and a
+separate alternating group $A_{k_i}$ for each label $i$. Subgroup
+$i$ restricts the first coordinate and its own dedicated coordinate
+to point stabilizers. Its index is $5k_i$.
+
+\paragraph{Balancing the projections.}
+Choose five lists. In each list
+$\sum 1/k_i=1$. Assign a different first-coordinate coset to each
+list. The arithmetic choice of the $k_i$ forces the quotients under
+the stated prime-valuation bounds to discard the dedicated factors.
+On the remaining coordinate every list has exactly the required
+total density.
+
+\paragraph{What is lost.}
+In any placement two labels must share a first-coordinate coset.
+Their other restrictions are on different coordinates, so both can
+be satisfied at once. The two cosets intersect. This is a failure
+of sufficiency for the specified quotient tests, not a partition
+with distinct indices.
+
+\medskip
+\noindent\emph{Source.} \href{../preprints/herzog-schonheim-full/paper.pdf}{Why quotient counts do not suffice in the Herzog–Schönheim problem}.
+\end{document}

@@ -1,0 +1,83 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\usepackage{longtable,booktabs,array,calc}
+\usepackage{graphicx,fvextra}
+\usepackage{xurl}
+\newsavebox{\ArchiveBox}
+\newcommand{\ArchiveFit}[1]{%
+  \sbox{\ArchiveBox}{$\displaystyle #1$}%
+  \ifdim\wd\ArchiveBox>\linewidth
+    \resizebox{0.98\linewidth}{!}{\usebox{\ArchiveBox}}%
+  \else\usebox{\ArchiveBox}\fi}
+\providecommand{\passthrough}[1]{#1}
+\makeatletter
+\providecommand*\pandocbounded[1]{#1}
+\makeatother
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\hypersetup{unicode=true,
+  pdftitle={Equal U-polynomials and different loopy polynomials on thirteen vertices},
+  pdfauthor={Najam Tariq},
+  pdfsubject={Equal U-polynomials can give different loopy coefficients.},
+  pdfkeywords={Graph theory, mathematics, Lean 4}}
+\title{Equal U-polynomials and different loopy polynomials on thirteen vertices}
+\author{Najam Tariq}
+\date{November 25, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We exhibit two connected simple graphs on thirteen vertices with the same
+U-polynomial but different loopy polynomials. All 584 entries of the first
+coefficient table agree. One coefficient of the second polynomial is 6,471 for
+one graph and 6,472 for the other. An independent count over vertex partitions
+reproduces the difference. This separates the two graph invariants without
+making a minimality claim.
+\end{abstract}
+
+\paragraph{Question.}
+For simple graphs, does equality of the U-polynomial imply equality of the loopy polynomial?
+
+\href{https://arxiv.org/html/2609.07728v2}{Original statement}. The
+conjecture asserts that equality of the loopy polynomial, the
+U-polynomial, the polychromate, and the Tutte symmetric function are
+equivalent for simple graphs.
+
+The graph6 strings are below. The first string contains \textbf{two
+literal backslashes}.
+
+\begin{Verbatim}[breaklines=true,fontsize=\small]
+G = L?`@?bG\\faA?S
+H = L?`@?bGkzjaA?S
+\end{Verbatim}
+
+Both graphs are connected and simple, with 13 vertices and 24 edges. The
+\href{evidence/check.cpp}{edge-subset implementation} compares their
+complete U-polynomial tables (584 terms in each) and finds them
+identical. It computes the normalized loopy polynomial at the same time,
+with a different coefficient for
+x\ensuremath{{}_{0}}\ensuremath{{}^{4}}x\ensuremath{{}_{3}}x\ensuremath{{}_{5}}:
+6471 versus 6472. The \href{evidence/crosscheck.cpp}{independent
+vertex-partition implementation} confirms equality of the polychromates
+and reproduces the same mismatch. Each implementation uses exact integer
+arithmetic. The \href{evidence/crosscheck.txt}{saved output} records
+both counts.
+
+These data negate the asserted equivalence. The records for order 12 are
+separate partial research; the 13-vertex witness does not establish
+global minimality.
+
+\paragraph{Source.} \href{https://arxiv.org/html/2609.07728v2}{KNSV (2026), Conjecture 8.1}.
+\href{../../reasoning_traces/loopy-polynomial.pdf}{One-page proof summary.}
+
+\end{document}

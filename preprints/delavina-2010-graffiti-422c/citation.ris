@@ -1,0 +1,9 @@
+TY  - UNPB
+AU  - Tariq, Najam
+TI  - Independent domination above half degree: Graffiti.pc 422c
+PY  - 2026
+DA  - 2026/12/03
+AB  - We construct a connected graph on 49 vertices in which the six vertices of degree greater than half the order form an independent set. Removing them leaves two disjoint cliques. The vertices of the two cliques have degree 24, just below the threshold. A count of compatible class labels gives independent domination number three rather than the predicted upper bound two.
+KW  - Graph theory
+N1  - Manuscript 056 in najam-tariq/math
+ER  -

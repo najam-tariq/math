@@ -1,0 +1,14 @@
+{
+  "challenge_module": "ComparatorChallenges.CascadeWindows",
+  "solution_module": "NT.NetworkScience.CascadeWindows",
+  "theorem_names": [
+    "Watts.complete_result"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

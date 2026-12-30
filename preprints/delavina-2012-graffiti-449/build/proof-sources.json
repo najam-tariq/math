@@ -1,0 +1,26 @@
+{
+  "number": "068",
+  "declaration": "W449.alphaTwo_bound",
+  "toolchain": "leanprover/lean4:v4.29.1",
+  "archive_build_sha256": "bf946ef6fd9dbb49776b89d383306b8d1bb67e2a5e1b03e32dafc0f7bb3c3c50",
+  "archive_statement_note_sha256": "32a6eabbee1a7b8b1742d2c6ce162169cbdcd9e2be3efee9a80797544cd7b480",
+  "archive_exit_code": 0,
+  "archive_markers": {
+    "sorry": 0,
+    "admit": 0,
+    "Admitted": 0,
+    "axiom_declarations": 0
+  },
+  "source_root": "../../../lean",
+  "current_receipt": "build-receipt.json",
+  "sources": {
+    "Witness/Statement.lean": {
+      "archive_sha256": "1a6ab20bbc7132df66dc14dfab201378f8d81048c1404c87492629d5ca48cd7b",
+      "file": "NT/GraphTheory/Graffiti449/Statement.lean"
+    },
+    "Witness.lean": {
+      "archive_sha256": "a3c8893f2cd06572886aea5811ecf68d2e6639cbc1b66ed86587205e4a12a299",
+      "file": "NT/GraphTheory/Graffiti449.lean"
+    }
+  }
+}

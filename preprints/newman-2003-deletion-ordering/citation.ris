@@ -1,0 +1,9 @@
+TY  - UNPB
+AU  - Tariq, Najam
+TI  - Targeted and random deletion reverse network robustness rankings
+PY  - 2026
+DA  - 2026/12/05
+AB  - Two networks with the same degree distribution can have opposite robustness rankings under targeted and uniform deletion. In an explicit assortativity family, the assortative ensemble withstands more removal by initial degree but less uniform removal. Exact branching comparisons give strict survival and extinction regimes. The finite graph analysis transfers them to the specified matching and simple-graph laws.
+KW  - Network science
+N1  - Manuscript 026 in najam-tariq/math
+ER  -

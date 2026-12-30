@@ -1,0 +1,38 @@
+{
+  "number": "010",
+  "declaration": "FiskBezout.question210_false",
+  "toolchain": "leanprover/lean4:v4.29.1",
+  "archive_build_sha256": "b36238c5799fd95a3aba0daccb34fab04d84b6568d067e5270d4e965cfdf610e",
+  "archive_statement_note_sha256": "ce35e286281885444645f1684e426f23ef7681c404ebf0c305bc7e537b8de7fa",
+  "archive_exit_code": 0,
+  "archive_markers": {
+    "sorry": 0,
+    "admit": 0,
+    "Admitted": 0,
+    "axiom_declarations": 0
+  },
+  "source_root": "../../../lean",
+  "current_receipt": "build-receipt.json",
+  "sources": {
+    "Witness/Arithmetic.lean": {
+      "archive_sha256": "efe7383681eb2d6fc604c4928970feb17080041dbcb8b79b7c1df5c06ec9d403",
+      "file": "NT/PolynomialTheory/Bezout/Arithmetic.lean"
+    },
+    "Witness/Inputs.lean": {
+      "archive_sha256": "68c592755e18f1d09a49a533b3d37b92559401cacc71c157e4f718edffb980e8",
+      "file": "NT/PolynomialTheory/Bezout/Inputs.lean"
+    },
+    "Witness/Joint.lean": {
+      "archive_sha256": "764dd8fb5c5c8c5c6cf016940102d0699862c30b56afb84e0cc7cf3c67e42661",
+      "file": "NT/PolynomialTheory/Bezout/Joint.lean"
+    },
+    "Witness/Statement.lean": {
+      "archive_sha256": "2504627c9d05cf3adac88924e1c2d84a42b121599539d62396ca6521ced1466f",
+      "file": "NT/PolynomialTheory/Bezout/Statement.lean"
+    },
+    "Witness.lean": {
+      "archive_sha256": "b2328a63bd15db20b3abd23c3abf4d04b4c27db2e9c939129e375e80266390ba",
+      "file": "NT/PolynomialTheory/Bezout.lean"
+    }
+  }
+}

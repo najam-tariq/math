@@ -1,0 +1,9 @@
+TY  - UNPB
+AU  - Tariq, Najam
+TI  - Linear extensions and comparable pairs: a sorting proof for balanced chains
+PY  - 2026
+DA  - 2026/12/03
+AB  - We determine the minimum number of linear extensions at the comparable-pair cap of a balanced union of chains. Equality characterizes that union up to isomorphism. The proof sorts a ranking by swapping a largest inversion and records the path of each rank through comparable positions. An injection into extensions and supported permutations gives a permanent bound and the corresponding limit for each fixed reciprocal density.
+KW  - Combinatorics
+N1  - Manuscript 065 in najam-tariq/math
+ER  -

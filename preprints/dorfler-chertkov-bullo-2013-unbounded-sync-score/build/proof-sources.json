@@ -1,0 +1,146 @@
+{
+  "number": "032",
+  "declaration": "DCB.source_threshold_false",
+  "toolchain": "leanprover/lean4:v4.29.1",
+  "archive_build_sha256": "6cf1bd3ace2ed201d94c32c036046f20a1e48511dfa50423529636d72d41e3dd",
+  "archive_statement_note_sha256": "6939ae0b873759d94942f7f094c64f33209595a13b10c285b71718c4466cd465",
+  "archive_exit_code": 0,
+  "archive_markers": {
+    "sorry": 0,
+    "admit": 0,
+    "Admitted": 0,
+    "axiom_declarations": 0
+  },
+  "source_root": "../../../lean",
+  "current_receipt": "build-receipt.json",
+  "sources": {
+    "Witness/Coercivity.lean": {
+      "archive_sha256": "e68806630a79e392c512658067ea302b2d805d4bd07f1e0b2e3c832d28cf45a4",
+      "file": "NT/NetworkScience/SynchronizationScore/Coercivity.lean"
+    },
+    "Witness/Degree.lean": {
+      "archive_sha256": "869960633a13491477046c99aebfd2abe1150b21a63fa0e18af80e00134ca965",
+      "file": "NT/NetworkScience/SynchronizationScore/Degree.lean",
+      "note_lines": [
+        7
+      ]
+    },
+    "Witness/Dissipation.lean": {
+      "archive_sha256": "21ae094b57ee41e16b1d92efed6038fbeb4cc066458a5f6f105af8d907a21f30",
+      "file": "NT/NetworkScience/SynchronizationScore/Dissipation.lean"
+    },
+    "Witness/Evolution.lean": {
+      "archive_sha256": "0dfb3dad732a984d8a7d0c8b93565b7c9f0e6a5624a3050e17b0ad3d901d26e4",
+      "file": "NT/NetworkScience/SynchronizationScore/Evolution.lean"
+    },
+    "Witness/Flow.lean": {
+      "archive_sha256": "25d9fb703d113f24be740eea532499d8ed41b26621d8fb20247e603d7e730571",
+      "file": "NT/NetworkScience/SynchronizationScore/Flow.lean",
+      "note_lines": [
+        11
+      ]
+    },
+    "Witness/Frequencies.lean": {
+      "archive_sha256": "410c8e947146ef30e291e74dd6048a8e0ec43bdcd8db2f31c0a25647f551ccea",
+      "file": "NT/NetworkScience/SynchronizationScore/Frequencies.lean",
+      "note_lines": [
+        9
+      ]
+    },
+    "Witness/MaxDegree.lean": {
+      "archive_sha256": "24d3c7dfc765c3a8d012bf58f1ef25f9385e67f2c1bcae83b6548f996f7dad98",
+      "file": "NT/NetworkScience/SynchronizationScore/MaxDegree.lean",
+      "note_lines": [
+        7
+      ]
+    },
+    "Witness/Network.lean": {
+      "archive_sha256": "08598ad5f4e986af3d791e95210a4342f7a491e9fa3a83084c461e473b4e2d1e",
+      "file": "NT/NetworkScience/SynchronizationScore/Network.lean",
+      "note_lines": [
+        7
+      ]
+    },
+    "Witness/Operators.lean": {
+      "archive_sha256": "e4ad9c32cf5248775c0b48d3cd0f4d1df137e8ce698028eebf93bee87082af08",
+      "file": "NT/NetworkScience/SynchronizationScore/Operators.lean",
+      "note_lines": [
+        9
+      ]
+    },
+    "Witness/Path.lean": {
+      "archive_sha256": "333bcc69f62275ae8b0b5dfdc2a4bbb51b7c027037ea3323c3ef534ba8ae2128",
+      "file": "NT/NetworkScience/SynchronizationScore/Path.lean",
+      "note_lines": [
+        9
+      ]
+    },
+    "Witness/Perturbation.lean": {
+      "archive_sha256": "cf2ef7c68414a886bded622058447d34ec06e1dec2ff1015bee84da01099e900",
+      "file": "NT/NetworkScience/SynchronizationScore/Perturbation.lean",
+      "note_lines": [
+        15
+      ]
+    },
+    "Witness/Poisson.lean": {
+      "archive_sha256": "451a429baa55e82e2adb8a53868750498315d02a641061b8fc5ae0258a7a2a80",
+      "file": "NT/NetworkScience/SynchronizationScore/Poisson.lean",
+      "note_lines": [
+        9
+      ]
+    },
+    "Witness/Potentials.lean": {
+      "archive_sha256": "c048363926ba00913e3ef524a0fef53fffb30aadc5bc5f0f85fed3971da25aaa",
+      "file": "NT/NetworkScience/SynchronizationScore/Potentials.lean",
+      "note_lines": [
+        11
+      ]
+    },
+    "Witness/SharpBound.lean": {
+      "archive_sha256": "42d162962b5918d631b74cbd7c9340c38f0f18c26aebfa10fbd0ccda7addcadf",
+      "file": "NT/NetworkScience/SynchronizationScore/SharpBound.lean",
+      "note_lines": [
+        13
+      ]
+    },
+    "Witness/Stability.lean": {
+      "archive_sha256": "606c4442556ab78f70c2a25afc737175f5ff2bd4864173fb3826a62fe09422e5",
+      "file": "NT/NetworkScience/SynchronizationScore/Stability.lean",
+      "note_lines": [
+        15
+      ]
+    },
+    "Witness/Statement.lean": {
+      "archive_sha256": "c62613f24a32b8e1151f611b23bfda3a74c66f6fbe3659a7479dcf1d82bcaf88",
+      "file": "NT/NetworkScience/SynchronizationScore/Statement.lean",
+      "note_lines": [
+        13
+      ]
+    },
+    "Witness/Threshold.lean": {
+      "archive_sha256": "93c6176f3f046e314c75e589d2e54e9ef425dc190ebf9dabbda12bd62173c723",
+      "file": "NT/NetworkScience/SynchronizationScore/Threshold.lean",
+      "note_lines": [
+        11
+      ]
+    },
+    "Witness/Topology.lean": {
+      "archive_sha256": "8941cf6b4a7c4964d23d7355e66730aaac1b90567d0976fc13a6d5bae284a165",
+      "file": "NT/NetworkScience/SynchronizationScore/Topology.lean",
+      "note_lines": [
+        7
+      ]
+    },
+    "Witness/WeightedStability.lean": {
+      "archive_sha256": "aca7fc5e84dfbc8ac5e8db8eb0d65da1f27a787bbe1a0a9cf7a470cb5fab0d5b",
+      "file": "NT/NetworkScience/SynchronizationScore/WeightedStability.lean",
+      "note_lines": [
+        15
+      ]
+    },
+    "Witness.lean": {
+      "archive_sha256": "f42918c23ceeb7fac98bedbea45c5bd95389e0153fcdf4cb597be229771897f5",
+      "file": "NT/NetworkScience/SynchronizationScore.lean"
+    }
+  }
+}

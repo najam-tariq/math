@@ -1,0 +1,19 @@
+{
+  "retrieved_date_utc": "2026-12-04",
+  "arxiv": "math/0612833",
+  "version_with_exact_statement": "v2",
+  "published_v2": "2008-03-11",
+  "statement_url": "https://arxiv.org/pdf/math/0612833v2#page=365",
+  "statement_number": "Conjecture 10.100, part 1",
+  "printed_page": 352,
+  "citation_index": "OpenAlex",
+  "query_url": "https://api.openalex.org/works/https://doi.org/10.48550/arxiv.math/0612833?select=id,doi,display_name,cited_by_count,publication_year,type",
+  "response": {
+    "id": "https://openalex.org/W1554584783",
+    "doi": "https://doi.org/10.48550/arxiv.math/0612833",
+    "display_name": "Polynomials, roots, and interlacing",
+    "cited_by_count": 141,
+    "publication_year": 2006,
+    "type": "preprint"
+  }
+}

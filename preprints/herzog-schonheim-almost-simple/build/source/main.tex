@@ -1,0 +1,3359 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\usepackage{booktabs}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\Out}{\operatorname{Out}}
+\newcommand{\Aut}{\operatorname{Aut}}
+\newcommand{\J}{\mathcal J}
+\newcommand{\D}{\mathcal D}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\PSL}{\operatorname{PSL}}
+\newcommand{\PSU}{\operatorname{PSU}}
+\hypersetup{unicode=true,
+  pdftitle={The Herzog–Schönheim conjecture for finite almost simple groups},
+  pdfauthor={Najam Tariq},
+  pdfsubject={Nontrivial coset partitions of almost simple groups repeat an index.},
+  pdfkeywords={Group theory, mathematics, Lean 4}}
+\title{The Herzog–Schönheim conjecture for finite almost simple groups}
+\author{Najam Tariq}
+\date{December 2, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We prove that in every nontrivial partition of a finite almost simple group into
+cosets of subgroups, two of the subgroups have the same index. The argument
+separates the parts containing whole fibres of the socle quotient from the parts
+that cut those fibres. It gives a sufficient condition involving the distinct
+subgroup indices in the socle and a truncated sum of subgroup orders in the
+quotient. We verify that condition using the simple-group estimates of Garonzi
+and Margolis, the solvable-group theorem of Menon, and finite computations with
+integer and rational arithmetic.
+\end{abstract}
+
+\section{Introduction}
+Call a finite group \emph{HS} if every partition into at least two left cosets of proper subgroups uses the same subgroup index at least twice. This is the property conjectured by Herzog and Sch\"onheim \cite{HS}. Right cosets give the same question by inversion. Garonzi and Margolis \cite{GM} proved that finite simple groups and symmetric groups are HS. Their test for a simple group $S$ bounds the sum of reciprocals of its distinct proper subgroup indices by a number less than one. That sum can be arbitrarily large for almost simple groups, even for cyclic extensions of $\PSL_2(2^f)$ \cite[Remark 5.1]{GM}.
+\begin{theorem}\label{th:main}
+If $S$ is a nonabelian finite simple group and $S\le G\le\Aut(S)$, with $S$ identified with its inner automorphism group, then $G$ is HS.
+\end{theorem}
+The point is to make the reciprocal-index estimate in $S$, where it is strong, and to charge only the quotient fibres left uncovered by whole-fibre cosets. This explains why a potentially large contribution from subgroups containing $S$ need not enter the estimate.
+
+\section{Counting inside a normal subgroup}
+For a finite group $X$ write $\OO(X)$ for its set of subgroup orders and $\D(X)$ for its set of subgroup indices, including $1$. Put
+\[
+ j(X)=\sum_{a\in\D(X),\,a>1}a^{-1}=\J(X)-1,\qquad
+ M(t)=\max_{u\mid t}\frac1u\sum_{d\mid t,\ d\le u}d .
+\]
+For any integer $v\ge1$, $\sum_{d\mid t,\ d\le v}d\le vM(t)$: replace $v$ by the largest divisor of $t$ at most $v$. In particular $M(t)\le\tau(t)\le2\sqrt t$.
+\begin{lemma}\label{ext}
+Let $N\trianglelefteq G$ and suppose $Q=G/N$ is HS. If $|Q|\mid t$ and $j(N)M(t)<1$, then $G$ is HS.
+\end{lemma}
+\begin{proof}
+Suppose $G=\bigsqcup_i g_iH_i$ with distinct indices. A part with $N\le H_i$ consists of whole $N$-fibres. If all parts have this form their images give a distinct-index partition of $Q$. Otherwise let $u>0$ be the number of fibres not covered by these parts. For each remaining part put $d_i=|H_iN/N|$ and $a_i=[N:H_i\cap N]>1$. This part meets $d_i\le u$ fibres and has size $d_i|N|/a_i$. For fixed $d_i=d$, the $a_i$ are distinct since $[G:H_i]=|Q|a_i/d$. Summing the sizes of the remaining parts and dividing by $|N|$ gives
+\[
+ u=\sum_{d\mid t,\,d\le u}d\sum_{i:\ d_i=d}\frac1{a_i}
+ \le j(N)\sum_{d\mid t,\,d\le u}d\le u j(N)M(t)<u ,
+\]
+where the inner sum ranges only over remaining parts.
+\end{proof}
+In Theorem~\ref{th:main}, $Q\le\Out(S)$ is solvable by the Schreier theorem and is HS by Menon \cite{Menon}. We may take any multiple $t$ of $|\Out(S)|$. If $\Out(S)=1$ we can instead apply \cite{GM} directly.
+
+\section{Bounds and finite arithmetic}
+Write $s=|S|$, let $m$ be a lower bound on a proper subgroup index, and let $\ell$ bound the number of distinct maximal-subgroup orders. Three upper bounds for $j(S)$ will be used:
+\begin{align}
+ j(S)&\le\frac{3\ell\ln\ln s}{m},\label{eq:screen}\\
+ j(S)&\le\frac1s\sum_{a\mid s,\,am\le s}a,\label{eq:tail}\\
+ j(S)&\le\frac1s\sum_{a\in\bigcup_{v\in V}\{d:d\mid v\}}a,\label{eq:union}
+\end{align}
+where $V$ contains the orders of all maximal subgroups. For \eqref{eq:screen} use \cite[Corollary 2.5 and (15), (17)]{GM}, enlarging $e^\gamma+1$ to $3$; in particular one may use the number of isomorphism types for $\ell$. The last two inequalities follow from Lagrange's theorem, counting each order just once. The coarser \eqref{eq:tail} often suffices even when \eqref{eq:screen} does not. It avoids needing a list of maximal subgroups for those cases.
+
+The ancillary file \texttt{verify.py} implements the finite inequalities below using only Python's standard library. If $s\le q^r$, it bounds $3\ln\ln s$ by $3b$, where $b$ is the least nonnegative integer with $8^b\ge3^b r\lceil\log_2 q\rceil$. This follows from $e>8/3$. Thus no floating-point rounding or grid approximation is used to establish a strict inequality. The second ancillary file records $s$ and the distinct maximal-subgroup orders from the indicated CTblLib tables \cite{CT}; these are classification inputs.
+
+\paragraph{Alternating, sporadic and Tits groups.}
+For $S=A_n$, $n\ne6$, the assertion is the simple or symmetric case. For $A_6$, $|\Out(A_6)|=4$ and the proper subgroup orders are
+\[
+ 1,2,3,4,5,6,8,9,10,12,18,24,36,60.
+\]
+Their sum is $198$, and $M(4)\cdot198/360=77/80$. The script reproduces the list using even permutations of six letters: from a subgroup generated so far adjoin a representative of each of its right cosets, and retain one representative of each conjugacy class of subgroups produced. Adjoining elements reaches every subgroup up to conjugacy by induction on a generating sequence.
+
+Of the sporadic groups the ones with nontrivial outer automorphism group are $M_{12},\allowbreak M_{22},\allowbreak J_2,\allowbreak \mathrm{HS},\allowbreak J_3,\allowbreak \mathrm{McL},\allowbreak \mathrm{He},\allowbreak \mathrm{Suz},\allowbreak \mathrm{O'N},\allowbreak \mathrm{Fi}_{22},\allowbreak \mathrm{HN},\allowbreak \mathrm{Fi}_{24}'$. These and the Tits group have outer automorphism group of order two \cite{Atlas}. Across the thirteen tables the largest product of \eqref{eq:union} with $M(2)$ is $6521/12672$, for $M_{12}$. Its distinct maximal orders are $7920,1440,660,432,240,192,72$.
+\section{Groups of Lie type in bounded dimension}
+Write $q=p^f$. We use the natural dimension $n$ in the classical case, so odd orthogonal groups need only be considered in odd characteristic. We use the order and minimum-index bounds of \cite[Lemma 4.5 and Tables 2, 5]{GM} and the diagonal, field and graph automorphism orders \cite{GLS}. Admissible multiples $t$ of the outer order in the classical case are:
+\[
+\begin{array}{c|l}
+\PSL_2 &(2,q-1)f\\
+\PSL_n,\ n>2 &2(n,q-1)f\\
+\PSU_n &2(n,q+1)f\\
+\operatorname{PSp}_n &
+  \begin{cases}2f,& n=4,\ p=2,\\
+  (2,q-1)f,&\text{otherwise};\end{cases}\\[4pt]
+\mathrm P\Omega_{2z+1},\ p\text{ odd} &2f\\
+\mathrm P\Omega^{\pm}_{2z} &
+  \begin{cases}6(4,q^4-1)f,&\text{plus type and }z=4,\\
+  2(4,q^z\mp1)f,&\text{otherwise}.\end{cases}
+\end{array}
+\]
+Here $(a,b)$ denotes the greatest common divisor. We use the isomorphisms $\PSL_2(4),\PSL_2(5)\cong A_5$, $\PSL_2(9)\cong A_6$, $\PSL_4(2)\cong A_8$ and $\operatorname{PSp}_4(3)\cong\PSU_4(2)$ to avoid counting these types twice. Derived groups at nonsimple parameters introduce no new simple type (in particular $G_2(2)'\cong\PSU_3(3)$ and $ {}^2G_2(3)'\cong\PSL_2(8)$).
+
+\paragraph{Large fields.}
+For $n\le12$ we have $s\le q^{n^2}$ and $\ell\le C+\log_2\log_2 q$ as in \cite[Table 3]{GM}. For exceptional groups use the corresponding bounds in \cite[Table 5]{GM}. Let $x=\log_2 q$. For $x\ge12$ the product of \eqref{eq:screen} with $M(t)$ is at most
+\[
+ \frac{6(C+\log_2 x)\ln(rx)\sqrt{cx}}{2^{ax}}
+\]
+with $(C,r,c,a)=(5,4,2,1)$ for $\PSL_2$, $(31,144,24,2)$ for the other classical groups of dimension at most twelve, and $(166,248,6,2)$ for exceptional groups. Here $t\le cx$, $m\ge q^a$. The logarithmic derivative of the numerator is at most $3/x$: differentiate its three factors and use $C\ge5$, $rx\ge48$. The exponential denominator therefore dominates throughout $x\ge12$. At $x=12$ the three numerators are less than $1081,30000,84000$, respectively; each is smaller than $2^{12a}$.
+
+\paragraph{Classical groups over smaller fields.}
+For every prime power $q<4096$ and $n\le12$ use $C$ from \cite[Table 3]{GM} in the linear and unitary cases, and $31$ otherwise, adding the number of distinct primes dividing $f$. Use the minimum-index lower bound in \cite[Table 2]{GM}, rounding down when necessary (in dimension two the linear bound is $q$). The small exception $\PSU_3(5)$ uses $m=50$, and $\PSU_4(q)$ uses $(q+1)(q^3+1)$. First apply \eqref{eq:screen}, then \eqref{eq:tail} with the exact group order. Of the 73 parameters requiring the second test, it settles 67. The six others give the following values from \eqref{eq:union} multiplied by $M(t)$:
+\[
+\begin{array}{c|rrr}
+S&\PSL_3(2)&\PSL_3(3)&\PSL_3(4)\\
+ &11/14&323/936&713/1260\\[2pt]
+S&\PSL_4(3)&\PSL_5(2)&\PSL_6(2)\\
+ &5243371/24261120&30417/158720&59969971/559964160
+\end{array}
+\]
+The computation loops over the prime powers themselves. The six table names are obtained from the surviving parameters rather than used to define the search.
+
+\paragraph{Exceptional groups over smaller fields.}
+The table gives $(C,r,c,a)$ with $\ell\le C+\log_2\log_2 q$, $s\le q^r$, $|\Out(S)|\mid cf$, and $m\ge q^a$, using \cite[Table 5]{GM} and \cite{GLS}. In type $G_2$ use $351,416$ for $m$ at $q=3,4$. Several exponents are weakened below the degrees of the published minimum-index formulas.
+\[
+\begin{array}{c|rrrr@{\qquad}c|rrrr}
+ & C&r&c&a&&C&r&c&a\\ \hline
+{}^2B_2&4&6&1&2&F_4&19&52&2&15\\
+{}^2G_2&5&8&1&3&E_6&27&78&6&16\\
+G_2&11&14&2&5&{}^2E_6&25&82&6&10\\
+{}^3D_4&12&29&3&9&E_7&50&133&2&20\\
+{}^2F_4&9&28&1&10&E_8&166&248&1&30
+\end{array}
+\]
+Use \eqref{eq:screen} with $t=cf$ and $\ell\le C+\lceil\log_2\lceil\log_2q\rceil\rceil$. For $ {}^2B_2(8)$ use \eqref{eq:tail} with $m=65$ and $s=8^2(8^2+1)(8-1)$. The maximum over these finite tests is $375/512$. Suzuki and large Ree parameters have $p=2$, $f\ge3$ odd; small Ree parameters have $p=3$, $f\ge3$ odd.
+\section{Classical groups in higher dimension}
+Suppose $n\ge13$. Throughout $t\le2n\log_2q$. For $q=2$ the outer order divides $6$ for unitary groups and divides $2$ otherwise, so $M(t)\le2$ on taking $t=6$ or $2$ respectively. Write $\delta=2$ in the unitary case and $1$ otherwise.
+
+\paragraph{Dimensions $13$ to $31$.}
+By \cite[Lemmas 4.3--4.4, proof of Lemma 4.4, and (10)]{GM},
+\[
+ j(S)\le 3\ln(n^2\ln q)
+ \left(\frac{k}{m}+\frac{\ell q^{3\delta n}}s\right),
+\]
+where $k\le 3n/2+14\sqrt n+12+\log_2\log_2q$ and
+$\ell\le2n^{5.2}+n\log_2\log_2q$. For the latter bound one may count all maximal subgroups up to conjugacy, as in the proof of the cited Lemma 4.4. Define
+\[
+ K_n=3n/2+14(\lfloor\sqrt n\rfloor+1)+12,\qquad L_n=2n^6 .
+\]
+We may replace $k,\ell$ by $K_n+q,L_n+nq$. Take $m=q^d$ with $d=n-2$, and $s\ge q^E$ with
+\[
+ E=\begin{cases}n^2-n-2 &\text{unitary},\\
+ \lfloor n(n-2)/2\rfloor-2 &\text{otherwise}.
+ \end{cases}
+\]
+These weaker bounds follow directly from \cite[Table 2]{GM}, using $q-1\ge1$. For $n=13,q=2$ use $d=n-1$ for both types: only the linear and unitary types occur. For the linear type there use also $E=n^2-n$.
+
+Put $A(q)=(K_n+q)q^{-d}+(L_n+nq)q^{-(E-3\delta n)}$. At $q=2$ we check $2(3b)A(2)<1$, with $r=n^2$ in the definition of $b$ above. For $q\ge3$, \cite[(11)]{GM} gives $\ln(n^2\ln q)\le2\sqrt q\ln n$. Hence $j(S)M(t)$ is at most
+\[
+ 12(\lfloor\sqrt{2n}\rfloor+1)\lceil\log_2 n\rceil\,q A(q).
+\]
+Both exponents $d,E-3\delta n$ exceed two in the indicated range. Expanding $qA(q)$ therefore gives a sum of decreasing powers of $q$ with positive coefficients. Only $q=3$ is needed. Across all these rational inequalities the largest upper bound is $54996042591/68719476736<1$, at $n=14,q=2$ for the nonunitary bound.
+
+\paragraph{Dimensions at least $32$.}
+Use \cite[(12)]{GM}. For $n\ge32$ the exponent $n(n-2)/2-6\delta n$ is at least $n-2$, even when $\delta=2$. Thus $j(S)\le36n^2/q^{n-7/2}$. As $M(t)\le2\sqrt{2n\log_2 q}\le4n\sqrt q$, we obtain
+\[
+ j(S)M(t)\le144n^3/2^{n-4}<1 .
+\]
+The last bound is already less than one at $32$ and decreases thereafter, since its consecutive ratio is $(1+1/n)^3/2<1$.
+
+Every nonabelian simple socle is covered by the classification. The direct simple and symmetric cases, together with Lemma~\ref{ext} in all remaining cases, prove Theorem~\ref{th:main}.
+
+\paragraph{Reproducibility.}
+With both ancillary files in one directory, run \texttt{python3 verify.py} without optimization. The checks are arithmetic and one subgroup enumeration; the identified classification results are inputs, not conclusions of the program.
+
+\paragraph{Acknowledgment.}
+AI assistance was used in developing and drafting the argument and in preparing the computational checks.
+
+\clearpage
+\appendix
+\section{A direct proof for the socle PSL(3,2)}
+This proof replaces the subgroup and outer automorphism data for this row
+with elementary arguments and two finite matrix counts.
+
+Let \(S=\PSL_3(2)\). Over \(\mathbb F_2\) every invertible matrix has
+determinant one, and the only invertible scalar matrix is the identity.
+The center of the special linear group consists of scalar matrices:
+commuting with every elementary transvection forces all off-diagonal
+entries to vanish and all diagonal entries to agree. Thus
+\(S=\mathrm{GL}_3(\mathbb F_2)\), up to the canonical isomorphism, and
+\[
+ |S|=(8-1)(8-2)(8-4)=168.
+\]
+
+\paragraph{Generators and simplicity.}
+Use the matrices
+\[
+ A=\begin{pmatrix}0&0&1\\0&1&1\\1&1&0\end{pmatrix},
+ \qquad
+ C=\begin{pmatrix}0&0&1\\0&1&1\\1&1&1\end{pmatrix}.
+\]
+Their orders are seven, and \(AC\) and \(A^2 C\) have orders four and
+three, respectively. These identities can be checked by multiplication
+over \(\mathbb F_2\). In any subgroup containing \(A,C\), the order
+is divisible by \(84\), so it is \(84\) or \(168\). At order \(84\),
+the number of Sylow seven subgroups divides \(12\) and is congruent to
+one modulo seven. The unique Sylow seven subgroup would contain
+both \(A^2\) and \(C\), whose product has order three. Hence \(A,C\) generate \(S\).
+
+The natural action on the seven nonzero vectors is faithful and doubly
+transitive: distinct nonzero vectors over \(\mathbb F_2\) are linearly
+independent, so any ordered pair extends to a basis. If a nontrivial
+normal subgroup moves one point to another, conjugation gives an element
+moving any prescribed point to any other. Its order is then divisible
+by seven by orbit--stabilizer. Since \(49\nmid 168\), its quotient has
+order prime to seven, so this quotient kills \(A\) and \(C\). This proves
+simplicity.
+
+\paragraph{Outer automorphisms.}
+In the space of all \(512\) binary \(3\times 3\) matrices, form the
+two sets
+\[
+ \begin{split}
+ T&=\{X:X^7=I,\ X\ne I\},\\
+ U&=\{X\in T:(AX)^4=I,\ (AX)^2\ne I,\
+                  (A^2 X)^3=I,\ A^2 X\ne I\}.
+ \end{split}
+\]
+Enumerating the nine entries in \(\{0,1\}\) and evaluating these tests
+gives \(|T|=48\) and \(|U|=7\); both counts are checked in Lean.
+Under \(\Aut(S)\), the orbit of \(A\) has size at most \(48\).
+An automorphism fixing \(A\) must send \(C\) into \(U\), and two such
+automorphisms agreeing on \(C\) agree on all of \(S\). Consequently
+\(|\Aut(S)|\le48\cdot7=336\). The center is trivial, so the inner
+automorphism group has order \(168\) and \(|\Out(S)|\) divides two.
+
+\paragraph{The extension bound.}
+For any proper subgroup \(H<S\), simplicity makes the action on its
+left cosets faithful. Thus \(168\mid [S:H]!\). In particular
+\([S:H]\ge7\), and \(|H|\) is a divisor of \(168\) at most \(24\).
+The eligible orders are
+\[
+ 1,\,2,\,3,\,4,\,6,\,7,\,8,\,12,\,14,\,21,\,24,
+\]
+with sum \(102\). Hence \(j(S)\le102/168\).
+For any almost simple group with this socle, the quotient embeds in
+\(\Out(S)\); it has order one or two and is HS. Using \(t=2\) in
+Lemma~\ref{ext}, the sufficient inequality holds:
+\[
+ j(S)M(2)\le \frac{102}{168}\cdot \frac32=\frac{51}{56}<1.
+\]
+
+\clearpage
+\section{Direct rank-two arguments}
+Let \(K\) be a finite field of order \(q>3\), and write
+\[
+ U(x)=\begin{pmatrix}1&x\\0&1\end{pmatrix},\quad
+ L(x)=\begin{pmatrix}1&0\\x&1\end{pmatrix},\quad
+ D(a)=\begin{pmatrix}a&0\\0&a^{-1}\end{pmatrix}.
+\]
+The \(U(x)\) and \(L(x)\) generate \(\mathrm{SL}_2(K)\). Indeed,
+\(W(a)=U(a)L(-a^{-1})U(a)\) exchanges the two coordinate lines, and
+\(D(a)=W(a)W(-1)\). A matrix with entries \((a,b;c,d)\) and \(a\ne0\)
+equals \(L(c/a)D(a)U(b/a)\). When \(a=0\), first multiply by \(W(1)\)
+to make the top-left entry nonzero.
+
+\paragraph{Simplicity.}
+On the projective line, \(U(x)\) fixes \(\infty\) and acts by
+\(y\mapsto y+x\) on the affine chart. Since \(W(-1)\) moves \(\infty\)
+to \(0\), the action is doubly transitive. A normal subgroup with a
+nontrivial action is therefore transitive: conjugate a moved ordered
+pair to any pair of distinct points. If \(N\) is such a subgroup, every
+matrix is a product \(nb\), with \(n\in N\) and \(b\) upper triangular.
+Upper triangular matrices normalize the subgroup \(U\) of all \(U(x)\).
+Consequently every conjugate of \(U\) lies in the subgroup \(NU\);
+these conjugates generate, because \(W(1)\) exchanges the root subgroups.
+The quotient by \(N\) is thus abelian. Choose \(a\ne0\) with \(a^2\ne1\);
+there are at most two roots of \(a^2=1\).
+The commutators \(D(a)U(x)D(a)^{-1}U(x)^{-1}=U((a^2-1)x)\)
+give every upper root element, and conjugation gives every lower one.
+The special linear group is perfect. Hence \(N\) is the whole group.
+The kernel of the projective action is the scalar center, so
+\(\PSL_2(K)\) is simple.
+
+\paragraph{Characteristic Sylow subgroups.}
+In \(\PSL_2(K)\), the image of \(U\) has order \(q\) and index
+dividing \(q^2-1\). It is a Sylow subgroup in the characteristic
+of \(K\), with unique common fixed point \(\infty\).
+Every Sylow subgroup in this characteristic is conjugate to it.
+The stabilizer of \(\infty\) normalizes \(U\), so two conjugates
+with the same common fixed point coincide. This identifies these Sylow
+subgroups with the projective line, equivariantly. In particular any
+automorphism \(\phi\) acts on the line by a permutation \(\widehat\phi\)
+satisfying \(\widehat\phi(gx)=\phi(g)\widehat\phi(x)\).
+If the permutation is the identity, faithfulness gives \(\phi=1\).
+
+\paragraph{Outer order over a prime field.}
+Now take \(K=\mathbb F_p\). If \(\widehat\phi\) fixes
+\(\infty,0,1\), then \(\phi\) preserves the translation subgroup.
+It sends \(U(1)\) to the translation taking \(0\) to \(1\), namely \(U(1)\).
+This single translation generates the subgroup over the prime field,
+so equivariance at \(0\) fixes every affine point. Therefore an
+automorphism is determined by its images of the three indicated
+points, giving at most \((p+1)p(p-1)\) automorphisms.
+The projective group has trivial center: for a central element, its
+image of \(\infty\) is fixed by all translations, so it fixes
+\(\infty\), and transitivity makes it fix every point.
+Comparing with the order \(p(p^2-1)/(2,p-1)\) of the inner group gives
+\(\lvert\Out(\PSL_2(\mathbb F_p))\rvert\mid 2\).
+
+\newpage
+\paragraph{The small prime cases.}
+For every prime \(7\le p<64\), set \(n=p(p^2-1)/2\).
+Since \(p\mid n\), the faithful action on the left cosets of any
+proper subgroup shows its index is at least \(p\): its index factorial
+must be divisible by \(p\). Thus its order belongs to
+\(D_p=\{d:1\le d\le n/p,\ d\mid n\}\).
+The finite check in Lean enumerates the integers \(7\le p<64\),
+tests primality, and checks \(3\sum_{d\in D_p}d<2n\) by integer
+division and addition. The quotient of an almost simple extension
+has order dividing two, hence is HS, and
+\[
+  j(S)M(2)\le \frac{3}{2n}\sum_{d\in D_p}d<1 .
+\]
+Lemma~\ref{ext} proves the extension result for these socles without
+external subgroup or automorphism estimates.
+
+\paragraph{Exact outer order over every finite field.}
+Write \(q=p^f\). For a projective group automorphism fixing
+\(\infty,0,1\), let \(\sigma\) be its permutation of the affine
+coordinate. Equivariance with translations gives
+\(\sigma(x+y)=\sigma(x)+\sigma(y)\), and \(\sigma(1)=1\).
+The simultaneous stabilizer of \(\infty,0\) in the special linear
+group consists of the diagonal matrices \(D(a)\), which act by
+\(x\mapsto a^2x\). Conjugating these actions and evaluating at \(1\)
+gives
+\[
+ \sigma(a^2x)=\sigma(a^2)\sigma(x).
+\]
+This also holds for \(a=0\). In odd characteristic each element is a
+difference of squares, by
+\(a=((a+1)/2)^2-((a-1)/2)^2\). In characteristic two, squaring is
+injective and hence surjective on the finite field. Additivity thus
+extends the displayed rule to all products. So \(\sigma\) is a field
+automorphism. Conversely, applying a field automorphism to matrix
+entries gives a projective group automorphism fixing the three
+points and inducing that field automorphism on the chart. Faithfulness identifies the triple stabilizer with the \(f\)-element
+field automorphism group.
+
+The automorphisms act transitively on ordered triples of distinct
+projective points. Inner automorphisms first move \(\infty,0\) to the
+first two positions. The remaining affine coordinate is nonzero in
+that frame, and conjugation by \(\operatorname{diag}(a,1)\) induces
+the scaling \(x\mapsto ax\) fixing \(\infty,0\). This reaches the
+third position. Therefore the automorphism group has order
+\((q+1)q(q-1)f\). Dividing by the order of the inner group gives
+\[
+ \bigl|\Out(\PSL_2(K))\bigr|=(2,q-1)f
+\]
+for the actual projective matrix quotient.
+
+\paragraph{Thirty nonprime field orders.}
+For each order listed below put
+\(n=q(q^2-1)/(2,q-1)\) and \(t=(2,q-1)f\).
+Let \(r\) be the largest prime divisor of \(n\).
+The same factorial divisibility argument makes every proper
+subgroup index at least \(r\), so every proper subgroup order
+is a divisor of \(n\) at most \(n/r\). The kernel verifies the
+prime factorizations, evaluates the sum over those divisors, and
+checks that multiplying the sum divided by \(n\) by \(M(t)\)
+gives a value less than one. It also proves the quotient
+repetition premise for every group of order dividing the
+corresponding \(t\).
+\[
+\begin{gathered}
+16,\ 32,\ 81,\ 121,\ 125,\ 128,\ 243,\ 256,\ 289,\ 343,\\
+361,\ 512,\ 529,\ 625,\ 729,\ 841,\ 961,\ 1024,\ 1369,\ 1681,\\
+1849,\ 2048,\ 2187,\ 2197,\ 2209,\ 2401,\ 2809,\ 3125,\ 3481,\ 3721.
+\end{gathered}
+\]
+Lemma~\ref{ext} applies to every almost simple extension with
+one of these socles. No maximal subgroup table is used for these
+orders.
+
+\clearpage
+\section{All nonprime field orders below 4096}
+The thirty rows above are now supplemented by the seven field orders
+\(8,25,27,49,64,169,1331\). Together with the cases \(4,9\) identified
+with alternating groups, these exhaust the nonprime orders in the
+range. For the remaining seven cases we use two group theoretic
+bounds on proper subgroup indices.
+
+\paragraph{A norm-one torus.}
+Let \(L/K\) be a quadratic extension, with \(|K|=q\).
+The norm on units is onto, so the subgroup of norm-one units of
+\(L\) is cyclic of order \((q^2-1)/(q-1)=q+1\). Multiplication in
+any \(K\)-basis of \(L\) embeds this subgroup into
+\(\mathrm{SL}_2(K)\): the determinant of multiplication is the
+field norm, and evaluating multiplication at \(1\) proves
+faithfulness. Its projective image has order
+\((q+1)/(2,q-1)\). Indeed, its projective kernel consists exactly of
+the scalar matrices in the center, all of which arise from
+multiplication by elements of \(K\) with square one.
+
+In a faithful coset action, the order of an element equals the
+least common multiple of its cycle lengths. Distinct lengths
+suffice for this calculation, and their sum is at most the
+permutation degree. The checks for torus orders \(9,25,666\) give
+degree bounds \(9,25,48\), respectively. For \(666=2\cdot9\cdot37\),
+a permutation of degree below \(48\) would have a \(37\)-cycle
+and at most ten points left. A further cycle divisible by nine
+would leave no room for the even cycle needed in the least common
+multiple.
+
+\paragraph{Indices prime to the characteristic.}
+If the characteristic \(p\) does not divide the index of a proper
+subgroup, that subgroup contains a full Sylow \(p\)-subgroup.
+Conjugate it to contain all translations fixing \(\infty\).
+If some element moves \(\infty\), compose it with a translation
+to move \(\infty\) to \(0\). The subgroup then contains the
+opposite root group fixing \(0\), because the Sylow \(p\)-subgroups
+are identified by their unique fixed points. The two root groups
+generate the whole group, a contradiction. Hence the proper
+subgroup is contained in the stabilizer of \(\infty\), of index
+\(q+1\).
+
+For \(q=8,25,27,49,169,1331\), use the respective lower bounds
+\(9,13,13,25,26,48\). The nontorus bounds follow from
+\(|S|\mid [S:H]!\). Then, among divisors \(d\) of \(|S|\)
+that are at most \(|S|\) divided by the lower bound, retain
+only those for which \(p\mid |S|/d\) or \(|S|/d\ge q+1\).
+The kernel checks the resulting strict inequalities and
+the quotient premise of Lemma~\ref{ext}.
+
+\paragraph{The field of order \(64\).}
+A sharper count uses a nontrivial translation even when the whole
+translation group \(U\) is not in \(H\). If \(p\mid |H|\), Cauchy's
+theorem and Sylow conjugacy let us arrange that \(H\) contains a
+nonidentity translation. Put \(P=H\cap U\), with \(|P|=s>1\), and
+let \(B\) be the stabilizer of \(\infty\) in \(H\), with \([B:P]=k\).
+Every nonidentity translation has stabilizer \(P\) under conjugation
+by \(B\): an upper triangular matrix conjugates translations by
+multiplication of their parameter by the square of its top-left
+entry. If that square is one the projective matrix is itself a
+translation. Applying orbit--stabilizer to the nonidentity elements
+of \(U\) and \(P\) gives \(k\mid q-1\) and \(k\mid s-1\). Also
+\(s\mid q\), \(sk\mid |H|\), and \(|H|\le (q+1)sk\), by the orbit
+of \(\infty\) under \(H\).
+
+For \(q=64\), every index below \(64\) must be even by the
+prime-to-characteristic result. For each such index dividing
+\(262080\), the corresponding subgroup order is even and the
+displayed constraints on \(s,k\) are incompatible. Thus every
+proper index is at least \(64\). The orders up to \(262080/64\)
+give score \(48017/65520<1\), with \(M(6)=2\).
+
+\clearpage
+\section{Prime fields without a size cutoff}
+Let \(p>3\) be prime and put \(m=(p^2-1)/2\), so the socle
+has order \(pm\). A proper subgroup has index at least \(p\)
+and therefore order at most \(m\). A divisor of \(pm\) is either
+a divisor of \(m\) or \(pa\) with \(a\mid m\). In the latter case
+the cutoff bounds each term \(pa\) by \(m\). Writing \(\tau(m)\)
+for the number of divisors, and pairing \(a\mid m\) with \(m/a\),
+we obtain
+\[
+ j(S)\le \frac1p\left(\sum_{a\mid m}\frac1a+\tau(m)\right).
+\]
+For each prime \(r\), the elementary prime-power bound is
+\((e+1)^3\le c(r)r^e\), where
+\[
+ c(2)=8,\quad c(3)=3,\quad c(5)=c(7)=2,
+ \qquad c(r)=1\quad(r\ge11).
+\]
+For the four small primes, the initial values and the decreasing
+ratio \((e+2)/(e+1)\) give the inequality. For the others it follows
+from \(e+1\le2^e\). Multiplication over the prime factors gives
+\(\tau(m)^3\le96m\). Also
+\[
+ \sum_{a\mid m}\frac1a
+ \le \sum_{a=1}^{15}\frac1a+\frac{\tau(m)}{16}
+ \le 4+\frac{\tau(m)}{16}.
+\]
+For \(p\ge223\), cubing and comparing coefficients gives
+\(\tau(m)\le 3p/5\) from \(96m\le48p^2\). Hence
+\[
+ j(S)\le \frac4p+\frac{51}{80}<\frac23 ,
+ \qquad j(S)M(2)<1.
+\]
+This closes all prime fields of size at least \(223\).
+The same finite divisor test as above checks all 29 primes
+between \(63\) and \(223\); the other small prime cases were
+checked above or via \(A_5\). Thus the extension theorem holds
+over every prime field, without a restriction on its size.
+
+\paragraph{A general proper-index bound.}
+Write \(q=p^f\) and \(d=(2,q-1)\). If the characteristic does not
+divide the index, the index is at least \(q+1\) by the earlier
+point-stabilizer argument. If the characteristic does not divide
+the subgroup order, the index is divisible by \(q\).
+In the remaining case use the translation count in the proof
+for order \(64\). Its parameters satisfy \(s=p^j<q\), since
+\(s\mid |H|\) and \(q\) is the full characteristic part of the
+socle order. Then
+\[
+ k\mid \gcd(q-1,s-1)=p^{\gcd(f,j)}-1
+ \le p^{f-j}-1.
+\]
+Here \(\gcd(f,j)\le f-j\). Thus \(sk<q\), and the orbit bound
+gives \(|H|<q(q+1)\). Comparing with \(|S|=q(q^2-1)/d\) gives
+\(d[S:H]>q-1\). In particular \([S:H]\ge q\) in characteristic
+two and \([S:H]\ge q/2\) in all characteristics.
+
+\paragraph{The rank-two outer group is abelian.}
+The triple action and its stabilizer express every automorphism
+as a product of an inner automorphism, a scaling
+\(x\mapsto ax\), and an entrywise field automorphism.
+The scalings commute, and field automorphisms commute because
+they are powers of Frobenius. A square scaling is inner, as is
+seen from \(D(b)\), which scales the affine coordinate by \(b^2\).
+A field automorphism sends \(a\) to the same square class: in
+odd characteristic its power exponent \(p^i\) is odd, and in
+characteristic two every nonzero element is a square.
+So the scaling and field parts commute in the outer quotient.
+The outer group is therefore abelian. For any almost simple
+extension with this socle, the quotient embeds in that group
+and satisfies the solvable-group repetition theorem. This
+settles the quotient premise for all rank-two field sizes.
+
+\paragraph{A uniform test for large nonprime fields.}
+Put \(m=(q^2-1)/d\), so \(|S|=qm\).
+The proper-index bound above restricts the subgroup orders to
+divisors of \(qm\) at most \(dm\). Every such order is \(p^a b\)
+with \(0\le a\le f\) and \(b\mid m\). There are at most
+\((f+1)\tau(m)\) choices and each contributes at most \(dm\).
+Consequently
+\[
+ j(S)\le \frac{d(f+1)\tau(m)}q,\qquad
+ j(S)M(df)\le\frac{C\tau(m)}q,\qquad
+ C=d(f+1)(df).
+\]
+The second inequality uses \(M(df)\le df\).
+Since \(\tau(m)^3\le96m\le96q^2\), the strict inequality
+\(96C^3<q\) suffices for the extension theorem.
+
+In particular the test holds for \(q\ge2^{50}\). Indeed
+\(96C^3\le6144(f(f+1))^3\). For \(f\le50\) this is at most
+\(6144(50\cdot51)^3<2^{50}\). For \(f\ge50\) the polynomial
+stays below \(2^f\): its consecutive ratio
+\(((f+2)/f)^3\) is less than two. Finally \(2^f\le p^f=q\).
+\paragraph{Exhausting the remaining rank-two orders.}
+The same calculation uses the sharper
+\(C=d(f+1)M(df)\) if the quotient mass is evaluated exactly.
+For \(f\ge50\) the preceding uniform bound already suffices.
+For \(2\le f<50\) and odd characteristic, the first integer above
+each tabulated characteristic cutoff has its \(f\)-th power
+strictly greater than \(96C^3\). Monotonicity then removes all
+larger characteristics. In characteristic two only the exponent
+varies. Testing these bounds together with the already covered
+orders below \(4096\) gives a certified list of 101 field orders
+covering all remaining candidates.
+
+For those rows let \(b=\lfloor(q-1)/d\rfloor+1\).
+Every proper subgroup index is a divisor of \(|S|\) and is at
+least \(b\). Thus there is no need to sum individual divisors:
+\[
+ j(S)M(df)\le \frac{\tau(|S|)}{b}M(df).
+\]
+The kernel checks each order factorization and the resulting
+divisor-count bound, which is at most \(13/16\) in all 101 rows.
+Together with the verified coverage of the finite range, this
+proves the extension theorem for the socle \(\PSL_2(K)\) over
+every finite field \(K\) of order greater than three.
+
+\clearpage
+\subsection{Automorphisms of alternating socles in degree at least seven}
+
+Write \(n\geq7\). A single three-cycle has symmetric centralizer
+order \(3(n-3)!\). For \(r\) disjoint three-cycles the corresponding
+order is \(3^r r!(n-3r)!\). If \(r\geq2\) and \(3r\leq n\),
+the latter is less than \(3(n-3)!/2\).
+For \(r=2\), the three extra factorial factors are at least
+\(2,3,4\). For \(r\geq3\), use
+\(2\cdot 3^{r-1}r!<(3r-3)!\), which starts at \(r=3\) and
+follows by induction, and
+\((n-3r)!(3r-3)!\leq(n-3)!\).
+An alternating centralizer sits inside the symmetric one with index
+at most two. Hence an automorphism of \(A_n\), preserving element and
+centralizer orders, takes single three-cycles to single three-cycles.
+
+Fix distinct letters \(a,b\). The cycles \((a\,b\,i)\), for
+\(i\ne a,b\), generate \(A_n\): their conjugates give the cycles
+through \(b\), and \((b\,x\,y)(b\,y\,z)=(x\,y\,z)\) gives the
+remaining triples. For distinct \(i,j\) the product of the two
+anchored generators has order two. Two three-cycles with such a
+product have supports intersecting in exactly two letters and have
+one directed edge in common, as checked on the at most six letters
+in their union. Five or more triples with pairwise intersections of
+size two have a common pair: if a third triple misses the intersection
+of the first two, all triples lie in their four-letter union, allowing
+at most four. The images of the \(n-2\) generators therefore share
+an ordered pair with the same orientation. Their third letters are
+distinct, so the new pair and third letters define a permutation.
+Conjugation by it agrees with the automorphism on the generators.
+
+The centralizer of \(A_n\) in \(S_n\) is trivial: a permutation
+moving a letter cannot preserve the support of every three-cycle
+containing that letter. Thus conjugation identifies
+\(\operatorname{Aut}(A_n)\) with \(S_n\), and the inner subgroup has
+index two. The faithful socle-action map now identifies any
+self-centralizing extension with socle \(A_n\) with \(A_n\) or \(S_n\).
+This structural reduction is checked in Lean. The proofs below
+verify repetition for the two literal groups in all degrees. They
+use the subgroup order method of Garonzi--Margolis
+\cite[Section~3]{GM} with different numerical bounds.
+
+\clearpage
+\subsection{Repetition for the literal groups in degree seven}
+
+A proper subgroup of \(A_7\) has index at least seven: simplicity
+makes the coset action faithful, and \(6!<|A_7|=2520\).
+An intransitive subgroup has an orbit of length \(1\), \(2\), or \(3\),
+so its order divides one of \(360,120,72\), the corresponding
+orders of set stabilizers.
+
+A transitive proper subgroup has order divisible by seven and at
+most \(360\). Its order cannot be divisible by nine. Otherwise an
+order-nine subgroup has a size-three orbit, and the kernel of its
+action on that orbit has order divisible by three. An element of
+order three in the kernel fixes the three letters of the orbit;
+among the remaining four letters it has only one nontrivial cycle.
+Since a transitive action of degree seven is primitive, Jordan's
+theorem then forces the subgroup to contain \(A_7\).
+Orders \(70\) and \(140\) are also impossible: their Sylow seven
+subgroup would be unique, since the Sylow count divides \(10\) or
+\(20\), respectively, and is \(1\) modulo seven. The normalizer of a
+seven-cycle subgroup in \(S_7\) has at most \(49\) elements.
+A normalizing permutation is determined by
+the power to which it conjugates the cycle and the image of one
+letter.
+
+Let \(D\) be the union of the divisor lists of \(360,120,72\)
+and the divisors of \(2520\) at most \(360\) that are multiples
+of seven, not multiples of nine, and different from \(70\) and \(140\).
+The sum of the distinct orders in \(D\) is \(2220<2520\), so
+disjoint cosets of subgroups of distinct orders cannot cover \(A_7\).
+Intersecting a proper subgroup of \(S_7\) other than \(A_7\) with
+\(A_7\) gives an order in \(D\); the original order is in \(D\)
+or \(2D\). The sum over \(D\cup2D\) is \(4966<5040\). If an
+index-two part is present, its complementary coset restricts
+to a partition of \(A_7\), yielding repeated indices there and
+hence in \(S_7\). A partition with just two parts in this case has
+two parts of equal size. These arguments also cover every
+self-centralizing extension with socle \(A_7\).
+
+\clearpage
+\subsection{The cubic cutoff for maximal subgroups of alternating groups}
+
+For \(n\geq19\), a maximal subgroup of \(A_n\) has index
+\(\binom nk\) for some \(k\in\{1,2,3\}\), or index greater than
+\(n^3/3\). This is the cutoff of Garonzi--Margolis
+\cite[Lemma~3.1]{GM}. The checked proof uses the natural action
+of the literal alternating group.
+
+An intransitive subgroup preserves a smallest orbit of size
+\(1\leq k\leq n/2\). Its set stabilizer has index \(\binom nk\);
+maximality makes the subgroup that stabilizer. If \(k\geq4\),
+the index is at least \(\binom n4>n^3/3\).
+
+For a transitive but imprimitive subgroup, a nontrivial block and its
+translates give \(b\) blocks of size \(a\) with \(ab=n\). A
+permutation of this partition consists of a permutation of the
+blocks and a permutation within each block in chosen coordinates.
+A transposition within one block gives odd sign, so parity
+halves the order to \((a!)^b b!/2\). The index is therefore at
+least \(n!/((a!)^b b!)\). To bound this ratio, compare the factorial
+increments with the growth of the cube \((ab)^3\). Increasing \(a\)
+for \(a\geq3\) multiplies the ratio by at least \(3\), and
+increasing \(b\) for \(b\geq2\) multiplies it by at least \(4\).
+These factors dominate the corresponding cube increments.
+The six checks at \((a,b)=(2,10),(3,7),(10,2),(7,3),(5,4),(4,5)\)
+then cover every \(a,b\geq2\) with \(ab\geq19\).
+
+For a proper primitive subgroup, the checked version of
+Bochert's bound from Pokutta \cite{Pokutta} gives symmetric
+index at least \(\lceil n/2\rceil!\). The alternating index is
+half the symmetric index. Writing \(r=\lceil n/2\rceil\geq10\),
+the elementary inequality \(16 r^3<3r!\) follows by induction.
+This gives the same strict cubic cutoff for the alternating index.
+The cutoff is an input to the all-degree repetition argument;
+the cutoff alone does not supply its subgroup-order sum.
+
+\subsection{The primitive contribution in degrees at least 63}
+
+With \(M=n!/2\), the divisor-count bound \(\tau(M)^3\leq96M\), together with
+\(n!\leq(2r)!\leq4^r(r!)^2\), gives \(24\,\tau(M)\leq r!\)
+for \(r\geq32\). Indeed \(24^3\cdot96\cdot4^r\leq r!\) at
+\(r=32\) and multiplication by \(r+1\) preserves the inequality.
+Every divisor of a primitive proper subgroup order is at most
+\(n!/r!\). The sum of all such candidate orders, as a fraction of
+\(M\), is therefore at most \(1/12\).
+
+\subsection{Repetition from degree nineteen onward}
+
+Take the union of the primitive order list and the divisors of
+all small-set and equal-block stabilizer orders.
+It contains every proper subgroup order of \(A_n\).
+For \(19\leq n\leq62\), checked factorial factorizations bound
+the primitive sum by \(\tau(M)n!/\lceil n/2\rceil!\)
+and bound the other sums by adding the individual divisor sums
+of the stabilizers. The total is less than \(2M/3\) in every row.
+
+For \(n\geq63\), the sum of the small-set and equal-block
+stabilizer orders is at most \((n+7)M/n^2\).
+The set sizes \(1,2,3\) contribute at most \(M/n,3M/n^2,M/n^2\),
+respectively. Each other order is at most \(3M/n^3\)
+by the binomial or block cutoff, and there are at most \(n\)
+choices. Every prime dividing a stabilizer order is at most \(n\).
+The divisor sum divided by that order is at most the product
+of \(p/(p-1)\) over its prime divisors. Counting all integers
+from ten onwards and the primes \(2,3,5,7\) bounds this product
+by \((35/8)(n/9)\leq n/2\). Thus the nonprimitive sums
+are less than \(7M/12\), and with the primitive contribution
+the total is again less than \(2M/3\).
+
+The distinct possible orders cannot sum to \(M\) in an
+\(A_n\) partition. The union of that list and its doubles
+cannot sum to \(2M\) in an \(S_n\) partition without an
+index-two part. The index-two reduction is the same as below.
+
+\clearpage
+\subsection{Repetition in degrees eight through eighteen}
+
+Write \(n\) for the degree, \(M=n!/2\), and \(r=\lceil n/2\rceil\).
+The checked order list is formed from the divisors \(d\) of \(M\).
+For an intransitive subgroup the small-orbit stabilizer puts \(d\)
+among the divisors of \(M/\binom nk\) for some \(1\leq k\leq n/2\).
+For an imprimitive transitive subgroup, some factorization \(n=ab\)
+with \(a,b\geq2\) gives \(d\mid (a!)^b b!/2\).
+For a primitive proper subgroup, orbit--stabilizer gives \(n\mid d\),
+and Bochert's bound gives \(r!d\leq n!\).
+
+In degree eight the primitive branch needs two further exclusions.
+An order-nine subgroup has a three-point orbit, and the action on
+that orbit has a kernel with an element of order three. The element
+fixes the orbit and moves at most five points, so it is a single
+three-cycle. Jordan's theorem rules this out in a proper primitive
+subgroup. A subgroup of order \(1120\) would have one or eight Sylow
+seven subgroups: the count divides \(160\) and is \(1\bmod7\).
+Either count forces a normalizer of order at least \(140\).
+But a seven-cycle has one fixed point in degree eight. Its
+normalizer preserves the moved points, so it is determined by the
+image of a moved point and the power to which it conjugates the
+cycle, giving at most \(49\) choices.
+
+The kernel expands factored divisor lists and checks the sums. The
+degree-eight list sums to \(19152<20160\). The union of that list
+and its doubles sums to \(38928<40320\). For degrees nine through
+eighteen, three times the alternating list sum is less than
+\(2M=n!\); at eighteen it is even less than \(M\).
+Every proper subgroup of \(S_n\) other than \(A_n\) has order in
+the list or its doubles, by intersecting with \(A_n\).
+An index-two part is treated by restricting the complementary
+coset to a partition of \(A_n\). Thus the literal \(A_n\) and
+\(S_n\) and their self-centralizing alternating socle cases are
+checked through degree eighteen.
+
+\subsection{The literal projective group over three elements}
+
+Lean computes the order of \(\operatorname{PSL}_3(3)\) as 5616
+using the determinant kernel and the trivial scalar center.
+The faithful projective action on thirteen points is primitive,
+so every nontrivial normal subgroup has order divisible by thirteen.
+The quotient has no further factor of thirteen. Two explicit
+matrices then give factorizations of every elementary transvection
+into elements whose thirteenth powers are the identity. The diagonal
+words and transvection induction prove simplicity of the actual group.
+
+Any proper coset action is faithful, so its index factorial is
+divisible by thirteen. The index is therefore at least thirteen.
+The eligible divisor orders sum to 2930, and
+\[
+ \frac{2930}{5616}\cdot\frac32<1.
+\]
+The generating pair has two possible normalized image rows under
+automorphisms. A determinant-one cyclic basis first reduces the
+order-thirteen image to companion form. Two trace equations then
+leave seven free entries for the other image. The kernel verifies the
+remaining candidates up to simultaneous conjugation. Inverse-transpose
+is not inner, since it changes the trace of the first generator.
+Thus the outer group has order two, and the quotient bound applies to
+every almost-simple extension with this socle.
+
+\clearpage
+\subsection{The literal five-dimensional group over two elements}
+
+The group \(\operatorname{PSL}_5(2)\) has order \(9999360\).
+An explicit order-31 matrix acts transitively on the nonzero vectors.
+Primitivity forces every nontrivial normal subgroup to have order
+divisible by 31. A checked product of two elements of order 31
+gives a transvection in that subgroup; conjugation and transvection
+induction give every determinant-one matrix. This proves simplicity.
+
+Faithful coset actions give a proper index bound of 31.
+The kernel sums all divisor orders allowed by this bound, giving
+\(6108864\). The extension mass at quotient order dividing two
+is at most \(31817/34720<1\), so no maximal-subgroup table is
+needed for this conditional extension.
+
+The upper unitriangular subgroup is a Sylow 2 subgroup of order 1024.
+Its unique nonidentity central element is the top-right transvection.
+Thus automorphisms preserve its conjugacy class and the corresponding
+rank-one description. A determinant-one cyclic basis reduces the
+order-31 first generator image to one of six companion matrices.
+The checked generating pair gives two power tests, for orders six and
+fifteen. The kernel uses binary matrix arithmetic to verify that the
+possible second images reduce to two simultaneous conjugacy classes.
+Inverse-transpose changes the trace of the first generator, so the outer
+group has order exactly two. This gives repetition for every finite
+almost-simple extension with this socle.
+
+\subsection{The binary six-dimensional index bound}
+
+The faithful doubly transitive action on nonzero vectors and the
+abelian subgroups attached to those vectors meet Iwasawa's criterion.
+Since the elementary transvections are commutators and generate,
+this proves simplicity in every binary dimension at least three.
+
+In dimension six, the additive upper \(3\times3\) block subgroup
+is normalized by two rank-three linear groups. Every nonzero dual
+matrix has at least 49 left-right images. For a singular matrix the
+two Singer subgroups act freely as a product; for an invertible matrix
+the whole left group acts freely. The class formula counts the dual
+annihilators of the orbit stabilizers. Each includes zero, so 49
+visible nonzero characters force permutation degree at least 50.
+The faithful coset actions give the same proper index bound.
+
+The divisor sum now gives the strict mass bound
+\(11738995/13999104<1\) for a quotient order dividing two.
+The outer automorphism proof puts every order-31 first generator
+image in a fixed line and a five-dimensional cyclic complement.
+The second image differs from the identity by a rank-one matrix,
+using the center of a Sylow 2 subgroup. The checked orders 15 and 21
+on two products leave two simultaneous conjugacy classes of images.
+Inverse-transpose changes the trace of the first generator, proving
+that the outer group has order exactly two. The quotient bound thus
+applies to every finite almost-simple extension with this socle.
+
+\clearpage
+\subsection{The four-dimensional group over three elements}
+
+The determinant map on \(\operatorname{GL}_4(3)\) is onto and
+the scalar center of \(\operatorname{SL}_4(3)\) has order two.
+This gives \(|\operatorname{PSL}_4(3)|=6065280\). The projective
+action is faithful and doubly transitive. The abelian transvection
+subgroups attached to the points are equivariant and generate the
+group. Elementary transvections are commutators, so Iwasawa's
+criterion proves simplicity of the literal projective quotient.
+
+Consider any faithful permutation action. The upper additive
+\(2\)-by-\(2\) block injects into the projective group, and the
+trace form identifies its character space with another matrix block.
+A nonzero rank-one character has 32 conjugate images under the
+two special linear block factors. Each of the two nonzero
+determinant classes consists of 24 matrices, all reached by the
+block action. Each of these images is visible in the same permutation
+action as soon as one of them is visible.
+
+If the degree were less than 33, no rank-one character could
+be visible: a nontrivial visible character adds to the stabilizer
+annihilator count, and the action has at least one orbit. Nor could
+both determinant classes be visible. Faithfulness forces one
+nonzero class to be visible. An annihilator whose nonzero members
+all lie in one determinant class has dimension at most one:
+for two independent matrices in that class, at least one of their
+sum and difference lies outside it. The sum of the annihilator
+sizes is the permutation degree. The nonzero visible characters
+then number at most two thirds of that degree, contradicting the
+24 images of the visible class. Thus the degree, and hence the
+index of any proper subgroup, is at least 33.
+
+The divisor sum allowed by index at least 33 is \(3015504\), so
+\[
+  \frac{3015504}{6065280}\cdot\frac74
+  =\frac{146587}{168480}<1 .
+\]
+This proves repetition for \(\operatorname{PSL}_4(3)\) and for
+every extension with quotient order dividing four.
+
+The actual projective upper unitriangular subgroup is a Sylow
+(3) subgroup with top-right center. Thus automorphisms send
+the chosen second generator to a projective rank-one transvection.
+The first generator has order (13), so Sylow conjugacy and the
+checked cubic Frobenius normalizer put its image into four possible
+powers. Two positive projective power tests leave 52 second-image
+rows, checked exhaustively. Conjugation by powers of the first
+image reduces the rows to four simultaneous representatives.
+The two generators recover all elementary transvections, so the
+outer automorphism group has order at most four. Inverse-transpose
+is an involution and cannot be inner: on the first generator it
+changes whether the trace vanishes, a property unaffected by
+projective rescaling. The outer order therefore divides four,
+and the divisor mass now proves the full almost-simple socle case.
+
+\subsection{The actual group over the field of order four}
+
+The rank-one determinant formula provides transvections over any
+field. Their upper block formulas recover both needed diagonal
+words, so elementary transvections generate the group in dimension
+three without an enumeration of field elements. Iwasawa's criterion
+applies to the faithful doubly transitive projective action and proves
+simplicity over every field. In particular the actual group
+\(\operatorname{PSL}_3(4)\) has order \(20160\) and is simple.
+The projective plane over the field of order four has
+21 points.
+
+\clearpage
+\subsection{A subgroup order screen for PSL(3,4)}
+
+The additive row subgroup has order sixteen, and the block linear
+group conjugates its fifteen nonidentity elements to one another.
+In a faithful action of degree \(n\), each such element fixes the
+same number \(c<n\) of points. Burnside's sum shows that
+\(n+15c\) is divisible by sixteen, hence \(n-c\geq16\).
+
+The field with four elements is represented by pairs of bits and
+identified with the field in the original projective group.
+For the cyclic matrices of orders five and seven, an intertwining
+matrix is determined by its first column, the image power, and
+a scalar. Lean enumerates these data and divides the raw normalizer
+orders by the scalar center of order three. The projective
+normalizer orders are ten and twenty-one, respectively.
+
+For a subgroup of order \(d\) containing one of these primes,
+the corresponding Sylow normalizer has order \(q\) dividing the
+parent normalizer order, with \(p\mid q\) and \(d/q\equiv1
+\pmod p\). The divisor screen with proper index at least sixteen
+leaves an order sum of \(5033\), and the extension bound is
+\[
+   \frac{5033}{20160}\frac{8}{3}=\frac{719}{1080}<1 .
+\]
+This proves repetition for the group itself. The same mass bound
+works for every quotient of order at most twelve: Lean checks the
+bound \(M(t)\leq 8/3\) in this range and proves repetition for
+each quotient order.
+
+\subsection{The outer automorphism bound}
+
+The order-seven companion matrix and a rank-one involution generate
+the actual projective group: forty-nine checked conjugation rows
+recover the elementary transvections for the two additive field
+generators. Sylow conjugacy and a checked Frobenius normalizer reduce
+the first image to two powers. In characteristic two, a projective
+element of square one lifts to a matrix with square one; subtracting
+the identity gives a square-zero matrix of rank at most one in
+dimension three. The second image therefore has the rank-one form
+needed for the finite test.
+
+Two positive projective power relations leave eighty-four rows.
+The rows lie in the orbits of twelve representative pairs under
+powers of the first image. Since the pair generates, the outer
+automorphism group has order at most twelve. Every finite
+self-centralizing extension with this socle has quotient order at
+most twelve, so the previous divisor-mass argument completes the
+branch without a maximal subgroup or automorphism table.
+
+\clearpage
+\subsection{Binary projective groups in every dimension from three onwards}
+
+Let \(N\trianglelefteq G\) be isomorphic to \(\PSL_n(2)\), with \(G\)
+finite and \(C_G(N)=1\). The formal proof gives HS for every \(n\ge3\). Over \(\mathbb F_2\)
+the general, special and projective special linear groups coincide.
+
+\paragraph{Automorphisms.}
+Write \(t_{ij}=I+E_{ij}\) for \(i\ne j\). Commuting with every
+\(t_{ij}\) for \(i<j\) forces a matrix in \(N\) to have equal diagonal
+entries and all off-diagonal entries zero except possibly the top
+right. The upper unitriangular group is a \(2\)-group. Hence a Sylow
+\(2\)-subgroup containing it has just one nonidentity central element,
+\(t_{1n}\). Sylow conjugacy now forces every automorphic image of
+each \(t_{ij}\) to be a transvection.
+
+Two distinct transvections in one row commute and their product is a
+transvection. Their images therefore share a left or a right factor:
+otherwise the sum of their rank-one parts has rank two. The same holds
+in a column. An intersecting row and column must share opposite types
+of factors, since \(t_{ij}\) and \(t_{jk}\) do not commute for distinct
+\(i,j,k\). A third index connects any two rows. After precomposition
+with inverse transpose if necessary, the images are \(I+a_i b_j^t\).
+The transvection condition gives \(b_j^ta_i=0\) for \(i\ne j\), and
+noncommutation gives \(b_i^ta_i=1\). Thus the columns \(a_i\)
+give a conjugating matrix. Inverse transpose itself cannot be inner:
+it exchanges the two types. Consequently \(|\Out(N)|=2\), so
+\(|G/N|\mid2\).
+
+\paragraph{Index.}
+The subgroup \(U=\{I+e_1v^t:v_1=0\}\) has order \(2^{n-1}\).
+Its nonidentity elements are conjugate in \(N\). In a faithful action
+of degree \(r\) they each fix the same number \(c<r\) of points.
+Burnside's formula gives \(|U|\mid r+(|U|-1)c\), hence
+\(|U|\mid r-c\). Simplicity makes each proper coset action faithful.
+
+\paragraph{Dimension four.}
+The exceptional identification \(\PSL_4(2)\simeq A_8\) is verified
+directly. Label the nonzero vectors of \(\mathbb F_2^4\) by fifteen
+addition tables on eight symbols, with zero as identity. At the zero
+vector put the auxiliary table \(T_0(b,a)=b\). The entries at
+\((1,2)\) and \((3,4)\) distinguish all sixteen tables.
+Call \(p\in A_8\) a lift of \(g\) if, for every vector \(x\) and
+row \(b\), some row \(c\) satisfies
+\(p(T_x(b,a))=T_{gx}(c,p(a))\) for all \(a\).
+Lean verifies lifts for all twelve elementary generators. The relation
+is closed under composition, hence also inversion by finiteness.
+If the identity lifts \(g\), setting \(a=0\) gives \(c=b\), whence
+\(gx=x\) for every \(x\). Lifts of distinct matrices are thus disjoint.
+Both groups have order \(20160\), so the lift is unique and defines
+an isomorphism. The alternating case applies.
+
+\paragraph{The finite check.}
+Dimension three was treated separately. Dimensions five and six use the stronger bounds above; seven through
+ten use the factored divisor sums. For dimensions eleven through thirty-two let
+\(s=\prod_{i=0}^{n-1}(2^n-2^i)\) and \(\sigma(s)=\sum_{d\mid s}d\).
+Since \(2^k\le2^{n-1}\), the complementary divisors \(s/i\)
+below are distinct and cannot be proper subgroup orders. Lean checks
+\[
+  3s\,j(N)\ \le\ 3\left(\sigma(s)-
+     \sum_{\substack{i\mid s\\ i<2^k}}s/i\right)<2s,\qquad
+  \begin{array}{c|ccccc}
+    n&11&12\text{--}13&14\text{--}19&20\text{--}23&24\text{--}32\\
+    \hline k&8&9&10&11&12
+  \end{array}
+\]
+Thus \(j(N)M(2)<1\), and Lemma~\ref{ext} applies.
+
+\clearpage
+\subsection{A uniform bound for the remaining binary dimensions}
+
+Suppose \(n\ge33\). For every proper subgroup index \(d\) we have
+\(d\ge 2^{n-1}\) and \(d\mid s=|N|\). Summing over distinct indices,
+then over all divisors, gives the useful square-root estimate
+\[
+   2^{(n-1)/2}j(N)
+   \le \sum_{d\mid s}\frac1{\sqrt d}
+   \le \prod_{p\mid s}\frac{\sqrt p}{\sqrt p-1}=:P.
+\]
+Here and below \(p\) denotes a prime. The last inequality extends
+each finite geometric series to its infinite sum. Write \(P=P_0P_1\)
+at the cutoff \(1024\), with \(P_0\) using the primes below it.
+
+\paragraph{The small primes.}
+Put \(B_n=\prod_{i=1}^n(2^i-1)\). Every odd prime divisor of
+\(s=2^{n(n-1)/2}B_n\) divides \(B_n\). If \(n\le64\), only primes
+dividing \(2B_{64}\) need to be retained. Otherwise retain all primes
+below \(1024\). The following bounds use integer arithmetic:
+\[
+ P_0\le\prod_{p\ \mathrm{retained}}
+       \frac{u_p}{u_p-100}\le 2^e,\quad
+ u_p=\lfloor\sqrt{10000p}\rfloor,\quad
+ e=\begin{cases}12&n\le64,\\21&n\ge65.\end{cases}
+\]
+Indeed \(u_p/100\le\sqrt p\), and \(x/(x-1)\) decreases above one.
+The kernel tests primality through \(32\), then coprimality with
+\(32!\) up to \(1023\), and compares the products after clearing
+denominators.
+
+\paragraph{The large primes.}
+List the remaining primes as \(p_1<\cdots<p_k\). Their product divides
+\(B_n\), so \(2^{20k}\le B_n^2\le2^{n(n+1)}\). Oddness gives
+\(p_i\ge1024+2i-1\). Set \(a_i=\sqrt{1024+2i}\). Since
+\(a_i+a_{i-1}\le2\sqrt{p_i}\) and \(\sqrt{p_i}\ge32\),
+\[
+ \log\frac{\sqrt{p_i}}{\sqrt{p_i}-1}
+ \le\frac1{\sqrt{p_i}-1}
+ \le\frac{25}{24}(a_i-a_{i-1}).
+\]
+Summation and the bound on \(k\) give
+\[
+ \log(2P)\le(e+1)\log2+
+ \frac{25}{24}\left(\sqrt{1024+n(n+1)/10}-32\right)
+ <\frac{n-1}{2}\log2 .
+\]
+For the strict step, \(\log2>69/100\). Squaring gives
+\(\sqrt{1024+n(n+1)/10}<32+207(n-3-2e)/625\):
+the difference of the squared right and left sides has positive
+coefficients in \(n-33\) for \(e=12\) and in \(n-65\) for \(e=21\).
+Hence \(j(N)<1/2\). As \(|G/N|\mid2\) and \(M(2)=3/2\),
+Lemma~\ref{ext} proves HS. Together with the preceding cases this
+covers every binary dimension \(n\ge3\).
+
+\clearpage
+\subsection{Projective linear groups over other finite fields}
+
+Let \(n\ge3\), \(q\ge3\), and \(q^{n-1}\ge2^{64}\), with \(q\) a
+prime power. The formal proof gives HS for \(\PSL_n(q)\) and for
+every finite group with a normal subgroup \(N\simeq\PSL_n(q)\) of
+prime-power index. No assumption on the centralizer is needed here.
+
+\paragraph{Generation and simplicity.}
+Write \(t_{ij}(a)=I+aE_{ij}\). Over any field and for \(a\ne0\),
+\[
+ t_{ij}(a-1)t_{ji}(1)t_{ij}(a^{-1}-1)t_{ji}(-a)
+\]
+multiplies rows \(i,j\) by \(a,a^{-1}\), respectively, and fixes the
+other rows. In a diagonal matrix of determinant one, choose a fixed
+row \(j\) and clear each other diagonal entry in turn. The last
+entry must then be one. Thus elimination proves generation by the
+\(t_{ij}(a)\). With \(k\) different from \(i,j\), each generator
+is the commutator of \(t_{ik}(1)\) and \(t_{kj}(a)\).
+The abelian transvection groups attached to the lines are equivariant
+under conjugation and together generate. The faithful doubly transitive
+projective action therefore gives simplicity by Iwasawa's criterion.
+
+\paragraph{Index.}
+The matrices \(I+e_1v^t\), \(v_1=0\), inject into the projective
+quotient since the only scalar among them is the identity.
+For two rows \(v^t,w^t\) agreeing at a nonzero coordinate
+\(v_i=w_i\ne0\), the matrix
+\(g=I+v_i^{-1}e_i(v-w)^t\) has determinant one, fixes \(e_1\)
+and satisfies \(w^tg=v^t\). Thus it conjugates the first shear to
+the second. Any nonzero row with first coordinate zero connects to
+\((0,1,\ldots,1)\) in two steps: keep one nonzero coordinate and
+set every other coordinate after the first to one. There is at least
+one such other coordinate. Burnside's formula as above now gives
+proper index at least \(q^{n-1}\).
+
+\paragraph{Counting prime divisors.}
+Put \(m=1+\lfloor\log_2(q^{n-1})\rfloor\ge65\). The order of \(N\)
+divides \(|\mathrm{GL}_n(q)|\), so every prime dividing \(|N|\)
+divides \(b=q\prod_{i=1}^n(q^i-1)\). If \(k\) of these primes are
+at least \(1024\), then
+\[
+ 2^{20k}\le b^2\le q^{n(n+1)+2}
+ \le (q^{n-1})^{m+1}<2^{m(m+1)} .
+\]
+Indeed \(2^3\le q^2\) gives \(3(n-1)\le2m\), hence \(n+5\le m\)
+and \(n(n+1)+2\le(n-1)(m+1)\). The preceding prime estimate
+with parameter \(m\) and \(e=21\) gives
+\(2P<\sqrt{2^{m-1}}\le\sqrt{q^{n-1}}\), so \(j(N)<1/2\).
+
+For any prime \(p\), the divisor sum of \(p^a\) through \(p^i\),
+\(i\le a\), is at most \(2p^i\). Thus \(M(p^a)\le2\).
+A quotient of order dividing \(p^a\) is HS by the prime-power case.
+Lemma~\ref{ext} applies, including \(a=0\) for the group itself.
+
+\paragraph{Solvable quotients.}
+If \(m\ge100\), the same argument also covers every solvable quotient
+of order \(t\le m^2\). Indeed \(M(t)\le2\sqrt t\le2m\).
+Using \(\log(m/128)\le m/128-1\), we obtain
+\[
+ \log(2mP)\le29\log2+m/128-1+
+ \frac{25}{24}\bigl(\sqrt{1024+m(m+1)/10}-32\bigr)
+ <(m-1)\log2/2.
+\]
+For the last inequality, bound the radical by
+\(32+\tfrac{24}{25}((m-59)\tfrac{69}{200}-m/128+1)\)
+by squaring and expanding in \(m-100\). Menon's solvable case
+and Lemma~\ref{ext} now apply.
+
+\paragraph{Application to \(\mathrm{PGL}_n(q)\).}
+For \(m\ge100\), the determinant modulo \(n\)th powers has kernel
+\(\PSL_n(q)\): a representative of determinant \(u^n\) can be
+rescaled by \(u^{-1}\). The quotient embeds in
+\(\mathbb F_q^\times/(\mathbb F_q^\times)^n\), whose order equals
+the number of \(n\)th roots of unity. It is therefore abelian of
+order at most \(n\le m\), and the preceding result applies.
+
+\clearpage
+\subsection{Automorphisms over arbitrary finite fields}
+
+For \(K=\mathbb F_q\), \(q=p^f\), and \(n\ge3\), put \(S=\PSL_n(q)\).
+We give the argument used in the formal proof that
+\[
+  |\Out(S)|=2f\gcd(n,q-1),\qquad \Out(S)^{(3)}=1 ,
+\]
+where the superscript denotes the derived series. The group order alone
+would not give the second assertion.
+
+\paragraph{Lifting transvections.}
+Write \(T(u,v)=I+uv^t\) with \(v^tu=0\). Suppose two determinant-one
+matrices \(A,B\) represent the same projective element, \((A-I)^2=0\),
+and \(B\) fixes a nonzero vector \(w\). Writing \(A=cB\) gives
+\(0=(A-I)^2w=(c-1)^2w\), hence \(A=B\). Applying this to a
+transvection and its conjugate shows that projective commutation with
+a transvection implies actual commutation with its lift.
+
+The upper unitriangular subgroup has order a power of \(p\), by
+its free entries. Choose a Sylow \(p\)-subgroup containing its projective
+image and a nonidentity element of the Sylow center. Its lift commutes
+with every \(t_{ij}(1)\), \(i<j\), so is scalar except for a possible
+top-right entry. Projectively this gives \(t_{1n}(a)\) for some
+\(a\ne0\). An automorphism followed by inner conjugation can be made
+to stabilize the chosen Sylow subgroup. It therefore takes this central
+element to another such corner element. The conjugacy of the nonzero
+shears and permutation of coordinates show that every automorphic
+image of every \(t_{ij}(a)\), \(i\ne j,\ a\ne0\), is a transvection.
+
+\paragraph{Recovering the two families of lines.}
+Suppose two commuting transvections \(X=T(u,v)\), \(Y=T(a,b)\)
+have projective product a transvection or the identity. They have a
+common nonzero fixed vector: use \(u\) if \(Yu=u\), and \(Yu-u\)
+otherwise. The lifting argument thus identifies \(XY\) with its
+unipotent representative \(T(r,s)\). If \(v,b\) are not proportional,
+choose \(z\) with \(b^tz=0\), \(v^tz\ne0\). Applying \(XY-I\) to
+\(z\) shows that \(u\) spans the line of \(r\). Reversing the factors
+gives the same conclusion for \(a\). Thus a left or a right line
+is shared.
+
+In any fixed row the elementary generators commute. A product in
+that row is either the identity or a nonzero shear, hence conjugate
+to an elementary generator by the row argument above. Their images
+therefore satisfy the test. If two left lines differ, their right
+lines coincide, and
+comparison with that pair forces the same right line throughout the
+row. The column assertion follows by inverse transpose. At each
+off-diagonal intersection the types must be opposite: otherwise the
+images of \(t_{ik}(1)\) and \(t_{kj}(1)\), for a third index \(k\),
+would commute. Any two rows meet a common column away from the
+diagonal. Thus after possibly precomposing with inverse transpose,
+the left lines depend only on the row and the right lines only on
+the column.
+
+\clearpage
+\subsection{The coefficients and the outer group}
+
+Choose representatives \(a_i,b_j\) of the recovered lines. The
+transvection condition gives \(b_j^ta_i=0\) for \(i\ne j\).
+If \(b_i^ta_i=0\), images of \(t_{ki}(1)\) and \(t_{ij}(1)\)
+for distinct \(i,j,k\) would commute. After rescaling, the \(b_i\)
+are therefore dual to the \(a_i\). Changing basis leaves a map
+\(t_{ij}(x)\mapsto t_{ij}(c_{ij}(x))\). Addition along a root
+subgroup and the commutator relation give
+\[
+ c_{ij}(x+y)=c_{ij}(x)+c_{ij}(y),\qquad
+ c_{ik}(xy)=c_{ij}(x)c_{jk}(y)\quad(i,j,k\ \text{distinct}).
+\]
+The nonzero numbers \(c_{ij}(1)\) are \(d_i/d_j\): fix an index
+\(o\), set \(d_o=1\) and \(d_i=c_{io}(1)\) otherwise. The relation
+through a third index gives \(c_{ij}(1)c_{ji}(1)=1\), including
+the cases involving \(o\). Dividing by \(c_{ij}(1)\) makes the
+maps agree along rows and columns, hence everywhere. The common
+additive and multiplicative map is injective and therefore a field
+automorphism. Elementary generation extends the formula to \(S\).
+
+\paragraph{Counting and solvability.}
+A basis change fixing every \(t_{ij}(1)\) projectively commutes
+with every \(E_{ij}\) and is scalar. Thus the projective basis change
+and field automorphism are unique. Inverse transpose is not of this
+form: a representing matrix \(A\) would satisfy
+\(AE_{ij}=-E_{ji}A\) for all \(i\ne j\). Reading entry \((l,j)\)
+with \(j\) distinct from both \(l\) and \(i\) forces \(A_{li}=0\).
+The two cosets thus have size \(|\mathrm{PGL}_n(q)|f\) each.
+The determinant modulo powers is onto, and cyclicity of \(K^\times\)
+gives its image order \(\gcd(n,q-1)\). This gives the asserted
+outer order. The first derived subgroup of \(\Aut(S)\) is
+semilinear, the second consists of basis changes since the field
+automorphisms commute, and the third is inner by the determinant.
+
+\paragraph{Application to coset partitions.}
+If \(N\simeq S\) is normal in a finite \(G\) with \(C_G(N)=1\),
+then \(G/N\) embeds in \(\Out(S)\). For \(q\ge3\) and
+\(q^{n-1}\ge2^{99}\), the bit length \(m\) above satisfies
+\(m\ge100\) and \(f(n-1)\le m-1\). Hence
+\(|G/N|\le2nf\le m^2\), and the solvable quotient argument applies.
+For the following smaller parameters the formal proof instead uses
+the factored divisor sums with the actual group order, index bound
+and outer order:
+\[
+\begin{array}{c|l}
+ n & q\\ \hline
+ 3 & 5,\ 7,\ 8,\ 9,\ 11,\ 13,\ 16\\
+ 4 & 4,\ 5\\
+ 5 & 3,\ 4\\
+ 6 & 3
+\end{array}
+\]
+
+\clearpage
+\subsection{Closing the projective linear family}
+
+\begin{theorem}
+Let \(S=\PSL_n(q)\) with \(n\ge3\), or \(n=2\) and \(q>3\).
+Every group between \(\operatorname{Inn}(S)\) and \(\Aut(S)\) is HS.
+\end{theorem}
+
+The formal proof now covers this entire family. The dimension-two
+argument and the binary case were given above. For \(n,q\ge3\),
+let \(N\simeq S\) be normal in a finite group \(G\), with
+\(C_G(N)=1\). Put \(m=q^{n-1}\), \(r=|N|\), \(q=p^f\) and
+\(t=2f\gcd(n,q-1)\). We already have the conclusion for
+\(m\ge2^{99}\). Otherwise \(3^{63}\ge2^{99}\) gives \(n\le63\),
+and \(f(n-1)\le98\) gives \(t\le294\). The kernel checks \(M(t)\le6\)
+for all even \(t\) in this range. If \(n=3\) and \(q\) is prime,
+then \(t\le6\) and we can use \(M(t)\le2\).
+
+\paragraph{Charging one copy of each prime to the group order.}
+As above,
+\[
+ \sqrt m\,j(N)\le P=\prod_{\ell\mid r} F(\ell),\qquad
+ F(\ell)=\frac{\sqrt\ell}{\sqrt\ell-1},
+\]
+where products indexed by \(\ell\) run over primes. Put
+\(R=\prod_{\ell\mid r}\ell\). Since every such prime divides
+\(q\prod_{i=1}^n(q^i-1)\), we have \(R^2\le q^{n(n+1)+2}\).
+For each of the two triples
+\((D,B,c)=(32,128,208),(96,512,962)\) we obtain
+\[
+ P^D\le R\prod_{\ell\mid r}\max\{1,F(\ell)^D/\ell\}
+ \le R\prod_{\ell<B}\max\{1,F(\ell)^D/\ell\}\le R\,2^c.
+\]
+Indeed \(F\) decreases and \(F(B)^D\le B\), so each omitted
+factor equals one. Both this endpoint comparison and the finite
+products are checked by replacing \(F(a)\) by its upper bound
+\(u_a/(u_a-100)\), \(u_a=\lfloor\sqrt{10000a}\rfloor\), and
+clearing denominators. Consequently, for \(w\ge M(t)\),
+\[
+ (2^c w^D)^2 < q^{(n-1)D-n(n+1)-2}
+ \quad\Longrightarrow\quad wP<\sqrt m
+ \quad\Longrightarrow\quad j(N)M(t)<1 .
+\]
+The quotient is solvable and its order divides \(t\), so
+Lemma~\ref{ext} proves the result whenever this test succeeds.
+
+\clearpage
+\subsection{Finite coverage and the subgroup formulation}
+
+For \(w=6\), the kernel checks at least one of the two tests at
+each threshold in the table. The exponent on the right must be
+positive for a test to pass, so the same test holds at every larger
+field size. In the prime-field case \(n=3\), the first test with
+\(w=2\) already succeeds at \(q=780\).
+\[
+\setlength{\arraycolsep}{3.8pt}
+\begin{array}{c|rrrrrrrrrr}
+n&3&4&5&6&7&8&9&10&11&12\\ \hline
+q_{\min}&3200&240&70&34&21&15&12&10&9&8
+\end{array}
+\qquad
+\begin{array}{c|rrrrr}
+n&13&14&15\text{--}16&17\text{--}22&23\text{--}63\\ \hline
+q_{\min}&7&6&5&4&3
+\end{array}
+\]
+
+\paragraph{What remains below the thresholds.}
+For \(n=3\) we test prime fields below \(780\), and powers
+\(p^f<3200\) with \(2\le f\le11\) and \(p\le56\).
+For \(4\le n\le22\), it suffices to test primes below the displayed
+threshold and \(f\le7\). The coverage proof maps each admissible
+pair to the three earlier exceptional calculations, the twelve
+factored rows above, or one of 324 further rows. It also transfers
+a proof over a particular field model to every field of the same
+order by applying a field isomorphism entrywise and passing to the
+central quotient.
+
+Each further row records the dimension, field size, degree,
+a depth \(k\) and the prime factorization of \(r\). The kernel checks
+the primes and verifies
+\[
+  r\gcd(n,q-1)(q-1)=\prod_{i=0}^{n-1}(q^n-q^i),\qquad
+ 2^k\le m,\qquad
+ M(t)\left(\sigma(r)-\sum_{\substack{d\mid r\\ d<2^k}}r/d\right)<r.
+\]
+The complementary divisors subtracted here are distinct and none
+can be the order of a proper subgroup. Thus \(j(N)M(t)<1\) by the
+order sum, which completes the finite check.
+
+\paragraph{Passage to Theorem~\ref{th:main}.}
+For a nonabelian simple group \(S\), conjugation identifies \(S\)
+with its inner automorphisms. Any automorphism commuting with all
+conjugations fixes every element of \(S\), since it sends conjugation
+by \(x\) to conjugation by its image. Hence every intermediate group
+has precisely the self-centralizing normal subgroup required above.
+Lean checks this passage for both the projective linear and alternating
+families. For \(n\ge3\) it also identifies the determinant kernel
+in \(\mathrm{PGL}_n(q)\) as self-centralizing: a projective basis
+change fixing the elementary generators is trivial. This removes
+the size restriction from the earlier \(\mathrm{PGL}\) application.
+
+\clearpage
+\subsection{Binary symplectic groups}
+
+\begin{theorem}
+If \(S\simeq\operatorname{PSp}_{2d}(2)\) and \(d\ge3\), then every
+group between \(\operatorname{Inn}(S)\) and \(\Aut(S)\) is HS.
+\end{theorem}
+
+Let \(V\) have \(N=2^{2d}\) vectors and a nondegenerate alternating
+form \(B\) over \(\mathbb F_2\). Write \(L=\operatorname{Sp}(V,B)\)
+and \(T_v(x)=x+B(v,x)v\). Each \(T_v\) is an isometry, \(T_v^2=1\),
+and \(T_0=1\). Nondegeneracy makes the labels distinct. The identities
+\[
+ gT_vg^{-1}=T_{gv},\qquad [T_v,T_w]=1\iff B(v,w)=0
+\]
+show in particular that the center of \(L\) is trivial. The coordinate
+map identifies \(L\) for the standard form with the matrix group
+preserving \(J\), hence also with its projective quotient.
+
+\paragraph{Moving vectors and frames.}
+If \(B(x,y)=1\), then \(T_{x+y}\) sends \(x\) to \(y\).
+For any two nonzero vectors one can also move through a vector
+pairing to one with both: two nonzero binary linear forms cannot
+have kernels covering the whole space. The same argument in
+\(p^\perp\) moves \(x\) to \(y\) while fixing \(p\) whenever
+\(x,y\in p^\perp\smallsetminus\{0,p\}\), since both restricted forms
+are nonzero. Thus \(L\) is transitive on ordered pairs of distinct
+orthogonal nonzero vectors.
+
+The transvections also act transitively on hyperbolic pairs
+\(B(x,y)=1\). After aligning the first vector \(x\), let \(y,z\)
+be the old and desired second vectors. If \(B(y,z)=1\), use
+\(T_{y+z}\), which fixes \(x\). Otherwise first use \(T_x\),
+so \(B(y+x,z)=1\).
+
+\paragraph{Generation and order.}
+For a hyperbolic pair \(x,y\) the common perpendicular \(W\)
+is nondegenerate and has \(N/4\) vectors. Indeed
+\(t+B(y,t)x+B(x,t)y\) belongs to \(W\). The stabilizer of the
+ordered pair acts faithfully on \(W\), and its restriction contains
+all transvections of \(W\). Induction from dimension zero shows
+that transvections generate \(L\): align a frame and then express
+the remaining restriction using transvections on its complement.
+There are \((N-1)N/2\) frames. Counting these and using the
+injection of the stabilizer gives
+\[
+ |L|\mid D_d,\qquad D_0=1,\qquad
+ D_d=(2^{2d}-1)2^{2d-1}D_{d-1}.
+\]
+Divisibility is sufficient for the calculation below.
+
+\clearpage
+\subsection{Recognizing the transvections}
+
+Fix an automorphism \(f\) of \(L\). For \(v\ne0\), put
+\(A_v=f(T_v)\) and \(W_v=(A_v-I)V\). All \(W_v\) have the same
+cardinality \(k\) by conjugacy. Since \(A_v\) is an involution,
+\(W_v\subseteq\ker(A_v-I)\), hence \(k^2\le N\). Also \(W_v\)
+is totally isotropic, since \(B(A_v x,y)=B(x,A_v y)\).
+
+Count triples \((v,x,y)\) with \(v\ne0\) and \(x,y\) distinct nonzero
+members of \(W_v\). There are \((N-1)(k-1)(k-2)\) such triples.
+Each ordered orthogonal pair occurs equally often: if \(g\) carries
+one pair to another, the bijection on the first coordinates is
+\(v\mapsto f^{-1}(g)v\), by conjugation. There are
+\((N-1)(N/2-2)\) eligible pairs. Cancelling \(N-1\) gives
+\[
+                 N/2-2\mid(k-1)(k-2).
+\]
+If \(k>2\), this positive multiple forces \(N<2k^2\).
+Both \(N\) and \(k^2\) are powers of two, so \(N=k^2\).
+But \(k\ge8\) now gives
+\[
+           N/2-2 < (k-1)(k-2) < 2(N/2-2),
+\]
+a contradiction. Thus \(k=2\), since \(A_v\ne I\).
+
+\paragraph{Every automorphism is inner.}
+Write \(W_v=\{0,u\}\). The fixed space of \(A_v\) is contained in
+\(u^\perp\) by invariance of the form, and both have index two.
+On the other coset the displacement is \(u\). Hence \(A_v=T_u\).
+The resulting permutation of vectors, extended by fixing zero,
+preserves orthogonality and therefore every value of \(B\). Pairing
+with all vectors proves additivity, which over the binary field
+gives linearity. The permutation is an isometry and its conjugation
+agrees with \(f\) on every transvection. Thus \(\Out(L)=1\).
+
+\paragraph{Simplicity.}
+A nonidentity element of a normal subgroup moves some nonzero vector,
+so two distinct transvections have equal images in the quotient.
+If their labels are orthogonal, transitivity on orthogonal pairs
+identifies the images of any hyperbolic pair via a common perpendicular.
+Otherwise transitivity on hyperbolic pairs does so directly. Moving
+through a vector pairing to one with both shows that all nonzero
+labels give the same involution or identity. Three independent,
+mutually orthogonal vectors exist by taking successive hyperbolic
+planes. For these \(v,w,z\), the identity
+\(S_v(w)S_v(z)=S_v(w+z)\) below forces the common image to be one.
+Generation proves simplicity.
+
+\clearpage
+\subsection{A faithful degree bound and index repetition}
+
+Suppose \(L\) acts faithfully on a set of \(r<N/4\) points. For
+\(w\in v^\perp\) put \(S_v(w)=T_{v+w}T_wT_v\). Expanding gives
+\[
+ S_v(w)x=x+B(v,x)w+B(w,x)v,\qquad
+ S_v(w)S_v(z)=T_v^{B(w,z)}S_v(w+z).
+\]
+Here the exponent is zero or one. The shear \(S_v(w)\) equals
+\(S_w(v)\) and commutes with \(T_v\).
+
+\paragraph{Action on orbits.}
+Fix \(v\ne0\) and \(B(v,u)=1\). On the set of \(T_v\)-orbits
+the extra factor \(T_v\) acts trivially, so the shears define an
+action of the additive group \(W=\langle v,u\rangle^\perp\).
+All nonzero elements of \(W\) act by conjugate permutations,
+since the stabilizer of \(v\) acts transitively on
+\(v^\perp\smallsetminus\{0,v\}\). If that action is nontrivial it is
+faithful, and Burnside's formula forces at least \(|W|=N/4\)
+orbits. This is impossible. For each \(w\in v^\perp\smallsetminus\{0,v\}\)
+one can choose \(u\) perpendicular to \(w\); the excluded two shears
+are identities. Therefore
+\[
+                     S_v(w)a\in\{a,T_v a\}
+\]
+for every point \(a\). By symmetry, if the shear moves \(a\),
+then \(T_wa=T_va\).
+
+\paragraph{Contradiction from two planes.}
+Choose \(T_va\ne a\). In any hyperbolic plane perpendicular to \(v\),
+at least one of the three nonzero vectors \(x\) has \(S_v(x)a\ne a\),
+by the product formula. If \(B(v,u)=1\), choose this plane
+perpendicular to both. Were \(T_ua=a\), it would fix
+\(T_va=T_xa\) as well. This contradicts
+\(T_vT_uT_v=T_uT_vT_u\) at \(a\). Connecting any two nonzero vectors
+through a common partner shows that all nonidentity transvections
+move \(a\).
+
+For distinct nonzero orthogonal \(x,y\) with \(T_xa=T_ya=T_va\),
+one has \(S_x(y)a=T_{x+y}a\ne a\), so \(T_{x+y}a=T_va\).
+Choose \(x,y\) from two mutually perpendicular hyperbolic planes
+in \(W\), each with its shear moving \(a\). Then \(v\ne x+y\),
+and applying the same rule to \(v,x+y\) gives \(S_v(x+y)a=T_va\).
+Yet \(S_v(x)S_v(y)\) fixes \(a\), contradicting the product formula.
+
+\paragraph{Final estimate.}
+Simplicity makes every proper coset action faithful, so each index is
+at least \(2^{2d-2}\). For \(3\le d\le16\) the kernel checks
+\(\sigma(D_d)-\sum_{i\mid D_d,\ i<2^k} D_d/i<D_d\)
+with successive depths \(4,5,6,7,7,8,8,9,9,10,10,10,10,10\).
+For \(d\ge17\), \(D_d\) divides the binary general linear order in
+dimension \(2d\). The prime bound above gives
+\(2P<\sqrt{2^{2d-1}}\le2\sqrt{2^{2d-2}}\).
+In both cases \(j(L)<1\). The outer group is trivial, so
+Lemma~\ref{ext} applies with \(t=1\).
+
+\clearpage
+\subsection{Symplectic groups in odd characteristic}
+
+\begin{theorem}
+Let \(q=p^f\) with \(p\) odd and \(d\ge2\). Every quotient of
+\(\operatorname{Sp}_{2d}(q)\) is HS. If a finite group has a
+self-centralizing normal subgroup isomorphic to
+\(\operatorname{PSp}_{2d}(q)\), then it too is HS.
+\end{theorem}
+
+Put \(K=\mathbb F_q\). On a \(2d\)-dimensional space \(V\) with
+nondegenerate alternating form \(B\), write \(L=\operatorname{Sp}(V,B)\)
+and \(P=L/Z(L)\). Define \(T_v(a)x=x+aB(v,x)v\), and let \(R_v(a)\)
+denote its image in \(P\).
+
+\paragraph{Order and generation.}
+If \(B(y,x)\ne0\), the transvection \(T_{y-x}(B(y,x)^{-1})\)
+sends \(x\) to \(y\). As before, a common intermediate vector
+suffices when both vectors are nonzero. To align a hyperbolic pair
+after fixing its first vector \(v\), let \(u,u'\) be the possible
+second vectors. If \(B(u',u)=0\), first replace \(u\) by \(u+v\).
+The direct move now works and fixes \(v\). The stabilizer of a
+hyperbolic pair acts faithfully on its common perpendicular; its
+image contains every transvection of that space. Induction thus gives
+generation and surjectivity of restriction. Counting the frames yields
+\[
+              |L|=D_d(q)=\prod_{i=1}^d (q^{2i}-1)q^{2i-1}.
+\]
+The coordinate proof identifies the isometries with the standard
+symplectic matrix group and passes to its actual central quotient.
+
+\paragraph{A proper index bound.}
+In any action in which \(T_v(c)\) moves a point, choose \(u\)
+with \(B(v,u)=1\) and put \(W=\langle v,u\rangle^\perp\). For
+\(w,z\in W\), put \(S_v(w)=T_{v+w}(1)T_w(-1)T_v(-1)\). Then
+\[
+ S_v(w)x=x+B(v,x)w+B(w,x)v,\qquad
+ S_v(w)S_v(z)=T_v(B(w,z))S_v(w+z).
+\]
+On the points moved by \(T_v(c)\), take orbits under all \(T_v(t)\).
+Each has at least \(p\) points, since \(T_v(c)\) has order \(p\).
+The shears act on the orbit set as the additive group \(W\).
+
+This action is nontrivial. Otherwise the shears on each orbit would
+be translations, since they commute with all \(T_v(t)\). But
+\(S_v(w)S_v(z)=T_v(2B(w,z))S_v(z)S_v(w)\); choose \(w,z\)
+with \(2B(w,z)=c\). All nonzero parameters are conjugate under
+isometries fixing \(v,u\), so the action is faithful. Burnside's
+formula gives at least \(|W|\) orbits. Generation now gives proper
+index at least \(p q^{2d-2}\) in \(L\) and every quotient.
+
+\clearpage
+\subsection{The outer group in odd characteristic}
+
+\paragraph{Recognizing a direction.}
+A central element fixes every \(T_x(1)\) by conjugation and so
+sends each nonzero \(x\) to a multiple of \(x\) whose square
+coefficient is one. Thus the center has exponent dividing two.
+Two lifts of the same projective element whose \(p\)th powers are
+one must coincide.
+
+For \(v\ne0\), the elements \(T_v(a)S_v(w)\), \(w\in v^\perp\),
+form a \(p\)-group by the multiplication law above. Its image in \(P\)
+has centralizer exactly \(U_v=\{R_v(a):a\in K\}\). Indeed, commutation
+lifts by uniqueness. A centralizing isometry sends \(v\) to
+\(\pm v\), so we can arrange that it fixes \(v\). Then it fixes
+\(v^\perp\) pointwise: \(S_v(w)\) determines \(w\), as is seen by
+evaluating on \(u\) and pairing with \(u\) to recover \(2B(w,u)\).
+An isometry fixing \(v^\perp\) pointwise is \(T_v(a)\) for some \(a\).
+
+Given an automorphism \(F\) of \(P\), include this projective
+\(p\)-group in a Sylow subgroup and lift the latter through the
+projection followed by \(F\). The resulting Sylow subgroup of \(L\)
+fixes a nonzero vector \(x\), by counting fixed points modulo \(p\).
+Thus \(F(U_x)\subseteq U_v\), with equality by order. Conjugacy
+now shows that \(F\) permutes all these subgroups.
+
+\paragraph{Pointwise stabilizer.}
+Suppose \(F\) fixes \(U_v\) pointwise. Commuting nontrivial
+transvections correspond exactly to orthogonal directions.
+On \(B(v,x)=1\), normalize the image direction to \(C(x)\) by
+\(B(v,C(x))=1\). Conjugation gives \(C(x+tv)=C(x)+tv\).
+Taking \(t=-B(x,y)\) makes \(x+tv\) orthogonal to \(y\), so
+\(B(C(x),C(y))=B(x,y)\).
+
+These representatives extend to an isometry \(g\) fixing \(v\).
+Explicitly, for \(B(v,u)=1\) put \(t=1-B(v,z)\) and set
+\(g(z)=C(z+tu)-tC(u)\). Expansion proves pairing preservation,
+hence injectivity, surjectivity by finiteness, and linearity by
+nondegeneracy. The coefficient is also forced: if
+\(F(R_x(a))=R_{gx}(b)\) with \(a\ne0\), conjugating \(R_v(1)\)
+shows that \(v-bg x\) is proportional to \(g x-a^{-1}v\).
+Thus \(b=a\). These chart transvections generate: rescale directions
+outside \(v^\perp\), and move a nonzero direction in \(v^\perp\)
+outside by a chart transvection. Consequently \(F\) is inner.
+\clearpage
+\subsection{Field automorphisms and the final estimate}
+
+Write \(F(R_v(t))=R_w(\varphi(t))\) for a fixed nonzero \(v\).
+The function \(\varphi\) is additive and bijective. Conjugate by an
+isometry taking \(v\) to \(av\), with \(a\ne0\). Its image under
+\(F\) scales \(w\) by some \(b\), giving
+\(\varphi(a^2t)=b^2\varphi(t)\). Evaluation at \(t=1\) eliminates
+\(b\). Since every scalar is a difference of squares, one obtains
+\[
+            \varphi(st)\varphi(1)=\varphi(s)\varphi(t).
+\]
+Thus \(\varphi(t)=c\sigma(t)\) for a field automorphism \(\sigma\).
+Moving \(v\) by conjugation shows that the same \(\sigma\) works
+in every direction. Changing the representative \(w\) only changes
+\(c\) by a square. Uniqueness and composition give a homomorphism
+\(\Out(P)\to\Aut(K)\). In its kernel, two classes giving the same
+square class agree: align the output vectors by an isometry, then
+apply the pointwise stabilizer argument. Thus the kernel has order
+at most two. Since \(\Aut(K)\) is cyclic of order \(f\), the outer
+group is solvable and its order divides \(2f\).
+
+\paragraph{Arithmetic.}
+For every quotient \(X\) of \(L\), the kernel verifies
+\(j(X)M(2f)<1\). Write \(n=2d\), \(m=q^{n-2}\), and
+\(b=1+\lfloor\log_2m\rfloor\). We have \(|X|\mid D_d(q)\mid
+|\mathrm{GL}_n(q)|\). For \(b\ge100\), \(2f\le b\), and the
+large-prime count above still gives \(20k\le b(b+1)\):
+indeed \(3(n-2)\le2b\) implies
+\(n(n+1)+2\le(n-2)(b+1)\). For the prime product \(P_X\)
+of the square-root estimate this yields
+\[
+ \log(2\sqrt b\,P_X)\le
+ 22\log2+\tfrac12\log b+
+ \tfrac{25}{24}\left(\sqrt{1024+b(b+1)/10}-32\right)
+ < (b-1)\log2/2.
+\]
+Use \(\log(b/128)\le b/128-1\) and square as in the linear case.
+This suffices since \(M(2f)\le2\sqrt{2f}\).
+
+For \(b<100\), one has \(d\le32\) and \(M(2f)\le6\).
+The two prime-product tests on page 24, now with exponent
+\((n-2)D-n(n+1)-2\), give the following sufficient thresholds:
+\[
+\begin{array}{c|rrrrrrrrr}
+ d&2&3&4&5&6&7&8\text{--}9&10\text{--}12&13\text{--}32\\ \hline
+ q_{\min}&15000&122&29&13&9&6&5&4&3
+\end{array}
+\]
+For prime \(q\) and \(d=2\), use the full index bound \(q^3\)
+to lower the threshold to \(240\). The 158 remaining pairs are
+checked by the complementary-divisor calculation with \(D_d(q)\)
+in place of \(|X|\) and cutoff \(p q^{2d-2}\). This works because
+every subgroup index divides \(D_d(q)\).
+
+Lemma~\ref{ext} applies to \(X\) itself and, for a self-centralizing
+normal copy of \(P\), to its ambient group: the quotient embeds in
+the solvable outer group of order dividing \(2f\).
+
+\clearpage
+\subsection{Symplectic groups over larger even fields}
+
+\begin{theorem}
+Let \(q=2^f\ge4\) and \(d\ge2\). A finite group with a
+self-centralizing normal copy of \(\operatorname{PSp}_{2d}(q)\)
+is HS. In particular Theorem~1 holds for this socle.
+\end{theorem}
+
+Keep \(V,B,L,T_v,S_v\) from the odd case. The frame argument
+for generation and \(|L|=D_d(q)\) applies unchanged. Now \(B\)
+is symmetric and squaring permutes \(K=\mathbb F_q\). Write
+\(\tau_x=T_x(1)\); thus \(\tau_{ax}=T_x(a^2)\).
+Equality of two nonidentity transvections identifies their
+displacement lines, and then their labels, since \(a^2=1\)
+implies \(a=1\). Hence \(g\tau_xg^{-1}=\tau_{gx}\) gives
+\(Z(L)=1\) and \(\tau_x,\tau_y\) commute exactly when \(B(x,y)=0\).
+
+\paragraph{Simplicity.}
+A nontrivial normal subgroup contains an element moving some
+\(x\ne0\). In the quotient write \(x\sim y\) when the two
+transvections have equal images. Thus \(x\sim y\) for some
+distinct nonzero labels. Proportional labels give a nonzero
+label equivalent to zero, since
+\(\tau_x\tau_{ax}=\tau_{(1+a)x}\).
+
+Otherwise choose \(w\perp x\) with \(B(w,y)\ne0\).
+Conjugating by \(T_w(t/B(w,y))\) gives \(y\sim y+tw\) for
+all \(t\), so we have a pair of equivalent labels pairing
+nontrivially. Relabel these \(x,y\). For \(\beta\ne0,1\), the
+same calculation gives \(y\sim y+\beta x\). Now \(y\) pairs
+nontrivially with \(y+\beta x\); conjugating while fixing
+\(y\) gives \(y+\beta x\sim\beta x\). Thus \(x\sim\beta x\)
+and the proportional case applies. All nonzero labels are
+conjugate, so generation proves simplicity.
+
+\paragraph{A permutation degree bound.}
+We claim that each proper index \(r\) satisfies
+\[
+                     3r\ \ge\ 4(m+2),\qquad m=q^{2d-2}.
+\]
+Choose a point \(a\) of the coset action moved by \(T_v(c)\),
+choose \(B(v,u)=1\), and put \(W=\langle v,u\rangle^\perp\).
+As before, the shears induce an action of \(W\) on the
+\(U=\{T_v(t):t\in K\}\)-orbits of the moved points. If it is
+nontrivial, Burnside gives at least \(m\) orbits, each of size
+at least two. This suffices since \(m\ge16\). Otherwise every
+\(S_v(z)\), \(z\in W\), sends \(a\) into \(Ua\).
+
+\clearpage
+\subsection{Counting orbits in characteristic two}
+
+For \(x\in W\), record the orbit \(A_x=U\tau_x a\). All these
+orbits consist of points moved by \(T_v(c)\), since each
+\(\tau_x\) commutes with \(U\). Call a nonzero label \(x\)
+exceptional if
+\[
+                 S_v(tx)a=T_v(t^2)a\qquad(t\in K).
+\]
+There is at most one exceptional label per line. If \(x,bx\)
+both qualify with \(b\ne1\), then \(T_v((b^2-1)t^2)\) fixes
+\(a\) for every \(t\), contradicting the choice of \(c\).
+
+\paragraph{When two labels give the same orbit.}
+Suppose \(A_x=A_y\) and \(z\in W\) is perpendicular to \(y\).
+Write \(\tau_x a=T_v(s)\tau_y a\) and \(S_v(z)a=T_v(r')a\).
+Since \(S_v(z)\) commutes with \(U\) and \(\tau_y\), we get
+\[
+      S_v(z)\tau_x a=T_v(r')\tau_x a=\tau_x S_v(z)a .
+\]
+Conjugating the shear by \(\tau_x\) therefore gives
+\(S_v(z+tx)a=S_v(z)a\), where \(t=B(x,z)\).
+The shear product formula now gives \(S_v(tx)a=T_v(t^2)a\).
+If \(x\notin Ky\), the functional \(B(x,-)\) on \(y^\perp\cap W\)
+takes every value, so \(x\) is exceptional.
+
+Consequently a nonexceptional \(x\ne0\) never reaches \(A_0\).
+If \(y\ne x\) reaches \(A_x\), then \(y=bx\), and multiplying
+by \(\tau_y\) shows \(A_{(1+b)x}=A_0\). This last nonzero
+label is exceptional, so there is at most one such \(y\).
+At most \((m-1)/(q-1)\le(m-1)/3\) labels are exceptional.
+The number \(R\) of distinct orbits recorded is therefore at least
+\[
+               1+\frac{(m-1)-(m-1)/3}{2}=\frac{m+2}{3}.
+\]
+
+\paragraph{Four points per orbit on average.}
+The \(U\)-stabilizer is the same throughout these orbits.
+If trivial, each orbit has \(q\ge4\) points. Otherwise a
+\(T_v(b)\) with \(b\ne0\) fixes their union. An isometry
+sending \(v\) to \(\sqrt{c/b}\,v\) carries the union into
+the fixed set of \(T_v(c)\), disjoint from the union. Hence
+\(r\ge2(2R)=4R\), proving the claim.
+
+\clearpage
+\subsection{Two possible transvection classes}
+
+Let \(F\in\Aut(L)\). Fix \(B(v,u)=1\) and set
+\[
+       D_v=\{T_v(t)S_v(w):w\in v^\perp,\ t\in K\}.
+\]
+The product formula makes this an elementary abelian \(2\)-group.
+The inverse image under \(F\) fixes a nonzero vector \(x\), by
+the fixed point congruence on \(V\). Thus \(A=F(\tau_x)\)
+centralizes \(D_v\).
+
+\paragraph{Recovering the image.}
+Commutation with \(\tau_v\) gives \(Av=v\). Set \(w=Au-u\),
+so \(w\perp v\). Evaluating \(AS_v(z)=S_v(z)A\) at \(u\)
+gives \(Az=z+B(w,z)v\) for \(z\perp v\). Thus \(S_v(w)^{-1}A\)
+fixes \(v^\perp\) pointwise and is a \(T_v(t)\), as is seen
+by pairing its displacement of \(u\) with \(v^\perp\).
+Consequently
+\[
+           A=T_v(t)S_v(w),\qquad B(Az,z)=tB(v,z)^2 .
+\]
+If \(t\ne0\), an isometry commuting with \(A\) preserves
+\(B(v,-)^2\) and hence fixes \(v\). So \(C_L(A)\le C_L(\tau_v)\).
+The two centralizers have equal order since \(F\) is an automorphism
+and \(\tau_x,\tau_v\) are conjugate. It follows that \(A\) commutes
+with every \(\tau_z\) for \(z\perp v\), fixes \(v^\perp\)
+pointwise and is itself a transvection.
+
+If \(t=0\), adding any multiple of \(v\) to \(w\) leaves the
+shear unchanged. Choose \(w\in W=\langle v,u\rangle^\perp\).
+It is nonzero since \(A\ne1\). These shears are all conjugate by
+isometries fixing \(v\). Thus the class of nonidentity
+transvections has at most two images under \(\Aut(L)\).
+Its stabilizer \(E\) has index dividing two.
+
+\paragraph{The scalar action.}
+For \(F\in E\) write \(F(\tau_x)=\tau_{\phi(x)}\) with \(\phi(0)=0\).
+Then \(\phi\) permutes \(V\), preserves orthogonality in both
+directions, and satisfies \(\phi(gx)=F(g)\phi(x)\). Double
+perpendiculars show that lines map to lines. Transitivity on
+nonzero vectors now gives \(\phi(ax)=\sigma(a)\phi(x)\) with
+one function \(\sigma\) independent of \(x\). Iterated scaling
+gives multiplicativity; additivity follows from
+\(\tau_{(a+b)x}=\tau_{ax}\tau_{bx}\). Thus \(F\mapsto\sigma\)
+is a homomorphism to \(\Aut(K)\).
+
+\clearpage
+\subsection{The kernel and the two smallest field orders}
+
+Suppose \(\sigma=1\). If \(B(x,y)=1\), then \(\tau_x y=\tau_y x\).
+Applying \(\phi\) gives, with \(b=B(\phi(x),\phi(y))\),
+\[
+        \phi(y)+b\phi(x)=\phi(x)+b\phi(y).
+\]
+Since \(\phi(x)\ne\phi(y)\), we have \(b=1\).
+Homogeneity and preservation of orthogonality give preservation of
+the whole form. Pairing with all \(\phi(z)\) gives additivity.
+Now \(\phi\in L\) and \(F(g)=\phi g\phi^{-1}\). Conversely
+inner automorphisms act trivially on the scalars. Thus
+\(E/\operatorname{Inn}(L)\) embeds in the cyclic group
+\(\Aut(K)\) of order \(f\). In particular \(\Out(L)\) is
+solvable of order dividing \(2f\).
+
+\paragraph{The last two index exclusions.}
+For \(d=2,\ q=4\), the degree bound gives \(r\ge24\) and
+\(|L|=979200\). If \(r=24\) or \(30\), a Sylow \(17\)-subgroup
+\(P\) fixes \(k\equiv r\pmod {17}\) cosets. Simplicity makes the
+action faithful, so \(k<r\). Thus \(k=7\) or \(13\), respectively.
+
+Yet \(N_L(P)\) is transitive on the fixed cosets: if \(a\)
+and \(ga\) are fixed, then \(P\) and \(gPg^{-1}\) are Sylow
+subgroups of the stabilizer of \(ga\). Conjugating the latter
+to the former in that stabilizer gives a normalizer element taking
+\(a\) to \(ga\). Hence \(k\mid |L|\), impossible in either case.
+
+\paragraph{Mass bound.}
+For \(d=2,\ q=8\) the bound gives \(r\ge88\). Summing \(D/r\)
+over all divisors \(r\mid D=D_d(q)\) above or at the respective
+cutoffs, omitting \(24,30\) for \(q=4\), gives
+\[
+\begin{array}{c|r|r|c|c}
+q&D&\sum D/r&M(2f)& j(L)M(2f)\ \text{at most}\\ \hline
+4&979200&536154&7/4&625513/652800\\
+8&1056706560&464063788&2&116015947/132088320
+\end{array}
+\]
+Both fractions are less than one. The large and intermediate
+estimates on page 31 use only the lower bound \(m=q^{2d-2}\).
+Below their thresholds the other 25 pairs are \(d=2,\ 4\le f\le13\);
+\(d=3,\ 2\le f\le6\); \(d=4,\ 2\le f\le4\);
+\(5\le d\le6,\ 2\le f\le3\); and \(7\le d\le9,\ f=2\).
+For each pair Lean checks the complementary-divisor bound with
+cutoff at most \(m\). Lemma~\ref{ext} finishes the proof.
+
+\clearpage
+\subsection{The projective unitary order}
+
+This calculation supplies the group order for the unitary case of
+the arithmetic test. It does not supply the index or automorphism
+bounds in that test. Let \(K\) be a finite field of order \(q^2\).
+Since \(q\) divides the order, it is a power of the characteristic.
+Thus \(\bar a=a^q\) defines an involution. Write
+\(N(a)=\bar a a\), \(B(x,y)=\sum_i\bar x_i y_i\), and
+\(U_n=\{g:\bar g^{\,t}g=I_n\}\) over \(K\).
+For \(n\ge3\), we prove
+\[
+ (q+1)\gcd(n,q+1)\,|\operatorname{PSU}_n(q)|
+       =\prod_{i=1}^n q^{i-1}\bigl(q^i-(-1)^i\bigr).
+\]
+
+\paragraph{Unit vectors.}
+The kernel of \(a\mapsto a^{q+1}\) in the cyclic group \(K^\times\)
+has size \(q+1\). The image is precisely the nonzero fixed scalars,
+since it is contained in the kernel of the \((q-1)\)st power and
+both have order \(q-1\). Each such scalar has \(q+1\) norm
+preimages, whereas zero has just one. If \(s_n\) counts the
+vectors with \(B(x,x)=1\), adjoining a coordinate therefore gives
+\[
+ s_0=0,\qquad s_{n+1}+q s_n=(q+1)q^{2n},\qquad
+ s_{n+1}=q^n\bigl(q^{n+1}-(-1)^{n+1}\bigr).
+\]
+
+\paragraph{Completing a column.}
+For unit vectors \(x,y\), put \(v=x-y\) and \(a=B(v,x)\).
+If \(a\ne0\), then \(B(v,v)=a+\bar a\), so
+\(I-a^{-1}v\bar v^{\,t}\) is unitary and sends \(x\) to \(y\).
+Otherwise \(B(y,x)=1\); go through \(by\) with \(N(b)=1\),
+\(b\ne1\). Both steps have nonzero denominator. Thus the first
+column can be any unit vector. Its stabilizer at the first basis
+vector consists of the blocks \(\operatorname{diag}(1,g)\)
+with \(g\in U_{n-1}\), giving \(|U_n|=s_n|U_{n-1}|\).
+
+\paragraph{Determinant and center.}
+The determinant maps onto the norm-one group by diagonal matrices,
+with kernel \(\operatorname{SU}_n(q)\). To see that a central
+matrix of this kernel is diagonal, separate coordinates \(i,j\)
+by putting \(b\) at \(i\), \(1\) at \(j\) and \(b^{-1}\) at a
+third coordinate. Commutation forces the \(ij\) entry to vanish.
+For any \(i,j\) there is a unitary matrix sending \(e_i\) to
+\(e_j\); multiplying another row by the inverse determinant makes
+it special unitary without changing that column. Commutation now
+equates the two diagonal entries. The center therefore consists
+of scalars of norm one whose \(n\)th power is one. Its order
+is \(\gcd(n,q+1)\), as claimed.
+
+\clearpage
+\subsection{A unitary subgroup and a large-field consequence}
+
+\begin{theorem}
+Let \(n\ge3\) and let \(G\) have a simple normal subgroup \(S\)
+isomorphic to \(\operatorname{PSU}_n(q)\). Put
+\(m=1+\lfloor\log_2 q\rfloor\). If \(m\ge100\), \(4n^2\le m+1\)
+and \(G/S\) is solvable of order at most \(m^2\), then \(G\) is HS.
+\end{theorem}
+
+\paragraph{A subgroup with conjugate nonidentity elements.}
+The trace-zero scalars \(A=\{t\in K:\bar t=-t\}\) form an additive
+group of order \(q\). Indeed the \(q-1\) nonzero fixed scalars
+do not exhaust \(K^\times\). Choose \(z\ne\bar z\);
+multiplication by \(z-\bar z\) carries the fixed scalars
+bijectively onto \(A\).
+
+For a nonzero isotropic column \(v\), the matrices
+\[
+             T_v(t)=I+t v\bar v^{\,t}\qquad(t\in A)
+\]
+are unitary since the terms linear in \(t,\bar t\) cancel and
+\(B(v,v)=0\). The determinant lemma gives determinant one.
+Their product adds parameters. Each fixes \(v\), so a scalar
+among them must be the identity and its parameter zero. Thus
+they embed \(A\) into the projective quotient.
+
+Choose \(N(b)=-1\), \(v=(1,b,0,\ldots)\), \(w=(1,0,b,\ldots)\).
+Both are isotropic and \(B(w,v)=1\). For any \(c\ne0\), send
+\(v\) to \(w\), then \(w\) to \(cv\), by the two reflection
+formulas on page 36. The same calculation applies to equal
+lengths zero, since the cross pairings are nonzero. At each step
+correct the determinant on a row where the target vanishes.
+The resulting special isometry conjugates \(T_v(t)\) to
+\(T_v(N(c)t)\). Ratios of nonzero elements of \(A\) are fixed
+scalars, hence norms.
+
+\paragraph{From degree to mass.}
+In a faithful permutation action on \(r\) points every nonidentity
+element of this subgroup has the same fixed count \(k<r\).
+Burnside gives \(q\mid r+(q-1)k\), so \(r\ge q\).
+By the simplicity hypothesis this applies to every proper coset
+action of \(S\).
+
+Let \(\ell\) count the distinct primes at least 1024 dividing
+\(|S|\). The ambient matrix set gives
+\[
+         2^{20\ell}\le |S|^2\le q^{4n^2}\le 2^{m(m+1)}.
+\]
+The prime-product estimate for solvable quotients now gives
+\(2m\,j(S)<1\), and \(M(|G/S|)\le 2m\). Apply Lemma~\ref{ext}.
+This argument uses the stated quotient bound; the general
+unitary outer group is not computed here.
+
+\clearpage
+\subsection{Unitary groups in higher dimensions}
+
+\begin{theorem}
+Let \(G\) have a simple normal subgroup \(S\) isomorphic to
+\(\operatorname{PSU}_n(q)\), \(n\ge6\). Write
+\(d=\lfloor n/2\rfloor\), \(e=2(d-1)\) and
+\(m=1+\lfloor\log_2(q^e)\rfloor\). If \(m\ge100\) and \(G/S\)
+is solvable of order at most \(m^2\), then \(G\) is HS.
+The condition on \(m\) is automatic for \(n\ge102\).
+\end{theorem}
+
+\paragraph{Two paired spaces.}
+Write \(A^*=\bar A^{\,t}\). Let \(X,Y\) be the first and next
+\(d\) columns of \(I_n\). Choose distinct \(b,c\) of norm \(-1\).
+Put \(P=X+bY\), and scale \(X+cY\) to obtain \(Q\) with
+\(Q^*P=I_d\); this works since \(1+\bar c b\ne0\). Both
+\(P^*P\) and \(Q^*Q\) vanish. For a \(d\)-square matrix \(A\) put
+\[
+             L(A)=I_n+P(A-I_d)Q^* .
+\]
+Direct multiplication gives \(L(AB)=L(A)L(B)\), and \(L(A)\)
+commutes with \(L(B)^*\). Interchanging the rectangular factors
+inside \(\det(I+UV)=\det(I+VU)\) gives \(\det L(A)=\det A\).
+Consequently \(A\mapsto L(A)L(A^{-1})^*\) maps
+\(\operatorname{SL}_d(K)\) homomorphically into
+\(\operatorname{SU}_n(q)\). Its product with \(P\) on the right
+is \(PA\). Hence scalar images require scalar inputs.
+
+The additive row subgroup \(I_d+e_1(0,x)\), \(x\in K^{d-1}\),
+therefore injects into the projective quotient. Its nonidentity
+elements are conjugate by the linear-group argument, since \(d\ge3\).
+Burnside now gives degree at least \(q^e\) in any faithful action.
+
+\paragraph{Discarding repeated prime factors.}
+Put \(a_i=|q^i-(-1)^i|\). Every prime dividing \(|S|\) divides
+\(D=q\prod_{d<i\le n}a_i\): use the exact order on page 36 and
+double each lower index until it exceeds \(d\), since \(a_i\mid a_{2i}\).
+As \(a_i\le q^{i+1}\), we get
+\[
+ D^2\le q^{2+n(n+3)-d(d+3)}
+       \le q^{e(m+1)}\le 2^{m(m+1)}.
+\]
+For the middle inequality the exponent is at most \(3d^2+7d+6\).
+Use \(m\ge100\) for \(3\le d\le13\), and \(m\ge e\) for
+\(d\ge14\). Thus \(2^{20\ell}\le D^2\) with \(\ell\) as on
+page 37. The same mass estimate and Lemma~\ref{ext} apply.
+
+\clearpage
+\subsection{Recognizing unitary transvection subgroups}
+
+Let \(n\ge3\), \(q=p^f\), and write \(\pi:\operatorname{SU}_n(q)
+\to\operatorname{PSU}_n(q)\) for the central quotient. For nonzero
+isotropic \(v\), write \(R_v(a)=\pi(T_v(a))\), with \(a\) in the
+trace-zero group \(A\) on page 37.
+
+\begin{theorem}
+For every automorphism \(F\) of \(\operatorname{PSU}_n(q)\)
+and every such \(v\), there are a nonzero isotropic \(x\) and
+an additive automorphism \(\sigma\) of \(A\) such that
+\(F(R_v(a))=R_x(\sigma(a))\) for all \(a\in A\).
+\end{theorem}
+
+\paragraph{A flag subgroup.}
+Let \(D_v\) consist of the special isometries fixing \(v\) and
+inducing the identity on \(v^\perp/Kv\). Then
+\((g-I)^3=0\) for \(g\in D_v\), by the successive spaces
+\(V,v^\perp,Kv,0\). Thus \(g^{p^2}=1\).
+Two lifts of the same projective element that both satisfy this
+identity coincide, since the center has order dividing \(q+1\).
+In particular commutation with \(\pi(D_v)\) lifts to commutation
+with \(D_v\).
+
+For each \(w\perp v\), choose \(t\) with \(\bar t+t=-B(w,w)\).
+Indeed, \(A\) has size \(q<q^2\), so we can scale a nonzero
+trace by a fixed scalar to obtain any prescribed trace.
+The following shear belongs to \(D_v\):
+\[
+ z\longmapsto z+B(v,z)w+\bigl(tB(v,z)-B(w,z)\bigr)v .
+\]
+Expansion verifies the pairing, and the matrix factors as
+\((I+wv^*)(I+v(\bar t v-w)^*)\), with both determinants one.
+
+\paragraph{Centralizer.}
+Choose \(B(v,u)=1\). If \(g\) centralizes \(D_v\), then
+commutation with a nonidentity \(T_v(a)\) at \(u\) gives
+\(gv=cv\), \(c=B(v,gu)\), with \(N(c)=1\).
+Commuting with the shear at \(u\) gives
+\[
+             gw=cw+\bigl(cB(w,u)-B(w,gu)\bigr)v .
+\]
+Replacing \(w\) by \(bw\) with \(\bar b\ne b\) forces the last
+coefficient to vanish. Thus \(g\) is scalar on \(v^\perp\).
+Pairing with that space gives \(gu=c(u+av)\) for some \(a\);
+preserving \(B(u,u)\) gives \(\bar a=-a\). Hence \(g=cT_v(a)\).
+
+\clearpage
+\subsection{From fixed vectors to the pairing}
+
+\paragraph{Sylow fixed vectors.}
+Each Sylow \(p\)-subgroup of \(\operatorname{SU}_n(q)\) fixes a
+nonzero vector \(z\) by the fixed point congruence on \(V\).
+If \(B(z,z)\ne0\), apply the same argument to \(z^\perp\),
+of size \((q^2)^{n-1}\). The resulting nonzero fixed vector \(w\)
+is either isotropic or yields an isotropic fixed vector \(z+bw\)
+by taking \(N(b)=-B(z,z)/B(w,w)\).
+
+A Sylow subgroup containing \(\pi(D_v)\) lifts through
+\(F^{-1}\pi\) to a Sylow subgroup with such a fixed vector \(x\).
+All \(T_x(a)\) centralize the latter, so all \(F^{-1}(R_x(a))\)
+centralize \(\pi(D_v)\). By the centralizer calculation these lie
+in \(R_v(A)\). The groups both have order \(q\), so the inclusion
+is equality. Inverting the resulting parameter map proves the theorem.
+
+\paragraph{A test using only the group operation.}
+For \(a,b\ne0\), put \(s=R_x(a)\) and \(t=R_y(b)\). They commute
+exactly when \(B(x,y)=0\). Indeed, conjugating \(t\) by \(s\)
+replaces its direction by \(T_x(a)y\). Equality lifts uniquely,
+and the displacement line determines the direction up to scale.
+If \(B(x,y)\ne0\), pairing with \(x\) forces this scale to be one,
+which is impossible. Also,
+\[
+ st\ne ts\quad\text{and}\quad t\text{ commutes with }(st)s(st)^{-1}
+ \quad\Longleftrightarrow\quad 1+abN(B(x,y))=0 .
+\]
+This follows by pairing \(T_x(a)T_y(b)x\) with \(y\).
+
+\paragraph{Matching the parameters.}
+Write \(x\sim y\) if \(F(R_x(a))=R_y(a)\) for every \(a\).
+Suppose \(v\sim u\) and \(B(v,x)=1\). The theorem gives an image
+direction \(y\) for \(x\); normalize it by \(B(u,y)=1\), possible
+by noncommutation. Rescaling the direction multiplies the parameter
+by its norm. The test with the parameter \(-1/b\) at \(v\) now
+forces the image of \(R_x(b)\) to be \(R_y(b)\). Thus \(x\sim y\).
+For any two matched pairs the test recovers the norm of the pairing:
+if the norm \(r\) is nonzero choose \(b=-1/(ar)\); otherwise use
+commutation.
+
+\clearpage
+\subsection{A common rule on the normalized set}
+
+\begin{theorem}
+Assume \(v\sim u\). Consider all pairs \(x\sim y\) of isotropic
+vectors with \(B(v,x)=B(u,y)=1\). For every two such pairs
+\(x\sim y,\ r\sim s\), either
+\[
+ B(y,s)=B(x,r)\quad\text{throughout, or}\quad
+ B(y,s)=-\overline{B(x,r)}\quad\text{throughout}.
+\]
+\end{theorem}
+
+\paragraph{Two choices.}
+Write \(b=B(x,r)\) and \(b'=B(y,s)\).
+For \(t\in A\smallsetminus\{0\}\) we have
+\(r+tv\sim s+tu\) by conjugation. Thus \(N(b)=N(b')\) and
+\(N(b+t)=N(b'+t)\). Subtraction gives \(\bar b-b=\bar b'-b'\).
+Factoring the first equality now gives \(b'=b\) or \(b'=-\bar b\).
+In particular \(b'-b\) is fixed by conjugation.
+
+\paragraph{Propagation at one point.}
+Suppose \(r\sim s\) and \(x\sim y\) give
+\(a=B(r,x)=B(s,y)\ne-\bar a\).
+For \(t\) as above put \(d=(1+ta)^{-1}\). The denominator is
+not fixed by conjugation and thus is nonzero. Conjugating by the
+transvections based at \(r,s\), and rescaling both outputs, gives
+another normalized pair
+\(d(x+ta r)\sim d(y+ta s)\).
+For any normalized \(z\sim z'\), put \(b=B(z,x)\), \(c=B(z,r)\)
+and use primes for the corresponding image pairings.
+The new values are
+\[
+                   c+d(b-c),\qquad c'+d(b'-c').
+\]
+Their difference is fixed, as are \(b'-b\) and \(c'-c\).
+Since \(\bar d\ne d\), we get \(b'-c'=b-c\).
+If \(c'\ne c\), all three pairings have changed, so all three
+follow the negative conjugate rule. Hence both \(b-c\) and
+\(d(b-c)\) have trace zero, forcing \(b=c\).
+Replacing \(x,y\) by \(x+tv,y+tu\) preserves the hypothesis on
+\(a\) but changes \(b\) by \(t\), a contradiction.
+
+\paragraph{Propagation to every point.}
+Call a point good if all pairings with it are preserved. We have
+proved that \(r\) is good, and so is every point pairing with it
+outside \(A\). This includes \(x\) and the new point, since
+\(da\notin A\). A point \(z\) that is not good must therefore
+pair with each of these good points in \(A\). Then \(b,c\) and
+\(c+d(b-c)\) all lie in \(A\), again forcing \(b=c\) and the
+same translation contradiction. If there was no initial preserved
+pairing outside \(A\), the negative conjugate rule already holds
+everywhere.
+
+\clearpage
+\subsection{Automorphisms of a simple unitary socle}
+
+\begin{theorem}
+Suppose \(n\ge3\), \(q=p^f\) and \(S=\operatorname{PSU}_n(q)\)
+is simple. Every automorphism is induced by a field automorphism
+and conjugation by a unitary matrix. In particular \(\Out(S)\)
+is solvable and its order divides \(2f\gcd(n,q+1)\).
+\end{theorem}
+
+\paragraph{Removing the parameter map.}
+Choose the isotropic \(v\) of page 37, so that every nonzero
+multiple of \(v\) is attained by a special isometry. For an
+automorphism \(F\), write \(F(R_v(a))=R_x(\tau(a))\) by Theorem 9.
+Put \(k=\{s\in K:\bar s=s\}\). Every \(r\in k^\times\) is a norm
+\(N(c)\). An isometry sending \(v\) to \(cv\) induces multiplication
+by \(r\) on its parameter group. The image under \(F\) normalizes
+\(R_x(A)\); its lift therefore sends \(x\) to a multiple of \(x\),
+by uniqueness of the displacement line. Thus
+\[
+                  \tau(ra)=\varphi(r)\tau(a)\qquad(a\in A),
+\]
+where \(\varphi(r)\) is the norm of this multiplier. The rule
+extends to zero. Evaluating at one nonzero \(a\) determines
+\(\varphi\); additivity, multiplicativity and injectivity follow.
+Since \(k\) is finite, \(\varphi\) is a Frobenius power and the
+same power on \(K\) extends it. Write \(\sigma\) for the inverse
+extension.
+
+Ratios of nonzero trace-zero scalars lie in \(k\). It follows that
+\(\sigma(\tau(a))/a\) is constant for nonzero \(a\), and is a
+norm \(N(b)\). Composing \(F\) with the entrywise map \(\sigma\)
+therefore matches parameters at \(v\) and \(bx\).
+
+\paragraph{Removing the second pairing rule.}
+Suppose \(v\sim u\) and choose an image \(y\) for each normalized
+\(x\) as on page 40. In the second case of Theorem 10 apply the
+involution entrywise, and choose \(N(c)=-1\). Replace \(y\) by
+\(c\bar y\) and \(u\) by \(-c\bar u\). The parameters still match
+since \(\bar a=-a\) on \(A\). Now \(B(-c\bar u,c\bar y)=1\) and
+all pairings of normalized vectors are preserved.
+
+\clearpage
+\subsection{Reconstructing the matrix and bounding the quotient}
+
+\paragraph{Extending the normalized vectors.}
+Write \(Y(x)\) for the chosen normalized images. Take one
+normalized isotropic vector \(w\): start with \(B(v,w)=1\)
+and add a multiple of \(v\) with the required trace. Every
+\(z\in V\) admits a presentation
+\[
+ z=x-aw-bv,\qquad B(v,x)=1,\qquad B(x,x)=0 .
+\]
+Indeed add \(aw\) to arrange the pairing with \(v\), then add
+\(bv\) to cancel the length by the trace equation.
+For one such presentation of each \(z\), put
+\(Lz=Y(x)-aY(w)-bu\). Expanding against \(Y(x')\) and \(u\)
+gives \(B(Lz,Y(x'))=B(z,x')\) and \(B(Lz,u)=B(z,v)\).
+Thus \(L\) preserves the full form. Nondegeneracy gives injectivity,
+finiteness gives surjectivity, and testing against all \(Lz\)
+gives linearity, \(Lv=u\) and \(Lx=Y(x)\) on the normalized set.
+
+\paragraph{Agreement on the group.}
+Conjugation by \(L\) agrees with the corrected automorphism on
+the normalized transvections. The subgroup of agreement contains
+all \(R_z(A)\) with \(B(v,z)\ne0\), by rescaling. For nonzero
+isotropic \(z\perp v\), some normalized \(x\) has \(B(x,z)\ne0\)
+by the presentation above. A nonidentity \(T_x(t)\) moves \(z\)
+outside \(v^\perp\), so conjugating back gives \(R_z(A)\) as
+well. All conjugates of a nonidentity transvection therefore
+belong to the subgroup of agreement. Simplicity proves equality
+on \(S\).
+
+\paragraph{Order and solvability.}
+Let \(D\) be the image of \(U_n\) acting by conjugation on \(S\).
+Field automorphisms normalize \(D\); by the preceding argument
+they map onto \(\Aut(S)/D\). Thus the index of \(D\) divides \(2f\).
+The scalar kernel contains the norm-one group, so \(|D|\)
+divides \(|U_n|/(q+1)=|\operatorname{SU}_n(q)|\).
+Nonorthogonal transvections do not commute, so simplicity gives
+\(|\operatorname{Inn}(S)|=|S|\). Cancelling this factor gives
+the asserted divisor. The first derived group of \(\Aut(S)\)
+lies in \(D\) since field automorphisms commute. Its next derived
+group is inner because unitary commutators have determinant one.
+This proves solvability of the outer group.
+
+\clearpage
+\subsection{The large unitary branch of Theorem 1}
+
+\begin{theorem}
+Let \(G\) have a self-centralizing nonabelian simple normal
+subgroup \(S\) isomorphic to \(\operatorname{PSU}_n(q)\),
+where \(q=p^f\) and \(n\ge3\). Put
+\[
+ e=\begin{cases}
+ 1& 3\le n\le5,\\
+ 2(\lfloor n/2\rfloor-1)&n\ge6,
+ \end{cases}
+ \qquad m=1+\lfloor\log_2(q^e)\rfloor .
+\]
+If \(m\ge100\), then \(G\) is HS. This includes every intermediate
+group of Theorem~1 with this socle, for every field when \(n\ge102\).
+\end{theorem}
+
+Conjugation embeds \(G/S\) into \(\Out(S)\). By Theorem 11 the
+quotient is solvable, and its order divides
+\(2f\gcd(n,q+1)\). Since \(2^{fe}\le q^e<2^m\) and \(n\le5e\),
+\[
+             |G/S|\le 2fn\le10fe<10m\le m^2.
+\]
+For \(n\ge6\) apply Theorem 8. For \(3\le n\le5\) the inequality
+\(4n^2\le100\le m\) supplies the remaining condition of Theorem 7.
+This discharges both quotient assumptions. For \(n\ge102\) we have
+\(e\ge100\), so \(m\ge101\) even at \(q=2\).
+
+\paragraph{Range of the formal conclusion.}
+The formal proof starts with the given simple socle, as in
+Theorem~1. It needs no classification of its outer automorphisms
+as an input. In the matrix model the coefficient field has
+\(q^2\) elements and the involution is the \(q\)th power. The
+order and transvection recognition arguments also apply without
+a simplicity assumption; simplicity is used in identifying the
+full automorphism from its action on transvections and in the
+proper coset actions.
+
+\clearpage
+\subsection{Unitary groups over the four-element field}
+
+\begin{theorem}
+For \(n\ge3\) every faithful finite permutation action of
+\(\operatorname{PSU}_n(2)\) has degree at least \(2^{n-1}\).
+For \(n=6\) the degree is at least \(96\).
+\end{theorem}
+
+Put \(d=n-2\), \(K=\mathbb F_4\), \(v=(1,1,0,\ldots,0)\),
+and identify \(W=K^d\) with the last \(d\) coordinates.
+Use the action pulled back to \(\operatorname{SU}_n(2)\).
+For \(w\in W\) call a special isometry a step of label \(w\)
+if it has the shear formula on page 39 for some \(t\).
+Every label occurs. Products add labels, with central parameter
+\(t+s-B(w,z)\) in the product of steps labeled \(w,z\).
+Inversion leaves the label unchanged. Write \(T=T_v(1)\);
+this involution commutes with all steps and has label zero.
+If
+\[
+                   C(w,z)=B(w,z)+B(z,w)=1,
+\]
+then reversing the product introduces a factor of \(T\).
+
+\paragraph{A bound on stabilizers.}
+The pairing \(C\) takes values in \(\mathbb F_2\) and is
+nondegenerate: for \(w\ne0\) choose a partner and scale it by
+a scalar not fixed by conjugation. For a point \(a\) moved by
+\(T\), let \(L_a\) consist of the labels of steps fixing \(a\).
+The product rule gives \(C=0\) on \(L_a\times L_a\).
+For any such subset \(L\subseteq W\), character cancellation gives
+\[
+ \sum_{z\in W}\left(\sum_{w\in L}(-1)^{C(w,z)}\right)^2
+                        = |L|\,4^d .
+\]
+Indeed, each off-diagonal sum vanishes by translation by a
+partner. The terms with \(z\in L\) contribute \(|L|^3\);
+hence \(|L|\le 2^d\).
+
+\paragraph{Orbit count.}
+Faithfulness and injectivity of the root map supply a point
+\(a\) moved by \(T\). Choose one step \(g_w\) per label.
+The map \((w,i)\mapsto g_wT^i a\), \(i=0,1\), takes values
+in the orbit of \(a\) under all steps. In any one fiber, labels
+are distinct and differ from a fixed representative by members
+of \(L_a\). The orbit thus has at least
+\(2\cdot4^d/2^d=2^{n-1}\) points. Its points are still moved by
+\(T\) and have the same stabilizer labels, by conjugation within
+the step group.
+
+\clearpage
+\subsection{The extra factor in dimension six}
+
+Now \(d=4\). If \(L_a\) contains no nonzero label then the same
+fiber bound gives at least \(512\) points. Otherwise choose
+\(0\ne z\in L_a\). There is a coordinate \(i\) such that
+\[
+                    \sum_{j\ne i}N(z_j)\ne0 .
+\]
+If every such sum vanished, all four norms would equal their total
+\(s\), giving \(s=4s=0\) and \(z=0\).
+
+Choose a nonfixed \(b\in K\). Let \(D\) multiply the three
+coordinates other than \(i\) in \(W\) by \(b\) and fix the
+remaining coordinates of the six-dimensional space.
+Since \(N(b)=b^3=1\), this is a special isometry fixing \(v\).
+Conjugation sends steps of label \(z\) to steps of label \(Dz\).
+Now
+\[
+ C(z,Dz)=(b+\bar b)\sum_{j\ne i}N(z_j)=1 .
+\]
+The same holds for \(D^2\) since \(b^2=\bar b\), and
+\(C(Dz,D^2z)=1\) by isometry. Thus \(a,Da,D^2a\) lie in
+three different step orbits: an intersection would put two
+of these labels in one mutually orthogonal stabilizer set.
+All three points are moved by \(T\), giving at least
+\(3\cdot32=96\) points.
+
+\paragraph{Prime support below the large threshold.}
+For \(n\ge6\) keep \(e,d,m\) as in Theorem 8 with
+\(d=\lfloor n/2\rfloor\). Suppose \(m<100\), so \(n<102\).
+Put \(t=2f\gcd(n,q+1)\). Since \(fe<m\) and \(4n\le7e\),
+we have \(f\gcd(n,q+1)<176\). Finite evaluation gives
+\(M(t)\le6\); for \(q=2\) we have \(t\le6\), hence \(M(t)\le2\).
+Let \(w\) be the applicable upper bound.
+
+For the product \(P\) of the square-root estimate and the radical
+\(R\) of \(|S|\), the prime tests on page 24 give
+\(P^D\le 2^c R\) for
+\[
+        (D,c)=(32,208),(64,543),(96,962),(128,1447).
+\]
+The two new tests use prime cutoffs \(128\) and \(512\),
+respectively. The upper-half product on page 38 gives
+\(R^2\le q^B\), where \(B=2+n(n+3)-d(d+3)\).
+Consequently \((2^c w^D)^2<q^{eD-B}\) suffices for
+\(Pw<\sqrt{q^e}\), hence for \(j(S)M(t)<1\).
+
+\clearpage
+\subsection{The unitary conclusion in every dimension at least six}
+
+\begin{theorem}
+For every \(n\ge6\) and every finite field parameter \(q\),
+Theorem 1 holds for simple socles isomorphic to
+\(\operatorname{PSU}_n(q)\).
+\end{theorem}
+
+For \(m\ge100\) use Theorem 12. Otherwise the preceding four
+integer tests give the following sufficient thresholds:
+\[
+\begin{array}{c|rrrrrrrrrr}
+ n&6&7&8&9&10&11&12&13&14,15&16,17\\ \hline
+ q_{\min}&89&130&22&26&11&12&7&8&6&5
+\end{array}
+\]
+For dimensions 18 through 23 the threshold is 4; for 24 through
+33 and for 35 it is 3. In dimension 34 and every dimension
+36 through 101 it is 2. The binary test is separate; for
+\(q\ge3\) the inequality is monotone once it holds.
+
+\paragraph{Residual calculation.}
+Exactly 164 pairs \((n,q)\) with \(n\ge6\) and \(q\) a prime
+power fall below the thresholds. For each, use the exact
+projective order \(s\) on page 36. Let \(r\) be the degree bound
+\(q^e\) for \(q>2\) and the bound from Theorem 13 for \(q=2\).
+Every proper subgroup index divides \(s\) and is at least \(r\).
+Thus it suffices to verify, for some \(a\le r\),
+\[
+       M(t)\left(\sigma(s)-\sum_{\substack{i\mid s\\i<a}}
+                               \frac{s}{i}\right)<s .
+\]
+Here \(\sigma(s)\) denotes the sum of divisors.
+For \((6,2),(6,3)\) use \(a=96,81\), respectively.
+The other 162 checks use powers of two, evaluating the sum
+by repeated bisection. In particular the cutoffs for
+\((7,2),(8,2),(9,2)\) are \(64,128,256\).
+
+\paragraph{Verification.}
+The kernel checks the field coverage, order identities, cutoff
+bounds, primality and strict inequalities. For primes of at least
+one million, 45 Lucas certificates give generators and complete
+factorizations of their candidate orders, with each dependency
+strictly smaller than its parent. Smaller primes are checked by
+trial division. The integer tables are reproducible with
+\texttt{generate\_unitary\_residual.py}.
+Theorem 11 supplies solvability and the outer order divisor,
+so Lemma~\ref{ext} completes the argument.
+
+\clearpage
+\subsection{A uniform unitary degree bound}
+
+\begin{theorem}
+For \(n\ge3\), any faithful finite permutation action of
+\(\operatorname{PSU}_n(q)\) has degree at least \(q^{n-1}\).
+For \((n,q)=(3,3),(3,4),(3,5),(4,2),(4,3),(5,2)\)
+the degree is at least \(2q^{n-1}\).
+\end{theorem}
+
+Use the notation of pages 36--39. Set \(d=n-2\), choose
+\(N(r)=-1\), put \(v=(1,r,0,\ldots,0)\), and identify
+\(W=K^d\) with the last \(d\) coordinates. As on page 37 the
+special isometries realize all scalings of \(v\). Pull back the
+action to \(\operatorname{SU}_n(q)\).
+
+\paragraph{Two stabilizers.}
+Use the steps on page 39 with labels in \(W\). Products add
+labels, inverses negate them, and for steps \(g,k\) of labels
+\(w,z\), respectively,
+\[
+    gk=T_v(C(w,z))kg,\qquad C(w,z)=B(z,w)-B(w,z)\in A .
+\]
+All steps commute with the central translations \(T_v(t)\),
+\(t\in A\). Let \(M_x\le A\) consist of the parameters fixing
+\(x\) and \(L_x\le W\) of the labels of steps fixing \(x\).
+Both are additive subgroups and both are constant on the step
+orbit \(O_x\). In particular \(C(L_x,L_x)\subseteq M_x\).
+
+\paragraph{Duality.}
+Choose \(x\) moved by some \(T_v(t)\), possible by faithfulness.
+Write \(M=M_x,\ L=L_x\). The finite abelian group \(A/M\)
+has a complex character \(\chi\) nontrivial on \(t+M\).
+Each \(w\in L\) defines a character of \(W/L\) by
+\[
+                     z+L\longmapsto\chi(C(w,z)+M).
+\]
+For \(w\ne0\) the map \(C(w,-)\) is onto \(A\): choose
+\(B(w,u)=1\) and use \(z=-ta u\) with \(\bar a+a=1\)
+to attain \(t\). Thus the characters for different \(w\) are
+distinct. By finite abelian duality \(|L|\le |W/L|\), so
+\(|L|\le q^d\).
+
+Choose representatives of \(W/L\) and \(A/M\). Applying one
+step per label representative after each translation representative
+gives distinct points: equality first identifies the label coset,
+then the translation coset. Hence
+\[
+             |O_x|\ge|W/L|\,|A/M|,\qquad |O_x|\,|M|\ge q^{d+1}.
+\]
+
+\clearpage
+\subsection{Separating the step orbits}
+
+\paragraph{Changing the central stabilizer.}
+For \(i\in M\) put \(s_i=(t+i)/t\). This is a nonzero element
+of the fixed field. Choose a special isometry \(g_i\) scaling
+\(v\) by a scalar of norm \(s_i\). The point \(g_i^{-1}x\)
+has central stabilizer \(M_i=s_i^{-1}M\), of order \(|M|\),
+and is still moved by \(T_v(t)\).
+
+If \(M_i=M_j\) with \(i\ne j\), multiplication by \(s_i-s_j\)
+maps \(M_i\) injectively into \(M\), hence onto. Yet the unique
+preimage of \(i-j\) is \(t\notin M_i\). Thus we have \(|M|\)
+different stabilizers, giving disjoint step orbits.
+Summing the last inequality on page 48 proves the first bound.
+
+\paragraph{How to double the bound.}
+For a fixed proper central stabilizer \(M\), group together all
+points with that stabilizer. If \(L_x=0\), then
+\(|O_x|\,|M|\ge q^{2d+1}\ge2q^{d+1}\). Otherwise choose a
+nonzero label \(z\in L_x\). It suffices to find a special
+isometry \(g\) with
+\[
+       gv=cv,\quad gz\in W,\quad C(z,\bar c\,gz)\notin M,
+       \qquad N(c)=1\ \text{or}\ M=0.
+\]
+Indeed \(gx\) has the same central stabilizer and
+\(\bar c\,gz\in L_{gx}\) by the shear formula. Thus the two
+step orbits are disjoint. Apply this argument to each of the
+\(|M|\) distinct stabilizers constructed above.
+
+\paragraph{A single coordinate.}
+Suppose \(q+1\mid \ell n+1\) for some nonnegative integer
+\(\ell\). Choose \(z_j\ne0\). Multiply that coordinate by
+\(b\) of norm one and the whole space by \(c=b^\ell\).
+The determinant is one; the commutator parameter is
+\((\bar b-b)N(z_j)\). Each value occurs at most twice: if
+\(b'\ne b\) has the same value, then \(b'=-\bar b\), by the
+two norm equations. There are \(q+1\) choices and
+\(2|M|\le q\), so some value lies outside \(M\).
+This gives \((3,3),(3,4),(4,2),(5,2)\) with
+\(\ell=1,3,2,1\), respectively.
+
+\clearpage
+\subsection{The two remaining degree calculations}
+
+In both cases \(q\) is prime, so \(M=0\) by Lagrange's theorem
+applied to the additive group \(A\).
+
+\paragraph{Dimension four over the field of nine elements.}
+For \((n,q)=(4,3)\) the residual space \(W\) has dimension two.
+Choose an isotropic \(y\in W\) with \(B(y,z)\ne0\).
+Such a vector exists: the normalized vectors and their base
+direction span \(W\) by the argument on page 43.
+Take \(g=T_y(a)\) for any nonzero \(a\in A\).
+It fixes \(v\), preserves \(W\), and
+\[
+                 C(z,gz)=-2aN(B(y,z))\ne0 .
+\]
+This supplies the required second orbit.
+
+\paragraph{Dimension three over the field of 25 elements.}
+For \((n,q)=(3,5)\), choose an isotropic vector \(u\) supported
+on the first two coordinates with \(B(u,v)=1\). Start with
+the first basis vector and add a suitable multiple of \(v\).
+For \(c\in K^\times\), the two factors
+\[
+      I+(c-1)vu^*,\qquad
+      I+(\bar c^{-1}-1)uv^*
+\]
+scale \(v,u\) respectively, and fix \(W\). Their product is
+unitary of determinant \(c/\bar c\). Multiply the remaining
+coordinate by \(\bar c/c\) to obtain a special isometry \(g\).
+The transformed label is
+\[
+                     \bar c\,gz=(\bar c^2/c)z=c^9z.
+\]
+Choose \(c\) of order \(24\). If \(c^9\) were fixed by
+conjugation, then \(c^{45}=c^9\), contradicting \(24\nmid36\).
+As \(W\) has dimension one and \(z\ne0\), the commutator
+parameter \((\overline{c^9}-c^9)N(z_1)\) is nonzero.
+This proves the second bound of Theorem 15.
+
+\paragraph{A nonsimple parameter.}
+The order formula gives \(|\operatorname{PSU}_3(2)|=72\).
+No simple group has this order. The number of Sylow
+\(3\)-subgroups divides \(8\) and is one modulo three.
+A unique one would be a nontrivial proper normal subgroup;
+four would give a faithful action on four letters by simplicity,
+impossible since \(72>4!\).
+
+\clearpage
+\subsection{All projective special unitary socles}
+
+\begin{theorem}
+Theorem 1 holds for every simple socle isomorphic to
+\(\operatorname{PSU}_n(q)\), for all \(n\ge3\) and all prime powers \(q\).
+\end{theorem}
+
+Theorem 14 handles \(n\ge6\), so take \(3\le n\le5\).
+Theorem 12 applies for \(q\ge2^{99}\). Otherwise \(q=p^f\)
+with \(1\le f<99\). Put \(t=2f\gcd(n,q+1)\).
+By Theorem 11 the outer group is solvable of order dividing \(t\).
+It remains to show \(j(S)M(t)<1\).
+
+\paragraph{Above the table cutoffs.}
+Use the radical estimate on page 46 with \(D=32,\ c=208\)
+and the stronger exponent \(e=n-1\) from Theorem 15.
+For any \(w\ge M(t)\), it suffices that
+\[
+       (2^{208}w^{32})^2<q^{32(n-1)-B},\qquad
+       B=2+n(n+3)-\lfloor n/2\rfloor(\lfloor n/2\rfloor+3).
+\]
+
+For \(f<35\) one has \(f\gcd(n,q+1)\le170\), hence \(w=6\)
+suffices by the same finite evaluation. The inequality then holds
+at \(q=4431,201,67\) in dimensions \(3,4,5\), respectively,
+and therefore at every larger value. For \(f\ge35\), use
+\(t\le1024\), \(M(t)\le2\sqrt{t}\le64\) and \(q\ge2^{35}\).
+For prime \(q\) in dimension three, \(t\le6\) and \(w=2\)
+lower the threshold to \(1025\).
+
+\paragraph{Exact sums.}
+The remaining prime powers, excluding \((3,2)\), give 211,
+60 and 27 pairs in the three respective dimensions.
+For each pair apply the complementary-divisor calculation on
+page 47 with the new bound. Two rows use the whole initial
+interval: \(a=54\) at \((4,3)\) and \(a=125\) at \((4,5)\).
+The other 296 use a power of two. The 298 rows in 15 batches
+and eight additional Lucas certificates can be regenerated by
+the same script. Lean checks both the individual inequalities
+and coverage of the parameter ranges.
+
+Thus \(j(S)M(t)<1\) in all remaining cases, and Lemma~\ref{ext}
+proves the result. As in the large branch, the formal conclusion
+is available both for a self-centralizing simple normal subgroup
+and for every intermediate subgroup between the inner and full
+automorphism groups.
+
+\clearpage
+\subsection{A first range for quadratic isometry groups}
+
+Let \(K\) have \(q\) elements, let \(Q\) be a quadratic form on
+an \(s\)-dimensional \(K\)-space \(E\), and put
+\[
+ V=K^d\oplus K^d\oplus E,\qquad
+ F(x,y,z)=x^t y+Q(z),\qquad
+ B=\operatorname O(F),\quad S=B'/Z(B').
+\]
+Here \(B'\) is the commutator subgroup of the full linear
+isometry group. This model permits a residual form of either
+dimension one or two, as well as the split case \(s=0\).
+
+\begin{theorem}
+Suppose \(d\ge3\), \(s\le2\), \(q\ge32\), and
+\(m=1+\lfloor\log_2(q^{d-1})\rfloor\ge100\).
+If \(S\) is simple then it is HS. More generally, if a finite
+group \(G\) has a simple normal subgroup \(N\simeq S\) and
+\(G/N\) is solvable of order at most \(m^2\), then \(G\) is HS.
+\end{theorem}
+
+\paragraph{Transferring a degree bound.}
+The group \(A=\operatorname{SL}_d(K)\) embeds into \(B\) by
+\((x,y,z)\mapsto(gx,g^{-t}y,z)\). Write \(P=A/Z(A)\).
+Since \(P\) is perfect, \(A'\) maps onto \(P\).
+Moreover every subgroup \(H\le A\) mapping onto \(P\) contains
+\(A'\): write the arguments of each commutator as elements of
+\(H\) times central elements. Thus each proper subgroup of
+\(A'\) maps to a proper subgroup of \(P\).
+
+The composite \(A'\to B'\to S\) is nontrivial. Otherwise the
+embedded \(A'\) would lie in \(Z(B')\), making the nontrivial
+perfect group \(P\) abelian. In any faithful action of \(S\)
+choose a point moved by \(A'\). The image of its \(A'\)-stabilizer
+has index at least \(q^{d-1}\) in \(P\) by the projective linear
+result. That index divides the orbit length. In particular, when
+\(S\) is simple, every proper coset action has degree at least
+\(q^{d-1}\).
+
+\paragraph{Order estimate.}
+Put \(n=2d+s\). The order of \(S\) divides
+\(|\operatorname{GL}_n(q)|\). For the number \(\ell\) of distinct
+prime divisors at least 1024, the linear prime bound gives
+\[
+          2^{20\ell}\le q^{n(n+1)+2}\le q^{(d-1)(m+1)}
+                                      \le2^{m(m+1)} .
+\]
+For the middle inequality use \(n\le2d+2\) and \(m\ge100\)
+when \(d\le19\), and \(m>5(d-1)\) otherwise.
+The solvable quotient estimate used on page 37 finishes the proof.
+The trivial quotient gives the first assertion. No assertion
+about all orthogonal outer groups is required here.
+
+\clearpage
+\subsection{Shears for a quadratic form}
+
+Keep the notation of page 52 and write
+\(\beta(x,y)=F(x+y)-F(x)-F(y)\).
+We improve the degree estimate without imposing a characteristic
+restriction.
+
+\begin{theorem}
+For \(d\ge3\) every faithful finite permutation action of \(S\)
+has degree at least \(2q^{2d-4}\).
+\end{theorem}
+
+\paragraph{Elementary transformations.}
+For \(F(v)=0\), \(\beta(v,w)=0\), set
+\[
+ T_v(w)x=x+\beta(v,x)w-
+       \bigl(\beta(w,x)+F(w)\beta(v,x)\bigr)v .
+\]
+Expansion of the quadratic form verifies preservation of \(F\),
+including in characteristic two. Direct calculation gives
+\(T_v(w)T_v(z)=T_v(w+z)\), and conjugation by \(g\in B\)
+sends \(T_v(w)\) to \(T_{gv}(gw)\).
+
+Choose hyperbolic pairs \((v,a),(u,b)\) on the first two coordinates
+in each block. The members of each pair are singular and pair to
+one, and the two pairs are mutually perpendicular. Let \(D\) be
+the sum of the other \(d-2\) hyperbolic planes, with zero residual
+coordinate. Thus \(|D|=q^{2d-4}\) and \(\beta\) restricted to
+\(D\) is nondegenerate. In particular, for every nonzero \(w\in D\),
+\(\beta(w,-)\) on \(D\) is onto.
+
+\paragraph{Inside the derived group.}
+For \(w\in D\) and \(z\in v^\perp\), conjugation and addition give
+\[
+ [T_u(w),T_v(z)]
+   = T_v\bigl(\beta(u,z)w-(\beta(w,z)+F(w)\beta(u,z))u\bigr).
+\]
+Here \([g,h]=ghg^{-1}h^{-1}\). Taking \(z\in D\) gives every
+\(Z(t)=T_v(tu)\) in \(B'\). Taking \(z=b\) and multiplying by
+\(Z(F(w))\) gives \(T_v(w)\in B'\). Interchanging the hyperbolic
+pairs or swapping the first pair gives \(T_u(w),T_a(w)\in B'\).
+
+The element \(Z(1)\) survives projection to \(S\). Otherwise it
+commutes with \(T_a(w)\) for \(w\ne0\). Evaluate at \(b\):
+\(Z(1)b=b-v\), whereas \(T_a(w)\) fixes \(b\).
+This forces \(T_a(w)v=v\), contradicted by pairing its displacement
+with a partner of \(w\) in \(D\).
+
+\clearpage
+\subsection{Counting the two shear parameters}
+
+Use the same letters for the images of the preceding elements
+in \(S\). For \(x=(x_1,x_2)\in D\times D\) put
+\(W(x)=T_v(x_1)T_u(x_2)\). The \(Z(t)\) commute with
+every \(W(x)\), and
+\[
+ W(x)W(y)=Z(c(x,y))W(x+y),\qquad c(x,y)=-\beta(x_2,y_1).
+\]
+Consequently \(C(x,y)=c(x,y)-c(y,x)\) is an alternating
+bilinear form. If \(x\ne0\), a partner for a nonzero component
+shows \(C(x,-)\) is onto \(K\).
+
+\paragraph{A quotient character.}
+Take a point \(p\) moved by \(Z(1)\). Define
+\[
+ M=\{t\in K:Z(t)p=p\},\qquad
+ L=\{x\in D\times D: W(x)p=Z(t)p\ \text{for some }t\in K\}.
+\]
+These are additive subgroups. If \(x,y\in L\) correspond to
+translations by \(r,s\), their sum corresponds to translation
+by \(r+s-c(x,y)\). Interchanging \(x,y\) gives \(C(x,y)\in M\).
+
+As on page 48, take a character of \(K/M\) nontrivial on \(1+M\).
+Pairing via \(C\) embeds \(L\) into the character group of
+\((D\times D)/L\). Thus
+\[
+                    |L|\le [D\times D:L],
+                 \qquad |D|\le [D\times D:L].
+\]
+The second inequality follows by multiplying the first by
+the index and taking square roots.
+
+\paragraph{Distinct points.}
+For each coset in \((D\times D)/L\), choose a representative \(x\)
+and take the two points \(W(x)p\) and \(Z(1)W(x)p\). They are
+distinct since \(Z(1)\) moves \(p\) and commutes with \(W(x)\).
+If \(W(x)p=Z(t)W(y)p\), applying \(W(-x)\) gives
+\(W(y-x)p=Z(c(-x,x)-t-c(-x,y))p\). Thus equality forces
+\(x,y\) to represent the same coset. Altogether the action has
+at least \(2|D|\) points, proving Theorem 18.
+
+\clearpage
+\subsection{The orthogonal estimate over all finite fields}
+
+\begin{theorem}
+For the quadratic model of page 52, let \(d\ge3\), \(s\le2\)
+and set \(e=2d-4\), \(m=1+\lfloor\log_2(2q^e)\rfloor\).
+If \(S\) is simple and \(m\ge100\), then \(S\) is HS.
+The conclusion also holds for every finite group with a simple
+normal copy of \(S\) and a solvable quotient of order at most
+\(m^2\). The condition on \(m\) holds for every \(q\) if \(d\ge51\).
+\end{theorem}
+
+By simplicity, every proper coset action is faithful, so the
+kernel mass estimate applies with the lower bound \(2q^e\)
+from Theorem 18. Write \(n=2d+s\) and \(k=\lfloor n/2\rfloor\).
+Every prime dividing \(|S|\) divides
+\[
+                         P=q\prod_{k<i\le n}(q^i-1).
+\]
+Indeed \(|S|\) divides the general linear order. Its factors
+other than powers of \(q\) are of the form \(q^i-1\), and
+\(q^i-1\mid q^{2i}-1\). Double any index at most \(k\)
+until it belongs to the indicated range. This argument controls
+prime support, not multiplicities.
+
+Let \(\ell\) count the distinct primes at least 1024 dividing
+\(|S|\). We have
+\[
+  2^{20\ell}\le P^2\le q^{2+n(n+1)-k(k+1)}
+       \le q^{e(m+1)}\le2^{m(m+1)} .
+\]
+For the third inequality the exponent on the left is at most
+\(3d^2+9d+8\), since \(n\le2d+2\) and \(k\ge d\).
+If \(3\le d\le22\), use \(m\ge100\); for \(d\ge23\)
+use \(m\ge e\). The last inequality follows from \(q^e<2^m\).
+
+Thus \(20\ell\le m(m+1)\), and the solvable quotient estimate
+proves the result. If \(d\ge51\), then \(e\ge98\) and
+\(2q^e\ge2^{99}\). This removes the earlier lower bound on the
+field size without requiring any outer automorphism calculation.
+
+\clearpage
+\subsection{The order of the quadratic isometry group}
+
+For the model on page 52 assume that the residual form \(Q\) is
+anisotropic, meaning that \(Q(z)=0\) forces \(z=0\). Let
+\(s=\dim E\le2\), with \(q\) odd if \(s=1\). Put
+\[
+ b_0=1,\qquad b_1=2,\qquad b_2=2(q+1).
+\]
+\begin{theorem}
+The full isometry group \(B\) has order
+\[
+  b_s\prod_{i=0}^{d-1}(q^{i+1}-1)(q^{i+s}+1)q^{2i+s}.
+\]
+The order of \(S=B'/Z(B')\) divides this integer. If \(d\ge3\),
+every faithful finite permutation action of \(S\) has degree at
+least \(2q^{2d+s-4}\).
+\end{theorem}
+
+\paragraph{Adjoining a plane.}
+Write \(R\) for the current form on \(U\). Adjoin two coordinates
+and take \(R'(a,b,z)=ab+R(z)\). If \(Z\) counts zeros of \(R\)
+including the zero vector, the new count is
+\(qZ+(q-1)|U|\): the term \(qZ\) is for \(a=0\); otherwise \(b\)
+is determined. Starting at \(Z=1\), after \(i+1\) planes the
+number of nonzero singular vectors is
+\[
+                      (q^{i+1}-1)(q^{i+s}+1).
+\]
+
+There is no nonzero singular vector in the radical of the polar
+form. This holds initially by anisotropy and persists since pairing
+with the two new basis vectors reads the two new coordinates.
+Consequently the isometry group is transitive on nonzero singular
+vectors. Indeed, when \(\beta(x,y)\ne0\), the reflection
+\[
+           z\longmapsto z-\frac{\beta(x-y,z)}{R'(x-y)}(x-y)
+\]
+sends \(x\) to \(y\). Here \(R'(x-y)=-\beta(x,y)\), and
+substitution shows that the reflection preserves \(R'\).
+When \(\beta(x,y)=0\), choose a vector pairing nontrivially with
+both: either one of two individual partners works or their sum
+does. Add a multiple of \(x\) to make it singular without changing
+either pairing. Two reflections now suffice.
+
+\clearpage
+\subsection{Counting partners and the residual factor}
+
+Fix \(e=(1,0,0)\) in the new plane. Its singular partners pairing
+to one are precisely \((-R(z),1,z)\) for \(z\in U\). The shear
+\(T_e(0,0,z)\) on page 53 sends \((0,1,0)\) to that partner
+and fixes \(e\). The stabilizer fixing both basis vectors restricts
+to an isometry of \(U\). This restriction is bijective since every
+isometry of \(U\) extends by the identity on the plane, and these
+three summands determine the linear action. Thus at step \(i+1\)
+the multiplier is the number of nonzero singular vectors times
+\(|U|=q^{2i+s}\).
+
+\paragraph{Residual dimension at most one.}
+The zero space contributes one element. On an anisotropic line
+the multiplier must square to one, giving exactly two elements
+in odd characteristic.
+
+\paragraph{The anisotropic plane.}
+Here the polar form is nondegenerate. In fact a nonzero radical
+vector \(v\) would give \(2Q(v)=0\), hence characteristic two.
+As squaring is then bijective on \(K\), for every \(z\) there is
+an \(a\) with \(Q(av-z)=0\). This would put the entire plane
+on one line.
+
+Fix \(x\ne0\) and let \(Y=\{y:Q(y)=Q(x)\}\). Map each nonzero
+\(v\) to the reflection of \(x\) in direction \(v\).
+The fiber of \(x\) is \(x^\perp\smallsetminus\{0\}\), of size \(q-1\).
+For \(y\ne x\) the fiber consists of the nonzero multiples of
+\(x-y\), since \(\beta(x-y,x)=Q(x-y)\).
+Hence the action is transitive on \(Y\) and
+\(|Y|=(q^2-1)/(q-1)=q+1\).
+
+The stabilizer of \(x\) consists of the identity and the
+reflection in its perpendicular line. Indeed, any moved vector
+has displacement along that line, so the isometry agrees with
+the reflection there. Adding a moved vector to a fixed vector
+shows agreement also on every fixed vector. This proves the
+factor \(2(q+1)\) and completes the order calculation.
+
+\paragraph{The improved degree.}
+In Theorem 18 enlarge \(D\) by the residual space \(E\).
+Its polar form is nondegenerate by the preceding argument and
+the odd-characteristic condition for a line. Thus each nonzero
+label still admits a partner of any prescribed pairing. The
+same character count now gives \(2|D|=2q^{2d+s-4}\).
+
+\clearpage
+\subsection{The split six-dimensional case over the binary field}
+
+We identify the exceptional parameter \(d=3,\ s=0,\ q=2\)
+without assuming a list of exceptional isomorphisms. Write vectors
+as pairs of triples and identify the coefficient field with
+\(\mathbb F_2\). Use the eight labels below:
+\[
+\begin{array}{c|cccccccc}
+ i&0&1&2&3&4&5&6&7\\ \hline
+ x_i&000&100&110&011&111&001&101&010\\
+ y_i&000&100&010&110&001&101&011&111
+\end{array}
+\]
+Let \(c_i=(x_i,y_i)\), \(e_{ij}=c_i-c_j\). Direct substitution
+checks the following finite identities:
+\begin{enumerate}
+\item \(F(e_{ij})=1\) when \(i\ne j\).
+\item If \(e_{ij}=e_{rs}\) with \(i\ne j\), then \(i=r\) or \(i=s\).
+\item For the transposition \(\tau=(ij)\) and each \(k\),
+\[
+         c_k-\beta(e_{ij},c_k)e_{ij}=c_{\tau(k)}-c_{\tau(0)} .
+\]
+\end{enumerate}
+Here the finite checks are on the triples. Transport by a field
+isomorphism and adjoining the zero residual coordinate preserve
+the form and its polarization.
+
+Consequently the reflection in direction \(e_{ij}\) permutes
+the differences as the transposition \((ij)\). Products realize
+every permutation. Each isometry realizing a permutation determines
+it uniquely: for a fixed \(i\), use the two differences with a
+pair of distinct other labels and intersect the two unordered
+image pairs. Choosing one isometry per permutation therefore gives
+an injection from \(S_8\) to \(B\).
+
+Theorem 20 gives \(|B|=40320=8!\), so the chosen isometries
+exhaust \(B\). Their composition realizes the product permutation,
+which proves that this bijection is a group isomorphism.
+Since \(S_8'=A_8\) and \(Z(A_8)=1\), this gives
+\(B'/Z(B')\simeq A_8\). The alternating-group case proves
+Theorem 1 for this parameter, including all intermediate groups.
+
+\clearpage
+\subsection{Index repetition for the simple quadratic models}
+
+\begin{theorem}
+In the setting of Theorem 20, suppose \(d\ge3\) and the group
+\(S=B'/Z(B')\) is simple. Then \(S\) is HS.
+\end{theorem}
+
+Theorem 19 covers \(d\ge51\). For \(3\le d\le50\) the
+dimension \(n=2d+s\) lies between 6 and 102. By simplicity
+every proper coset action is faithful, so Theorem 20 gives
+the lower bound \(a=2q^{n-4}\) for every proper index.
+
+\paragraph{Numerical thresholds.}
+Write \(k=\lfloor n/2\rfloor\) and \(b=2+n(n+1)-k(k+1)\).
+The upper-half product from page 55 bounds the square of the
+radical of \(|S|\) by \(q^b\). Applying the four prime-product
+tests on page 46 with quotient weight one gives \(j(S)<1\)
+whenever one pair \((D,c)\) satisfies
+\[
+              b\le(n-4)D,\qquad 2^{2c}<2^D q^{(n-4)D-b}.
+\]
+The following thresholds suffice:
+\[
+\begin{array}{c|rrrrrrrrrr}
+ n&6&7&8&9&10&11&12,13&14&15\text{--}18&19\text{--}30\\ \hline
+ q_{\min}&1603&129&34&18&11&8&6&5&4&3
+\end{array}
+\]
+For \(31\le n\le102\) the threshold is 2. Each test is monotone
+in the field size once the exponent is nonnegative.
+
+\paragraph{The remaining orders.}
+Below these thresholds, except for the binary split case of page 58,
+there are 414 triples \((d,q,s)\). Let \(b_*=|B|\) denote here
+the full order in Theorem 20. Every proper index divides \(b_*\).
+For each triple Lean checks a factorization, a depth \(j\) with
+\(2^j\le a\), and the strict inequality
+\[
+           \sigma(b_*)-\sum_{\substack{i\mid b_*\\i<2^j}}b_*/i<b_* ,
+\]
+where \(\sigma\) is the sum of divisors. This bounds the sum
+over the actual proper indices even though the projective order
+can be smaller.
+
+Run \texttt{generate\_quadratic\_residual.py} to reproduce the table.
+Lean checks all 19 batches and the coverage proof. Lemma~\ref{ext} with trivial
+quotient finishes the proof. For a nontrivial quotient the
+multiplier need not be one, so this last step does not prove the
+general almost-simple statement.
+
+\clearpage
+\subsection{Point translations in the projective orthogonal group}
+Let \(K\) be a finite field of characteristic \(p\), and let \(Q\) be a
+quadratic form on a finite dimensional \(K\)-space \(E\), with polar form
+\(\beta\). Suppose the radical contains no nonzero singular vector.
+Assume there are vectors \(u,u',w,z\) with \(u,u'\) singular,
+\(\beta(u,u')=\beta(w,z)=1\), and the two pairs mutually orthogonal.
+This includes the complement of the first hyperbolic plane in
+Theorem 20 when \(d\ge3\).
+
+Write \(V=K^2\oplus E\), with form \(ab+Q(t)\) at \((a,b,t)\).
+Let \(e,f\) be the two coordinate vectors in the first plane, and put
+\(\Omega=O(V)'\), \(S=\Omega/Z(\Omega)\), with projection \(\pi\).
+For \(x\in E\) define
+\[
+ T_x(a,b,t)=\big(a-\beta(x,t)-bQ(x),\,b,\,t+bx\big).
+\]
+
+\begin{theorem}
+The translations \(T_x\) belong to \(\Omega\). Their images form a
+subgroup \(U\cong(E,+)\) with \(C_S(U)=U\).
+For every \(F\in\Aut(S)\) there is a unique \(p\)-subgroup
+\(P\le\Omega\) with \(\pi(P)=F(U)\). The singular vectors fixed by
+every element of \(P\) form a nonzero totally singular subspace of \(V\).
+\end{theorem}
+
+\paragraph{The linear centralizer.}
+The shear identities of Theorem 18 put \(T_{cu}\) and \(T_{cu'}\)
+in \(\Omega\) for every \(c\in K\), using the second pair \(w,z\).
+For \(x\perp u\) the same commutator calculation with partner \(u'\)
+puts \(T_x\) in \(\Omega\). Now split \(x\) as
+\(x-\beta(u,x)u'+\beta(u,x)u'\) and use \(T_xT_y=T_{x+y}\).
+
+For \(g\in O(V)\) commuting with all translations, use
+\[
+ (T_x-I)(T_y-I)(a,b,t)=-b\beta(x,y)e .
+\]
+Taking \(x=u,y=u'\) and applying this
+identity to \(f\) gives \(ge=ce\), where \(c\) is the second
+coordinate of \(gf\). The pairing of \(ge,gf\) gives \(c^2=1\).
+The singular vector \(c\,gf\) has second coordinate one, so equals
+\(T_v f\) for some \(v\in E\). Thus \(g=cT_v\): the two maps agree
+on \(e,f\), commute with all translations, and \(e,f,T_x f\)
+as \(x\) varies span \(V\).
+
+\clearpage
+\subsection{Lifting the fixed subspace}
+\paragraph{Passing to the quotient.}
+An element of \(Z(\Omega)\) also commutes with the conjugate
+translations obtained by sending \(e\) to \(f\) in \(O(V)\).
+It therefore preserves \(Kf\), forcing \(v=0\) in the preceding
+calculation. The center acts by scalars, and no nonidentity
+translation is scalar. In characteristic \(p\), a scalar of
+\(p\)-power order is one since \(X^{p^i}-1=(X-1)^{p^i}\).
+
+If two elements of \(p\)-power order have the same image under
+\(\pi\), they differ by a central element and commute. Their ratio
+therefore has \(p\)-power order and is trivial. In particular, if
+\(\pi(g)\) centralizes \(U\), then \(gT_xg^{-1}=T_x\) for every \(x\).
+The linear centralizer calculation gives \(g=cT_v\); the scalar
+\(gT_v^{-1}\) belongs to \(Z(\Omega)\). This proves \(C_S(U)=U\).
+
+\paragraph{Lifting and finding a singular vector.}
+Choose a Sylow \(p\)-subgroup of \(S\) containing \(F(U)\) and a
+Sylow \(p\)-subgroup of \(\Omega\) mapping onto it. Intersect the
+latter with \(\pi^{-1}(F(U))\). The resulting \(P\) is unique by
+uniqueness of each lift of \(p\)-power order. Counting the zeros on
+\(V\) gives \(q\,|\{x\in E:Q(x)=0\}|+(q-1)|E|\), where \(q=|K|\).
+Both terms are divisible by \(p\). Orbits of \(P\) on the zeros
+therefore give a fixed vector other than zero.
+
+\paragraph{Excluding a hyperbolic pair.}
+If two fixed singular vectors have nonzero pairing, rescale to
+pairing one. By the reflection and translation argument of
+Theorem 20 they are \(ke,kf\) for some \(k\in O(V)\).
+The orthogonal complement \(kE\) is \(P\)-stable and has size
+divisible by \(p\), so \(P\) fixes some \(kx\) with \(0\ne x\in E\).
+The shear \(a=kT_xk^{-1}\) commutes with \(P\), since its defining
+vectors \(ke,kx\) are fixed. Hence \(\pi(a)\in C_S(F(U))=F(U)\).
+Now \(a\in P\) by uniqueness of the lift. But \(a\) moves \(kf\),
+a contradiction. Consequently all fixed singular vectors are
+mutually orthogonal, so their sums and scalar multiples are singular.
+\hfill\(\mdlgwhtsquare\)
+
+The next step determines the possible dimensions of this subspace.
+
+\clearpage
+\subsection{The dimension of the fixed singular subspace}
+Use the notation of Theorem 22. Suppose now that \(V\) is an
+orthogonal sum of \(d\ge3\) hyperbolic planes and an anisotropic
+space of dimension \(s\), with the first plane spanned by \(e,f\).
+Write \(q=|K|\).
+
+\begin{theorem}
+For any automorphism of \(S\), the fixed singular subspace \(W\)
+of Theorem 22 is a line unless \((d,s)=(4,0)\).
+In that case its dimension is either one or four.
+\end{theorem}
+
+\paragraph{An upper bound.}
+Write \(r=\dim W\). We have \(1\le r\le d\). For the upper
+bound, proceed by induction on \(d\), starting with an anisotropic
+space. If the subspace is nonzero, move one of its nonzero vectors to
+\(e\) by an isometry. All its vectors then have the form \((a,0,t)\),
+since they are perpendicular to \(e\). Their projections \(t\) form
+a totally singular subspace in \(E\). Each projection has at most
+\(q\) preimages, giving the bound \(q^d\) on the original size.
+
+\paragraph{Moving a vector by a commutator.}
+Write \(X\) for the set of nonzero singular vectors in \(V\).
+The derived group \(\Omega\) acts transitively on \(X\); this step
+only needs two hyperbolic planes. For \(v,w\in X\) with nonzero
+pairing, reflection \(R\) in \(v-w\) sends \(v\) to \(w\).
+It fixes a nonzero singular vector \(z\) perpendicular to both,
+obtained from a second plane after matching the rescaled pair to
+\(e,f\). Choose \(k\in O(V)\) sending \(z\) to \(v\). Then
+\[
+                 RkR^{-1}k^{-1}v=w .
+\]
+For perpendicular \(v,w\), first choose a vector \(t\) pairing
+nontrivially with both. Such a vector exists because two proper
+subspaces cannot cover the space. Adding a suitable multiple of
+\(v\) makes \(t\) singular without changing either pairing.
+Apply the previous construction twice.
+
+\paragraph{Moving an ordered pair.}
+Let \(Y\) consist of ordered independent perpendicular pairs from
+\(X\). With the first vector fixed at \(e\), the second is
+\((a,0,t)\) with \(t\) nonzero and singular in \(E\).
+The derived group of \(O(E)\) embeds fixing \(e,f\) and is transitive
+on those \(t\), since \(d-1\ge2\). Now \(T_x\) changes \(a\)
+by \(-\beta(x,t)\), which runs through \(K\).
+Thus \(\Omega\) is transitive on \(Y\), and Theorem 20 gives
+\[
+ |Y|=|X|\,q(q^{d-1}-1)(q^{d-2+s}+1).
+\]
+
+\clearpage
+\subsection{Counting the pairs in the transported subspaces}
+\paragraph{Transport.}
+For \(v\in X\), choose \(g,k\in\Omega\) with
+\(ge=v\) and \(\pi(k)=F(\pi(g))\). Put \(W_v=kW\).
+An isometry fixing \(e\) normalizes the point translations:
+conjugation sends their shear parameters \((0,0,t)\) to
+\((a,0,t')\), and the first coordinate has no effect on the shear.
+Consequently, if \(ge=e\), then \(kPk^{-1}\) is a \(p\)-subgroup
+mapping onto \(F(U)\). Theorem 22 implies \(kPk^{-1}=P\) and
+\(kW=W\). Applying this to the ratio of two choices shows that
+\(W_v\) is well defined. More generally,
+\[
+              W_{gv}=kW_v \qquad\text{if }\pi(k)=F(\pi(g)).
+\]
+
+\paragraph{Double counting.}
+Count incidences between \(v\in X\) and pairs in \(Y\) whose two
+entries lie in \(W_v\). Each \(v\) contributes
+\((q^r-1)(q^r-q)\): after choosing the first nonzero vector,
+exclude its \(q\) scalar multiples. Each pair occurs equally often.
+Indeed, an element \(k\) taking one pair to another has a matching
+\(g\) as above because \(F\) and \(\pi\) are onto, and \(g\) gives
+a bijection of the corresponding index sets. Distinct indices need
+not give distinct subspaces. Canceling \(|X|q\) gives
+\[
+        (q^{d-1}-1)(q^{d-2+s}+1)
+              \ \mid\ (q^r-1)(q^{r-1}-1).
+\]
+
+\paragraph{The exceptional parameters.}
+If \(2\le r<d\), the right side is positive and strictly smaller
+than the left side. For \(r=d\), cancellation gives
+\(m=q^{d-2+s}+1\mid q^d-1\). Thus \(s<2\). Subtracting
+\(q^d-1\) from \(m q^{2-s}\) yields
+\[
+           m\mid q^{2-s}+1,\qquad d-2+s\le 2-s.
+\]
+It follows that \(s=0\) and \(d\le4\). For \(d=3\), the condition
+\(q+1\mid q^2+1\) implies \(q+1\mid q-1\), impossible.
+This leaves only \(d=r=4\) and \(s=0\).
+\hfill\(\mdlgwhtsquare\)
+
+The calculation permits a four-dimensional subspace in the split
+eight-dimensional case. It neither constructs a triality automorphism
+nor bounds the order of the outer automorphism group.
+
+\clearpage
+\subsection{Recognizing the point translations}
+\begin{theorem}
+In the notation of Theorem 23, if \((d,s)\ne(4,0)\), every
+automorphism of \(S\) takes \(U\) to an \(S\)-conjugate of \(U\).
+\end{theorem}
+
+\paragraph{Aligning the fixed line.}
+Let \(F\) be an automorphism, and \(P\) the unique \(p\)-subgroup
+lifting \(F(U)\). By Theorem 23 the singular vectors fixed by
+\(P\) form a line. Move a generator to \(e\) by an element of
+\(\Omega\). Composing \(F\) with the resulting inner automorphism
+and conjugating \(P\) accordingly, we may suppose the line is \(Ke\).
+
+Let \(L\) be the image in \(S\) of the stabilizer of \(Ke\).
+If \(g e=c e\) and \(g(0,0,x)=(a,0,y)\), then
+\(gT_xg^{-1}=T_{cy}\), by the shear formula. Thus \(L\)
+normalizes \(U\). For \(b\in L\), every lift of \(F(b)\)
+normalizes \(P\), by uniqueness of the lift of \(F(U)\), and
+hence preserves its singular fixed line. Therefore \(F(L)\subseteq L\).
+Finiteness gives equality, so \(L\) also normalizes \(F(U)\).
+
+\paragraph{Finding a common translation.}
+Every element of \(P\) fixes \(e\) as a vector. In the formula above
+we then have \(c=1\) and \(Q(y)=Q(x)\). Hence \(F(U)\) acts by
+conjugation on
+\[
+                 \{\pi(T_x):x\in E,\ Q(x)=0\}.
+\]
+The size of this set is divisible by \(p\): projection is injective
+on the translations, and the zero count of Theorem 20 applies to
+\(E\), which has at least two hyperbolic planes. The identity is fixed.
+Counting orbits gives another fixed element \(\pi(T_x)\), \(x\ne0\).
+Since \(F(U)\) is its own centralizer, this element belongs to \(F(U)\).
+
+\paragraph{Generating all parameters.}
+The embedded derived group of \(O(E)\) lies over \(L\) and acts
+transitively on the nonzero singular parameters. Thus \(F(U)\)
+contains \(\pi(T_y)\) for every singular \(y\). These parameters
+generate \((E,+)\). Indeed, fix a hyperbolic pair \(u,b\) in \(E\).
+If \(\beta(u,v)\ne0\), then \(v\) is a difference of singular vectors:
+\[
+       v=(v+tu)-tu,\qquad t=-Q(v)/\beta(u,v).
+\]
+Otherwise apply this to \(v+b\) and subtract \(b\).
+We obtain \(U\subseteq F(U)\), and taking centralizers gives
+the opposite inclusion. Undoing the initial conjugation proves
+the theorem. \hfill\(\mdlgwhtsquare\)
+
+\clearpage
+\subsection{Recovering the form from the translation parameters}
+Write \(\tau_x=\pi(T_x)\) and \(U=\{\tau_x:x\in E\}\) as in
+Theorem 22. Assume the paired model of Theorem 23, including the
+split eight-dimensional case.
+
+\begin{theorem}
+If \(F\in\Aut(S)\) satisfies \(F(U)=U\), there is an additive
+bijection \(A:E\to E\), a field automorphism \(\sigma\) of \(K\)
+and \(c\in K^\times\) such that for every \(x\in E,\ t\in K\),
+\[
+ F(\tau_x)=\tau_{Ax},\qquad A(tx)=\sigma(t)Ax,\qquad
+ Q(Ax)=c\,\sigma(Q(x)).
+\]
+\end{theorem}
+
+\paragraph{Detecting singular translations.}
+For \(x\ne0\) the following test involves only the group and \(U\):
+\[
+ Q(x)=0\quad\Longleftrightarrow\quad
+ \exists g\in S:\quad g\tau_x g^{-1}\in U,\qquad gUg^{-1}\ne U .
+\]
+To see the obstruction when \(Q(x)\ne0\), write \(\widehat Q\)
+for the form on \(V\). The translation formula gives
+\[
+        \widehat Q(T_x v-v)=b^2Q(x),\qquad v=(a,b,t).
+\]
+Equality of conjugate translations in the quotient lifts to equality
+in \(\Omega\) by uniqueness for elements of \(p\)-power order.
+Thus, if \(k\) lifts \(g\) and \(kT_xk^{-1}=T_y\), the displayed
+identity implies \((k^{-1}e)^\perp\subseteq e^\perp\).
+In fact \(k^{-1}e\in Ke\). Otherwise write \(k^{-1}e=(a,b,t)\).
+If \(b\ne0\), the perpendicular vector \((-a/b,1,0)\) contradicts
+the inclusion. If \(b=0\), then \(t\) is nonzero singular, so
+choose \(z\) with \(\beta(t,z)=-a\) and use \((0,1,z)\).
+Theorem 24's conjugation calculation now gives \(gUg^{-1}=U\).
+
+Conversely, for nonzero singular \(x\), Theorem 23 supplies a
+\(k\in\Omega\) interchanging \(e\) and \((0,0,x)\). Conjugating
+\(T_x\) gives \(T_{-x}\). Yet \(\pi(k)\) cannot normalize \(U\):
+apply the obstruction to a nonsingular parameter, for instance
+the sum of a hyperbolic pair. This proves the test.
+
+By Theorem 22 the induced map \(A\) is additive and bijective.
+Applying the test to \(F\) and its inverse shows
+\(Q(Ax)=0\) exactly when \(Q(x)=0\).
+
+\clearpage
+\subsection{From the singular set to a field automorphism}
+Choose mutually perpendicular hyperbolic pairs \((v,a),(u,b)\)
+in \(E\), each with pairing one. Put
+\[
+ B(x,y)=\beta(Ax,Ay),\qquad H(t)=B(u,tb).
+\]
+Both \(B\) and \(H\) are additive in each variable. For singular
+\(x,y\) with \(\beta(x,y)=0\), their sum is singular, so \(B(x,y)=0\).
+
+\paragraph{Comparing two planes.}
+The singular vectors of \(v^\perp\) generate it additively:
+use \(u,b\) in the subtraction argument of Theorem 24.
+Consequently \(B(tv,z)=0\) whenever \(z\perp v\), and the same
+holds with \(a\) replacing \(v\). The vector
+\(tv+ra+u-trb\) is singular. Expanding its image and using the
+vanishing of the cross terms gives
+\[
+ B(tv,ra)=H(tr).
+\]
+Subtract \(\beta(v,x)a\) from \(x\) to obtain
+\(B(tv,x)=H(t\beta(v,x))\); likewise \(B(a,x)=H(\beta(a,x))\).
+
+\paragraph{All values.}
+When \(\beta(v,x)\ne0\), put \(t=-Q(x)/\beta(v,x)\). The vector
+\(tv+x\) is singular, whence \(Q(Ax)=-B(tv,x)=H(Q(x))\).
+When \(\beta(v,x)=0\), apply this to \(a+x\) and cancel
+\(B(a,x)=H(\beta(a,x))\). Polarizing now gives
+\[
+              Q(Ax)=H(Q(x)),\qquad B(x,y)=H(\beta(x,y)).
+\]
+Since \(Q(v+ta)=t\) and the zero set is preserved in both
+directions, the additive map \(H\) is injective.
+
+\paragraph{Multiplication and scalar action.}
+Set \(c=H(1)\ne0\) and \(\sigma(t)=H(t)/c\). Choose \(y\) with
+\(Ay=\sigma(r)Aa\). Then \(H(\beta(v,y))=\sigma(r)c=H(r)\),
+so \(\beta(v,y)=r\). Hence
+\[
+ H(tr)=B(tv,y)=\sigma(r)B(tv,a)=\sigma(r)H(t).
+\]
+Thus \(\sigma\) is multiplicative, additive, unital and bijective.
+Finally \(A(tx)\) and \(\sigma(t)Ax\) have equal quadratic values
+and equal pairings with every \(Ay\). Their difference is singular
+and lies in the radical, hence vanishes. This proves the theorem.
+\hfill\(\mdlgwhtsquare\)
+
+\clearpage
+
+\noindent\href{../../reasoning_traces/coset-partitions.pdf}{One-page proof summary.}
+
+\begin{thebibliography}{9}
+\bibitem{Atlas} J.~H. Conway, R.~T. Curtis, S.~P. Norton, R.~A. Parker and R.~A. Wilson, \emph{Atlas of Finite Groups}, Oxford University Press, 1985.
+\bibitem{CT} T. Breuer, \emph{The GAP Character Table Library}, version 1.3.10, \href{https://www.math.rwth-aachen.de/homes/Thomas.Breuer/ctbllib/ctbltoc/}{character table information pages}, maximal subgroup listings.
+\bibitem{GM} M. Garonzi and L. Margolis, The Herzog--Sch\"onheim conjecture for simple and symmetric groups, \href{https://arxiv.org/abs/2509.25118v2}{arXiv:2509.25118v2}, 2026.
+\bibitem{GLS} D. Gorenstein, R. Lyons and R. Solomon, \emph{The Classification of the Finite Simple Groups, Number 3}, Mathematical Surveys and Monographs 40, American Mathematical Society, 1998, Chapter 2.
+\bibitem{HS} M. Herzog and J. Sch\"onheim, Research problem no.~9, \emph{Canad. Math. Bull.} \textbf{17} (1974), 150.
+\bibitem{Menon} M. Menon, The Herzog--Sch\"onheim conjecture for solvable groups, \href{https://arxiv.org/abs/2611.11002}{arXiv:2611.11002}, 2026.
+\bibitem{Pokutta} S. Pokutta, \href{https://lemmata.iol.berlin/small-index-subgroups}{Subgroups of small index in the symmetric and alternating groups}, Lemmata Repository, version 1, 2026.
+\end{thebibliography}
+
+\end{document}

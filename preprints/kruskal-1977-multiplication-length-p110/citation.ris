@@ -1,0 +1,9 @@
+TY  - UNPB
+AU  - Tariq, Najam
+TI  - A Vandermonde counterexample to Kruskal’s multiplication-length bound
+PY  - 2026
+DA  - 2026/12/04
+AB  - We construct positive bilinear arrays of multiplication length r for which Kruskal’s proposed lower bound is twice that value. Every first-mode slice is invertible and the other two flattenings have full rank. The missing information is the number of independent first-input directions. A Vandermonde factor exposes a large common kernel and gives an exact reduction to the effective input space.
+KW  - Algebraic complexity
+N1  - Manuscript 015 in najam-tariq/math
+ER  -

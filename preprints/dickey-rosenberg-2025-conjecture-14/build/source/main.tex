@@ -1,0 +1,198 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\usepackage{longtable,booktabs,array,calc}
+\usepackage{graphicx,fvextra}
+\usepackage{xurl}
+\newsavebox{\ArchiveBox}
+\newcommand{\ArchiveFit}[1]{%
+  \sbox{\ArchiveBox}{$\displaystyle #1$}%
+  \ifdim\wd\ArchiveBox>\linewidth
+    \resizebox{0.98\linewidth}{!}{\usebox{\ArchiveBox}}%
+  \else\usebox{\ArchiveBox}\fi}
+\providecommand{\passthrough}[1]{#1}
+\makeatletter
+\providecommand*\pandocbounded[1]{#1}
+\makeatother
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\hypersetup{unicode=true,
+  pdftitle={Binary trees maximizing histories with simultaneous branching},
+  pdfauthor={Najam Tariq},
+  pdfsubject={One tree shape maximizes every slot count and uniquely maximizes the total.},
+  pdfkeywords={Combinatorics, mathematics, Lean 4}}
+\title{Binary trees maximizing histories with simultaneous branching}
+\author{Najam Tariq}
+\date{December 3, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We prove both parts of Dickey and Rosenberg's conjecture on histories with
+simultaneous branching. For each number of occupied event slots, the specified
+binary tree shape maximizes the number of surjective histories. A comparison of
+two subtrees preserves the occupied slots as it moves internal vertices to their
+union and intersection. Strictness in the case without ties gives uniqueness for
+the total count over all slot numbers.
+\end{abstract}
+
+\paragraph{Question.}
+Which rooted binary tree shapes maximize the number of histories when incomparable branching events may be simultaneous?
+
+\section{An affirmative proof of Conjecture 14}
+
+A tree is rooted and binary. A history assigns each internal vertex a slot
+from $1,\ldots,z$. It uses every slot and assigns a smaller slot to every
+proper descendant. Distinct leaf labels are fixed, and no division by a
+symmetry factor is made. Write $U_n$ for the shape obtained by expanding the
+first $n-2^h$ leaves of the perfect tree of height $h$, where
+$2^h\leq n<2^{h+1}$. Each expansion replaces a leaf by a cherry. We prove
+that $U_n$ maximizes the count for each $z$, and strictly maximizes the sum
+over $z$ among different unordered shapes.
+
+\subsection{The local comparison}
+
+Temporarily order the two children at each vertex, so that the internal
+positions of a subtree form a prefix-closed set of binary paths.
+Consider two incomparable subtree sites with parent slots $u\geq v$.
+Denote their internal-position sets by $A,B$ from left to right. Replace
+the left shape by $A\cup B$ and the right by $A\cap B$. At a singly
+occupied position, retain its slot and place it on the left. At a common
+position write $\ell_p,h_p$ for the two slots sorted in increasing order.
+For a common parent $p$ and child $c$, link the positions when
+$\ell_p\leq h_c$. The strict inequalities on the two original edges imply
+that linked positions have unequal pairs and that the larger slot is
+on the same side at both positions. When there is no link, all orientations
+satisfy both edges because $h_c<\ell_p$.
+
+Mark a common parent when its right-only child has slot at least the
+parent's smaller slot. Such a parent has its larger slot on the right.
+Flip the orientation at every position in each linked component containing
+a mark. All flipped positions had their larger slot on the right.
+Thus an original left-only child remains below its new parent. An original
+right-only child is either below both parent slots or forces its component
+to flip. Common edges remain valid, and edges with exclusive parents
+keep both slots. At a flipped common root the larger slot moves from
+the tighter cap $v$ to the weakly larger cap $u$; the smaller slot fits
+under $v$. A singly present root can also move to the left. This proves
+validity for equal or unequal caps.
+
+The map is injective. The two sorted slots of every common position can
+be read from the output. The value of every original right-only child is
+now on the left, so the output recovers the links and marked components,
+and therefore the flips. Both original fillings can then be read back.
+The slot multiset at each position is preserved. In particular the exact
+set of occupied slots is preserved, not just its size. Replacing either
+limb by a shape that admits such an injection for each fixed set of used
+slots gives an injection at the parent: retain its slot, replace the
+limbs on their own occupied sets, and use those same sets to invert the
+replacement.
+
+\subsection{Pointwise maximum}
+
+Use induction on leaf count, and at a given count order putative
+counterexamples by decreasing smaller root-limb size. By the injective
+limb replacement just established, the two limbs of a counterexample
+can be taken to be $U_p,U_q$ with $p\leq q$. A counterexample cannot
+already have the canonical root sizes: replacing both limbs by the
+optimal smaller shapes would then give $U_{p+q}$.
+
+Perfect-tree expansions fill one half before the other, so that the two
+limb sizes of an expansion of a perfect tree on $2a$ leaves, with $d$
+expansions, are $a+\min(a,d)$ and $a+\max(0,d-a)$. The ordered internal
+position sets of $U_j$ are nested as $j$ increases, including across
+powers of two. If the larger child of $U_q$ has size $r>p$, polarize the
+outer $U_p$ with that child $U_r$. Nesting exchanges their shapes and
+keeps the third subtree; the outer site has the later cap. The new root
+sizes $r$ and $p+q-r$ both exceed $p$, a contradiction. Hence the
+larger child has size at most $p$ and $q\leq2p$.
+
+Let $a$ be the power of two with $a\leq p<2a$. If $q\leq2a$, draw
+both limbs as expansions of perfect trees on $a$ leaves. Align the
+expansions as a prefix and a suffix. Their union contains
+$\min(a,p+q-2a)$ expanded positions and their intersection contains
+$\max(0,p+q-3a)$. The resulting split is exactly the canonical split
+on $p+q$ leaves.
+
+If $q>2a$, write $p=a+e$, $q=2a+f$. The larger-child bound forces $f<a$
+and the children of $U_q$ have sizes $a+f,a$. Polarize the outer $U_p$
+with the child of size $a+f$, after aligning prefix and suffix
+expansions on $a$ leaves. Put $d=e+f$. The new outer limb has
+$a+\min(a,d)$ leaves and the other limb has $2a+\max(0,d-a)$.
+For $d\leq a$ the canonical split at $3a+d$ is $(2a,a+d)$; for
+$d\geq a$ it is $(a+d,2a)$. In both cases this is exactly the unordered
+resulting split. This eliminates the last counterexample and proves
+part (ii).
+
+The description agrees with Theorem 7 of the source. For $n\geq3$
+the singled-out child size $t$ is the unique power of two with
+$3t\leq2(n-1)<6t$. The split of the prefix expansion at $n$ satisfies
+this condition, choosing $a$ for $2a\leq n\leq3a$ and $2a$ above that
+range up to $4a$. This is equivalent to the formula using the floor of
+the base-two logarithm, including the case $n=3$.
+
+\subsection{Strictness and uniqueness}
+
+For this step use histories with all slots distinct, also allowing an
+arbitrary consecutive interval of slots in place of $1,\ldots,n-1$.
+Every tree can be filled with a prescribed consecutive interval in
+right-subtree, left-subtree, root order. The preceding injections have
+the following strict cases.
+
+For an outer limb polarized with a grandchild, suppose the grandchild
+has a position missing from the original outer limb. In the resulting
+tree fill the entire new outer limb later than the other parent.
+The exclusive grandchild position is now on the outer limb and receives
+a slot larger than its original cap. Its slot would have been unchanged
+by the injection. This resulting filling therefore has no preimage.
+
+For sibling sites with incomparable position sets, fill the entire
+union later than the intersection. In a putative preimage every common
+edge is linked: the larger slot at its child belongs to the later
+interval, and the smaller slot at its parent to the earlier interval.
+Each side has an exclusive position with a common parent, by choosing
+the first exclusive position along a path. Both exclusive positions
+now carry later slots. Their original parents must therefore have their
+larger slots on opposite sides. The two parents are linked through the
+common root, making that impossible. This filling also has no preimage.
+
+Strict improvement in a limb gives strict improvement at its parent.
+Use a missing filling on a consecutive interval for that limb, fill the
+other limb on the disjoint consecutive interval, and put the parent in
+the last slot. A preimage would have to use the same interval on the
+first limb and give its missing filling, contrary to choice.
+
+By induction these observations give strictness at the no-ties event
+count for every noncanonical unordered shape. If a limb is itself
+noncanonical, the induction hypothesis gives a strict limb replacement.
+Otherwise take canonical limbs of sizes $p\leq q$ as above. In the
+same-layer case a noncanonical split must have $a<p\leq q<2a$, since
+$p=a$ or $q=2a$ already gives the canonical split. The two partially
+expanded sets, as prefix and suffix, are incomparable; this is the
+strict sibling case. In the rotation case $r>p$, nesting and the
+strict size difference give a grandchild position absent from the
+outer limb. In the remaining crossing case $f>0$ and $p<2a$, so the
+suffix adds a position absent from the prefix. Both are strict
+grandchild cases. In each case the resulting tree, whether already
+canonical or not, is dominated by $U_n$ by part (ii).
+
+Summing the pointwise inequalities for $0\leq z\leq n-1$ preserves
+the strict inequality at $z=n-1$. This proves part (i), including
+uniqueness up to the unordered shape. The additional strictness
+argument means the Lean proof does not assume the no-ties theorem.
+
+\paragraph{Sources.} Dickey and Rosenberg, \emph{Labeled histories and maximally probable labeled topologies with multifurcation}, \href{https://arxiv.org/html/2511.16799v1}{arXiv:2511.16799v1}, Section 2 and Section 3.2.3, Conjecture 14(i)--(ii) and Theorem 7.
+
+\paragraph{Source.} \href{https://arxiv.org/html/2511.16799v1}{Dickey and Rosenberg (2025), Conjecture 14}.
+\href{../../reasoning_traces/branching-histories.pdf}{One-page proof summary.}
+
+\end{document}

@@ -1,0 +1,14 @@
+{
+  "challenge_module": "ComparatorChallenges.LeastAngleRegression",
+  "solution_module": "NT.StatisticsAndLearning.LeastAngleRegression.RobustWitness",
+  "theorem_names": [
+    "LastLasso.lars_lastTwo_source_result"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

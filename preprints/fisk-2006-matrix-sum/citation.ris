@@ -1,0 +1,9 @@
+TY  - UNPB
+AU  - Tariq, Najam
+TI  - Positive definite matrix coefficients and a Hurwitz-unstable determinant
+PY  - 2026
+DA  - 2026/12/04
+AB  - We form a matrix polynomial from two noncommuting positive definite matrices and two real-rooted cubics with positive coefficients. Its determinant factors into two explicit scalar cubics. One factor contains a quadratic with both roots of real part one. Thus the input hypotheses in Fisk’s matrix-polynomial question do not prevent a zero in the open right half-plane.
+KW  - Polynomial theory
+N1  - Manuscript 012 in najam-tariq/math
+ER  -

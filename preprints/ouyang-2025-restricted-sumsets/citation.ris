@@ -1,0 +1,9 @@
+TY  - UNPB
+AU  - Tariq, Najam
+TI  - A restricted sumset of size 23 contradicting Ouyang’s Conjecture 1.10
+PY  - 2026
+DA  - 2026/12/03
+AB  - We give two sets of sixteen integers and a forbidden relation with at most three excluded inputs in every column. The allowed sums form an explicit set of size 23, one below the proposed minimum. The example removes two consecutive elements of an interval and replaces them with two outliers. A residue-class count verifies the one-sided degree constraint, including the boundary columns.
+KW  - Additive combinatorics
+N1  - Manuscript 058 in najam-tariq/math
+ER  -

@@ -1,0 +1,117 @@
+{
+  "number": "013",
+  "declaration": "BJR.author_copy_counterexample",
+  "toolchain": "leanprover/lean4:v4.29.1",
+  "archive_build_sha256": "71fb8f91796778b4eb822afe818302609ca499b703f36e5e25dc5f61efd7bf39",
+  "archive_statement_note_sha256": "d035e203ed17a943d9ba8df6cec34044155e5a68da34357fee74634ec91727cd",
+  "archive_exit_code": 0,
+  "archive_markers": {
+    "sorry": 0,
+    "admit": 0,
+    "Admitted": 0,
+    "axiom_declarations": 0
+  },
+  "source_root": "../../../lean",
+  "current_receipt": "build-receipt.json",
+  "sources": {
+    "Witness/AlongBranch.lean": {
+      "archive_sha256": "8c05568ca173dc6d74278c81e889691168b318585aa6ab5a13d742f1e9b13256",
+      "file": "NT/RandomGraphs/Analyticity/AlongBranch.lean"
+    },
+    "Witness/Bounds.lean": {
+      "archive_sha256": "0f35b6e658ba9330fa8af84f7739e3a8a9a99f4100ea56661ec3c465298d7140",
+      "file": "NT/RandomGraphs/Analyticity/Bounds.lean",
+      "note_lines": [
+        11
+      ]
+    },
+    "Witness/Branching.lean": {
+      "archive_sha256": "0e81b0d38495dd246080b7bc6ca99d51237b955cca15d21d64320377664330d8",
+      "file": "NT/RandomGraphs/Analyticity/Branching.lean",
+      "note_lines": [
+        10
+      ]
+    },
+    "Witness/CenteredSeries.lean": {
+      "archive_sha256": "32f7802132dda048ef34c15bce1ffa0642bf88381a1f0fd488d000a590a26121",
+      "file": "NT/RandomGraphs/Analyticity/CenteredSeries.lean"
+    },
+    "Witness/Conclusion.lean": {
+      "archive_sha256": "9af07fd53ef2b1468c59358a896847c6d5c50ece4b3e0c81ff8489d54da56d43",
+      "file": "NT/RandomGraphs/Analyticity/Conclusion.lean",
+      "note_lines": [
+        9,
+        10
+      ]
+    },
+    "Witness/Curvature.lean": {
+      "archive_sha256": "0f8a86b8ac69eca01e0a47d76b7a0b4206f9288678440c8889b924659a9fd0ad",
+      "file": "NT/RandomGraphs/Analyticity/Curvature.lean",
+      "note_lines": [
+        11
+      ]
+    },
+    "Witness/Divergence.lean": {
+      "archive_sha256": "3e0e0ef72e68e7a467d196ac8e3b48cacad2f28a09c8eb79f0e4b60c30f98d21",
+      "file": "NT/RandomGraphs/Analyticity/Divergence.lean",
+      "note_lines": [
+        12
+      ]
+    },
+    "Witness/Feedback.lean": {
+      "archive_sha256": "c2d7c0be6db5f32a2178635689f0c28c9c5e7b7ba856cf87705e1119408c67ad",
+      "file": "NT/RandomGraphs/Analyticity/Feedback.lean",
+      "note_lines": [
+        12
+      ]
+    },
+    "Witness/Hazard.lean": {
+      "archive_sha256": "350cd6d0c4080800fbcaa1ef1e66bbc076cbfcedc9b13eaa8a8a05a7edc1ecd4",
+      "file": "NT/RandomGraphs/Analyticity/Hazard.lean"
+    },
+    "Witness/Hub.lean": {
+      "archive_sha256": "dc5274484c7721ce852b482e33db0f7aa3cbce4465a5139c9f5a79d95d89a870",
+      "file": "NT/RandomGraphs/Analyticity/Hub.lean",
+      "note_lines": [
+        12
+      ]
+    },
+    "Witness/Implicit.lean": {
+      "archive_sha256": "240f9ca24c49e7b689e7832fb15008d67c4f18ce67cd2c1b2d5703f03cee296c",
+      "file": "NT/RandomGraphs/Analyticity/Implicit.lean"
+    },
+    "Witness/Kernel.lean": {
+      "archive_sha256": "228e2070312ce2949a748699a913973bb1fb099cb6a864cecf416b5e68ed2a31",
+      "file": "NT/RandomGraphs/Analyticity/Kernel.lean",
+      "note_lines": [
+        9
+      ]
+    },
+    "Witness/LeafDerivatives.lean": {
+      "archive_sha256": "7d27f1f128634c1ae28a5845c1aefc6bae9934385a288cd6cafd0b1a67d971db",
+      "file": "NT/RandomGraphs/Analyticity/LeafDerivatives.lean",
+      "note_lines": [
+        11
+      ]
+    },
+    "Witness/Midpoint.lean": {
+      "archive_sha256": "0c476692f2bc632b473d94d57efbea3161dc54ff4601fc363e82aa770ae853f1",
+      "file": "NT/RandomGraphs/Analyticity/Midpoint.lean"
+    },
+    "Witness/Model.lean": {
+      "archive_sha256": "dea3b519cc6ee97206c43b990ebc49ca0fdeb24f1e4ae01318275abe702fa4e3",
+      "file": "NT/RandomGraphs/Analyticity/Model.lean",
+      "note_lines": [
+        9
+      ]
+    },
+    "Witness/Roots.lean": {
+      "archive_sha256": "5a0690115da651bd1c90d3abed43569d1d87198cc84f81abd6d395ce48879eec",
+      "file": "NT/RandomGraphs/Analyticity/Roots.lean"
+    },
+    "Witness.lean": {
+      "archive_sha256": "6346321879aa46ea2d7c592398362c69d19bf38aea15d41cb46067cfc1236ced",
+      "file": "NT/RandomGraphs/Analyticity.lean"
+    }
+  }
+}

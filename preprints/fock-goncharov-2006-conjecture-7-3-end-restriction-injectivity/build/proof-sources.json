@@ -1,0 +1,57 @@
+{
+  "number": "023",
+  "declaration": "FGEnds.not_end_restriction_injective",
+  "toolchain": "leanprover/lean4:v4.29.1",
+  "archive_build_sha256": "ef021899162fa56cbbb5df25117ef2440092b59c3f8f951d7007555218e846fa",
+  "archive_statement_note_sha256": "d1e0ea8448e08bf74c4c459ed7270e8442d37fd59910c02b82ae502daa16f001",
+  "archive_exit_code": 0,
+  "archive_markers": {
+    "sorry": 0,
+    "admit": 0,
+    "Admitted": 0,
+    "axiom_declarations": 0
+  },
+  "source_root": "../../../lean",
+  "current_receipt": "build-receipt.json",
+  "sources": {
+    "Witness/Book.lean": {
+      "archive_sha256": "9dd164eb1a05a6173b1e15271aa6159d1d3f05c88dfbb9a831f25753e587d335",
+      "file": "NT/Shared/EndRepresentations/Book.lean",
+      "note_lines": [
+        7
+      ]
+    },
+    "Witness/Deformation.lean": {
+      "archive_sha256": "f15fe0bd887afad37a152126b03a5bc27e4c53fc18848d2b114ee249330b70ff",
+      "file": "NT/Shared/EndRepresentations/Deformation.lean",
+      "note_lines": [
+        9
+      ]
+    },
+    "Witness/Examples.lean": {
+      "archive_sha256": "991315a404356d05e40ab86a15db380f854b4ed6aee9aa2915fdc34cc33ac043",
+      "file": "NT/Shared/EndRepresentations/Examples.lean",
+      "note_lines": [
+        8
+      ]
+    },
+    "Witness/Geometry.lean": {
+      "archive_sha256": "380411e61730c3ecf3255ce5e9f25f7059606b3f8a7f8dcd462982efaf732538",
+      "file": "NT/Shared/EndRepresentations/Geometry.lean",
+      "note_lines": [
+        10
+      ]
+    },
+    "Witness/Projective.lean": {
+      "archive_sha256": "678646afd3824c6aa7c0a5b41c1fef3807680ec2f47921bf52fd1dda4dc0da4c",
+      "file": "NT/Shared/EndRepresentations/Projective.lean",
+      "note_lines": [
+        8
+      ]
+    },
+    "Witness.lean": {
+      "archive_sha256": "728835f01e4f8b6d9c754b03c2c5546ba281a470a4c1f2e8df690aa59a6baeb7",
+      "file": "NT/GeometryAndTopology/EndRestriction.lean"
+    }
+  }
+}

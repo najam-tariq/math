@@ -1,0 +1,72 @@
+{
+  "number": "037",
+  "title": "Two cliques and a hub prevent almost-sure pulse synchronization",
+  "source": "source/main.tex",
+  "pdf": "../paper.pdf",
+  "source_sha256": "dd36afd51c6348ad3705aa1d9a173f07b43824dcec20ce3307b82df8a3fcb871",
+  "pdf_sha256": "7c470b84e8754798a2804e8d03a2e8509797e1749fe52916b46f8a7516787c50",
+  "compiler": "Tectonic 0.17.0",
+  "source_reference": "https://doi.org/10.1137/0150098",
+  "locator": "§4.2.1, printed p. 1660; permitted immediate induced-firing convention, p. 1654",
+  "evidence": [
+    {
+      "file": "20261205-phase-c-harder-ten-mirollo-strogatz-clique-hub-disproof.md",
+      "sha256": "362cab2d98d9cb38ff51eea3bdaca69758cc3f90c7ba0146fdc6b068b34d2a24"
+    },
+    {
+      "file": "20261205-phase-c-harder-ten-mirollo-strogatz-audit.md",
+      "sha256": "828ebb83b48074a06ba971ea071e685330afa1f22730864735203f0392a5653e"
+    },
+    {
+      "file": "20261205-ten-distinct-papers-mirollo-strogatz-rotating-absorptions.md",
+      "sha256": "6abeaaeedd0b2c245ee188237f7611f28fa99fb9c30c29c26b6466f2eb7545be"
+    },
+    {
+      "file": "20261205-ten-distinct-papers-mirollo-strogatz-prefix-obstruction.md",
+      "sha256": "70fba7275097f372f8f66d97b5fb247cfa1cca275e24d443cd5bc86abce587ef"
+    },
+    {
+      "file": "20261205-ten-distinct-papers-mirollo-strogatz-admission.md",
+      "sha256": "5c46e278cf884e36389610865fc974bf7bbf558016fb634353da67b03f99cd37"
+    }
+  ],
+  "pages": 3,
+  "archive_source_sha256": "8f561830a8678ac59056c2d0e933db93a4778966976b51ff21f54ae8d300fad1",
+  "archive_pdf_sha256": "05fa5124ce80f6ca679ded913ee218dc68be3988aae0296d4514c11f4d7df032",
+  "proof_summary": {
+    "source": "../../../reasoning_traces/pulse-synchronization.tex",
+    "source_sha256": "bf5a90b15f029cbe80833bfe7d5615fb65200a4eee1de1afcd3f2620ed8290df",
+    "pdf": "../../../reasoning_traces/pulse-synchronization.pdf",
+    "pdf_sha256": "0da238230eeece99c49cd5a7ca4cd936dad7f6e7b8adea0e65ff09a9147258f8",
+    "research_record": "../evidence/20261205-phase-c-harder-ten-mirollo-strogatz-clique-hub-disproof.md",
+    "declaration": "Mirollo.mirollo_strogatz_counterexample"
+  },
+  "proof_sources": {
+    "file": "proof-sources.json",
+    "sha256": "1cb5dea9b558c522e58543dd4771d591bb3b0372c1b9ecc55132adbce851fe17",
+    "count": 12
+  },
+  "authors": [
+    "Najam Tariq"
+  ],
+  "subject": "Dynamical systems",
+  "abstract": "A connected graph of fourteen identical pulse-coupled oscillators need not synchronize for almost every choice of initial phases. Under the instantaneous cascade rule with complete reset, the event dynamics admit a contracting three-event return map. Strict recruitment inequalities put an open set of initial states into its basin. The two cliques continue to fire separately at arbitrarily late physical times.",
+  "question": "Do identical pulse-coupled oscillators on every connected graph eventually fire in unison from almost every initial phase?",
+  "outcome": "Two cliques and a hub can avoid synchrony on an open set.",
+  "result_type": "Counterexample",
+  "source_name": "Mirollo and Strogatz (1990), Section 4.2.1",
+  "citations": {
+    "citation.bib": "5f2bbb15a9a272fc359adeb2a43c19ad21b3100c32abaf8d556c256d1806b6aa",
+    "citation.ris": "32d3832f3ce51714696a48dcec3dbeb35f6cf36fbd2733aa3b23ec90cbce85e2"
+  },
+  "proof_date": "2026-12-05",
+  "date_record": {
+    "date": "2026-12-05",
+    "basis": "recorded proof edit",
+    "source": "../evidence/20261205-phase-c-harder-ten-mirollo-strogatz-clique-hub-disproof.md",
+    "note": "Dated proof manuscript.",
+    "record_timestamp": "2026-12-05T09:37:22-08:00",
+    "scope": "Historical record of the argument, not a publication date or an independent timestamp certification."
+  },
+  "coverage": "full-result"
+}

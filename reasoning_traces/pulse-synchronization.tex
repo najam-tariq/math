@@ -1,0 +1,48 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\hypersetup{unicode=true,
+  pdftitle={Proof summary: Two cliques and a hub prevent almost-sure pulse synchronization},
+  pdfsubject={Two cliques and a hub can avoid synchrony on an open set.},
+  pdfkeywords={Dynamical systems, mathematics, Lean 4}}
+\title{A hub that does not synchronize two cliques}
+\author{}
+\date{Proof summary for manuscript 037}
+\begin{document}
+\maketitle
+
+Join disjoint cliques of sizes nine and four to a single common hub.
+All fourteen oscillators satisfy $\dot x=117/107-x$ between firings.
+At threshold one, a firing sends a pulse of size $6/107$ to each
+neighbor. Under the immediate cascade convention every vertex that
+fires in an event finishes that event at zero.
+
+\paragraph{A return calculation.}
+After the large clique and hub fire together, take the small clique
+to have a common voltage. The event inequalities determine the next
+three events. In the transformed coordinate of the paper the return
+fixes three and has derivative between zero and $9/10$ on a surrounding
+interval. That interval is preserved. The last pulse does not recruit
+the remaining clique.
+
+\paragraph{Why this is a positive-measure exception.}
+The partially synchronized section by itself has zero volume in
+phase space. Strict recruitment inequalities at the initial events
+send a full-dimensional open set into the section. Subsequent cycles
+continue to arbitrarily late physical times, so the lack of complete
+synchrony is not a transient.
+
+\medskip
+\noindent\emph{Source.} \href{../preprints/mirollo-strogatz-1990-clique-hub/paper.pdf}{Two cliques and a hub prevent almost-sure pulse synchronization}.
+\end{document}

@@ -1,0 +1,14 @@
+{
+  "challenge_module": "ComparatorChallenges.RealEigenvectors",
+  "solution_module": "NT.MultilinearAlgebra.RealEigenvectors.Conclusion",
+  "theorem_names": [
+    "Qi.RealConstruction.conjecture5_false"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

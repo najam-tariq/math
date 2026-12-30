@@ -1,0 +1,468 @@
+{
+  "number": "025",
+  "declaration": "MumfordShah.fixed_smooth_archived_counterexample",
+  "toolchain": "leanprover/lean4:v4.29.1",
+  "archive_build_sha256": "0b6f88d9703c9bcf7e40d199a6a670c50459a4f41ea260a47e1916b5cedb80e4",
+  "archive_statement_note_sha256": "451d8af432b456533878b20f661e9a6000afc1f7cfcab3945766605e8ed2a231",
+  "archive_exit_code": 0,
+  "archive_markers": {
+    "sorry": 0,
+    "admit": 0,
+    "Admitted": 0,
+    "axiom_declarations": 0
+  },
+  "source_root": "../../../lean",
+  "current_receipt": "build-receipt.json",
+  "sources": {
+    "Witness/ActualCollarEnergy.lean": {
+      "archive_sha256": "808ffa2455570116dd008bb62546718f98efc02a9827bbb4758401cf6a4847ae",
+      "file": "NT/Analysis/CrackSupport/ActualCollarEnergy.lean",
+      "note_lines": [
+        24
+      ]
+    },
+    "Witness/ActualSliceReference.lean": {
+      "archive_sha256": "47ac5886da028ab5d2f29f90f1e6274552e18072010b96940c70572cf0055685",
+      "file": "NT/Analysis/CrackSupport/ActualSliceReference.lean",
+      "note_lines": [
+        16,
+        17
+      ]
+    },
+    "Witness/ArcLength.lean": {
+      "archive_sha256": "4b81a68a5333513a8ac600364b017ed72e836021a2afab860a979aee6fd5b935",
+      "file": "NT/Analysis/CrackSupport/ArcLength.lean",
+      "note_lines": [
+        10
+      ]
+    },
+    "Witness/ArcLengthGlobal.lean": {
+      "archive_sha256": "998b92218f1b8dad506dec58a41a56ca3e3a99de3de7319021026fa248534235",
+      "file": "NT/Analysis/CrackSupport/ArcLengthGlobal.lean",
+      "note_lines": [
+        10
+      ]
+    },
+    "Witness/ArcSeamPartition.lean": {
+      "archive_sha256": "9c219abe27ef314d6462c5966bd60f672669e31c8e5aaf5864a21bac1c722a54",
+      "file": "NT/Analysis/CrackSupport/ArcSeamPartition.lean",
+      "note_lines": [
+        25
+      ]
+    },
+    "Witness/BaseDatumRefit.lean": {
+      "archive_sha256": "9a8941b31fcb709e7508def7eba72689718472012f5ed92bf476e58853984be3",
+      "file": "NT/Analysis/CrackSupport/BaseDatumRefit.lean",
+      "note_lines": [
+        14
+      ]
+    },
+    "Witness/BoundedCompetitors.lean": {
+      "archive_sha256": "67d307431b4df634933dd6316bb07fc2347670a94a56af66510679d8f03c6aaf",
+      "file": "NT/Analysis/CrackSupport/BoundedCompetitors.lean",
+      "note_lines": [
+        21
+      ]
+    },
+    "Witness/BumpCutExistence.lean": {
+      "archive_sha256": "054526d60abed4e64f4c8664e9a2640b8108799285c0933e2a0872cd1a3d4cd8",
+      "file": "NT/Analysis/CrackSupport/BumpCutExistence.lean",
+      "note_lines": [
+        19
+      ]
+    },
+    "Witness/BumpSlopeGain.lean": {
+      "archive_sha256": "abeec422b922c32c57591b9b1816399c815cfa9f227619c1a2f549dfece70464",
+      "file": "NT/Analysis/CrackSupport/BumpSlopeGain.lean",
+      "note_lines": [
+        19
+      ]
+    },
+    "Witness/CircularCutDeletion.lean": {
+      "archive_sha256": "cb853734ab2453910df261330d8f3e50522eb1913d11a7d0920830254d811759",
+      "file": "NT/Analysis/CrackSupport/CircularCutDeletion.lean",
+      "note_lines": [
+        18
+      ]
+    },
+    "Witness/CircularCutInsertion.lean": {
+      "archive_sha256": "f2635ba5dcad5d426301c7f74cf2c4329ebd2c287d76bdd2e161b98ac5aa1bac",
+      "file": "NT/Analysis/CrackSupport/CircularCutInsertion.lean",
+      "note_lines": [
+        22
+      ]
+    },
+    "Witness/CollarBulkComparison.lean": {
+      "archive_sha256": "b9ded3e4cbcac2c43d893c5df8ec8329ff825ccbbc24f830b17a19fd611c2f9f",
+      "file": "NT/Analysis/CrackSupport/CollarBulkComparison.lean"
+    },
+    "Witness/CollarReplacementData.lean": {
+      "archive_sha256": "35ac72b207e86e4701b4986ff004414730c80d41fd2fdf12889e8ee710d6f736",
+      "file": "NT/Analysis/CrackSupport/CollarReplacementData.lean",
+      "note_lines": [
+        24
+      ]
+    },
+    "Witness/CollarSliceAccount.lean": {
+      "archive_sha256": "8c5c6666df825782adeaecdef6e68da7ceb85c384164ae4ea4e4e44cc170bdc9",
+      "file": "NT/Analysis/CrackSupport/CollarSliceAccount.lean",
+      "note_lines": [
+        24
+      ]
+    },
+    "Witness/CrackCoarea.lean": {
+      "archive_sha256": "3a93e8d7136402bb08dd4c64e603e1ee5278a8f0c88b5f7428fca1e8c66e4184",
+      "file": "NT/Analysis/CrackSupport/CrackCoarea.lean",
+      "note_lines": [
+        9
+      ]
+    },
+    "Witness/CrackFiniteSlices.lean": {
+      "archive_sha256": "4a50371eda08fd9bee64544d0100b265d7c2e4af7d1a9a8b2568e8fd55e78494",
+      "file": "NT/Analysis/CrackSupport/CrackFiniteSlices.lean",
+      "note_lines": [
+        9
+      ]
+    },
+    "Witness/CrackLength.lean": {
+      "archive_sha256": "8bca0ec3848c121b8384e4ff97e7bca82c4f2d7129a727892e1a56c7c0e2373d",
+      "file": "NT/Analysis/CrackSupport/CrackLength.lean",
+      "note_lines": [
+        10
+      ]
+    },
+    "Witness/CrackMerge.lean": {
+      "archive_sha256": "7cb7190954b43ea3a3f8c4e3fa2d0ba2f8bac6ff288b2f93281481446aaf83e8",
+      "file": "NT/Analysis/CrackSupport/CrackMerge.lean"
+    },
+    "Witness/CrackProjectionBound.lean": {
+      "archive_sha256": "4e7d3c875f198b4c76a46516dfc5f9c12d5884579f3294495c566926f6aee363",
+      "file": "NT/Analysis/CrackSupport/CrackProjectionBound.lean",
+      "note_lines": [
+        10
+      ]
+    },
+    "Witness/CutGainBounds.lean": {
+      "archive_sha256": "5f6577691294476227050a69f02aa07b09fee86bc917339c23d30f681816cd14",
+      "file": "NT/Analysis/CrackSupport/CutGainBounds.lean",
+      "note_lines": [
+        19
+      ]
+    },
+    "Witness/CutListCompact.lean": {
+      "archive_sha256": "d07968c44ef18c1863f48e0a94af9c73802edeba396a298cda7b3d3492603839",
+      "file": "NT/Analysis/CrackSupport/CutListCompact.lean",
+      "note_lines": [
+        14
+      ]
+    },
+    "Witness/CutListDistinct.lean": {
+      "archive_sha256": "7084c7cdb5065cd683e6d5bcb81e30d9e9feeab08e0285b2cc03916a100f17c7",
+      "file": "NT/Analysis/CrackSupport/CutListDistinct.lean",
+      "note_lines": [
+        15
+      ]
+    },
+    "Witness/CutListSeam.lean": {
+      "archive_sha256": "3b0980b6d19c793a591836cd3cc5d01b1c07d2d15003f08da45c121d945f1ccb",
+      "file": "NT/Analysis/CrackSupport/CutListSeam.lean",
+      "note_lines": [
+        15
+      ]
+    },
+    "Witness/CutLocalizationCalculus.lean": {
+      "archive_sha256": "d7f034c3b5b714fbf26cce33c59683f971712d6d088ab5ea4f18c64bafb20928",
+      "file": "NT/Analysis/CrackSupport/CutLocalizationCalculus.lean",
+      "note_lines": [
+        22
+      ]
+    },
+    "Witness/Datum.lean": {
+      "archive_sha256": "e36dce4a348e18f58d8b587b21112e243f85024f270e6a59cfa4f3463ba3bca2",
+      "file": "NT/Analysis/CrackSupport/Datum.lean",
+      "note_lines": [
+        6
+      ]
+    },
+    "Witness/ExteriorArcEdges.lean": {
+      "archive_sha256": "5fc0c996e42eaec6aad0a2edc27375a86ae68907fd7cbbc705a5e40113dd82ba",
+      "file": "NT/Analysis/CrackSupport/ExteriorArcEdges.lean"
+    },
+    "Witness/ExteriorCracks.lean": {
+      "archive_sha256": "e7410bb1131d213e4f90a8b0bc9d8d9ad5c8d868f288cafd3dabe7aa3f743f1b",
+      "file": "NT/Analysis/CrackSupport/ExteriorCracks.lean",
+      "note_lines": [
+        25
+      ]
+    },
+    "Witness/ExtrusionBound.lean": {
+      "archive_sha256": "7bdd43225b8da8010aa00234c546cf5629a5b19352f5fa3e9db084ed804a16a7",
+      "file": "NT/Analysis/CrackSupport/ExtrusionBound.lean",
+      "note_lines": [
+        22
+      ]
+    },
+    "Witness/FiniteCutVariation.lean": {
+      "archive_sha256": "9ae3693f7e40faea3c5d30d0985164fe43c8c226fcec101b38fe3381f3215337",
+      "file": "NT/Analysis/CrackSupport/FiniteCutVariation.lean",
+      "note_lines": [
+        11
+      ]
+    },
+    "Witness/InsertCut.lean": {
+      "archive_sha256": "8587fbce78150bd55d3f49d1499efdb9ccb0b2b612379cfd977911d2988a4a83",
+      "file": "NT/Analysis/CrackSupport/InsertCut.lean",
+      "note_lines": [
+        7
+      ]
+    },
+    "Witness/JumpBridge.lean": {
+      "archive_sha256": "da09fde7a6042a55bdca7d3c3a661a1f04ac31348a4e44f92af13a4f63b02460",
+      "file": "NT/Analysis/CrackSupport/JumpBridge.lean",
+      "note_lines": [
+        8,
+        20
+      ]
+    },
+    "Witness/NearCutProfile.lean": {
+      "archive_sha256": "600ce696835cf989cb7f257560ccd54398caecda962c8b421ce532a191243782",
+      "file": "NT/Analysis/CrackSupport/NearCutProfile.lean",
+      "note_lines": [
+        19
+      ]
+    },
+    "Witness/NearOptimalCut.lean": {
+      "archive_sha256": "7da48d8a8be70e13c118c0294399396f4fac22963901d399a7054b4af6c9f961",
+      "file": "NT/Analysis/CrackSupport/NearOptimalCut.lean",
+      "note_lines": [
+        19
+      ]
+    },
+    "Witness/Neumann.lean": {
+      "archive_sha256": "61a3ba29b304edf8a4e4e9419e7b595af28d8a961f80b07bfd5188ecc598aed2",
+      "file": "NT/Analysis/CrackSupport/Neumann.lean",
+      "note_lines": [
+        7
+      ]
+    },
+    "Witness/Notch.lean": {
+      "archive_sha256": "870497b629588c88558288bb54ebda6f27fb1d7fb0ce388451b8d63500b14788",
+      "file": "NT/Analysis/CrackSupport/Notch.lean",
+      "note_lines": [
+        8
+      ]
+    },
+    "Witness/OptimalCutLocalization.lean": {
+      "archive_sha256": "8ce4f3dacaf87d5dd5cd9a0dd6a518eeee947fab027c91e5d832777815945faa",
+      "file": "NT/Analysis/CrackSupport/OptimalCutLocalization.lean",
+      "note_lines": [
+        22
+      ]
+    },
+    "Witness/PairedCollarEnergy.lean": {
+      "archive_sha256": "792a3868deb4ca0c08f61fc393c1f3cd0ec0e13b616583f46d596e7cd89413d4",
+      "file": "NT/Analysis/CrackSupport/PairedCollarEnergy.lean"
+    },
+    "Witness/PhysicalStatement.lean": {
+      "archive_sha256": "0ba0340a5c10b87d22d63ed947e7afed91b80f6e624fcedf9b4fba8ef725b668",
+      "file": "NT/Analysis/CrackSupport/PhysicalStatement.lean",
+      "note_lines": [
+        5
+      ]
+    },
+    "Witness/PlanarCollar.lean": {
+      "archive_sha256": "0f647b610a37d53ee8be420d7e1235124f24c99bf960977c9f753d98fe7a038a",
+      "file": "NT/Analysis/CrackSupport/PlanarCollar.lean",
+      "note_lines": [
+        24
+      ]
+    },
+    "Witness/PlanarCoordinates.lean": {
+      "archive_sha256": "45f9588b5d06201c98102e6d9b5b5906be8cbeafb54f57d0f57d4642cf32aea9",
+      "file": "NT/Analysis/CrackSupport/PlanarCoordinates.lean",
+      "note_lines": [
+        11
+      ]
+    },
+    "Witness/PlanarNotchGap.lean": {
+      "archive_sha256": "763d3a000e6501efb347e9ffdc7ad4ba760fc1aefdcce0e93b951e2b51438af4",
+      "file": "NT/Analysis/CrackSupport/PlanarNotchGap.lean",
+      "note_lines": [
+        20
+      ]
+    },
+    "Witness/RefitCostContinuity.lean": {
+      "archive_sha256": "f19c366a3afbac99f9d2c982a6d9d772b2944ccafb4b9a0d98fd50dde49c50da",
+      "file": "NT/Analysis/CrackSupport/RefitCostContinuity.lean",
+      "note_lines": [
+        14
+      ]
+    },
+    "Witness/RefitInsertion.lean": {
+      "archive_sha256": "bdaf9fd4a2f5cc4565878362c1290a4dfddb0108e9d64d0ec4a3b85fded2fb2c",
+      "file": "NT/Analysis/CrackSupport/RefitInsertion.lean",
+      "note_lines": [
+        18
+      ]
+    },
+    "Witness/RefitODE.lean": {
+      "archive_sha256": "5a063da8cec6cbd509122cb7287e72ec64a90f62e4b0a17c5299aa99b3f73df5",
+      "file": "NT/Analysis/CrackSupport/RefitODE.lean",
+      "note_lines": [
+        13
+      ]
+    },
+    "Witness/RefitSlopeMaximum.lean": {
+      "archive_sha256": "f9e60700ec08ff45f41527bcb8ee7afd423aab46ebcdb937eb8e4a1c2e9a99c1",
+      "file": "NT/Analysis/CrackSupport/RefitSlopeMaximum.lean",
+      "note_lines": [
+        14
+      ]
+    },
+    "Witness/RefitWeak.lean": {
+      "archive_sha256": "675efedbf0c468b1ca4e797928c0f444782194e44d419326b8419fd208477d29",
+      "file": "NT/Analysis/CrackSupport/RefitWeak.lean",
+      "note_lines": [
+        13
+      ]
+    },
+    "Witness/ScalarCoarea.lean": {
+      "archive_sha256": "7faa5c410e7f45dc050620fd9bcfab545fa3a897a28ca86e8a896326c0b06eb0",
+      "file": "NT/Analysis/CrackSupport/ScalarCoarea.lean",
+      "note_lines": [
+        9
+      ]
+    },
+    "Witness/Scales.lean": {
+      "archive_sha256": "f5b4da78a79ffbe58d11085e4504a35597dd658c9e84fad2d3b78bee867952d7",
+      "file": "NT/Analysis/CrackSupport/Scales.lean",
+      "note_lines": [
+        8
+      ]
+    },
+    "Witness/ScreenedCutoffAlgebra.lean": {
+      "archive_sha256": "314a2822192f4ac3f5f8108f178946a4420977c52fb4ab26adfdc9ba84681168",
+      "file": "NT/Analysis/CrackSupport/ScreenedCutoffAlgebra.lean",
+      "note_lines": [
+        23
+      ]
+    },
+    "Witness/ScreenedCutoffProfile.lean": {
+      "archive_sha256": "adba8ce7c7fd24fc883244caedcfe8b62b9a0b9fbac84be0f5b2efd3ba0e0240",
+      "file": "NT/Analysis/CrackSupport/ScreenedCutoffProfile.lean",
+      "note_lines": [
+        23
+      ]
+    },
+    "Witness/SelectedSliceRefit.lean": {
+      "archive_sha256": "3638969ceacb14ef6936e4b12aaaea48983019c8da1d324b5beaf4da2db36fbb",
+      "file": "NT/Analysis/CrackSupport/SelectedSliceRefit.lean",
+      "note_lines": [
+        17
+      ]
+    },
+    "Witness/SliceRefitComparison.lean": {
+      "archive_sha256": "3a8cb2b45d93e2553f6a77608d8386c5afe7704dc6a1079a86140c5f86f54979",
+      "file": "NT/Analysis/CrackSupport/SliceRefitComparison.lean",
+      "note_lines": [
+        15
+      ]
+    },
+    "Witness/SliceRefitProfile.lean": {
+      "archive_sha256": "30d9da7814d2b354ac46d8b20023433979682c48a731555914072e9d147be36c",
+      "file": "NT/Analysis/CrackSupport/SliceRefitProfile.lean",
+      "note_lines": [
+        17
+      ]
+    },
+    "Witness/SmoothDatum.lean": {
+      "archive_sha256": "6d3ffdb7b67d803742bca18aa639320bb82a56598350e03442cec49f371810d8",
+      "file": "NT/Analysis/CrackSupport/SmoothDatum.lean",
+      "note_lines": [
+        6
+      ]
+    },
+    "Witness/SpliceConstruction.lean": {
+      "archive_sha256": "5a9656f90e649457fa5fa095fdb504c027e98f72960bcd2818133dfc65dfcb30",
+      "file": "NT/Analysis/CrackSupport/SpliceConstruction.lean",
+      "note_lines": [
+        5,
+        25
+      ]
+    },
+    "Witness/SpliceEnergy.lean": {
+      "archive_sha256": "0965bf5c58600d56a35b7f6b564dc0d6b88697e2409fb8b761a5418fc787b33e",
+      "file": "NT/Analysis/CrackSupport/SpliceEnergy.lean",
+      "note_lines": [
+        25
+      ]
+    },
+    "Witness/StripDatumStability.lean": {
+      "archive_sha256": "e26ed7508e491a02fefdbe56440f5a744a631ee763fc53171ba52a4e13214d01",
+      "file": "NT/Analysis/CrackSupport/StripDatumStability.lean",
+      "note_lines": [
+        21
+      ]
+    },
+    "Witness/StripEnergy.lean": {
+      "archive_sha256": "aa97adffb0ffb74e3fc180be50dee3e77cfa1d9f36f172c6b55146758db8129c",
+      "file": "NT/Analysis/CrackSupport/StripEnergy.lean",
+      "note_lines": [
+        12
+      ]
+    },
+    "Witness/StripTransport.lean": {
+      "archive_sha256": "0afed77ab0e872f921552130a74a6d598923db0782d265bcc03a7f6fa45cdfec",
+      "file": "NT/Analysis/CrackSupport/StripTransport.lean",
+      "note_lines": [
+        11
+      ]
+    },
+    "Witness/StripTransportEstimate.lean": {
+      "archive_sha256": "08ec6f01f4520908b83732a809867430df210e07bf5e133a629f96183e5fe258",
+      "file": "NT/Analysis/CrackSupport/StripTransportEstimate.lean",
+      "note_lines": [
+        12
+      ]
+    },
+    "Witness/TwistDatumLift.lean": {
+      "archive_sha256": "203217aa4ba869e25349394e7181122ca724b4460255eca25ed1f7c0fb7e361d",
+      "file": "NT/Analysis/CrackSupport/TwistDatumLift.lean",
+      "note_lines": [
+        14
+      ]
+    },
+    "Witness/UncutRotation.lean": {
+      "archive_sha256": "3fd6ffbc461529bf83ad423062f8b2dd0f4f3c5df2bf8e349526b35b536ea036",
+      "file": "NT/Analysis/CrackSupport/UncutRotation.lean",
+      "note_lines": [
+        18
+      ]
+    },
+    "Witness/VerticalExtrusion.lean": {
+      "archive_sha256": "5b3e41bb0729b80b6fafcf074f392ca380aa92b55406ec556f4ecdcd0a95210d",
+      "file": "NT/Analysis/CrackSupport/VerticalExtrusion.lean",
+      "note_lines": [
+        22
+      ]
+    },
+    "Witness/VerticalExtrusionEnergy.lean": {
+      "archive_sha256": "3e5dfae3fd7e76fa8db9b4e4901fcaa4b6269f1376eab63515f169f8e8042b20",
+      "file": "NT/Analysis/CrackSupport/VerticalExtrusionEnergy.lean",
+      "note_lines": [
+        22
+      ]
+    },
+    "Witness/WeakNotchWindow.lean": {
+      "archive_sha256": "42a1b9092d6ecf0268bfeebbb5affe49bfcb4b8ecca32b78595217256e8ce471",
+      "file": "NT/Analysis/CrackSupport/WeakNotchWindow.lean",
+      "note_lines": [
+        20
+      ]
+    },
+    "Witness.lean": {
+      "archive_sha256": "edd9e90d85ae043cadcb6401f3b4d42350b8bc68386a6e303fbc73fca8d9c3e2",
+      "file": "NT/Analysis/CrackSupport.lean"
+    }
+  }
+}

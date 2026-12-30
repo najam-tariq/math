@@ -1,0 +1,72 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\newtheorem{proposition}{Proposition}
+\hypersetup{unicode=true,
+  pdftitle={Erasing two computational basis states does not certify quantum erasure},
+  pdfauthor={Najam Tariq},
+  pdfsubject={Equal outputs on two basis states do not certify erasure.},
+  pdfkeywords={Quantum information, mathematics, Lean 4}}
+\title{Erasing two computational basis states does not certify quantum erasure}
+\author{Najam Tariq}
+\date{December 9, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Can a quantum channel erase a classical bit encoded in the computational basis
+while transmitting another bit perfectly? Averaging the identity and a bit flip
+sends both computational basis projections to the same state but fixes two
+orthogonal phase projections. This two-dimensional example isolates the
+limitation of a two-label erasure test in arguments about quantum scrambling.
+\end{abstract}
+
+\paragraph{Question.}
+Can identical outputs on the computational basis certify erasure of every qubit state?
+
+\begin{proposition}
+There is a completely positive trace-preserving linear map on
+$2\times2$ complex matrices that sends the two coordinate projections
+to $I/2$ and fixes two orthogonal rank-one projections.
+\end{proposition}
+
+\begin{proof}
+Let $e_0,e_1$ be the standard basis of $\mathbb C^2$. Put
+\[
+X=\begin{pmatrix}0&1\\1&0\end{pmatrix},\qquad
+\Phi(M)=\frac12(M+XMX).
+\]
+The two Kraus operators $K_0=I/\sqrt2$ and $K_1=X/\sqrt2$ satisfy
+$\sum_iK_i^*K_i=I$, since $X^*=X$ and $X^2=I$. They implement $\Phi$
+as $\sum_i K_i M K_i^*$, so the map has the asserted channel properties.
+
+Conjugation by $X$ interchanges $P_0=e_0e_0^*$ and $P_1=e_1e_1^*$.
+Their images under $\Phi$ therefore coincide with $(P_0+P_1)/2=I/2$.
+On the other hand, $v_\pm=(e_0\pm e_1)/\sqrt2$ are orthogonal unit
+eigenvectors of $X$. Thus
+\[
+ \Phi(v_\pm v_\pm^*)=v_\pm v_\pm^*.
+\]
+The two fixed states are distinct: their off-diagonal entries are
+$1/2$ and $-1/2$.
+\end{proof}
+
+\paragraph{Scope.}
+Testing the computational basis alone cannot establish independence of
+the output from an arbitrary qubit input. This observation concerns the
+test, rather than a bound on the time needed for scrambling.
+
+\paragraph{Source.} \href{https://doi.org/10.1088/1126-6708/2008/10/065}{Sekino and Susskind (2008), local perturbations}.
+\href{../../reasoning_traces/basis-labels.pdf}{One-page proof summary.}
+
+\end{document}

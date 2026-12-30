@@ -1,0 +1,87 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\usepackage{longtable,booktabs,array,calc}
+\usepackage{graphicx,fvextra}
+\usepackage{xurl}
+\newsavebox{\ArchiveBox}
+\newcommand{\ArchiveFit}[1]{%
+  \sbox{\ArchiveBox}{$\displaystyle #1$}%
+  \ifdim\wd\ArchiveBox>\linewidth
+    \resizebox{0.98\linewidth}{!}{\usebox{\ArchiveBox}}%
+  \else\usebox{\ArchiveBox}\fi}
+\providecommand{\passthrough}[1]{#1}
+\makeatletter
+\providecommand*\pandocbounded[1]{#1}
+\makeatother
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\hypersetup{unicode=true,
+  pdftitle={A restricted sumset of size 23 contradicting Ouyang’s Conjecture 1.10},
+  pdfauthor={Najam Tariq},
+  pdfsubject={The restricted sumset has 23 elements instead of at least 24.},
+  pdfkeywords={Additive combinatorics, mathematics, Lean 4}}
+\title{A restricted sumset of size 23 contradicting Ouyang’s Conjecture 1.10}
+\author{Najam Tariq}
+\date{December 3, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We give two sets of sixteen integers and a forbidden relation with at most three
+excluded inputs in every column. The allowed sums form an explicit set of size
+23, one below the proposed minimum. The example removes two consecutive elements
+of an interval and replaces them with two outliers. A residue-class count
+verifies the one-sided degree constraint, including the boundary columns.
+\end{abstract}
+
+\paragraph{Question.}
+How small can a restricted integer sumset be if at most three pairs are forbidden at any fixed second summand?
+
+\section{The forbidden relation}
+All intervals below are integer intervals. Define
+\[
+ \begin{aligned}
+ A&=([0,15]\smallsetminus\{7,8\})\cup\{-2,17\},\\
+ B&=[0,15],\\
+ C&=[2,28]\smallsetminus\{7,8,22,23\}.
+ \end{aligned}
+\]
+Both summands have size sixteen. Forbid precisely the pairs $(a,b)$
+with $a+b\notin C$. The degree condition is imposed for fixed $b$.
+
+\paragraph{End columns.}
+For $b=0,1,2,3$, the outlier $-2$ gives a sum below two. Among the
+remaining inputs exactly $\max(2-b,0)$ give a sum below two, and
+$\min(b,2)$ give one of the two holes $7,8$. The upper holes and
+upper endpoint cause no loss. The total is three. The reflection
+$(a,b)\mapsto(15-a,15-b)$ maps $A\times B$ to itself and replaces the
+sum by its reflection about fifteen. This checks $12\leq b\leq15$.
+
+\paragraph{Middle columns.}
+For $4\leq b\leq11$ all sums lie in $[2,28]$. The forbidden values
+belong to two consecutive residue classes modulo fifteen.
+In $A$ only the classes $13,0,2$ occur twice, and no two of them
+are consecutive cyclically. Thus the two forbidden classes remove
+at most three values of $a$.
+
+\paragraph{Counting the sums.}
+By construction no allowed sum lies outside $C$. Conversely, $0,15\in A$
+and the translates $0+B$ and $15+B$ together cover $[0,30]$.
+Every element of $C$ is therefore attained by an allowed pair. The
+restricted sumset has size $27-4=23$, whereas the conjecture under
+the one-sided degree cap three requires at least 24.
+
+\paragraph{Source.} \href{https://arxiv.org/html/2503.09121v3}{Ouyang (2025), Conjecture 1.10}.
+\href{../../reasoning_traces/restricted-sumset.pdf}{One-page proof summary.}
+
+\end{document}

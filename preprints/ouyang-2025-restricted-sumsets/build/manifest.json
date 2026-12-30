@@ -1,0 +1,70 @@
+{
+  "number": "058",
+  "title": "A restricted sumset of size 23 contradicting Ouyang’s Conjecture 1.10",
+  "source": "source/main.tex",
+  "pdf": "../paper.pdf",
+  "source_sha256": "cb59077741180f63db13f57fc8a6c76124bae911a5b00b1c6cf53554b67e270f",
+  "pdf_sha256": "fe196c96cc33708e0a90a966dbd66b8c93c8d92afcc66efb83f270c3342e0568",
+  "compiler": "Tectonic 0.17.0",
+  "source_reference": "https://arxiv.org/html/2503.09121v3",
+  "locator": "Conjecture 1.10 (2025)",
+  "evidence": [
+    {
+      "file": "REVIEW.md",
+      "sha256": "ed9530d2b51a116586e8f3a70938a9ec310e79217df34cea244136830776d94e"
+    },
+    {
+      "file": "independent-witness-referee.json",
+      "sha256": "f7129b51db088e0a1496d8ec793eae37fdcdc3f7a993a7a08ca906c78b3a1d94"
+    },
+    {
+      "file": "ouyang-addition-table.png",
+      "sha256": "461aaa3c1de5d7890ae488298c108578154f4aab79f9cd86462db86af03775a2"
+    },
+    {
+      "file": "record-f042.json",
+      "sha256": "1d856412cba35d52e51454e52a4598db370a91b6306b5af2d816116d6435e620",
+      "description": "Restricted-sumset witness",
+      "archive_digest": "729e8eb8e48f0918d0e9f6efe6571d574d112a27ca3aecd6a9b7a783b9b79a5b"
+    }
+  ],
+  "pages": 1,
+  "archive_source_sha256": "22e46a7bf14a69bb95e9f4450ffee1021d959efaee76e22365953e6a880d827d",
+  "archive_pdf_sha256": "091c3ea256f28dea276b584e2326b359a2d39ff8dcc6dbd3bb9c0fb50cd59f07",
+  "proof_summary": {
+    "source": "../../../reasoning_traces/restricted-sumset.tex",
+    "source_sha256": "ba0a960c400c2f91428e84c1525ff08d8d20d6b196e5710ae257fc252147af36",
+    "pdf": "../../../reasoning_traces/restricted-sumset.pdf",
+    "pdf_sha256": "183e3994fd7ac264a978e78c68f36e7981909feeac642423decdea0a12d3cc12",
+    "research_record": "../evidence/REVIEW.md",
+    "declaration": "Ouyang.ouyang_conjecture_1_10_false"
+  },
+  "proof_sources": {
+    "file": "proof-sources.json",
+    "sha256": "62992e6caed976f9a134e41096a4579ed3904198ce05df2da671cc9cee13a91f",
+    "count": 2
+  },
+  "authors": [
+    "Najam Tariq"
+  ],
+  "subject": "Additive combinatorics",
+  "abstract": "We give two sets of sixteen integers and a forbidden relation with at most three excluded inputs in every column. The allowed sums form an explicit set of size 23, one below the proposed minimum. The example removes two consecutive elements of an interval and replaces them with two outliers. A residue-class count verifies the one-sided degree constraint, including the boundary columns.",
+  "question": "How small can a restricted integer sumset be if at most three pairs are forbidden at any fixed second summand?",
+  "outcome": "The restricted sumset has 23 elements instead of at least 24.",
+  "result_type": "Counterexample",
+  "source_name": "Ouyang (2025), Conjecture 1.10",
+  "citations": {
+    "citation.bib": "ad7342fd52dfa6f38e7b71585c99f57847aaab5444c201cf51f927cf5cb2ecbf",
+    "citation.ris": "1d89bbd5ce25485582672aeed7e2decc78b8c41d00353c3ab02890fe63ffbc5f"
+  },
+  "proof_date": "2026-12-03",
+  "date_record": {
+    "date": "2026-12-03",
+    "basis": "dated mathematical record",
+    "source": "../evidence/REVIEW.md",
+    "note": "The original pair of sets of size sixteen.",
+    "record_timestamp": "2026-12-03T16:49:03Z",
+    "scope": "Historical record of the argument, not a publication date or an independent timestamp certification."
+  },
+  "coverage": "full-result"
+}

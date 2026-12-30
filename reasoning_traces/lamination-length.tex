@@ -1,0 +1,53 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\hypersetup{unicode=true,
+  pdftitle={Proof summary: Lamination length beyond the quasifuchsian domain},
+  pdfsubject={One loop's length continues beyond the quasifuchsian domain.},
+  pdfkeywords={Geometry and topology, mathematics, Lean 4}}
+\title{Continuing the length of one generator}
+\author{}
+\date{Proof summary for manuscript 016}
+\begin{document}
+\maketitle
+
+For the generator $a$ of a punctured torus let $w$ be the squared
+trace of a determinant-one lift. This is independent of the choice
+of sign. On the open set $\operatorname{Re}w>4$ the function
+\[
+ 2\log\left(\frac{\sqrt w+\sqrt{w-4}}{2}\right)
+\]
+is single-valued and holomorphic, using branches with positive real
+part. On the real hyperbolic locus it gives the translation length
+of $a$.
+
+\paragraph{Varying the other generator.}
+Diagonalize the image $A$ of $a$ and replace the second generator
+$B$ by $B\operatorname{diag}(t,t^{-1})$. The diagonal multiplier
+commutes with $A$. Consequently the peripheral commutator and its
+framing stay fixed, as does $w$. Nonzero off-diagonal entries preserve
+irreducibility.
+
+Choose $t$ so that the second generator has trace zero and hence
+projective order two. This endpoint is nonfaithful, outside the
+quasifuchsian domain, although the same holomorphic formula holds on
+a neighborhood of the path.
+
+\paragraph{Formal scope.}
+The Lean proof is conditional. It assumes the marked Fricke criterion and
+the displacement formula for geodesic length.
+
+\medskip
+\noindent\emph{Source.} \href{../preprints/fock-goncharov-2006-length-continuation-12-1/paper.pdf}{Lamination length beyond the quasifuchsian domain}.
+\end{document}

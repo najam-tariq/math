@@ -1,0 +1,26 @@
+{
+  "number": "058",
+  "declaration": "Ouyang.ouyang_conjecture_1_10_false",
+  "toolchain": "leanprover/lean4:v4.29.1",
+  "archive_build_sha256": "741c58cf1c6ef4ec239a1c6ed21ccab60b7851026400f70561449c3df55b96df",
+  "archive_statement_note_sha256": "2d82c21a8b646621cde90e795ef00fe66955affbf790bffc68888075cfa1a9a1",
+  "archive_exit_code": 0,
+  "archive_markers": {
+    "sorry": 0,
+    "admit": 0,
+    "Admitted": 0,
+    "axiom_declarations": 0
+  },
+  "source_root": "../../../lean",
+  "current_receipt": "build-receipt.json",
+  "sources": {
+    "Witness/Statement.lean": {
+      "archive_sha256": "a6fe768ea87dccfeb8eb5e5056da1eb9eea944f3cc39b73931cc523c0ff28568",
+      "file": "NT/AdditiveCombinatorics/RestrictedSumsets/Statement.lean"
+    },
+    "Witness.lean": {
+      "archive_sha256": "161385668ff9ef0e220455ed50dd3aac5f6cbd6e929d57102e1945427f613d40",
+      "file": "NT/AdditiveCombinatorics/RestrictedSumsets.lean"
+    }
+  }
+}

@@ -1,0 +1,157 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\usepackage{longtable,booktabs,array,calc}
+\usepackage{graphicx,fvextra}
+\usepackage{xurl}
+\newsavebox{\ArchiveBox}
+\newcommand{\ArchiveFit}[1]{%
+  \sbox{\ArchiveBox}{$\displaystyle #1$}%
+  \ifdim\wd\ArchiveBox>\linewidth
+    \resizebox{0.98\linewidth}{!}{\usebox{\ArchiveBox}}%
+  \else\usebox{\ArchiveBox}\fi}
+\providecommand{\passthrough}[1]{#1}
+\makeatletter
+\providecommand*\pandocbounded[1]{#1}
+\makeatother
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\hypersetup{unicode=true,
+  pdftitle={Vanishing rank-two entropy at fixed volume in Gromov’s conjecture},
+  pdfauthor={Najam Tariq},
+  pdfsubject={Rank-two entropy can tend to zero at fixed volume.},
+  pdfkeywords={Geometry, mathematics, Lean 4}}
+\title{Vanishing rank-two entropy at fixed volume in Gromov’s conjecture}
+\author{Najam Tariq}
+\date{December 4, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Gromov proposed a positive lower bound for volume-normalized higher-rank
+entropy. We rescale the two factors of a fixed product of a hyperbolic surface
+and a closed hyperbolic three-manifold in opposite directions. The volume stays
+constant, but the cost of each product of closed geodesics increases. Counting
+their geometric images gives rank-two entropy tending to zero along degree-one
+maps to a fixed target.
+\end{abstract}
+
+\paragraph{Question.}
+Does fixed ambient volume force a positive lower bound on rank-two entropy for degree-one maps to a fixed target?
+
+\section{The rank-two statement}
+
+In \href{https://www.ihes.fr/~gromov/wp-content/uploads/2018/08/fillingRiemannianManifolds.pdf#page=97}{\emph{Filling Riemannian manifolds},
+pp.~97--98}, Gromov counts geometrically distinct projections of
+minimal representatives of the rank-\(k\) homology classes in the
+pullback covers of a positive-degree map \(V\to V_0\). He conjectures
+a positive lower bound
+\(\operatorname{ent}_k(V)\ge c_n(\operatorname{Vol}V)^{-k/n}\)
+when the universal cover of the compact nonpositively curved target
+has no isometric Euclidean factor. The entropy is the lower limit
+of \(t^{-1}\log N_V(t)\) as \(t\to\infty\), with volume at most \(t\).
+
+Take a closed hyperbolic genus-two surface \(S\) and a closed oriented
+hyperbolic three-manifold \(M\) (for instance the \href{https://academic.oup.com/imrn/article/2022/9/6540/6027896}{Seifert--Weber space}).
+Keep \(V_0=S\times M\) at its product metric. On the same product let
+\[
+  g_j=j^6g_S\oplus j^{-4}g_M,\qquad j=1,2,\ldots .
+\]
+The map to \(V_0\) is the identity, of degree one. The target universal
+cover is \(\mathbb H^2\times\mathbb H^3\). A parallel vector from any
+Euclidean factor would have a nonzero component in one factor, making
+a nonzero curvature numerator with a perpendicular vector in that
+factor. There is no such parallel vector. The length scales are
+\(j^3,j^{-2}\), so the ambient volume scale is
+\((j^3)^2(j^{-2})^3=1\). Write \(V_*\) for the common ambient volume.
+
+\section{The covers and all their projected images}
+
+The centralizer of a nontrivial deck transformation in either
+factor acts on its oriented axis by translations. The map to
+\(\mathbb R\) is injective by freeness and its image is discrete by
+proper discontinuity. Consequently the centralizer is infinite
+cyclic. A rank-two abelian subgroup in the product must project
+nontrivially to both factors: otherwise it embeds in a cyclic
+subgroup in the other factor. Each projection is contained in a
+cyclic axial centralizer, so the original subgroup lies in a product
+of two primitive cyclic groups. It has finite index in this
+\(\mathbb Z^2\) product because it has full rank. For a maximal abelian
+subgroup the containment is equality.
+
+For a product of axes the cover retracts by perpendicular projection
+onto its flat core torus. In a finite-index subcover the same statement
+holds with the corresponding flat covering torus. The retraction is
+one-Lipschitz. The pullback of the core area form calibrates its
+fundamental cycle, providing a minimal representative of the nonzero
+torus class.
+
+For uniqueness of the projected image, on either factor use
+\(\cosh r\), where \(r\) is the unscaled distance to its axis. The
+axial polar metric is
+\(dr^2+\cosh^2(r)\,dz^2+\sinh^2(r)\,d\Omega^2\).
+The Hessian eigenvalues of \(\cosh r\) are \(\cosh r\) radially
+and in angular directions and \(\sinh^2 r/\cosh r\) axially.
+On the axis the axial value is zero; constant rescaling gives
+positive multipliers in an orthonormal frame. These functions descend
+in the covers, including screw translations. The trace of the sum
+on any tangent two-plane is nonnegative, and positive when off the
+product of axes, since then at most one direction is in its kernel.
+Stationarity tested on the gradient, with a cutoff near compact
+support, gives zero integral of that trace. Thus the minimal
+representative is supported on the core. A nonzero torus class
+cannot omit a point of the core, since a punctured torus has zero
+top homology. Its geometric projection is the product of the two
+primitive closed geodesics.
+
+The two primitive lengths in the original metrics are \(\ell_1,\ell_2\).
+The geometric projected area is \(j\ell_1\ell_2\). Primitive geodesics
+have no repeated arcs; intersecting local branches have zero
+arclength of overlap. This follows from uniqueness of geodesics
+at a tangent contact and freeness of the deck action on an axis.
+Thus self-intersections do not reduce the product area. A
+finite-index cover can add multiplicity, but cannot produce a
+different projected image or a smaller volume.
+
+\section{Counting and the limit}
+
+Let \(\sigma_i>0\) be the unscaled factor systoles. For a constant
+\(D_i\), a conjugate of each geodesic has an axis point within \(D_i\)
+of a fixed basepoint, by compactness. The triangle inequality
+bounds the displacement of that basepoint by \(\ell_i+2D_i\).
+Uniformly separated orbit points have disjoint small balls of
+fixed positive volume. The hyperbolic ball-volume formula then
+bounds the number of factor conjugacy classes of length at most
+\(L\) by \(C_i e^{B_iL}\).
+
+If the area is at most \(t\), the two lengths are at most
+\(t/(j\sigma_2)\) and \(t/(j\sigma_1)\), respectively. Therefore
+\[
+  N_{V_j}(t)\le C_1C_2\exp\!\left(
+   \frac{t}{j}\left(\frac{B_1}{\sigma_2}+\frac{B_2}{\sigma_1}\right)
+  \right).
+\]
+This bounds the count of geometric images, even when different
+pairs or finite-index covers give the same image. Taking the lower
+limit gives \(\operatorname{ent}_2(V_j)\le C/j\). Since the volume
+is always \(V_*\), every positive proposed constant fails at a
+sufficiently large \(j\), with the target still fixed.
+
+\paragraph{Formal scope.}
+The Lean proof is conditional. It assumes the geometric factor and product
+data for the hyperbolic manifolds. It verifies the finite-index axis classification, concentration on the core,
+packing bounds and the count of geometric images.
+
+\paragraph{Source.} \href{https://doi.org/10.4310/jdg/1214509283}{Mikhail Gromov (1983), Section 7.4}.
+\href{../../reasoning_traces/rank-two-entropy.pdf}{One-page proof summary.}
+
+\end{document}

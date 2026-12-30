@@ -1,0 +1,14 @@
+{
+  "challenge_module": "ComparatorChallenges.PolynomialComposition",
+  "solution_module": "NT.PolynomialTheory.PolynomialComposition",
+  "theorem_names": [
+    "FiskComposition.fisk_conjecture_10_100_one_part_one_false"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

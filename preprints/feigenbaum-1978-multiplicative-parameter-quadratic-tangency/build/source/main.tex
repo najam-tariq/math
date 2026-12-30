@@ -1,0 +1,4484 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\usepackage{longtable,booktabs,array,calc}
+\usepackage{graphicx,fvextra}
+\usepackage{xurl}
+\newsavebox{\ArchiveBox}
+\newcommand{\ArchiveFit}[1]{%
+  \sbox{\ArchiveBox}{$\displaystyle #1$}%
+  \ifdim\wd\ArchiveBox>\linewidth
+    \resizebox{0.98\linewidth}{!}{\usebox{\ArchiveBox}}%
+  \else\usebox{\ArchiveBox}\fi}
+\providecommand{\passthrough}[1]{#1}
+\makeatletter
+\providecommand*\pandocbounded[1]{#1}
+\makeatother
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\hypersetup{unicode=true,
+  pdftitle={Quadratic tangency changes the Feigenbaum parameter-gap ratio},
+  pdfauthor={Najam Tariq},
+  pdfsubject={Quadratic contact gives a limiting parameter-gap ratio below three.},
+  pdfkeywords={Dynamical systems, mathematics, Lean 4}}
+\title{Quadratic tangency changes the Feigenbaum parameter-gap ratio}
+\author{Najam Tariq}
+\date{December 6, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We construct a smooth multiplicative family with a quadratic maximum and a
+stable seed whose successive period doublings have a limiting parameter-gap
+ratio below three. Quadratic contact with the renormalization leaf changes the
+transverse scaling rate to its square root. The proof checks the first new
+superstable returns and the intervening stability losses. It does not challenge
+scaling theorems that explicitly assume transversality.
+\end{abstract}
+
+\paragraph{Question.}
+Does a quadratic maximum force a common asymptotic ratio of parameter gaps in every period-doubling cascade under multiplication of a fixed shape?
+
+\href{https://sites.math.rutgers.edu/~zeilberg/Bio21/MF78.pdf\#page=23}{Printed p.~46} says the ``convergence rate \(\delta\)'' is common to all highly bifurcated attractors; \href{https://sites.math.rutgers.edu/~zeilberg/Bio21/MF78.pdf\#page=26}{printed p.~49, Appendix B} explicitly uses ratios of consecutive superstable parameter gaps. The \href{evidence/20261206-phase-d-frontier-ten-feigenbaum-admission.md}{exact-work citation and publication receipt} is unchanged (OpenAlex W2168711358, 4,099 at the December 6 check). Direct independent parameter contributions: \href{https://fiteoweb.unige.ch/~eckmannj/publications.html}{Eckmann--Wittwer} and \href{https://www.mathunion.org/fileadmin/ICM/Proceedings/ICM1986.2/ICM1986.2.ocr.pdf\#page=400}{Eckmann's primary account, p.~1264} establish the analytic transverse renormalization mechanism; \href{https://arxiv.org/pdf/math/9903201\#page=69}{Lyubich, Universality Theorem, §7.3 and (9.4)} independently proves asymptotic scaling for transverse analytic curves. Both require or use transversality for their parameter conclusions. A change of parameter in a known family would not suffice, since the exact original requires multiplication of one fixed shape. The curve below is itself multiplicative in physical coordinates.
+
+The construction gives a quadratic contact at the hybrid leaf of the Feigenbaum map, of either signed normal curvature, and an exact harmonic superstable cascade whose parameter-gap ratios tend to \(\sqrt\delta\). It realizes Appendix A's shape conditions, with regular slopes on the neighborhood of the critical orbit except at the single quadratic critical point. The Appendix B selection is proved from a fixed period-\(2^{n_0}\) seed; the audit verifies that this is a genuine descendant cascade and that the printed \(r\)-cycle claim explicitly permits such a seed. The globally earliest period-one history is not part of the checked negation. The modern transverse theorem and the earlier spatial candidate are separate.
+
+\section{Making a positive multiplicative direction
+horizontal}\label{making-a-positive-multiplicative-direction-horizontal}
+
+Use the ordinary even analytic fixed point \(F\), \(F(0)=1\),
+\(F(1)=-a\), \(0<a<1\), on the core \(I=[-a,1]\) and its even analytic
+extension to \([-1,1]\). It has one quadratic turning point and \(F'<0\)
+on \((0,1]\). Use the
+\href{evidence/20261206-phase-d-frontier-ten-feigenbaum-gap-return-nonconvergence.md\#a-seed-and-an-exact-identity-for-all-the-gap-maps}{analytic
+fixed-point and real-boundary sources}, including \(F(a)>a\), the
+disjoint coding branches, and the adding-machine orbit on the Cantor set
+\(K\). Equivalently that Cantor set splits into signed shells
+\(S^j U(K)\), \(S(x)=-ax\), whose absolute values lie in disjoint bands
+\([a^j F(a),a^j]\). Hence \(K\cap(-K)=\{0\}\), and the orbit of every
+point is dense in \(K\) in both directions. The outlying point 1 is in
+\(K\).
+
+For an odd analytic vector field \(v(x)\) define its pushforward in the
+image coordinate by \[\ArchiveFit{
+ b_v(y)=F'(\psi(y))v(\psi(y)),\qquad \psi(y)=(F|_{[0,1]})^{-1}(y),\qquad w_v=v-b_v .}\tag{1}\]
+The same expression is obtained with the left preimage by parity. At
+\(y=1\) the apparent inverse square root cancels: \(F'(x)v(x)\) is an
+even analytic function and \(F(x)\) has a nonzero linear derivative as a
+function of \(x^2\) on \([0,1]\). Thus \(b_v,w_v\) are analytic near
+\(I\).
+
+We can start with \(v_0(x)=x^{2j+1}\) for \(j\) large enough that
+\(w_{v_0}>0\) on \(I\). For \(y\ge0\), \(v_0(y)\ge0\) and
+\(b_{v_0}(y)\le0\), with no simultaneous zero. For \(y<0\),
+\(\psi(y)\ge q=\psi(0)>a\), and \(\min_{[q,1]}|F'|>0\). Taking \(j\) so
+that this minimum times \((q/a)^{2j+1}\) exceeds 1 proves strict
+positivity. This is an explicit open set of positive velocities, not a
+presumption that positivity entails transversality.
+
+Write \(\phi_t^b\) for the local flow of a scalar field \(b\). Oddness
+and the pushforward equation show \(F\phi_t^v=\phi_t^{b_v}F\). The
+family \(\phi_t^{w_v}F\) has exactly the same first derivative at zero
+as the conjugate family \(\phi_t^v F\phi_{-t}^v\). Undo the latter
+conjugacy, leaving the hybrid class and critical itinerary unchanged:
+\[\ArchiveFit{
+ G_t=\phi_{-t}^v\,\phi_t^{v-b_v}\,\phi_t^{b_v}\,F
+ =F+\frac{t^2}{2}(v'b_v-b_v'v)\circ F+O(t^3).}\tag{2}\] For a second
+check, composing the three second-order Taylor expansions
+\(x+tb(x)+t^2b'b(x)/2\) cancels the first-order sum \(-v+(v-b_v)+b_v\)
+and leaves the displayed antisymmetric cross term. This derivation does
+not differentiate a finite-root ratio or infer an order of tangency from
+a coordinate change in parameter space.
+
+\section{Forcing genuine quadratic contact, with prescribed
+sign}\label{forcing-genuine-quadratic-contact-with-prescribed-sign}
+
+Let \(\ell(k)\) be the normal linear functional to the stable
+hypersurface at \(F\), evaluated on the perturbation \(k\circ F\). It is
+well defined on sufficiently smooth real fields. For the needed smooth
+tangent use
+\href{https://annals.math.princeton.edu/wp-content/uploads/annals-v164-n3-p01-p.pdf\#page=11}{de
+Faria--de Melo--Pinto, §2.1 and Theorem 2.5}, on even maps normalized to
+have critical value 1. For unnormalized maps pull the stable set back by
+\(G\mapsto G(G(0)\cdot)/G(0)\). On analytic fields this normal has the
+same kernel as the analytic hybrid normal: by Lyubich's hyperbolicity
+the analytic stable leaf lies in the smooth stable leaf, and the latter
+normal restricts nontrivially to analytic directions by density of even
+polynomials in the smooth norm. Both restricted kernels are codimension
+one. The functional \(\ell\) itself is nonzero because even polynomial
+perturbations of the map are analytic functions of \(F(x)\), as in (1),
+and they detect this normal. The exact conjugacies give
+\(\ell(v)=\ell(b_v)\) for every smooth odd \(v\) used below.
+
+In the sense of test functions the support of \(\ell\) is \(K\). First,
+a postcomposition field vanishing on a neighborhood of \(K\) leaves the
+dynamics on all sufficiently deep cycling bands unchanged: choose their
+union in that neighborhood and use that \(F\) maps it to itself.
+Critical values and return endpoints are unchanged, and the monotone
+branches still carry all the earlier band boundaries in the same order.
+The same deep normalized return therefore remains in the same stable
+leaf, proving \(\operatorname{supp}\ell\subseteq K\). Next, at
+\(x\in K\smallsetminus\{0\}\) choose a small support of an odd test field
+about \(x,-x\). The other side misses \(K\), and the pushforward
+induces, using \(F'(x)\ne0\), an invertible map of local test fields
+near \(x\) to those near \(F(x)\). The equality \(\ell(v)=\ell(b_v)\)
+gives membership of \(x\) in the support if and only if \(F(x)\) is in
+the support, for \(x\ne0\). From any support point one can propagate
+backwards under \(F|_K\) indefinitely unless it is on the forward orbit
+of zero; in that case propagate forwards indefinitely instead. For the
+support point zero itself, start backwards at its regular predecessor.
+The relevant half-orbit is dense in the adding machine, so the support
+is all of \(K\).
+
+Choose a positive \(x\in K\) near but different from zero with
+\(y=F(x)\) close to 1 and \(F(y)\) close to \(-a\). Take odd fields
+\(v_1,v_2\) supported in small disjoint neighborhoods of \(\pm x\) and
+\(\pm y\), respectively, so \(b_{v_1}\) is supported near \(y\),
+\(b_{v_2}\) near \(F(y)\), with the latter region disjoint from both
+original supports. Shrink the neighborhoods also so \(v_1\) and
+\(b_{v_1}\) are disjoint. In the \(y\)-neighborhood prescribe
+\(b_{v_1}=\chi\cos(Lz)\), \(v_2=\chi\sin(Lz)\), via the local inverse in
+(1), with \(\chi\) a fixed smooth bump for which \(\ell(\chi^2)\ne0\).
+Such a bump exists: differences of squares of tests span all local
+tests. The fields have suprema bounded uniformly in \(L\), since \(F'\)
+is bounded away from zero on the preimage supports. The self-commutators
+vanish and the mixed commutator is exactly \(L\chi^2\), with no other
+terms on the image interval. Flipping one field reverses it.
+
+Choose a fixed small amplitude for \(v_1,v_2\) so that
+\(v=v_0\pm(v_1+v_2)\), and the version with one field reversed, still
+give \(w_v>0\) everywhere on \(I\). The average of the two values
+\(\ell(v'b_v-b_v'v)\) for the simultaneous plus and minus removes every
+term linear in the perturbations and leaves the value at \(v_0\) plus
+the signed mixed term. The latter has arbitrarily large absolute value
+as \(L\) grows. Select its sign and take \(L\) sufficiently large; at
+least one of the two choices has the desired strictly nonzero sign.
+Approximate that smooth odd field by odd polynomials in a sufficiently
+high finite derivative norm. This preserves both strict conditions. For
+the pushforward continuity at the critical value, factor an odd input as
+\(x\) times a smooth even function, then use a Taylor remainder at zero
+(convergence in \(C^{2r+4}\) suffices for the \(C^r\) pushforward and
+one further derivative); away from 1 it is ordinary composition by a
+smooth diffeomorphism. Thus the selected analytic curve has genuine
+quadratic normal contact with either desired sign. This uses localized
+hand perturbations and inequalities, not a search over parameter maps.
+
+\section{Fit multiplication, preserve the shape conditions, and read the
+local
+roots}\label{fit-multiplication-preserve-the-shape-conditions-and-read-the-local-roots}
+
+For one of the resulting positive fields \(w=w_v\) let \[\ArchiveFit{
+ H_\epsilon(x)=\lambda_*\exp\!\left(\frac1\epsilon\int_1^x\frac{dy}{w(y)}\right),
+ \qquad f(H_\epsilon(x))=\frac{H_\epsilon(F(x))}{\lambda_*}.}\tag{3}\]
+Use \(\epsilon>0\) and \(0<\lambda_*<1\). On a slightly extended
+analytic core, \(\lambda f\) in this coordinate is exactly
+\(\phi_t^w F\) for \(t=\epsilon\log(\lambda/\lambda_*)\). Thus an actual
+multiplication, rather than an anomalous reparameterization of a
+previously chosen family, realizes (2). The critical point remains the
+single nondegenerate maximum, and noncritical slopes in the core remain
+nonzero.
+
+Here are useful global shape checks. Pick a left analytic collar point
+\(x_L<-a\) and an arbitrarily short right collar ending at \(x_R>1\)
+with \(H_\epsilon(x_R)<1\); choose the collars so the core images stay
+inside their range and \(F(x)>x\) on its left half. On
+\([0,H_\epsilon(x_L)]\), extend \(f\) by increasing positive smooth
+interpolation to zero, with slope \(>1/\Lambda_0\) at zero and
+\(f(z)>z/\Lambda_0\) for positive \(z\) in that interval. This is
+possible since the right endpoint lies strictly above the line: run
+along a slightly higher slope from zero, preserving an end margin, then
+use positive derivative ramps in small end collars and adjust the
+positive middle integral to the required endpoint. Do the decreasing
+counterpart from \(H_\epsilon(x_R)\) to 1, ending at zero and matching
+the finite endpoint derivative; the endpoint collars can be as short as
+necessary. Choose \(\Lambda_0<\lambda_*<1\) with \(\Lambda_0/\lambda_*\)
+and \(1/\lambda_*\) sufficiently close to 1 for the already repelling
+right fixed point of \(F\) to persist with strict slope after conjugacy;
+existence and repulsion are open by the implicit function theorem at
+this fixed point. The strict left-line inequality also holds uniformly
+on the extended left core, by compactness and \(F(x)>x\). Thus zero and
+the right fixed point are the only two fixed points for the required
+large-parameter interval, and both repel.
+
+For the full concavity component in Appendix A, set
+\(H_0=H_\epsilon(0)\). It is exponentially small in \(1/\epsilon\)
+uniformly as \(\lambda_*\) tends to 1. In the old coordinate
+\(f'(H_\epsilon(x))=A_\epsilon(x)F'(x)\) where \[\ArchiveFit{
+ A_\epsilon(x)=
+ \frac{H_\epsilon(F(x))}{\lambda_*H_\epsilon(x)}
+ \frac{w(x)}{w(F(x))}.
+}\] On a fixed neighborhood of zero the logarithmic derivative of
+\(A_\epsilon\) is \(O(1/\epsilon)\). At \(x=\pm C H_0\),
+\(H_0 A_\epsilon(x)\to w(0)/w(1)>0\). Choose a fixed large \(C\). Then
+\(|f'|\) exceeds 1 at both these endpoints for small \(\epsilon\);
+throughout the enclosed old interval the derivative of \(A_\epsilon F'\)
+is negative, since \(F''(0)<0\) and
+\((\log A_\epsilon)'F'=O(H_0/\epsilon)=o(1)\). The entire small-slope
+component containing the maximum is therefore strictly concave. These
+checks allow an honest shape on the full original interval without
+requesting concavity away from the required component.
+
+To read local superstable roots, flatten the central analytic hybrid
+leaf into \(z=0\) in an analytic chart \((u,z)\) along and transverse to
+it. By \href{https://arxiv.org/pdf/math/9903201\#page=36}{Lyubich,
+Lemmas 4.16--4.17}, the nearby center leaves are holomorphic graphs
+\(z=k_n(u)\) on a common smaller chart with \(Dk_n\to0\). The transverse
+parameter law gives \(k_n(0)\sim A\delta^{-n}\) along the real principal
+superstable centers, with a fixed real \(A\ne0\). In these coordinates
+(2) reads \(u(t)=O(t^2)\), \(z(t)=B t^2+O(t^3)\); use the
+prescribed-sign construction for the sign of \(B\) to equal that of
+\(A\). Hence on each one-sided real arc the center equation is \[
+ z(t)-k_n(u(t))=(B+o(1))t^2-k_n(0)
+\] uniformly as \(n\to\infty,\ t\to0\). Its derivative is
+\(2Bt+O(t^2)+o(t)\). Bracketing and monotonicity give a unique negative
+local root with \(t_n\sim-\sqrt{A/B}\,\delta^{-n/2}\). Therefore the
+ratios of consecutive physical parameter gaps tend to \(\sqrt{\delta}\).
+The real maps are trapping and their continuous straightening parameters
+on the negative arc stay on the principal-center side of the limiting
+leaf, since that leaf is crossed only at zero and the arc contains the
+verified centers. In that local arc the quadratic family has exactly its
+known sequence of principal real superstable centers. Thus, beginning at
+any sufficiently deep one of the local seeds, subsequent harmonic roots
+are the first new roots \textbf{above that seed}, even allowing lower
+periods in the return equation: those centers have their unique local
+roots earlier.
+
+The proof establishes selection starting at a fixed local
+period-\(2^{n_0}\) cycle. The separate audit checks this against the
+p.~30 definition, ``for any \(m\)'' on p.~46, Appendix B's \(m2^n\)
+equation, and Feigenbaum's own period-three table. It does not make a
+claim about the globally first period-one cascade.
+
+\clearpage
+\section{Checked real-variable shape fitting}
+
+The endpoint extensions can be made by interpolating
+values directly. Choose a straight line through zero
+whose slope is above the required left-line threshold
+and whose values stay below the old shape on the left
+collar. A smooth increasing switch from the line to
+the shape has positive derivative there: the two slope
+terms are positive and the switch derivative multiplies
+a nonnegative value difference. On the right collar,
+switch from the decreasing shape to a lower decreasing
+line ending at zero. All derivative signs reverse as
+required. The resulting smooth function agrees exactly
+with the old shape on the retained interval. A bracket
+around the right fixed point at multiplier one, together
+with strict repulsion there, gives a terminal interval
+with exactly two repelling fixed points. The strict
+left-line bound excludes additional positive fixed
+points on the increasing branch. These are the
+endpoint, monotonicity, and fixed-point conditions of
+Appendix~A.
+
+The exponential coordinate has a smooth inverse locally
+at each core point where its derivative is positive.
+The checked derivative of the fitted core is
+\[
+ f'(H_\epsilon(x))
+  = \frac{\exp((P(F(x))-P(x))/\epsilon)}{\lambda_*}
+       \frac{P'(F(x))}{P'(x)} F'(x),
+\]
+where \(P\) is the primitive in the exponent. On the
+left, \(F(x)>x\) gives
+\(f(H_\epsilon(x))>H_\epsilon(x)/\lambda_*\).
+On the right, at multiplier one, solve
+\(P(F(x))-P(x)=\epsilon\log\lambda_*\) near the old
+repelling fixed point. The derivative at that solution
+is the old derivative times a positive ratio tending
+to one. It is still less than minus one when the scale
+is chosen sufficiently close to one.
+
+Write \(A=P\circ F-P\) and
+\(J=(P'\circ F/P')F'\). Since \(P(0)<0\), the peak
+scale \(H_\epsilon(0)\) divided by \(\epsilon\) tends to
+zero. On \(x=\pm C H_\epsilon(0)\) the calculated slope
+therefore has opposite finite limits proportional to
+\(J'(0)<0\); a fixed large \(C\) puts their magnitudes
+above one. On the whole intervening interval the
+derivative has the sign of \(J'+A'J/\epsilon\). The
+first summand is bounded above by a negative constant
+and the second tends uniformly to zero. The two
+fences enclose the full small-slope component of the
+maximum, so the required concavity holds on that
+component. The check can be done at scale one before
+choosing a scale below one: derivatives rescale by
+the inverse scale and its square, respectively.
+
+The resulting Lean theorem takes a smooth old-coordinate
+core and a strictly increasing primitive with positive
+derivative as inputs. It constructs a full Appendix~A
+shape for all sufficiently small positive epsilons
+after choosing the physical scale, preserves the
+nondegenerate maximum, and verifies literal multiplication
+on the retained core. This discharges real-variable
+shape fitting from those inputs. It does not construct
+the Feigenbaum fixed point, the signed quadratic
+tangency, or the actual hybrid and principal-center
+data.
+
+\clearpage
+\section{Checked signed smooth tangent fields}
+
+Using the right-branch data, the scaled invariant set
+contains the positive points \(a^{2n}\), which approach
+zero. For a sufficiently deep such point \(x\), its next
+two images \(y=F(x)\) and \(z=F(y)\) satisfy
+\[
+    -y<z<-x<0<x<y .
+\]
+The inverse branch carries a short window about \(y\)
+into a window about \(x\); the forward map carries the
+first window about \(y\) into the third window about
+\(z\). The three requirements persist after shrinking
+the windows. The proof also checks separation from the
+reflected supports needed to make the trial fields odd.
+
+A nonzero smooth local test for the normal gives a
+squared test with nonzero pairing: take a plateau equal
+to one on the test support and express the test as a
+quarter of the difference of two squares. On the
+middle window choose that bump \(\chi\). Pull
+\(\chi(y)\cos(Ly)\) back through the right branch by
+dividing by \(F'\) with a smooth preimage cutoff, and
+use \(\chi(y)\sin(Ly)\) for the other odd trial field.
+Pushing the latter reaches only the third window.
+The resulting smooth pushed representatives agree
+with the inverse-branch formula on the physical
+interval. Their unwanted bracket terms vanish by
+support separation. The surviving bracket is exactly
+\(L\chi^2\): the terms differentiating \(\chi\) cancel.
+
+All four trial fields have value bounds independent of
+the frequency. Choose the amplitude first using the
+positive minimum of the base velocity. Averaging the
+simultaneous plus and minus perturbations cancels the
+linear terms in the normal pairing. The remaining
+quadratic term is the amplitude squared times
+\(L\ell(\chi^2)\). Choosing the real frequency gives
+either strict sign, with positivity and oddness
+preserved. When the normal transport identity is
+supplied, it also gives exact vanishing of the
+first-order normal term.
+
+Lean checks the support-propagation step from local
+transport, dense half orbits and aperiodicity at the
+exceptional point. It also proves approximation of a
+smooth odd field by odd polynomials in every fixed
+finite derivative norm on the old interval. The next step controls this approximation through
+the turning value of the right branch.
+
+\clearpage
+\section{Checked analytic directions at the turning value}
+
+For an even smooth function \(f\), the regular square
+derivative is obtained by applying
+\[
+    Tf(x)=\tfrac12\int_0^1 f''(tx)\,dt.
+\]
+Off zero this equals \(f'(x)/(2x)\).
+Differentiation under the integral inserts successive
+powers of \(t\). Thus repeated applications of \(T\)
+bound the first \(r\) derivatives of the square read
+by the first \(2r\) derivatives of the old even field.
+The identities hold up to the endpoints by continuity.
+The regular inverse in the squared coordinate therefore
+transfers these estimates across the entire physical
+interval, including the turning value.
+
+Write the old map as \(F(x)=W(x^2)\), with regular
+inverse \(U\) for \(W\) on the physical interval.
+An odd polynomial has the form \(v(x)=xQ(x^2)\);
+its pushed field is exactly
+\[
+    b(y)=2U(y)W'(U(y))Q(U(y)).
+\]
+This representative is analytic on a neighborhood of
+the interval. Lean also factors an even analytic germ
+locally through \(x^2\) by taking its even series
+coefficients, and constructs the smooth regular
+inverse from the stated decreasing squared map.
+
+The branch inequality \(F(a)>a\) supplies a positive
+polynomial baseline. The pushed derivative estimate
+controls the velocity bracket under approximation.
+With the stated finite derivative bound for the
+normal, a sufficiently close odd polynomial retains
+positive velocity and the chosen strict sign of the
+bracket pairing. The stated transport identity
+retains the vanishing first-order term.
+
+The hybrid normal with its transport and derivative
+bound and the principal-center realization remain
+inputs to the analytic direction theorem. The fixed
+point is supplied by the later contraction proof.
+
+\clearpage
+\section{Deriving the squared chart and local normal data}
+
+At the critical point, the even analytic factor has
+\[
+    W'(0)=\tfrac12 F''(0).
+\]
+For a positive squared coordinate \(u\), define the
+squared map by \(F(\sqrt u)\). It agrees with the even
+analytic factor near zero. Its derivative is
+\(F'(\sqrt u)/(2\sqrt u)\), so the branch slope
+and the negative tip curvature give strict
+decrease on the whole closed square interval.
+
+The strict inequality holds on an open collar by
+continuity. A smooth plateau mixes the derivative
+with the constant \(-1\) outside that collar.
+Integrating from zero preserves the map on a
+smaller collar and extends it to a globally smooth
+map with negative derivative. Its local inverse
+therefore supplies the regular chart without
+postulating a separate squared map. The signed
+analytic direction theorem now starts directly
+from the stated even analytic branch and normal
+data.
+
+If a linear map normal is bounded in a finite
+derivative norm on the old interval, its
+postcomposition normal \(k\mapsto L(k\circ F)\)
+has a bound of the same order on the image interval.
+Even polynomial approximation preserves any
+nonzero normal pairing of a smooth even test.
+Writing an even polynomial as \(Q(x^2)\), its
+postcomposition representative is \(Q(U(y))\),
+analytic on a neighborhood of the image interval.
+
+A compact cutoff leaves the pairing unchanged.
+A finite smooth partition of unity then shows
+that a detecting compact test meets the support
+of the normal. This also proves that smooth
+fields agreeing near that support have the same
+pairing. The next step uses regular branch
+transport to identify the support.
+
+\clearpage
+\section{Transport of normal support and the time map}
+
+Let \(L\) be the smooth map normal and set
+\(\ell(k)=L(k\circ F)\). An odd variation \(v\) and
+its right-branch push \(b\) satisfy
+\[
+     b(F(x))=F'(x)v(x),\qquad -1\leq x\leq 1.
+\]
+Evenness of the product extends the equation to
+the left preimage. Thus annihilation of the
+infinitesimal conjugacy \(v\circ F-F'v\) gives
+\(\ell(v)=\ell(b)\).
+
+At a regular point \(x\) whose reflection is off the
+support, a local test can be made odd without
+changing its pairing. The push is smooth because
+the test vanishes near the turning point. A cutoff
+localizes the push near \(F(x)\). Conversely, pull a
+test back from \(F(x)\) through the regular branch,
+divide by \(F'\), and extend by odd reflection.
+The cutoff equals one on the relevant preimages.
+The same pairing identity transports detection
+in the reverse direction, including at the regular
+endpoints of the physical interval.
+
+The nonempty test support is contained in the
+Cantor set if fields vanishing near the set pair
+to zero. The checked forward and backward local
+tests, together with the stated dense half orbits
+and the aperiodic tip, then give equality of the
+two sets. The signed polynomial direction theorem
+now derives this support condition from the
+stated dynamical and map normal data.
+
+For the positive velocity \(w=v-b\), extend its
+reciprocal smoothly, positively, and equal to one
+off a bounded interval while keeping it on a
+collar of the physical interval. Its integral
+\(P\), anchored at one, is a smooth increasing
+bijection with affine tails. Hence
+\[
+    \Phi_t(x)=P^{-1}(P(x)+t)
+\]
+is a jointly smooth time map. It solves the old
+velocity equation for a common time window on the
+physical interval. Taking \(t=\epsilon\log(p/p_*)\)
+gives exactly the archived multiplication identity
+at the time-map image. The next step checks the
+analytic family and its second-order coefficient.
+
+\clearpage
+\section{The analytic conjugate family and its quadratic term}
+
+An analytic reciprocal velocity has an analytic
+primitive locally: integrate its convergent real
+power series coefficient by coefficient. The
+inverse function theorem then makes the same
+positive time map \(\Phi_t\) jointly analytic near
+zero time on the physical interval.
+
+Use the odd coordinate
+\[
+    h_t(x)=x+t v(x)+\tfrac12t^2 v'(x)v(x).
+\]
+Its spatial derivative is positive on a fixed collar
+for sufficiently small times, and the parameterized
+inverse is analytic near each zero-time point. On
+a common time window and the full old interval,
+the even analytic family \(G_t\) is defined by the
+exact conjugacy equation
+\[
+    h_t(G_t(x))=\Phi_t\bigl(F(h_t(x))\bigr).
+\]
+
+At a fixed \(x\), set \(u(t)=F(h_t(x))\) and
+write all the following field values at \(y=F(x)\).
+Differentiating the push identity gives
+\(u'(0)=b\) and \(u''(0)=b'b\). If
+\(z(t)=\Phi_t(u(t))\), the identity
+\(P(z(t))=P(u(t))+t\) gives
+\[
+    z'(0)=v,\qquad
+    z''(0)=b'b+2w'b+w'w.
+\]
+Differentiating the exact odd conjugacy yields
+\(\partial_t G_t|_{t=0}=0\) and
+\[
+    \left.\partial_t^2 G_t(x)\right|_{t=0}
+       =(v'b-b'v)(F(x)).
+\]
+Consequently the second derivative pairs with the
+stated map normal with the prescribed strict sign.
+The first derivative and quadratic coefficient here
+belong to the actual analytic family.
+
+Oddness fixes the critical point. The next step
+checks invariance of a common collar so the
+exact conjugacy applies at every return.
+
+\clearpage
+\section{The exact multiplier and all critical returns}
+
+The old map sends a sufficiently small symmetric
+enlargement of its interval strictly into the
+interior: the two endpoints have image \(-a\),
+and the old interval maps to \([-a,1]\).
+The analytic conjugacy is established on an open
+neighborhood of the full zero-time interval, so
+one may choose the enlargement inside its chart.
+Compactness gives a common time window where the
+conjugated map preserves the enlargement. Induction
+now transports the exact critical orbit under the
+odd coordinate for every iterate, with no separate
+confinement premise.
+
+For the Appendix~A fit, choose a left cut \(b<-a\)
+inside the old symmetric interval and a sufficiently
+short right collar \(c>1\). The map sends \([b,c]\)
+strictly inside itself. The checked shape fitting
+can choose its right collar in this range. The actual
+time map preserves the retained physical core for
+nearby times, and the primitive used in fitting
+is exactly the one used to construct the time map.
+Writing \(p(t)=p_*\exp(t/\epsilon)\), the relation
+\[
+ H\bigl(\Phi_t(F(x))\bigr)=p(t)f(H(x))
+\]
+holds along the whole critical orbit. The analytic
+family and this single multiplicative shape therefore
+have the same literal return-zero equations at
+every iterate near zero time.
+
+The principal-center classification is now stated
+in analytic time. Shrinking the time chart keeps
+its graph intercepts and normalized quadratic term.
+Strict monotonicity of \(p(t)\) transfers both the
+least periods at the graph intersections and
+exhaustion of the nearby critical periodic parameters.
+The previously checked selection and gap argument
+then gives the literal first-new roots after the
+fixed seed and limiting ratio \(\sqrt{\delta}\) for
+this same shape. The regular branch itself supplies
+the left fence. The later contraction proof supplies
+the fixed point and right repeller; hybrid and
+principal-center data are still required.
+
+\clearpage
+\section{The Cantor dynamics from the real fixed equation}
+
+Set \(S(x)=-ax\) and \(V(x)=\psi(S(x))\).
+On \(I=[-a,1]\), the fixed equation is
+\(F^2S=SF\). The verified range separation and
+the right inverse give \(FV=S\) and \(FS=VF\).
+Iterating the scale identity gives
+\[
+    F^{2^n}S^n=S^nF,\qquad
+    F^{2^n}(0)=(-a)^n .
+\]
+The signed dyadic values are distinct, so the
+critical point is aperiodic.
+
+At level \(n\) take the \(2^n\) bands
+\(F^j(S^n(I))\), in time order. The even bands at
+the next level are the \(S\)-images of the old bands.
+The odd bands are their \(V\)-images, with the
+cyclic successor label. This gives disjoint
+bands cycled by \(F\) and nested level unions.
+A common strict contraction bound on the two
+branches makes their diameters tend to zero.
+The intersection of the nested unions is the
+actual invariant set used here. Preimages exist
+by intersecting the nested compact predecessor
+sets; shrinking bands give uniqueness. Each
+forward and backward half-orbit meets every
+finite band, hence is dense.
+
+The set splits into its \(S\) and \(V\) copies.
+Every point of the \(V\) copy is greater than
+\(a\), so its reflection lies outside \(I\).
+A reflected pair in the invariant set must
+therefore lie in the \(S\) copy and descend
+through it indefinitely, forcing both points
+to be zero. The bound for \(V\) follows if
+\(-F'(x)>a\) on \([F(a),1]\), by the mean-value
+inequality and compactness. The positive fixed
+point lies strictly between \(a\) and \(F(a)\);
+its repulsion remains a separate slope check.
+
+Any open neighborhood of the invariant set
+contains all sufficiently deep bands. If a field
+\(k\) vanishes there, the entire line
+\(F+t\,k\circ F\) agrees with \(F\) on those bands.
+Its deep return is exactly \(S^nF\) after the
+input scaling \(S^n\), on the full interval.
+This is the dynamical step for normal locality.
+The identification with the actual stable
+hypersurface and its normal remains separate.
+
+\clearpage
+\section{Lanford's coefficient ball and the center displacement}
+
+Write the real map in Lanford's centered coordinates,
+\[
+    F(x)=1-x^2H((x^2-1)/(5/2)),\qquad
+    H(t)=u/10+\sum_{i\geq1}\nu_i t^i.
+\]
+Lean records the exact decimals of Hertling--Spandl
+Table~2. A coefficient-norm radius \(6\cdot10^{-4}\)
+around this center gives
+\(1.399<u/10<1.400\) and \(\sum_i|\nu_i|<0.532\).
+On \(|t|\leq 2/5\) the series and its differentiated
+terms are controlled by the same summable mass.
+In particular \(1.1862\leq H\leq 1.6128\) and
+\(|H'|\leq 0.532\). These give
+\(-F'(x)\geq 1.94x\) for \(0\leq x\leq1\), with
+\(F''(0)=-2H(-2/5)<0\).
+
+It follows that \(a=-F(1)\) lies between \(0.399\)
+and \(0.4\), and \(F(a)>0.74\). The positive fixed
+point is above \(0.53\), since \(F(0.53)>0.53\),
+so its slope is less than \(-1\). The same derivative
+bound beats \(a\) on the entire positive coding band.
+Thus repulsion and inverse-branch contraction follow
+from the coefficient enclosure.
+
+The printed center-displacement bound is a separate
+arithmetic question. With \(f(X)=1-XH((X-1)/(5/2))\)
+and \(X=1+(5/2)t\), the factored return of the center
+is the polynomial quotient
+\[
+     \frac{1+f(f(a^2X)^2)/a}{X}.
+\]
+Lean checks its full-polynomial correspondence with
+a truncated rational recurrence. Its degree-six tail
+coefficient alone changes by between \(12\cdot10^{-6}\)
+and \(13\cdot10^{-6}\), exceeding the printed
+\(4\cdot10^{-6}\) displacement limit. Negation on the
+tail by the Newton preconditioner does not change
+this magnitude. A separate exact replay bounds the
+full norm between \(58\cdot10^{-6}\) and \(59\cdot10^{-6}\).
+
+The wider radius leaves room for the displacement if
+the \(0.9\) contraction estimate is verified. The
+certificate checks that implication and the real
+geometry, without assuming that the actual fixed
+point has yet been constructed in Lean.
+
+\clearpage
+\section{The infinite coefficient operator}
+
+Use the complete space of absolutely summable real
+power-series coefficients. Cauchy convolution has
+the product norm bound, and real evaluation at
+\(|z|\leq1\) is continuous. Substituting a coefficient
+series of norm at most one is defined by summing
+actual convolution powers in the complete space.
+
+Put \(A=1+(5/2)z\), \(a=H(0)-1\), and write
+\[
+ X_1=a^2A,\quad Z_1=(X_1-1)/(5/2),\quad
+ B=1-X_1H(Z_1),\quad X_2=B^2,\quad Z_2=(X_2-1)/(5/2).
+\]
+Lean verifies \(\|Z_1\|_1\leq0.5\) and
+\(\|Z_2\|_1\leq0.81\) throughout the coefficient
+envelope. For the latter, the checked estimate
+retains the low-order coefficient signs in the
+square of the linear approximation to \(B\).
+Hence both infinite substitutions are defined
+throughout the repaired ball.
+
+The numerator \(N=1+(1-X_2H(Z_2))/a\) vanishes at
+\(z=-2/5\). Its quotient by \(A\) is formed from
+the descending geometric recurrence
+\[
+ Q_n=\frac25\sum_{k\geq0}\left(-\frac25\right)^k N_{n+1+k}.
+\]
+It is bounded by \(\|Q\|_1\leq(2/3)\|N\|_1\), and the
+checked evaluation identity recovers exact division.
+This avoids division by a function with a zero inside
+the coefficient disk.
+
+The Newton correction is diagonal in the weighted
+coordinates and is injective. A fixed point of the
+actual weighted operator therefore gives the normalized
+real fixed equation and the previously checked branch,
+repeller and Cantor dynamics. At the exact center, the
+infinite-operator displacement in the weighted norm
+equals the full rational polynomial norm of the
+earlier replay. The next section checks the full numerical upper
+bound and differentiates this actual operator.
+
+\clearpage
+\section{The complete center bound and the operator tangent}
+
+Use integer interval endpoints stored at scale
+\(10^{15}\). Each product is rounded outward.
+The verified polynomial convolution and Horner
+rules preserve enclosure of all coefficients,
+including padded zeros. Descending linear division
+encloses every coefficient of the full degree-199
+quotient. The weighted interval norm is checked
+directly in the kernel: its upper endpoint is
+\(58553493690/10^{15}\), below \(59\cdot10^{-6}\).
+The exact operator-to-polynomial correspondence
+therefore gives this same bound on the actual
+Newton center displacement.
+
+For substitution \(H(Z)\), the Fr\'echet derivative
+in the directions \((\eta,\xi)\) is
+\[
+     \eta(Z)+H'(Z)\xi .
+\]
+On a neighborhood strictly inside the coefficient
+unit disk the differentiated series has a summable
+geometric majorant. The checked chain rule uses
+this actual derivative in each substitution,
+descends through the bounded linear quotient,
+and yields the weighted Newton tangent on every
+real curve through the repaired ball.
+
+The center condition is now discharged. The exact
+Newton derivative acts on each infinite direction
+by its summable unit-column expansion, so a bound
+of \(0.9\) on every unit column suffices. The
+mean-value inequality along a segment then gives
+the required contraction. A fixed point then
+supplies the normalized real equation and the
+checked branch and Cantor dynamics. The separate rational replay estimates the uniform bound below \(0.77\). The present contraction estimate alone supplies neither the hybrid level nor the principal-center data.
+
+\clearpage
+\section{The geometric tail and exact center columns}
+
+A unit coefficient direction with index \(j>0\)
+has zero constant coefficient. The scale does
+not vary, so the two direct changes in the
+substitution are the powers \(Z_1^j\) and \(Z_2^j\).
+For any series whose coefficient mass is bounded,
+\[
+    (n+1)r^n\leq\frac{1}{1-r},\qquad 0\leq r<1,
+\]
+bounds each differentiated term inside the
+coefficient disk. The norm of the evaluated
+derivative is therefore controlled by the
+original tail mass.
+
+On the repaired ball the first argument norm
+is at most \(0.5\) and the second at most \(0.81\).
+In a tail direction, the inner image varies by
+at most \(0.56(0.5)^j\), so its squared image
+varies by at most \(1.67(0.5)^j\).
+The two terms in the outer variation are
+bounded together by
+\[
+    2.22(0.81)^j+7.5(0.5)^j.
+\]
+Normalized division and the exact cancellation of
+the identity part of the Newton correction give
+a further factor at most \(5.02\). At \(j=13\) the
+resulting bound is already below \(3/4\), and
+it decreases for every higher index. This is a
+uniform Lean bound for the entire omitted tail.
+
+At the center the original series and each unit
+direction are finite rational polynomials.
+Polynomial composition, derivative evaluation and
+the signed Newton correction agree coefficient
+by coefficient with the infinite operator.
+The derivative numerator vanishes at \(-2/5\),
+so descending division encloses the full tangent
+polynomial with no discarded tail. The weighted
+head is treated separately. Thus the interval
+expression for each center column bounds exactly
+its norm in the complete coefficient space.
+
+The next section checks the finitely many center
+columns and the variation across the repaired ball.
+
+\clearpage
+\section{An actual fixed point in the repaired ball}
+
+The full rational interval replay now checks the
+first thirteen unit columns at the center.
+The arithmetic is split into explicit kernel-checked
+stages, retaining coefficient signs and every
+nonzero degree of the tangent. Each center norm
+is at most \(3/4\).
+
+For a point of the repaired ball, separate each
+quantity's norm at the center from the difference
+between that quantity and its center value. For
+a product the difference is bounded by the two
+mixed terms and the product of the differences.
+For the two substituted series, the checked
+first-derivative bound controls inner variation;
+the corresponding finite derivative polynomial
+controls the reference inner derivative. The
+tighter verified center norms for the inner image
+and second substitution keep the difference
+estimate at most \(0.15\) for every unit direction.
+
+Hence the first thirteen unit columns are bounded
+by \(0.9\) everywhere on the repaired ball; the
+geometric proof already bounds each higher column
+by \(3/4\). The Fr\'echet derivative therefore gives
+the actual required contraction.
+
+The checked full center displacement is at most
+\(59\cdot10^{-6}\), so radius \(6\cdot10^{-4}\)
+is invariant under the Newton operator. It has a
+unique fixed point in this ball. After removing
+the preconditioner, this yields a real analytic
+branch satisfying the normalized equation on
+\([-1,1]\), with the checked strictly repelling
+right fixed point and real Cantor dynamics.
+The actual hybrid normal and principal-center
+geometry for the signed family remain separate
+proof obligations.
+
+\paragraph{What the stable level still has to supply.}
+Critical-value normalization has tangent
+\[
+    h(x)+h(0)\bigl(xF'(x)-F(x)\bigr).
+\]
+Lean checks its finite jet bound and proves that the
+smooth normalized odd conjugacy has precisely the
+normalized commutator as its tangent. If the scalar
+stable level is locally constant on the checked
+deep-return and odd-conjugacy curves, differentiating
+those identities supplies the required two normal
+vanishings. The stable-level function and those
+geometric identifications are still inputs.
+
+\clearpage
+\section{The derivative of renormalization at the fixed point}
+
+Here the operator is the original normalized return
+\(R\) in weighted coefficients, with the Newton
+preconditioner removed. Its derivative is checked
+on the complete coefficient space. Write its head
+and tail as
+\[
+      DR(x,y)=(a_0x+b(y),\;xc+Dy).
+\]
+The same finite interval replay bounds the first
+coefficient and the sum of the absolute tail
+coefficients separately, for columns zero through
+twelve. The remaining columns have a geometric
+bound using the checked second substitution at the
+center. The whole-ball variation before weighting
+is at most \(0.053\) for every unit direction. These
+give
+\[
+ a_0\ge 4,\qquad \|b\|\le 1.1,\qquad
+ \|c\|\le 0.7,\qquad \|D\|\le 0.7 .
+\]
+
+On continuous linear functionals of the tail, the
+map \(l\mapsto (b+lD)/(a_0+l(c))\) contracts the ball
+of radius \(2/5\). Its fixed point gives the
+eigenfunctional \(x+l(y)\) with eigenvalue
+\(\lambda=a_0+l(c)\ge 7/2\). A second contraction
+solves \(c+Du=\lambda u\) for the expanding
+eigenvector \((1,u)\), which the eigenfunctional
+does not annihilate.
+
+On its kernel the induced tail map is
+\(y\mapsto Dy-l(y)c\), with norm at most \(49/50\).
+The full coefficient norm on this kernel is at most
+\(7/5\) times the tail norm, so the full iterates are
+bounded by \((7/5)(49/50)^n\). This proves the
+linear hyperbolic splitting at the actual fixed
+point. It leaves the nonlinear stable level in the
+smooth chart and the principal-center geometry as
+separate proof obligations.
+
+\clearpage
+\section{A nonlinear stable level in the coefficient chart}
+
+The coefficient substitution is strictly differentiable
+inside its convergence disk: the series of derivative
+operators converges uniformly on each smaller local
+ball, by a summable geometric majorant. This property
+passes to the actual normalized return by composition.
+
+Translate the checked fixed point to zero and use the
+linear splitting coordinates. The return is then
+\[
+     (x,y)\longmapsto (\lambda x,By)+H(x,y),
+     \qquad H(0)=0,\quad DH(0)=0.
+\]
+The norm is the maximum of the head and tail norms.
+On some ball of radius \(r>0\), the remainder is
+\(1/100\)-Lipschitz. An orbit in that ball satisfies
+the forward tail recurrence and the backward head
+recurrence
+\[
+   y_{n+1}=By_n+H_2(x_n,y_n),\qquad
+   x_n=\lambda^{-1}\bigl(x_{n+1}-H_1(x_n,y_n)\bigr).
+\]
+On bounded sequences these two recurrences, with
+\(y_0\) prescribed, define a contraction of constant
+at most \(99/100\). For \(\|y_0\|\le r/100\), this
+gives exactly one full forward orbit staying in the
+ball. Applying the same estimates to each suffix of
+that orbit bounds its \(n\)-th value by
+\(r(99/100)^n\).
+
+The first head of the unique orbit defines a
+Lipschitz graph \(x_0=\psi(y_0)\). The recurrence
+and \(DH(0)=0\) imply \(D\psi(0)=0\). Thus
+\(\theta=x-\psi(y)\), returned to the original
+coefficient chart, vanishes precisely on the small
+initial points with a forward orbit staying in the
+ball, and has the checked nonzero normal at the fixed
+point.
+
+This constructs the nonlinear level for the analytic
+coefficient space. The argument here is confined to the analytic coefficient space. The smooth real level, the two test-curve identities and the principal-center data require additional arguments.
+
+\clearpage
+\section{The real return and its highest jet}
+
+Write \(s=F(1)\), \(U(x)=sx\), and \(V(x)=F(U(x))\).
+The real normalized return is \(R F=F\circ V/s\).
+For a smooth variation \(h\), the exact differential is
+\[
+ \ArchiveFit{D R_F[h](x)=\frac{h(V(x))+F'(V(x))h(U(x))+
+ h(1)\bigl(F'(V(x))F'(U(x))x-R F(x)\bigr)}{s}.}
+\]
+The coefficient operator agrees with this real return
+on the entire old interval throughout the checked
+domain. Differentiating the identity gives the same
+real differential on coefficient directions. The
+certified fixed point is strictly inside the domain
+used for that differentiation.
+
+The real linearized operator is bounded through
+each finite jet order, with no loss of derivatives
+on the variation. In order four, only the two
+pullbacks contribute a fourth derivative of \(h\).
+Their leading weights are \((V')^4\) and
+\(F'(V)(U')^4\), both divided by \(s\).
+The checked real branch satisfies
+\[
+   |s|\ge0.399,\quad |U'|\le0.4,\quad
+   |V'|\le0.6,\quad |F'(V)|\le3.7 .
+\]
+Consequently, for some finite \(C\) independent of
+\(h\), on the old interval,
+\[
+ \bigl\| (D R_F[h])^{(4)}\bigr\|_\infty
+ \le \tfrac35\|h^{(4)}\|_\infty+C\|h\|_{C^3}.
+\]
+This controls the highest jet separately from the
+lower jets.
+
+The nth real renormalization scale is the original
+critical value \(G^{2^n}(0)\). A nonzero scale there
+implies that all earlier scales are nonzero. For the
+bump test, the exact deep-return equality on the
+cycling interval and evenness therefore give equality
+of the normalized returns on all of \([-1,1]\).
+For a normalized increasing odd bijection \(J\),
+the conjugated return is conjugated at depth \(n\)
+by \(x\mapsto J(s^n x)/J(s^n)\). This rescaled
+coordinate preserves the same real interval.
+These identities do not construct the stable level in
+the smooth real norm or the principal-center graphs.
+
+\clearpage
+\section{Smooth convergence of the tests and a finite jet cover}
+
+For a smooth odd coordinate \(J\) fixing zero,
+write
+\[
+ M_J(r)=\int_0^1 J'(tr)\,dt.
+\]
+Then \(J(r)=rM_J(r)\), and \(M_J(0)=J'(0)\).
+The rescaled coordinate has the jointly smooth
+form \(xM_J(rx)/M_J(r)\), equal to the identity at
+zero scale. The inverse has the same form with
+\(J^{-1}\) and scale \(J(r)\). Uniform continuity of
+each spatial derivative on compact parameter and
+space intervals gives convergence in every fixed
+finite jet as \(r\to0\). Applying this at the actual
+scales \((-a)^n\) proves that the normalized
+conjugate returns converge to \(F\) in those jets.
+
+For the concrete quadratic test, an even smooth
+cutoff leaves the odd velocity and its derivatives
+unchanged near the old collar. The resulting time
+coordinate is increasing and onto for small time,
+with a smooth inverse. Its normalization agrees on
+\([-1,1]\) with the original chosen inverse and
+conjugate. All normalized returns agree there as
+well. The bump test has exactly the original late
+returns. Thus both tests satisfy one common
+convergence criterion; a smooth stable-level
+theorem can apply the same membership condition
+to both.
+
+The fourth-jet estimate also gives a finite cover
+for bounded linearized trajectories. Bounded
+fourth jets make all four lower-jet restrictions
+bounded and equicontinuous. Their tuples therefore
+fit into finitely many balls of any positive radius
+in the lower-jet norm. Matching the balls of two
+trajectories for \(N\) steps makes their fourth-jet
+difference after each step at most \(3/5\) times
+the preceding bound plus a chosen error. Choosing
+the error small and \(N\) large makes the final
+fourth-jet difference arbitrarily small. This is a
+compactness estimate for the exact real linearized
+return; it does not identify its smooth spectrum.
+
+This compactness estimate alone gives neither the smooth real scalar level nor the principal-center data.
+
+\clearpage
+\section{The completed real linear operator}
+
+Embed smooth even variations that vanish at the
+tip by listing their actual derivatives on the old
+interval through order four. Take the closure of
+these tuples in the product of uniform function
+spaces. The resulting space is complete, and its
+norm on a smooth tuple is exactly the fourth jet
+norm.
+
+The real derivative extends to a continuous linear
+operator \(L\) on this closed space and agrees with
+the previously checked formula on every smooth
+direction. The projection \(P\) onto the four lower
+jets is compact: its bounded images lie in the
+closure of the bounded, equicontinuous lower-jet
+tuples. The fourth-jet estimate now gives, on the
+whole completed space,
+\[
+       \|Lz\|\le \tfrac35\|z\|+C\|Pz\|.
+\]
+
+The exact expanding coefficient vector maps to an
+eigenvector of \(L\) at the same \(\lambda\ge7/2\).
+Its first coefficient cannot vanish: otherwise
+the checked tail bound would force its norm to
+contract under the eigenvalue equation. Its real
+image at \(x=1\) is minus one tenth of that
+coefficient, so the lifted vector is nonzero.
+
+For a real scalar \(\mu\) with \(|\mu|>3/5\),
+the strong/weak estimate yields
+\[
+ (|\mu|-3/5)\|z\|\le \|(L-\mu I)z\|+C\|Pz\|.
+\]
+On the eigenspace the compact projection thus
+controls the strong norm of differences, proving
+that the eigenspace is finite-dimensional.
+The same estimate gives a strongly convergent
+subsequence of any bounded sequence whose
+residual tends to zero.
+
+This does not exclude any additional unstable
+spectrum or produce the smooth nonlinear stable
+level. The principal-center geometry remains
+a separate proof obligation.
+
+\clearpage
+\section{Compact decomposition and real residuals}
+
+Let \(J\) be integration from zero. For an even
+smooth direction \(g\) with \(g(0)=0\), Lean checks
+\[
+     g=J^4(g^{(4)})+\tfrac12 g''(0)x^2.
+\]
+On \([-1,1]\), each primitive from zero has
+uniform norm at most the norm of its integrand.
+Thus \(J^4\) maps a smooth even fourth derivative
+to a normalized even fourth jet with norm at
+most the input uniform norm.
+
+Apply that reconstruction to the two principal
+terms of the fourth derivative of the return.
+The reconstructed operator \(Q\) has norm at most
+\(3/5\). The difference \(K=L-Q\) is bounded in
+the lower-jet norm: its primitive is bounded by
+the weak remainder, and the quadratic tip term
+uses only the second derivative at the tip.
+Both operators extend by density to the
+completed real jet space. The estimate
+\(\|Kz\|\le C\|Pz\|\) factors \(K\) through the
+closure of the range of the compact lower-jet
+projection \(P\). In particular, \(K\) is compact.
+
+For real \(|\mu|>3/5\), the Neumann series
+inverts \(\mu I-Q\). Factoring \(\mu I-L\)
+leaves identity minus a compact operator,
+so the compact Fredholm alternative applies.
+The residual either has a genuine eigenvector
+and is not onto, or has a bounded inverse.
+Separately, the strong/weak estimate proves
+closed range even at an eigenvalue: approximate
+unit kernel vectors on a closed complement
+would have a strong limit in the kernel and
+in the complement, a contradiction. Hence
+dense range suffices for a bounded inverse.
+
+This result concerns real spectral parameters.
+It does not yet exclude additional unstable
+eigenvalues or establish the smooth stable level
+and principal-center geometry.
+
+\clearpage
+\section{The simple real expanding eigenvalue}
+
+Normalized even polynomials are dense in the
+completed real jet space through order four.
+Every such polynomial can be written as
+\(x^2P(x^2)\), so the centered change of variable
+\((x^2-1)/(5/2)\) represents it by finitely many
+analytic coefficients. The corresponding jet
+inclusion intertwines the coefficient and
+completed real linear operators exactly.
+
+On the analytic invariant kernel, the checked
+powers decay at rate at most \(49/50\). For real
+\(|\mu|>49/50\), the series of rescaled
+stable iterates solves the analytic residual on
+that kernel. If \(\mu\ne\lambda\), the expanding
+coordinate can also be solved, by division by
+\(\mu-\lambda\). The real residual therefore
+contains all coefficient directions in its
+range. Density and the real closed-range
+criterion give a bounded inverse on the
+completed real jet space.
+
+At \(\mu=\lambda\), the analytic range is
+exactly the analytic stable kernel. The real
+range is closed and proper and contains the
+image of that kernel. A bounded left functional
+annihilating the real range can be normalized
+to take value one on the expanding vector.
+Density identifies its kernel with the real
+residual range and identifies its restriction
+on coefficient directions with the analytic
+left functional.
+
+The normalized functional gives a rank-one
+projection onto the known expanding vector.
+Removing that expanding term makes the
+residual at \(\lambda\) onto. The compact
+alternative makes it invertible, ruling out
+a second eigenvector at \(\lambda\).
+Consequently the only real spectral point
+outside modulus \(49/50\) is the verified
+simple expanding eigenvalue.
+
+The bounded functional here is a spectral
+normal. Nonreal spectrum and its relation to
+the nonlinear stable level and principal-center
+geometry remain separate proof obligations.
+
+\clearpage
+\section{The complex spectrum of the completed jet operator}
+
+Represent the complexification by pairs of real
+jets. Multiplication by \(z=a+ib\) acts by
+\[
+    S_z(x,y)=(ax-by,bx+ay).
+\]
+In the maximum of the two real norms its
+operator norm is at most \(3|z|/2\). Crucially
+this factor is charged once when bounding a
+power of a scalar, not once per iterate.
+
+The analytic stable powers therefore solve the
+paired residual by an absolutely summable
+series when \(|z|>49/50\). The two coordinates
+on the expanding line can also be solved
+unless \(z=\lambda\). The coefficient image is
+dense in the completed pair and intertwines
+both the return and the complex scalars.
+
+In the completed pair the principal and compact
+parts act on both coordinates. Precondition the
+residual by \(S_{z^{-1}}\). Its principal norm
+is at most \(9/(10|z|)<1\) in the region in
+question, and the remainder stays compact.
+Closed range and the compact alternative now
+give a bounded inverse from the dense analytic
+range. This inverse commutes with all \(S_w\)
+and is thus complex-linear.
+
+At \(z=\lambda\) the eigenspace is a single
+complex line. The left functional on each real
+coordinate vanishes on the residual's image,
+so the kernel cannot increase when the
+residual is squared. On the stable pair there
+is also a bounded inverse at \(\lambda\):
+adding the projection onto the expanding
+line makes the real residual invertible and
+does not change its restriction to the stable
+hyperplane. Hence the stable pair has a
+bounded inverse for every \(|z|>49/50\).
+
+This stable resolvent bound gives the power
+estimate on the next page.
+
+\clearpage
+\section{Stable powers in the completed fourth-jet norm}
+
+Let \(H=\ker L\) be the closed invariant
+hyperplane and \(T=A|_H\) the restriction of
+the completed real return derivative. On
+\(H\times H\), write \(\|\cdot\|_\infty\)
+for the maximum of the two real jet norms.
+The equivalent norm
+\[
+    \|u\|_{\mathbb C}=\sup_{|w|=1}\|S_wu\|_\infty
+\]
+lies between \(\|u\|_\infty\) and
+\(\tfrac32\|u\|_\infty\). It is complete and
+satisfies \(\|S_zu\|_{\mathbb C}=|z|\|u\|_{\mathbb C}\).
+For nonzero \(z\), this follows by writing
+\(z=|z|(z/|z|)\): multiplication by the unit
+factor permutes the set over which the supremum
+is taken.
+
+The pair operator \(T_{\mathbb C}\) is bounded
+and complex-linear. The inverse on the stable
+pair proves that its spectrum lies in
+\(\{|z|\le49/50\}\). Gelfand's formula gives
+\[
+    \lim_{n\to\infty} \|T_{\mathbb C}^{\,n}\|^{1/n}
+       \le 49/50.
+\]
+For any \(\rho>49/50\), the inequality
+\(\|T_{\mathbb C}^{\,n}\|\le \rho^n\) holds
+eventually. The finitely many earlier powers
+are absorbed into a constant. Applying the
+bound to \((x,0)\) and comparing the norms gives
+\[
+    \|A^nx\|\le C_\rho\rho^n\|x\|
+    \qquad(x\in H,\ n\ge0).
+\]
+Here the norm is the original completed real
+fourth-jet norm. For example, the rate
+\(\rho=99/100\) gives exponential decay.
+The nonlinear smooth level and principal-center
+geometry still require separate arguments.
+
+\clearpage
+\section{The spectral normal and the signed analytic family}
+
+Write \(\mathcal R\) for the normalized real return,
+\(A\) for its completed fourth-jet linearization,
+and \(\ell A=\lambda\ell\) for the checked left
+eigenfunctional, with \(\lambda\ge7/2\).
+A smooth field \(k\) that vanishes near the
+Cantor set gives a family \(F+t(k\circ F)\)
+with every sufficiently deep return exactly
+equal to \(F\) on the old interval. The joint
+chain rule for a fixed finite return identifies
+its slice derivative with \(A^n(k\circ F)\).
+The derivative is zero, so
+\(\lambda^n\ell(k\circ F)=0\) gives the first test.
+
+For an odd coordinate field \(w\) with \(w(1)=0\),
+set \(C_w=w\circ F-F'w\) and \(s=F(1)\).
+The fixed equation and its derivative give
+\[
+ A C_w=C_{S_s w},\qquad
+ (S_r w)(x)=\frac{w(rx)-xw(r)}{r}.
+\]
+The correction by \(xw(r)\) maintains the
+endpoint normalization. Successive scales
+compose, so \(A^n C_w=C_{S_{s^n}w}\) on
+the old interval. The smooth divided difference
+of \(w\) at zero extends the expression to
+\(r=0\), where the two terms cancel. As
+\(s^n\to0\), the rescaled conjugacy terms tend
+to zero in every finite jet. Boundedness and
+\(\ell A^n=\lambda^n\ell\) then give
+\(\ell C_w=0\). An arbitrary odd field is first
+replaced by \(w(x)-xw(1)\), the tangent of
+the critical-value normalization.
+
+Together with the finite-jet bound and locality,
+these tests supply the map normal at the
+certified fixed point. On analytic coefficient
+directions it agrees with the left coefficient
+functional. The signed-field construction
+therefore yields an actual analytic quadratic
+family with either strict sign of the second
+normal derivative at zero. To use this family we must also identify the principal centers and exclude earlier new roots. The fixed-seed conclusion appears in Section~\ref{sec:fixed-seed}.
+
+\clearpage
+\section{Finite return jets and the exact center equation}
+
+For the signed analytic family \(G_t\), set
+\[
+    \widetilde G_t(x)=G_t(G_t(0)x)/G_t(0),
+    \qquad H_{n,t}=\mathcal R^n(\widetilde G_t).
+\]
+A jointly analytic moving input with zero first
+velocity contributes to the second derivative
+only through its acceleration times the
+spatial derivative. Applying this at both
+evaluation points and at the scale of the
+normalized return shows, for each fixed \(n\),
+that the second derivative of \(H_{n,t}\) at zero
+is obtained by applying \(A^n\) to the normalized
+second derivative of the initial family. The
+first derivative stays zero. If \(N\) is the
+map normal constructed above, then
+\[
+ N\bigl(\partial_t^2 H_{n,t}|_{t=0}\bigr)
+ = \lambda^n N\bigl(\partial_t^2 G_t|_{t=0}\bigr).
+\]
+Here the critical-value normalization preserves
+the pairing: its correction is a multiple of
+the infinitesimal conjugacy by the linear
+coordinate field.
+
+Write \(s_n(t)=G_t^{2^n}(0)\). Whenever
+\(G_t(0)\ne0\), the exact least-period criterion is
+\[
+ \operatorname{per}_{G_t}(0)=2^{n+1}
+ \quad\Longleftrightarrow\quad
+ s_n(t)\ne0\quad\text{and}\quad H_{n,t}(1)=0.
+\]
+The endpoint observes the next raw critical
+return divided by the preceding one. Every
+proper divisor of \(2^{n+1}\) divides \(2^n\), so
+the nonzero denominator excludes earlier periods.
+
+Each fixed raw critical return is analytic at
+time zero, since the entire time-zero tip orbit
+lies in the checked analytic neighborhood.
+The tip is aperiodic there. Hence for every
+bound \(M\), a common time interval excludes
+all positive critical periods at most \(M\).
+This does not give a uniform Taylor remainder
+as \(n\) increases or exclude nondyadic periods
+that diverge. The uniform exclusion argument is combined with the center construction in Section~\ref{sec:fixed-seed}.
+
+\clearpage
+\section{The limiting endpoint acceleration}
+
+Use the same completed derivative \(A\), left
+functional \(L\), and expanding vector \(v\)
+for the signed family and the stable power
+estimate. Normalize by \(Lv=1\), so
+\[
+    x=(Lx)v+w,\qquad Lw=0.
+\]
+For any \(49/50<\rho<\lambda\), the stable
+power estimate therefore gives
+\[
+    \bigl\|\lambda^{-n}A^nx-(Lx)v\bigr\|
+        \le C_\rho(\rho/\lambda)^n\|w\|.
+\]
+The convergence holds in the original
+completed real fourth-jet norm.
+
+Let \(E_1\) evaluate the zeroth jet at the
+endpoint \(1\). It is continuous in this norm.
+The right vector comes from the analytic
+coefficient eigenvector \(e\), and
+\(E_1(v)=-e_0/10\ne0\).
+If \(x\) is the completed second time derivative
+of the critically normalized family at time
+zero, the finite-return chain rule gives
+\[
+    E_1(A^nx)=\partial_t^2 H_{n,t}(1)|_{t=0},
+    \qquad Lx=N(\partial_t^2G_t|_{t=0}).
+\]
+Consequently
+\[
+ \lim_{n\to\infty}\lambda^{-n}\partial_t^2 H_{n,t}(1)|_{t=0}
+   = -\frac{e_0}{10}\,N(\partial_t^2G_t|_{t=0}).
+\]
+The family can be chosen to give this limit
+either strict sign. The endpoint second
+derivatives then have that sign at every
+sufficiently large depth.
+
+Here differentiation is at zero separately
+for each depth. Showing a zero of \(H_{n,t}(1)\)
+at nonzero time on the scale
+\(\lambda^{-n/2}\) requires nonlinear control
+uniform in the growing depth.
+
+\clearpage
+\section{The scaled initial time curve}
+
+For the same signed analytic family,
+the displacement \(\widetilde G_t-F\) on
+\([-1,1]\) has a smooth representative near
+time zero that is even and vanishes at the
+tip. Local analyticity on a neighborhood of
+the compact old interval gives the extension
+after a smooth cutoff. It leaves the family
+unchanged on that interval.
+
+Let \(Z(t)\) be its completed fourth jet.
+Mixed time and spatial differentiation
+commute. The third time derivatives of the
+spatial jets of orders zero through four
+have a common bound on a compact time
+window. Applying the scalar Taylor estimate
+in each spatial jet and taking their uniform
+norms gives
+\[
+  Z(0)=Z'(0)=0,\qquad Z''(0)=h,\qquad
+  \bigl\|Z(t)-\tfrac12 t^2h\bigr\|\le M|t|^3 .
+\]
+The same slice argument at every time and
+for every time derivative proves smoothness
+in the ambient uniform jet product. The
+curve and its derivatives are represented
+in the completed jet space.
+
+For fixed real \(\tau\), put
+\(t_n=\tau\lambda^{-n/2}\). The estimate implies
+\[
+  \lambda^n Z(t_n)\longrightarrow \tfrac12\tau^2h
+\]
+in the original completed norm. In fact the
+amplified input error is bounded by
+\(M|\tau|^3\lambda^{-n/2}\) for all sufficiently
+large \(n\). This controls the actual input
+at nonzero times on the relevant scale.
+It does not estimate the nonlinear effect of
+applying the return \(n\) times to that input.
+
+\clearpage
+\section{A quadratic estimate for the nonlinear return}
+
+Write \(\|\cdot\|_j\) for the maximum of the
+uniform spatial derivatives of orders zero
+through \(j\) on the old interval.
+Let \(h\) be smooth and even with \(h(0)=0\),
+and put \(E=\|h\|_4\).
+For small \(E\), evenness gives \(h'(0)=0\)
+and hence \(|h'(x)|\le E|x|\).
+The certified slope of \(F\) then ensures
+that \(F+h\) maps the old interval into itself.
+Its scale at \(1\) is bounded away from zero.
+
+For an inner displacement \(k-g\), interpolate
+between \(g\) and \(k\) on the old interval.
+Differentiating in the interpolation parameter
+gives a composition difference controlled by
+one extra outer derivative. The second-order
+composition error uses two extra derivatives
+of the fixed outer map \(F\). The mixed term
+from the outer perturbation uses only one
+extra derivative of \(h\). Applying these
+estimates to both compositions in the return,
+and expanding its scalar denominator, gives
+\[
+ \left\|\mathcal R(F+h)-\mathcal R(F)
+              -D\mathcal R_F h\right\|_3
+       \le K\|h\|_4^2
+\]
+with one constant \(K\) for all sufficiently
+small normalized smooth even perturbations.
+
+The signed analytic family, after critical-value
+normalization, has displacement of fourth-jet
+norm \(O(t^2)\). Its first actual nonlinear
+return therefore differs from its linearized
+return by \(O(t^4)\) in the third-jet norm.
+This is a one-step estimate with different
+input and output norms. Controlling a
+growing number of steps also requires a
+strong-jet bound along the orbit.
+
+\clearpage
+\section{The contracting top derivative of the nonlinear return}
+
+Let \(G=F+h\), \(s=G(1)\), \(u=sx\), and
+\(v=G(u)\). The fourth derivative of the
+actual return has two terms containing a
+fourth derivative of \(h\):
+\[
+    s^3\bigl(h^{(4)}(v)G'(u)^4+G'(v)h^{(4)}(u)\bigr).
+\]
+Both use the perturbed arguments. For a
+third-jet input norm at most \(1/100\), the
+old interval is preserved and the certified
+slope bounds give
+\[
+    |s|\le 41/100,\qquad |G'(u)|\le31/20,
+    \qquad |G'(v)|\le19/5.
+\]
+Their combined norm coefficient is at most
+\((41/100)^3((31/20)^4+19/5)<7/10\).
+
+The remaining terms, including the fourth
+derivatives of the fixed map at the shifted
+arguments, form a polynomial in bounded
+coordinates. Each coordinate changes from
+its value at \(F\) by at most a constant times
+the third-jet input norm. The polynomial is
+Lipschitz on the compact ball containing
+both coordinate vectors.
+
+Consequently along a finite local orbit,
+with \(S_k=\|h_k\|_4\), \(W_k=\|h_k\|_3\) and
+\(\rho=7/10\), one has
+\[
+    S_{k+1}\le \max\{W_{k+1},\rho S_k+C W_k\},
+\]
+and therefore
+\[
+    S_n\le \rho^n S_0+
+    \sum_{k=0}^{n-1}\rho^{n-1-k}(W_{k+1}+CW_k).
+\]
+The same normalized iterates satisfy the
+third-jet quadratic error bound at each
+step. These estimates control the strong norm
+in terms of the weak orbit on the local
+prefix. They do not yet control the weak
+orbit on the growing time scale or locate
+its first endpoint crossing.
+
+\clearpage
+\section{Growth in the third jets and a scaled local orbit}
+
+Split the linearized third-jet return as
+\(A_3=Q+K\). The operator \(Q\) integrates
+the principal third derivative from the tip
+and has norm at most \(6/5\).
+Differentiating its principal expression gives
+the fourth principal term plus lower-order
+evaluations. Therefore \(K\) is bounded from
+third to fourth jets on smooth directions.
+
+For \(A_3^{n+1}x\), propagate \(Qx\) in the
+third-jet norm and \(Kx\) in the fourth-jet
+norm. The fourth-jet powers grow at most
+as \(C_4\lambda^n\), and \(6/5<\lambda\).
+Induction and density give
+\[
+      \|A_3^n x\|_3\le C_3\lambda^n\|x\|_3.
+\]
+Use \(\sup_{j\ge0}\lambda^{-j}\|A_3^j x\|_3\)
+as the weak size. Combining it with a small
+multiple of the fourth-jet norm gives an
+equivalent size \(S\) on the smooth directions.
+For one local nonlinear step it satisfies
+\[
+      S_{k+1}\le \lambda S_k+C S_k^2.
+\]
+If \(\lambda^n S_0\) is sufficiently small,
+a scalar induction bounds \(S_k\) by
+\(2\lambda^k S_0\) and keeps the entire prefix
+within the region where the estimate applies.
+
+For the actual signed family put
+\(t=\tau\lambda^{-n/2}\). Its starting fourth
+jet is \(O(t^2)\). For all sufficiently small
+\(|\tau|\) the whole prefix through depth \(n\)
+is local, with fourth-jet displacement at
+depth \(k\) bounded by \(C\lambda^k t^2\).
+This bound keeps the endpoint values negative
+for \(0\le k\le n\), excluding all corresponding
+dyadic centers on the small scaled interval.
+The first crossing requires an estimate beyond
+this interval.
+
+\clearpage
+\section{A uniform weak profile of the actual scaled return}
+
+Let \(h_k\) be the displacement after \(k\)
+normalized returns at time \(t=\tau\lambda^{-n/2}\).
+On the verified local prefix its fourth-jet
+size is at most \(C\lambda^k t^2\), so its
+third-jet one-step error is at most
+\(C'\lambda^{2k}t^4\).
+In the adapted weak gauge the difference from
+the linearized iteration satisfies a scalar
+recurrence with the same linear coefficient
+\(\lambda\). Summing gives a uniform bound
+\(C''\lambda^{2k}t^4\) through \(k=n\).
+Replacing the input by its initial quadratic
+time term costs another \(O(\lambda^k|t|^3)\).
+
+Dropping the fourth derivative is a continuous
+projection to the completed third jets and
+commutes with the two linearized operators.
+It transfers the rank-one limit of the
+rescaled linear powers for this input. If
+\(z\) is its initial acceleration projected
+onto the expanding line and then read in
+the third jets, for every \(\varepsilon>0\),
+uniformly on one sufficiently small interval
+of \(\tau\) and for all sufficiently large \(n\),
+\[
+    \bigl\|h_n-\tfrac12\tau^2 z\bigr\|_3
+        \le K\tau^4+\varepsilon\tau^2 .
+\]
+At the endpoint this reads
+\[
+ \left|H_{n,t}(1)-\left(F(1)+\tfrac12 c\tau^2\right)\right|
+      \le K\tau^4+\varepsilon\tau^2 ,
+      \qquad c=z(1).
+\]
+Either sign of the nonzero coefficient \(c\)
+is realized by the actual family.
+
+The quartic error need not vanish with depth at
+fixed nonzero \(\tau\). The estimate controls
+the local profile without yet producing a
+nonlinear limit or a center crossing.
+
+\clearpage
+\section{The local expanding curve of the actual return}
+
+In the checked coefficient chart the return
+has the form
+\[
+     (x,y)\longmapsto(\lambda x,By)+H(x,y),
+     \qquad \|B\|\le49/50.
+\]
+The remainder has zero derivative at zero and
+is \(1/100\)-Lipschitz on a sufficiently small
+chart ball. Fix the expanding coordinate at
+time zero. To solve for a backward sequence,
+use the expanding equation to recover the
+previous expanding coordinate, and the
+stable equation to recover the stable
+coordinate from one step farther in the past.
+
+Writing the point at backward depth \(j\) as
+\((99/100)^j w_j\) puts the unknowns in a
+bounded sequence space. The simultaneous
+update is a contraction there: the expanding
+equation has the inverse factor \(\lambda^{-1}\),
+and in the stable equation the shift adds a
+factor \(99/100\). The unique fixed sequence
+gives a local graph \((x,\psi(x))\). The graph is
+Lipschitz and \(\psi'(0)=0\), since the stable
+forcing is little-o of the input. Prepending a
+forward step to a valid backward itinerary proves
+local forward invariance when the image stays
+in the chart and the initial coordinate is in
+the smaller stated interval.
+
+Transferring back gives a curve \(\Gamma\) of
+the actual weighted coefficient map, with
+\(\Gamma(0)=p\) and \(\Gamma'(0)=e\), the
+certified expanding eigenvector. Its backward
+points stay in the verified coefficient domain,
+and their exact real normalized returns agree
+on the old interval. The induced scalar
+forward map differs from \(x\mapsto\lambda x\)
+by a \(1/100\)-Lipschitz function there.
+The derivative of the real endpoint along
+\(\Gamma\) is \(-e_0/10\ne0\); rescaling the
+initial coordinate makes that derivative one.
+The local construction does not yet enclose
+the continuation to an endpoint zero.
+
+\clearpage
+\section{Quadratic coefficient error and local inverse scaling}
+
+The power differences in the infinite
+coefficient substitution are bounded by a
+summable geometric family on every closed
+disk of radius smaller than one. This gives
+a joint quadratic remainder: the mixed term
+uses the first inner derivative, and the pure
+inner remainder uses the summable second
+weights. Composition, multiplication and the
+reciprocal scale preserve the estimate.
+Thus the exact weighted return has a local
+quadratic norm remainder at the certified
+fixed point.
+
+For the expanding graph this improves
+tangency to a quadratic estimate
+\[
+   \|\Gamma(x)-p-xe\|\le Mx^2.
+\]
+If \(f(x)\) is the expanding coordinate of the
+forward image, then \(|f(x)-\lambda x|\le Mx^2\).
+The local slope bound furnishes an inverse
+step \(b\), with
+\[
+     R(\Gamma(b(x)))=\Gamma(x),\qquad
+     |b(x)|\le q|x|,\quad q=(\lambda-1/100)^{-1}.
+\]
+Here \(R\) is the actual weighted return.
+
+The successive rescaled backward values
+\(s_n(x)=\lambda^n b^n(x)\) differ by at most
+\(Mq^2 x^2(\lambda q^2)^n\). Since
+\(\lambda q^2<1\), they converge to a function
+\(\kappa\) with exact scaling law
+\[
+     \kappa(b(x))=\lambda^{-1}\kappa(x),\qquad
+     \kappa'(0)=1.
+\]
+Their error from the limit is bounded by
+\(C x^2(\lambda q^2)^n\). This supplies a
+local scaling normalization with a geometric
+tail bound for finite backward iterates.
+Continuing the true branch to the endpoint
+section still needs a separate enclosure.
+
+\clearpage
+\section{A quantitative chart and backward radius}
+
+The Newton displacement at the printed
+center \(p_0\) is at most \(59/10^6\), with
+contraction factor \(9/10\). The exact fixed
+point \(p\) therefore satisfies
+\[
+    \|p-p_0\|\le 59/100000.
+\]
+The certified coefficient ball has radius
+\(6/10000\), leaving a buffer of \(1/100000\).
+
+Normalize the expanding direction by
+\(\ell(e)=1\), with \(\ell\) equal to one on the
+constant unit. The derivative block estimates
+give \(\|\ell\|\le 1\), \(\|e\|\le 3/2\), and
+\(\|\operatorname{tail}e\|\le 1/3\).
+For the corresponding scalar--tail chart
+\(C\), with the maximum norm on the pair,
+\[
+    \|C\|\le 4/3,\qquad \|C^{-1}\|\le 7/2 .
+\]
+Thus \(p+C^{-1}z\) is strictly inside the
+certified coefficient ball whenever
+\(\|z\|\le 1/400000\).
+
+Suppose an operator-norm estimate
+\(\|DR(q)-DR(p)\|\le M\|q-p\|\)
+is known on that coefficient ball, with
+\(M\ge 0\). If \(H\) is the chart return after
+subtracting its derivative at zero, then
+\(\|DH(z)\|\le 17M\|z\|\). The mean value bound
+gives a \(1/100\)-Lipschitz remainder on
+\[
+    r=\min\!\left(\frac{1}{400000},
+                 \frac{1}{1700(M+1)}\right).
+\]
+Using the ball of radius \(\|z\|\) in the
+same mean value bound gives
+\(\|H(z)\|\le 17M\|z\|^2\).
+The backward graph on \(|x|\le r\) therefore
+satisfies \(\|\psi(x)\|\le850M|x|^2\), with
+backward iterates of the exact chart return.
+The value of \(M\) and the propagation outside
+this local chart remain to be certified.
+
+\clearpage
+\section{A numerical expanding seed}
+
+Write \(d=\|u-v\|\) for two points of the
+certified coefficient ball, so \(d\le 1/500\).
+The derivative of each infinite substitution
+can be compared by changing the outer
+coefficients, then changing the inner
+argument. On argument disks of radius
+\(R<1\), the second-order weights sum exactly:
+\[
+       \sum_{n\ge 0}(n+1)(n+2)R^n
+       =\frac{2}{(1-R)^3}.
+\]
+Use \(R=1/2\) and \(R=5/6\) for the two
+substitutions. Multiplication bounds retain
+the pairwise factor \(d\), absorbing its square
+with \(d^2\le d/500\).
+After the two substitutions, the reciprocal,
+division and weighting, the verified result is
+\[
+     \|DR(u)-DR(v)\|\le 150000\,\|u-v\|.
+\]
+
+Substituting this modulus into the backward
+graph theorem gives a numerical seed interval
+\[
+     |x|\le \frac{1}{255001700}.
+\]
+The exact coefficient curve \(\Gamma\), with
+\(\ell(e)=1\) and \(\ell(\Gamma(x)-p)=x\),
+satisfies
+\[
+     \|\Gamma(x)-(p+xe)\|\le446250000\,x^2.
+\]
+Evaluation of the corresponding real map at
+one is affine in the coefficient head, with
+slope \(-1/10\). Thus its departure from
+the linear endpoint prediction is at most
+\(44625000\,x^2\). The exact backward iterates
+stay within the verified coefficient ball
+and decay geometrically toward \(p\).
+The forward propagation of this seed to the
+candidate crossing is a separate step.
+
+\clearpage
+\section{Forward enclosures outside the fixed-point ball}
+
+The wider domain for the exact coefficient
+return asks only for a nonzero scale and
+strict Wiener convergence of both substitution
+arguments. These conditions suffice for the
+real return identity on \([-1,1]\) and for
+the exact coefficient derivative.
+
+Let \(c\) be an approximate coefficient
+iterate with unweighted norm at most two,
+scale in \([3/10,9/20]\), and both substitution
+argument norms at most \(7/10\).
+Every weighted coefficient point within
+\(1/10000\) of \(c\) then has scale in
+\([29/100,1/2]\) and both argument norms at
+most \(3/4\). This supplies a checkable domain
+test even after an orbit leaves the initial
+fixed-point ball.
+
+For a trial trajectory of centers \(c_n\),
+suppose the derivative norm is at most
+\(L_n\) throughout the ball of radius \(r_n\)
+around \(c_n\), and the residual obeys
+\(\|R(c_n)-c_{n+1}\|\le\varepsilon_n\).
+The mean value bound and the triangle
+inequality give the induction rule
+\[
+       r_{n+1}\ \ge\ L_n r_n+\varepsilon_n .
+\]
+The error at the real endpoint is at most
+\(r_n/10\). If validated tubes give opposite
+terminal signs on the ends of a continuous
+seed interval, with all earlier endpoints
+strictly negative throughout that interval,
+there is an interior seed whose first zero
+along its orbit is at that terminal step.
+The exact expanding seed itself is
+\(7/2\)-Lipschitz on the numerical seed interval.
+
+The forward criterion specifies the numerical
+obligations; it does not assume the sampled
+forward trajectories meet them.
+
+\clearpage
+\section{A high precision enclosure of the exact fixed point}
+
+The replay freezes a polynomial with 42
+coefficients on the grid of denominator
+\(10^{72}\). A finite polynomial center is
+paired with an absolute Wiener error radius.
+The multiplication step computes the full
+integer convolution, counts the absolute mass
+of the discarded coefficients, and adds the
+errors due to the two input balls. Scaling
+also counts the exact rounding error.
+
+Both substitutions use Horner evaluation.
+Their rounded centers and error radii are
+checked in short blocks by Lean's kernel.
+For descending division the entire error
+in the coefficient recurrence is counted,
+including rounding; the shift has norm at
+most one. Thus the replay encloses the
+infinite coefficient return of the frozen
+candidate.
+
+For the weighted candidate \(q\), the replay
+checks membership in the certified ball and
+gives the Newton residual bound
+\[
+   \|N(q)-q\|\le 1.1\times 10^{-25}.
+\]
+The contraction factor on that ball is
+\(9/10\), so the same exact fixed point \(p\)
+satisfies
+\[
+    \|p-q\|\le 1.1\times 10^{-24}.
+\]
+The candidate's original generation is not
+a hypothesis of the proof. This enclosure
+of the fixed point is an input to the
+forward computation. It does not by itself
+certify the expanding eigenline or the
+endpoint crossing.
+
+\clearpage
+\section{A certified expanding direction and rational seed}
+
+The rounded tangent replay differentiates
+both substitutions and includes the omitted
+coefficients. For a trial pair \((\mu,v)\) with
+weighted head \(v_0=1\), it gives
+\[
+  \|DR(q)v-\mu v\|\le 3\times 10^{-24}
+\]
+at the frozen center \(q\). The derivative
+modulus and the fixed-point enclosure give
+\[
+  \|DR(p)v-\mu v\|\le 2\times 10^{-19}.
+\]
+
+The stable part \(w=v-\ell(v)e\) has
+\(\ell(w)=0\). Applying \(\ell\) to the residual
+first bounds the eigenvalue error. On this
+kernel the derivative contracts in tail norm,
+so \((\mu-49/50)\|\operatorname{tail}w\|\)
+is bounded by the residual of \(w\).
+As \(\mu\ge 7/2\), the full norm of \(w\) is at
+most twice the original residual.
+
+It follows that a continuous exact seed
+\(\Phi(t)=\Gamma(t\ell(v))\) can be compared
+directly with the rational trial line:
+\[
+  \|\Phi(t)-(q+tv)\|\le
+  1.1\times 10^{-24}
+  +4\times 10^{-19}|t|+800000000t^2
+  \qquad (|t|\le 1/400000000).
+\]
+On the trial interval
+\([346926085,372945541]\cdot10^{-24}\),
+the parameters in this seed are \(-t\), with
+a uniform initial radius
+\(1.13\times10^{-22}\).
+No numerical value of \(\ell(v)\) is required
+for the error. The verified column estimates
+also bound \(\|DR\|\) by six throughout the
+original coefficient ball, for use during
+the first forward steps. The remaining
+forward tubes and their crossing are separate.
+
+\clearpage
+\section{Eight exact forward returns}
+
+Let \(s\) range over the concrete positive
+trial interval, and let \(\mu\) and \(v\) be
+the rounded eigenpair. The rational trial
+line at step \(n\) is
+\[
+       c_n(s)=q-\mu^n s v .
+\]
+The derivative variation on each small ball
+gives a norm-quadratic remainder. Together
+with the residual at \(q\) and the checked
+tangent residual, this implies
+\[
+    \|R(c_n(s))-c_{n+1}(s)\|
+    \le 1.1\times10^{-25}
+       +3\times10^{-24}T_n+200000T_n^2,
+    \qquad
+    T_n=(372945541\cdot10^{-24})(4.7)^n .
+\]
+The derivative norm bound of six transfers
+this error to the actual trajectory.
+The finite rational budget is at most
+\(3\times10^{-16}\) through step eight.
+All these points stay inside the certified
+coefficient domain, and the real endpoints
+are at most \(-0.399\) at every one of the
+nine times, including the initial seed.
+This gives a continuous input curve at
+step eight, uniformly across the bracket.
+
+For a later coefficient point satisfying
+the stated scale, norm and convergence
+bounds, a tail monomial of index \(j>0\)
+has no scale derivative. Only two powers
+remain in the tangent formula. The norm
+of its image is at most
+\[
+    100(3/4)^j+2100(51/100)^j .
+\]
+This is at most two for \(j\ge16\), so only
+the first sixteen columns need finite tests
+for any derivative norm bound of at least
+two under those conditions. The rounded
+arithmetic also propagates uncertainty
+in each scale and outer series, including
+the derivative of that series.
+
+The remaining forward returns and the
+endpoint crossing still need certification.
+
+\clearpage
+\section{A checked exterior ball with positive next endpoint}
+
+Outside the original fixed-point ball, both
+the input series and its scale vary. A
+weighted input error \(r\) changes the scale
+by at most \(r/10\). When the center and
+actual scales are both at least \(0.29\),
+the bounds for the reciprocal and its square
+are \(12r/10\) and \(83r/10\),
+respectively. The rounded evaluator carries
+these errors through both substitutions.
+The derivative of an uncertain outer series
+uses the reciprocal disk margin.
+
+The numerical replay freezes a center near
+the last input of the positive-side trial
+trajectory. On the whole weighted ball of
+radius \(3/20000\) about this center, Lean
+checks the scale and convergence guards and
+the first sixteen derivative columns. The
+geometric estimate bounds all higher columns.
+The resulting exact one-step bounds are
+\[
+    \|DR(p)\|\le 5,
+    \qquad F_{R(p)}(1)\ge \frac1{100},
+\]
+where \(F_{R(p)}\) is the real map obtained
+from the coefficient return. Every point of
+the ball lies outside the original certified
+fixed-point ball.
+
+The center is taken from a numerical trial;
+the calculation does not assume that the
+trial follows the exact expanding curve.
+The verified positive endpoint applies
+after one return from any point in this
+ball. Connecting the actual expanding
+trajectory to it and certifying a crossing
+still require the intervening forward bounds.
+
+\clearpage
+\section{The narrow depth-32 seed and its first eight returns}
+
+A second numerical replay freezes a
+60-coefficient center, using a wider
+truncation cap. The integer convolution
+now proceeds by adding shifted rows;
+a zero entry only shifts the result.
+Lean checks equality with the original
+convolution, so this change preserves all
+rounding and tail estimates.
+The replay certifies a weighted return
+and Newton residual at most
+\(4\times10^{-37}\). The same exact fixed
+point is therefore within
+\(4\times10^{-36}\) of this center.
+
+The expanding seed is first compared with
+the line through the exact fixed point,
+using the already verified eigenvector
+residual. The new fixed-point enclosure
+then bounds its error against the rounded
+line. For amplitudes
+\[
+   s\in[4140379841,4140380141]\cdot10^{-10},
+   \qquad t=-10s/\mu^{32},
+\]
+the exact seed has weighted error at most
+\(2.06\times10^{-33}\)
+around the line at \(t\).
+The derivative modulus and the return and
+tangent residuals again propagate a
+parameter-dependent line through eight
+exact real returns. At step eight, the
+error is at most \(5.3\times10^{-27}\)
+around the line at \(\mu^8 t\).
+For the entire bracket, one ball of radius
+\(1.5\times10^{-23}\) around the midpoint
+line encloses the same step-eight input.
+All earlier endpoints are strictly negative.
+
+The endpoint trial at depth 32 is still
+numerical. Certifying the 24 intervening
+returns is the next obligation.
+
+\clearpage
+\section{Depth 32: exact returns through sixteen}
+
+The depth-eight seed is represented by
+three rounded paths. A midpoint ball
+covers the whole trial interval, while
+the two endpoint paths retain the
+smaller separate errors. For each of
+the next eight returns, the replay bounds
+the residual of the actual coefficient
+operator, including discarded tails and
+rounding. Integer comparisons place the
+input balls in the repaired coefficient
+domain and check the forward budgets
+\[
+      r_{j+1}\ge 6r_j+\varepsilon_j.
+\]
+The same exact seed therefore remains
+enclosed through return sixteen, with
+negative real endpoints throughout that
+prefix.
+
+The three center sequences and radii
+are also frozen for the later steps.
+At every stored time the two endpoint
+balls fit within the midpoint ball. All
+stored midpoint balls before depth 32
+have real endpoints at most \(-0.31\).
+The left terminal ball has endpoint at
+most \(-10^{-8}\), and the right terminal
+ball has endpoint at least \(10^{-8}\).
+These are statements about the balls,
+independent of the orbit calculation.
+
+If the remaining sixteen step enclosures
+are supplied, the exact trajectory stays
+in those balls. The real return agrees
+with the coefficient return at each step.
+Continuity and the checked terminal signs
+then give an interior seed whose first
+zero endpoint occurs at return 32.
+
+The next section verifies those remaining
+transitions. The reduction does not identify
+this seed with the original signed time family.
+
+\clearpage
+\section{An exact first endpoint zero at return 32}
+
+The remaining point residuals have now
+been checked for all three paths. The
+interior derivative bound applies at
+each input through time 26. For the
+five later inputs, the midpoint ball
+has a verified derivative norm bound
+of six: sixteen columns are checked
+by the uncertain grid evaluator and
+the other columns are bounded by the
+geometric estimate. Both endpoint
+balls lie inside the midpoint ball
+at each stored time and retain their
+own smaller error budgets.
+
+These checks verify the exact orbit
+enclosures in the narrow amplitude
+interval. Every earlier real endpoint
+is strictly negative. At return 32 the
+left endpoint is at most \(-10^{-8}\)
+and the right endpoint is at least
+\(10^{-8}\). Continuity therefore gives
+an interior parameter whose first
+zero endpoint along this orbit is at
+return 32.
+
+On the verified suffix both inner
+evaluations of the real return stay in
+\([-1,1]\). Thus from time eight onward
+the coefficient calculation agrees on
+that interval with iterated normalized
+real returns, not only with a sequence
+of separate coefficient evaluations.
+
+This verifies a crossing for the exact
+expanding seed. The identification with
+the signed time family, the
+principal-center scaling law, and the
+exhaustion of first-new zeros for that
+family are separate obligations.
+
+\clearpage
+\section{Real comparison for the signed family}
+
+On the repaired coefficient ball, the
+first two nonconstant coefficients bound
+the derivative of the factored series by
+\(-1/4\) from above. In the derivative
+of the real map this term cancels part
+of the contribution from the factored
+value. Lean verifies slope bounds
+\(13/10\) on \([-0.41,0.41]\) and
+\(13/5\) on \([-1,1]\).
+
+For comparison with a nearby actual
+real map, the two evaluations of the
+return use these different slope bounds.
+The resulting step multiplies old-interval
+supremum error by at most 21. The
+verified local prefix of the signed family
+supplies the self-map hypothesis for this
+estimate on trailing return segments.
+
+The expanding rate in the signed-family
+real-jet model agrees with the coefficient
+rate and satisfies
+\[
+    4.669201609101\le\lambda\le4.669201609105.
+\]
+The left normalization identifies the same
+expanding direction in the real jets.
+Consequently an entrance error bounded
+by \(C/\lambda^{2m}\) tends to zero
+after \(m\) trailing signed returns:
+the transported error is at most
+\(C(21/\lambda^2)^m\).
+
+This comparison does not supply the
+quadratic entrance bound for the chosen
+backward orbit. That matching and the
+first-new parameter scaling remain
+separate from the finite endpoint crossing.
+
+\clearpage
+\section{Matching the signed time to the inverse phase}
+
+At time \(\tau\lambda^{-n/2}\), the signed
+orbit at its \((n-m)\)-th return has scaled
+amplitude \(\tau\lambda^{-m/2}\). The weak
+third-jet profile therefore bounds its
+real values by the quadratic displacement
+\(c\tau^2\lambda^{-m}e\), with error of
+order \(\lambda^{-2m}\) after the tail
+of the limiting estimate is chosen.
+Here \(e\) is the aligned coefficient
+direction and \(c\) is the signed quadratic
+coefficient in that normalization.
+
+For a local inverse map \(b\) with exact
+phase \(\kappa\),
+\[
+     \kappa(b(x))=\lambda^{-1}\kappa(x).
+\]
+If \(|\kappa(y)-y|\le K y^2\) and
+\(K|x|\le1/2\), its predecessors satisfy
+\[
+  |b^m(x)|\le \frac{2|\kappa(x)|}{\lambda^m},
+  \qquad
+  \left|b^m(x)-\frac{\kappa(x)}{\lambda^m}\right|
+  \le\frac{4K|\kappa(x)|^2}{\lambda^{2m}}.
+\]
+The quadratic bound for the coefficient
+graph transfers this estimate to its map
+at each predecessor. Matching
+\(\kappa(x)=c\tau^2\) gives the required
+entrance error, and the trailing real
+comparison makes it vanish.
+
+For every sufficiently small point on
+the compatible side of the graph, Lean
+constructs a positive square root for
+the phase match and proves convergence
+for both signs of the scaled time.
+Section~\ref{sec:signed-depth} relates the graph to the numerical crossing at depth 32. For the selection of the first new roots and their scaling see Section~\ref{sec:fixed-seed}.
+
+\clearpage
+\section{The depth-32 signs in the signed family}\label{sec:signed-depth}
+
+The quantitative expanding graph now retains its
+exact local inverse and scalar phase.  The graph
+used to define the seed therefore has both properties
+needed here: the quadratic line enclosure used by the
+rational replay and the exact inverse itinerary used
+by the signed entrance theorem.  For each trial
+amplitude \(s\), let \(x_s\) be its graph coordinate.
+The coefficient replay gives the depth-32 real map
+\(H_s\), with
+\[
+       H_{s_-}(1)\le -10^{-8},
+       \qquad H_{s_+}(1)\ge 10^{-8}.
+\]
+The chosen analytic family has quadratic coefficient
+\(c<0\) in this graph's normalization.  Its
+matched positive amplitude \(A_s\) satisfies
+\(c A_s^2=\kappa(x_s)\).
+
+To compare at a potentially nonlocal trial point,
+choose finitely many inverse steps \(m\) until the
+predecessor lies in the small phase-matching window.
+Its squared amplitude is \(A_s^2\lambda^{-m}\).
+After the local limit, apply the \(m\) forward steps
+and then the 32 replayed steps.  Each reference map
+used in this suffix takes the two intermediate
+arguments of a nonzero point of \([-1,1]\) strictly
+inside that interval, away from zero.  Uniform
+convergence at the predecessor thus propagates
+as convergence at moving nonzero spatial arguments.
+Absorbing the \(m\) steps into the return index
+gives, in particular,
+\[
+  \lim_{n\to\infty}
+  \bigl(\mathcal R^{n+32}\widehat G_{\pm A_s\lambda^{-n/2}}\bigr)(1)
+  = H_s(1).
+\]
+The two endpoint signs hold on both time branches
+for all sufficiently large \(n\).  This argument
+takes a limit at each fixed matched amplitude.
+The proof still needs control between trial
+amplitudes to identify and order the first-new
+physical parameters and obtain their gap ratio.
+
+\clearpage
+\section{Exact dyadic centers in both signed intervals}
+
+The inverse phase is continuous and strictly increasing
+on the quantitative inverse interval.  Consequently the
+matched amplitude
+\[
+     A(s)=\sqrt{\kappa(x_s)/c}
+\]
+is positive, continuous and strictly increasing on the
+trial interval.  One finite inverse depth suffices for
+all its points.  The same quadratic budget works across
+the matched amplitudes, so the starting depth of the
+comparison is uniform in \(s\) and the time sign.
+The strict intermediate windows allow moving amplitude
+and spatial arguments through each finite return.
+Compactness gives uniform convergence at the final
+endpoint.  The earlier endpoints remain strictly
+negative: the initial segment stays in the local
+window, and the finite inverse and forward segments
+inherit the strict signs of their reference maps.
+
+The analytic family traps a common interval around its
+critical orbit for small times.  Thus every finite raw
+critical return is analytic on one common time interval.
+Writing \(G_t\) for the actual map and
+\(b_j(t)=G_t^{\circ 2^j}(0)\), the nonvanishing earlier
+normalized endpoints imply \(b_{n+32}(t)\ne0\)
+throughout either signed trial interval.  The final
+normalized endpoint equals
+\[
+          \frac{b_{n+33}(t)}{b_{n+32}(t)} .
+\]
+It is continuous and has opposite signs at the trial
+endpoints.  On each time branch it therefore vanishes at
+an interior trial amplitude for all sufficiently large
+\(n\).  The least period there is exactly \(2^{n+33}\):
+it divides \(2^{n+33}\) and cannot divide \(2^{n+32}\).
+
+This proves the existence of exact centers on the
+actual signed branches.  The proof still needs to
+exclude competing roots in the intervals between
+brackets, identify the literal first-new physical
+sequence, and determine its parameter-gap ratio.
+
+\clearpage
+\section{Physical multipliers and first-new roots}
+
+The positive flow in the construction of the signed
+analytic family also fits a single Appendix~A shape
+\(f\).  For the physical multiplier
+\[
+       p(t)=p_*\exp(t/\epsilon)
+\]
+and the fixed critical point of that shape, every raw
+periodic-return equation agrees with its signed-family
+equation on a common time neighborhood.  Thus the
+verified least periods transfer to the physical
+family \(p f\), with the shape held fixed.
+
+Set \(r=\lambda^{-1/2}\).  Successive trial brackets
+are disjoint: \(r A(s_+)<A(s_-)\).  To see this, the
+contraction of the inverse sends the high trial
+coordinate strictly closer to zero than the low
+coordinate.  Strict phase order and exact inverse
+phase scaling then give the amplitude inequality.
+On the negative branch, choosing any exact center
+in each bracket gives an increasing sequence
+\(C_n\to p_*\).  The differentiable multiplier has
+positive slope at zero, so for fixed positive
+\(c_1,c_2\) and all sufficiently large \(n\),
+\[
+       c_1 r^n\le p_*-C_n\le c_2 r^n .
+\]
+
+The literal first-new rule also produces a sequence
+\(B_n\) from the exact seed \(B_0=C_0\).  At each
+step, the corresponding candidate is an available
+later root.  The raw return is analytic and is not
+identically zero: the next exact-period candidate
+does not have the lower return period.  Zeros are
+therefore isolated on the analytic time interval.
+A compact minimum gives the first new root, and the
+strictly increasing multiplier transfers this
+minimum to the physical family, including every
+multiplier between the previous and selected roots.
+In particular, \(B_n\le C_n\) for all \(n\).
+
+The comparison does not identify \(B_n\) with
+\(C_n\), establish the exact periods of the selected
+roots past the seed, or locate their accumulation
+multiplier.  This comparison alone does not give the gap limit. The first-new sequence is treated in Section~\ref{sec:fixed-seed}, and the intervening bifurcations in Section~\ref{sec:printed-ratio}.
+
+\clearpage
+\section{Exclusion near inherited raw roots}
+
+At a center of the previous period the current
+normalized endpoint vanishes, so dividing by that
+endpoint would lose the equation to be tested.
+Instead, let \(H\) be the prior normalized map,
+with \(H(0)=1\) and \(a=H(1)\).  The raw equation
+for the next doubled period is
+\[
+       H^{\circ4}(0)=H(H(a))=0.
+\]
+The scale used to define \(H\) is nonzero throughout
+the trial interval by the already checked earlier
+negative endpoints.  Therefore this raw equation
+is valid even at \(a=0\).
+
+If \(H\) has Lipschitz bound \(L\) on the old interval
+and quadratic tip bound \(M\), its shape bounds
+keep \(H(a)\) in the interval when \(a\) is small.
+Consequently
+\[
+      \left| H^{\circ4}(0)-a \right|\le LM a^2 .
+\]
+For sufficiently small \(|a|\), the four-iterate
+equation therefore vanishes exactly when \(a=0\).
+The two bounds hold uniformly on the actual
+signed trial maps: a bounded even perturbation
+supplies them at the local predecessor, and the
+verified return windows transport them through
+the finite suffix.
+
+Uniform endpoint convergence and uniform
+continuity of its limiting profile give one
+positive radius in the rescaled trial parameter.
+For all sufficiently large depths and on both
+signed branches, within that radius of any
+previous-period zero and inside the verified
+trial bracket, the raw equation for the next
+doubled period has exactly the previous-period
+zeros.  The same statement holds for the actual
+multipliers of the fixed shape.
+
+This local equivalence does not rule out multiple
+previous-period zeros or any competitor in the
+remaining parameter intervals.  The later
+root selection and gap limit use the additional
+estimates below.
+
+\clearpage
+\section{An affine certificate for the interval between brackets}
+
+A tube that tracks only a central orbit pays the full
+operator norm at each step for the width of the parameter
+interval.  The alternative checked here tracks
+\(c_j+xv_j\), with \(|x|\le T\), and bounds the distance
+of the exact orbit to this affine line by \(e_j\).
+If the return has derivative norm at most \(L\),
+center residual at most \(\epsilon_j\), and directional
+residual \(\|D R(q)v_j-v_{j+1}\|\le\eta_j\) throughout
+the input tube, the next error is bounded by
+\[
+     \|R(U_j(x))-(c_{j+1}+xv_{j+1})\|\le L e_j+\epsilon_j+T\eta_j
+\]
+where \(U_j(x)\) is the exact input orbit point.  The
+replay allocates an output budget at least as large
+as the right side.
+The analytic entry estimate through eight returns
+holds across the whole inward amplitude interval,
+so the first affine line needs no numerical orbit
+steps.
+
+At a terminal coefficient tube the sign test
+encloses \(a=H(1)\), \(b=H(a)\), and \(H(b)\).
+Only scalar data are retained between the two
+evaluations; the coefficient tail is still enclosed
+by the Wiener bound.  In particular, the terminal
+tube proposed for the cell
+\([0.21995,0.22005]\) passes the integer test:
+\(a\) is strictly between \(-1\) and \(0\), \(b\)
+is strictly between \(0\) and \(1\), and the raw
+four-iterate is below \(-0.09\) on the entire tube.
+
+On a compact positive inward interval, a verified
+reference itinerary with strict earlier windows
+gives the same limiting evaluations for the actual
+signed family.  A strictly negative reference
+four-iterate then excludes the next raw period
+throughout that interval for sufficiently large
+depths.  The intermediate orbit rows for the
+proposed cell are still numerical.  The terminal
+check alone does not place the exact orbit in that
+tube or certify the rest of the intervening interval.
+
+\clearpage
+\section{A verified midpoint cell of the exclusion shell}
+
+The analytic line estimate also holds through the
+sixteenth return.  Its rational error budget is
+at most \(11/10^{17}\), and the whole entry
+remains inside the certified fixed-point ball.
+Thus the midpoint cell only needs sixteen
+numerically supplied steps after that entry.
+The Lean replay checks the point residual and
+the transported direction at each step; the
+operator bound follows from the fixed-point
+ball for the early steps and from the checked
+coefficient columns for the exterior steps.
+
+On the cell \([0.21995,0.22005]\), the affine
+replay now places the exact expanding-graph
+orbit in the terminal tube.  The raw
+four-iterate there is strictly negative.
+The earlier real windows and endpoint signs
+are strict throughout the same parameter
+cell, so compact transport applies to the
+actual signed family.  In particular, for
+both time signs and all sufficiently large
+\(n\), the multiplier on this cell does not
+satisfy the raw critical-return equation of
+period \(2^{n+34}\).  The shape is held fixed:
+the transfer uses the same positive time
+flow that realizes its physical multiplier.
+
+This verifies one interval between the
+center brackets.  To identify the literal
+first-new sequence, the remaining intervals
+must be covered and the previous roots must
+be isolated from competing roots within their
+own bracket.  No adjacent-gap limit is
+inferred from this one cell.
+
+\clearpage
+\section{A wider certified exclusion cell}
+
+The scale estimates only require the original scale
+and its rounded center to be at least \(0.29\).
+Testing those margins directly replaces the earlier
+blanket limit on the weighted ball radius.  The two
+substitution guards and the tail and column estimates
+are retained.  Their finite polynomial cap is now
+a parameter of the replay; lowering the cap does not
+drop the omitted coefficients, which are charged to
+the directed error bound.
+
+With cap 24 the checked cell is
+\([0.218,0.222]\), forty times the width of the earlier
+midpoint cell.  The proof reuses all sixteen point
+residuals of the original rounded reference orbit.
+The wider direction tubes have their own kernel
+checks, and the analytic entry puts the exact
+expanding-graph orbit inside the resulting terminal
+tube throughout the cell.  The raw four-iterate on
+that tube is strictly below \(-0.06\).
+On both signed branches of one fixed Appendix~A
+shape, for all sufficiently large \(n\), the
+corresponding physical multiplier has no raw
+critical return of period \(2^{n+34}\) on this cell.
+
+The cover argument takes pointwise reference
+certificates first and chooses the signed family
+only after combining them on a compact interval.
+This gives a single shape and a single eventual
+depth bound for a checked cover, rather than
+separate existential shapes for its cells.
+Only the midpoint cell is certified by the wider
+replay here.  The remaining coverage and uniqueness
+estimates are still required for the literal
+first-new gap law.
+
+\clearpage
+\section{Uniqueness of the limiting endpoint zero}
+
+Let \(I=[0.4140379841,0.4140380141]\) be the original
+depth-32 bracket, \(U_j(s)=R^j\Gamma_s\) the exact
+weighted coefficient orbit, and \(Z(s)=1-U_{32}(s)_0/10\).
+A pointwise radius bound alone cannot distinguish two
+nearby zeros.  Instead, for \(x<y\) in \(I\), propagate
+the error in the secant
+\[
+  \big\|U_j(y)-U_j(x)-(y-x)v_j\big\|\le E_j(y-x)
+\]
+through a common coefficient ball.  If \(\|DR\|\le 6\)
+on that ball and \(\|DR\,v_j-v_{j+1}\|\le\eta_j\),
+the mean value inequality on the segment gives
+\(E_{j+1}=6E_j+\eta_j\).
+
+In expanding coordinates the initial chord error of the stable graph
+is at most \(C\max(|x|,|y|)|x-y|\).
+Indeed, apply the invariant-graph recurrence to
+both inverse orbits: their sizes and separation do
+not grow, and the stable block has norm at most
+\(49/50\).  Summing this geometric recurrence
+bounds the difference of the graph values.
+The fixed point and eigenvector residuals then
+give the seed direction and its error.  Through
+return twenty the derivative modulus and the trial
+eigenvector residual suffice.  The error there is
+at most \(7/10^{11}\) before rounding and at most
+\(8/10^{11}\) after rounding.
+
+For the last twelve returns, evaluate the
+directional residuals on the existing midpoint
+orbit tubes at polynomial cap 24 with the
+coefficient tails included.  Each tube contains
+the entire exact bracket at its corresponding
+return.  The terminal direction's weighted head
+is below \(-9.17\) and the error is below \(0.18\).
+Hence \(U_{32}(y)_0<U_{32}(x)_0\), so \(Z\) is
+strictly increasing.  The already checked
+opposite endpoint signs give precisely one zero
+in the interior of \(I\).  This is a uniqueness
+statement about the limiting profile.
+
+For the actual negative branch, let \(s_n\in I\)
+be any exact bracketed center of period \(2^{n+33}\).
+The earlier normalized endpoints are nonzero,
+so the normalized endpoint at the center is zero
+by the raw return ratio.  The actual endpoints
+converge uniformly to \(Z\).  On either side of
+its unique zero \(s_*\), strict monotonicity gives
+a fixed sign margin at every positive distance.
+Thus \(s_n\to s_*\), independently of which
+center in the bracket is chosen.  With
+\(r=(\sqrt\lambda)^{-1}\) and the continuous
+positive amplitude \(A\), the matching times
+satisfy \(t_n/r^n\to -A(s_*)\).
+A regular increasing physical coordinate sends
+this to a positive leading term \(Cr^n\) in
+the distances to the limiting multiplier.
+Successive gaps have ratio tending to
+\(1/r=\sqrt\lambda\).
+The sign brackets provide such exact centers
+at every sufficiently large depth.  The choice
+is still restricted to \(I\); the first-new rule
+requires exclusion of competing centers elsewhere.
+
+\clearpage
+\section{Exact change of depth at the next bracket}
+
+The trial coordinate on the inverse graph is
+\(x(s)=ks\) for a fixed negative \(k\).  Write
+\(J(s)=b(x(s))/k\), where \(b\) is the actual
+inverse on the expanding graph.  Then
+\(x(J(s))=b(x(s))\); hence
+\[
+ R\Gamma(x(J(s)))=\Gamma(x(s)),\qquad
+ R^{j+1}\Gamma(x(J(s)))=R^j\Gamma(x(s)).
+\]
+Likewise the phase identity
+\(\kappa(b(x))=\kappa(x)/\lambda\) gives
+\(A(J(s))=A(s)/\sqrt\lambda\), where
+\(A(s)=\sqrt{\kappa(x(s))/c}\).
+In particular these two amplitudes give exactly the
+same signed physical time at consecutive depths.
+
+The inverse chord estimate gives
+\((\lambda-0.01)J(s)\le s\le(\lambda+0.01)J(s)\)
+for \(s>0\) in the enlarged seed interval
+\([0,5/12]\). The same rational input bound used
+for the old bracket holds on this interval.
+With the certified bounds on \(\lambda\),
+\(J(s_{\rm high})<0.089<J(5/12)\).
+Continuity of the inverse therefore expresses
+every amplitude from \(J(s_{\rm high})\) to
+\(0.089\) by a next-depth amplitude in
+\([s_{\rm high},5/12]\). This is the exact
+coordinate correspondence at the lower edge of
+the bulk shell.
+
+To check the next-depth sign, widen the midpoint
+tube to \([0.413,5/12]\). The analytic entry
+through return twenty uses the same input bound
+on this larger interval. At each of the remaining
+steps, anchor the widened ball at the checked
+midpoint orbit and add the parameter secant
+bound times the distance from that midpoint.
+The terminal direction has weighted head below
+\(-9.17\) and total secant error below \(3.82\).
+The limiting endpoint therefore increases
+strictly on the larger interval and is positive
+on \([s_{\rm high},5/12]\).
+The earlier strict return windows still hold.
+The compact comparison transfers this positive
+sign to the actual signed family at depth
+\(n+1\). Since the preceding scales are nonzero,
+the raw period \(2^{n+34}\) equation has no zero
+on the corresponding lower edge strip. This
+does not cover the intervening bulk or imply
+uniqueness of the finite-depth inherited center.
+
+\clearpage
+\section{Raw return equivalence at the inherited edge}
+
+Use the widened terminal tube on trial amplitudes
+from \(0.413\) through \(5/12\). Its unweighted
+coefficient norm is at most 2 and the endpoint
+\(a=H(1)\) has \(|a|<1/250\).  For
+\(H(x)=1-x^2P((x^2-1)/(5/2))\), the
+series argument on the old interval has magnitude
+at most \(2/5\).  On radius \(1/2\) the inequality
+\(n(1/2)^{n-1}\le1\) bounds the Lipschitz
+constant of \(P\) by its coefficient norm.
+Thus \(H\) is 6-Lipschitz on the old interval,
+and \(|H(x)-1|\le2x^2\).
+Also \(P(0)=1-a\) and the argument shift changes
+\(P\) by at most \(4/5\), so \(P\) is positive
+at the arguments used in \(H\).
+
+If \(a\ne0\), these estimates give \(0<H(a)<1\)
+and \(|H(H(a))-a|\le 12a^2<|a|\).
+The reference raw fourth iterate is then nonzero,
+with all intermediate arguments inside the
+domain of the moving comparison. Near a
+limiting parameter with \(a=0\), instead use
+the actual family's uniform old-interval tip
+bounds. Its endpoint tends to zero, so the raw
+four-iterate equation is equivalent to the
+endpoint equation for all sufficiently late members
+of any sequence approaching that parameter.
+Compactness applies this dichotomy to any
+hypothetical sequence of failed equivalences.
+The result holds uniformly on the inherited edge.
+
+The earlier raw scale is nonzero. Therefore the
+four-iterate equation is the raw period
+\(2^{n+34}\) equation and the endpoint equation is
+the inherited period \(2^{n+33}\) equation.
+This identifies the inherited zeros even at the
+singularity of the next normalization. It does
+not assert that there is only one inherited
+zero at each finite depth.
+
+Both edge statements apply to one fixed Appendix~A
+shape. Use the same analytic branch and inverse phase
+for the two comparisons, and then the same physical
+multiplier realization for each. The physical
+conjugacy preserves every raw critical return under
+consideration, so it preserves both the exclusion
+at the lower edge and the inherited equivalence
+at the upper edge.
+
+\paragraph{Grid tests for the remaining bulk.}
+For a rational cell half-width \(m/q\) with
+\(m\ge0\), \(q>0\), the affine radius and error
+checks can be performed on integers. In grid
+units the two inequalities are
+\[
+  m\,\lVert v\rVert_{\rm grid}+q e\le q\,r,
+  \qquad q(Le+\rho)+m\eta\le q e'.
+\]
+Here \(\rho\) is the point error and \(\eta\) is the
+directional error. Dividing by \(q\) and the grid
+denominator gives the real affine step. A derivative
+ball can serve multiple cells: if the grid distance
+between centers plus the smaller radius is at most
+the larger radius, membership transfers by the
+triangle inequality. The directional checks still
+depend on the cells and are a separate part of
+the bulk replay.
+
+\clearpage
+\section{The bulk cell adjoining the inherited edge}
+
+The interval is \([0.41290944,0.413]\).
+At return 16, the rounded midpoint and the rounded
+trial direction are obtained by scaling the frozen
+trial eigenvector at the exact rational midpoint
+and half-width of the cell. The analytic entry
+provides the initial approximation error. The two
+additional rounding errors are included separately
+in the starting grid budget.
+
+For each of the final sixteen returns, the point
+evaluation certifies the rounded center, and the
+directional evaluation bounds the difference
+between the propagated direction and the next
+rounded direction. These are checked as separate
+finite integer computations. Intermediate Horner
+values are equalities in Lean, so replacing a
+computation by its recorded value does not change
+the certified remainder. Each derivative bound is
+taken on the whole input tube, either from the
+fixed-point ball or from a checked enclosing
+derivative ball.
+
+The terminal raw four-iterate is strictly
+negative throughout the cell. The same strict
+real itinerary gives the period exclusion for
+all sufficiently large depths. It can be joined
+to both previously certified edges before choosing
+the common physical shape. This verifies one of
+the 151 proposed bulk cells by arithmetic replay.
+The following sections address the other cells
+and uniqueness of the inherited center.
+
+\paragraph{Extending the inherited-edge exclusion.}
+The same midpoint radius also covers amplitudes
+down to \(0.4114\), with the same secant and
+terminal tip bounds. On \([0.4114,0.413]\),
+strict increase of the limiting endpoint and its
+negative value at the original low bracket edge
+force a negative sign. Compact transfer keeps the
+inherited raw equation nonzero there, and the
+inherited-edge equivalence then rules out the
+doubled raw return. This extends the proved
+exclusion without adding another arithmetic
+replay. The explicit cell above is a separate
+verification of the method for the rest of the
+bulk.
+
+The same coarse inverse residual also extends the
+lower strip through \(0.08904\): the certified
+lower bound for \(J(5/12)\) is
+\(\tfrac{5}{12}/(4.669201609105+0.01)>0.08904\).
+No new argument about the endpoint sign is
+needed at this cutoff.
+
+\clearpage
+\section{Joining adjacent bulk cells to the widened edges}
+
+Two interval certificates on \([a,b]\) and
+\([b,c]\) cover \([a,c]\): split each trial
+amplitude according to whether it is at most
+\(b\). Because both intervals are closed, the
+same argument includes the common endpoint.
+This is a statement about the coefficient
+reference itineraries, so the common signed
+analytic family can be chosen after the join.
+
+If the right endpoint of a certified band reaches
+\(0.4114\), the existing upper exclusion joins
+it continuously through \(0.413\). The lower
+edge through \(0.08904\), the bulk band, and
+the upper exclusion apply to the same family
+and hence to one physical multiplier shape.
+The inherited equivalence is retained on its
+whole interval. Uncovered parts of the bulk are
+unchanged by this assembly.
+
+The four replayed intervals at indices 139--142
+have exact outer bounds \(0.40996775\) and
+\(0.41149995\). The latter is above \(0.4114\);
+the certified union therefore excludes the next
+raw period continuously from \(0.40996775\)
+through \(0.413\) in the physical family.
+
+\paragraph{From trial intervals to physical intervals.}
+On the whole seed interval \([0,5/12]\), the
+seed coordinate is linear with negative slope.
+The inverse phase is strictly increasing and
+vanishes at zero. Dividing by its negative
+time coefficient, then taking the square root,
+makes the amplitude strictly increasing and
+continuous. On the negative branch the map to
+the physical multiplier therefore reverses
+order. By the intermediate value theorem, it
+takes a closed trial interval onto the full
+closed multiplier interval with those reversed
+endpoints. This includes all intervening
+multipliers, not just a sequence of sample
+parameters.
+
+\paragraph{What would imply uniqueness at finite depth.}
+On the extended crossing, the checked terminal
+direction and uncertainty give a lower secant
+slope of \(1/2\) for the limiting endpoint. A
+uniform quadratic remainder for the actual
+endpoint secants on a slightly extended interval
+would transfer strict monotonicity to the actual
+endpoints. Indeed, test a secant at a fixed small
+positive increment \(\delta\). Uniform value error
+less than \(k\delta/8\) and remainder constant
+\(M\) with \(M\delta\le k/4\) force each starting
+slope to be at least \(k/2\). The same remainder
+then controls shorter increments, while uniform
+value convergence controls longer ones. This
+argument does not supply the required uniform
+remainder for the actual family.
+
+\clearpage
+\section{A quantitative inverse estimate at the lower edge}
+
+The inverse bound can use the size of the
+actual seed rather than the radius of the
+chart. For \(y\) in the phase chart, write
+\(x=b(y)\) and
+\(\Gamma(z)=p+ze+E(z)\) with
+\(\|E(z)\|\le C z^2\), \(C=446250000\).
+The inverse stays within \(|x|\le |y|\).
+The derivative modulus gives a quadratic Taylor
+bound on the segment from \(p\) to \(\Gamma(x)\).
+Using the fixed point equation,
+\(DR_p e=\lambda e\), and the inverse equation,
+\[
+ (y-\lambda x)e
+ = \bigl(R(\Gamma(x))-p-DR_p(\Gamma(x)-p)\bigr)
+   +DR_pE(x)-E(y).
+\]
+The left eigenfunctional gives \(\|e\|\ge1\);
+also \(\|DR_p\|\le6\) and
+\(\|\Gamma(x)-p\|\le3|y|\). Hence
+\(|y-\lambda b(y)|\le4\cdot10^9 y^2\).
+
+On the trial interval the seed coordinate
+has magnitude at most \(3\cdot10^{-21}\).
+Put \(J(s)=b(ks)/k\), where \(k<0\) is
+the linear seed coefficient. Dividing the
+quadratic bound by \(|k|\) gives
+\(\lambda J(s)\ge(1-10^{-9})s\).
+In particular \(J(5/12)>0.08923\).
+The same next-depth positive endpoint then
+extends the lower exclusion through \(0.08923\),
+with no new coefficient replay.
+
+\paragraph{The next contiguous bulk band.}
+The certified cells 132--138 extend the existing
+upper band down to \(0.40476511\). Their exact
+closed endpoints meet those of the previously
+checked cells 139--142. Joining before the
+physical realization certifies the sharper
+lower strip and the continuous upper strip
+\([0.40476511,0.413]\) in the same multiplier
+family. The interval between the two
+exclusions still needs a bulk replay.
+
+\paragraph{The remaining time estimate.}
+The same derivative modulus controls the
+difference of two inverse steps near the seed
+as well as their distance from the origin.
+On the seed range the inverse contracts
+separations by a factor at most \(1/3\), with
+a secant error bounded by \(4\cdot10^9\) times
+the seed radius times the separation. Summing
+the normalized inverse errors is geometric
+since \(\lambda/9<1\). This bounds the Lipschitz
+constant of the linearizing phase on that range
+by 2. On the positive crossing interval the
+square root defining the trial amplitude stays
+away from zero, so the amplitude is Lipschitz
+there as well. The checked limiting endpoint
+slope therefore remains strictly positive in
+the scaled time magnitude.
+
+In that magnitude the matched family has
+uniform endpoint convergence on the extended
+bracket. The finite-depth monotonicity criterion
+now applies directly to its endpoints if they
+satisfy a uniform quadratic secant remainder
+on the same interval. The remainder is still
+an additional hypothesis; the geometric
+phase bound and the slope test do not prove
+it for the actual family.
+
+At the initial completed jet, the needed
+remainder has a uniform bound. If \(Z\) is
+the smooth input curve and
+\(q_n=(\sqrt\lambda)^{-n}\), the second
+derivative of \(\lambda^n Z(q_n\tau)\) is
+simply \(Z''(q_n\tau)\), since
+\(\lambda^n q_n^2=1\). A compact bound on
+\(Z''\) therefore gives a quadratic secant
+bound at entry. Its propagation through the
+nonlinear renormalized returns is separate.
+
+\clearpage
+\section{Comparing two perturbed returns}
+
+A quadratic error around the fixed point does not
+by itself control arbitrarily close time
+parameters. For two nearby outer perturbations
+\(h_1,h_2\) and inner maps \(u_1,u_2\), subtract
+the linear terms at the common base \((F,u_0)\).
+The composition remainder separates into
+\[
+\begin{split}
+&F(u_2)-F(u_1)-F'(u_1)(u_2-u_1),\\
+&[F'(u_1)-F'(u_0)](u_2-u_1),\\
+&h_1(u_2)-h_1(u_1),\\
+&(h_2-h_1)(u_2)-(h_2-h_1)(u_0).
+\end{split}
+\]
+If the perturbations have size \(E\) and the
+two inputs differ by \(\delta\), the first line
+is bounded using
+\(\min(2E,\delta)^2\le2E\delta\).
+Each other line is a product of a size bound
+and a separation bound. This gives an
+\(O(E\delta)\) error in the old real spatial
+jet norm, using one additional outer
+perturbation jet.
+
+The normalization quotient has the same mixed
+bound. Write \(c=s^{-1}\) at the base scale,
+and \(b=(s+d_1)^{-1}\), \(a=(s+d_2)^{-1}\)
+for the two perturbed scales. Subtracting the
+linearized denominator gives the scalar
+remainder
+\[
+ a-b+(d_2-d_1)c^2
+   =(d_2-d_1)\bigl(c(c-b)+b(c-a)\bigr).
+\]
+With all three reciprocals bounded, the
+first factor is a separation and the second
+a size. This handles the denominator
+without a size-squared error independent
+of the separation.
+
+Apply the composition estimate first to
+\((F+h_i)((s+d_i)x)\), and then to the
+second composition with \(F+h_i\).
+The first-order composition terms followed
+by the first-order quotient are exactly
+\(DR_F(h_2-h_1)\). Thus the actual real
+return has
+\[
+  \bigl\|R(F+h_2)-R(F+h_1)-DR_F(h_2-h_1)\bigr\|_m
+  \le K E\delta
+\]
+on the certified old interval, where \(E\)
+bounds the two perturbations and \(\delta\)
+bounds their separation in the stronger
+jet norm. This is a one-return estimate.
+It does not yet provide a bound uniform
+under the whole time-dependent iteration.
+
+A mixed estimate also supplies the finite
+recurrence needed for propagation. If the
+state size at depth \(k\) is at most
+\(\lambda^k S\) and a difference gauge
+satisfies
+\[
+ X_{k+1}\le \lambda X_k+K\lambda^k S X_k,
+ \qquad X_0\le D,
+\]
+then, for small \(\lambda^n S\), compare with
+\(\lambda^k[D+CSD(\lambda^k-1)]\), where
+\(C=2K/(\lambda(\lambda-1))\). The bracket
+stays below \(2D\) through depth \(n\).
+Combined with the linear power bound, a
+mixed weak defect along this prefix has
+accumulated size
+\(2PKSD(\lambda^k)^2/[\lambda(\lambda-1)]\).
+Applying this argument to the actual time
+problem requires a compatible strong-jet
+recurrence for pairs.
+
+\clearpage
+\section{Control of the fifth spatial jet}
+
+The strong-jet comparison of two four-jet
+inputs has a moving evaluation point. A
+fifth spatial derivative bound controls that
+change of point. The fifth chain rule for the
+normalized return has two highest terms
+\[
+ s^4\bigl[G^{(5)}(v)(G'(u))^5+
+            G'(v)G^{(5)}(u)\bigr],
+ \qquad s=G(1),\quad u=sx,\quad v=G(u).
+\]
+The remaining products use only jets through
+order four. For a small fourth-jet
+perturbation of the certified branch,
+\(|s|\le0.41\), \(|G'(u)|\le1.55\), and
+\(|G'(v)|\le3.8\). Therefore the coefficient
+of the top norm is less than \(1/2\).
+The lower terms are uniformly bounded from
+the fourth jets. A bounded initial fifth
+jet thus gives a uniform fifth-jet bound
+through the local prefix. This is spatial
+control; it is not a bound on the second
+derivative with respect to scaled time.
+
+For a pair of maps, expand the fourth
+chain rule with the fourth derivatives of
+the first map as the reference. The terms
+involving the fourth derivative of the
+difference have coefficient at most \(7/10\).
+The other terms are a polynomial in bounded
+jets and the endpoint scale. Its input
+changes are controlled by the third-jet
+separation; changes in where the reference
+fourth derivative is evaluated use the
+uniform fifth-jet bound.
+
+\paragraph{The next eight bulk cells.}
+Cells 124--131 meet the previous band at
+\(0.40476511\). They extend the continuous
+upper exclusion down to \(0.39086795\).
+Joining the same lower strip through
+\(0.08923\) still leaves an open bulk
+interval between the two exclusions.
+
+The paired fourth-jet bound and the mixed
+third-jet defect combine in the linear
+growth gauge. The gauge of the output
+difference is at most \((\lambda+K E)\)
+times the gauge of the input difference.
+It depends only on the two maps on the
+old interval. At entry, the normalized
+time curve \(Z\) satisfies \(Z'(0)=0\).
+On a bounded scaled-time interval, a
+compact bound on \(Z''\) gives
+\(\|Z(q_n\tau_2)-Z(q_n\tau_1)\|
+ \le C q_n^2 |\tau_2-\tau_1|\).
+The next section applies these estimates
+along the actual local orbit and then
+controls differences through the final
+itinerary.
+
+\clearpage
+\section{Time secants on the actual return orbit}
+
+Write \(q_n=\lambda^{-n/2}\), and let
+\(w_i(k)\) be the difference from the fixed map
+at the \(k\)-th actual normalized return at time
+\(\tau_i q_n\), restricted to the old interval.
+Put \(H=\max(|\tau_1|,|\tau_2|)\) and
+\(d=|\tau_2-\tau_1|\). Uniformly for small
+\(H\) and late \(n\), the two inputs at return
+\(k\) have fourth-jet size at most
+\(C\lambda^k q_n^2 H^2\). The exact output
+difference and the difference of the two
+next orbit representatives agree on the
+closed interval. The strong gauge and the
+completed weak jet therefore give the
+same values on those two representatives.
+
+Let \(A\) denote the linearized return on the
+completed third jets, \(J_3\) the jet map,
+and \(\Delta w(k)=w_2(k)-w_1(k)\).
+The strong difference is bounded by
+\(C\lambda^k q_n^2 d\), and the mixed weak
+defect sums to
+\[
+ \|J_3\Delta w(k)-A^k J_3\Delta w(0)\|
+ \le C(\lambda^k q_n^2)^2 H^2 d .
+\]
+These estimates hold at every \(k\le n\).
+In particular, neither bound deteriorates
+when the two times come closer together.
+
+For the input curve, subtract its quadratic
+Taylor polynomial in time. On the interval
+between the two times the derivative of the
+remainder is at most \(C q_n^2 H^2\),
+by applying the mean value estimate twice
+to the third time derivative bound.
+Thus, for the second input jet \(h\),
+\[
+ \left\|J_3\Delta w(0)
+       -\frac{q_n^2(\tau_2^2-\tau_1^2)}2 J_3 h\right\|
+ \le C q_n^3 H^2 d .
+\]
+At return \(k\), linear transport adds at
+most \(C\lambda^k q_n^3 H^2 d\) to the
+mixed defect above. This compares actual
+two-point increments with the quadratic
+input, including at arbitrarily close times.
+
+\clearpage
+\section{Separation through the extended crossing}
+
+On the compact extended crossing bracket,
+the backwards matching uses one fixed
+number of predecessor returns. At those
+returns and the 32 forward returns, the
+reference denominators stay nonzero.
+Moving-value convergence and compactness
+give a uniform positive lower bound on
+the absolute actual denominators. The two
+inner evaluations stay in the old interval
+by the tip estimates already propagated
+through these returns.
+
+If two input maps differ by at most \(D\)
+there, have a common spatial Lipschitz bound
+\(L\), and each denominator has absolute
+value at least \(b>0\), their next normalized
+maps differ by at most
+\[
+ \left(\frac{L^2+L+1}{b}
+       +\frac{1+L}{b^2}\right)D.
+\]
+The first term compares the two inner
+evaluations and the numerator; the second
+compares the two reciprocals. Iterating
+this bound gives a constant independent
+of the late depth. For either time sign
+the exact depth-\(n+32\) map differs
+between trial amplitudes \(A(s)\) and
+\(A(t)\) by at most \(K|A(t)-A(s)|\),
+uniformly on the old interval. This is
+an upper bound on separation, so it does
+not yet give the positive secant slope
+needed for finite-depth uniqueness.
+
+It suffices to bound the curvature from
+above: if \(E_n(a)-M a^2\) is concave
+on the bracket with the same fixed
+right-hand margin, then a short chord
+starting at each amplitude bounds the
+nearby secants from below. Uniform
+value convergence and the positive
+limiting slope give a positive lower
+bound on those short chords, after
+subtracting the quadratic correction.
+This criterion uses only one-sided
+curvature. The following sections
+establish its hypothesis.
+
+\paragraph{Four more bulk cells.}
+The exact intervals for cells 120--123
+cover \([0.37956121,0.39086795]\).
+They extend the existing contiguous
+upper exclusion to \([0.37956121,0.413]\)
+in the same physical family as the
+lower strip through \(0.08923\).
+The open bulk intersects 109 planned
+cells, indexed 11 through 119.
+
+\clearpage
+\section{Second time variation along the local prefix}
+
+Write \(G\) for a time slice in the local
+return chart, \(h\) for its first time
+variation and \(z\) for its second.
+The exact second variation of the normalized
+return is
+\[
+  D\mathcal R_G z+\mathcal Q_G(h).
+\]
+Put \(s=G(1)\), \(u=sx\), \(v=G(u)\),
+\(p=h(1)x\), and \(q=h(u)+G'(u)p\).
+The forcing term is
+\[
+ \mathcal Q_G(h)(x)=\frac{
+  2h'(v)q+G''(v)q^2+
+  G'(v)\bigl(2h'(u)p+G''(u)p^2\bigr)
+  -2(D\mathcal R_G h)(x)h(1)}{s}.
+\]
+Thus a first spatial jet of the velocity
+bounds the weak forcing quadratically.
+
+The exact tangent inherits the adapted
+fourth-jet step bound by taking affine
+difference quotients in the spatial jets.
+At level \(k\), the strong first variation
+is \(O(\lambda^k q_n^2)\).
+For the second variation, first transport
+the initial acceleration by the fixed
+linearized return. The error then solves
+a forced recurrence. Each forcing term
+is \(O((\lambda^k q_n^2)^2)\), either from
+the quadratic term above or from the
+difference between the actual and fixed
+tangents applied to the transported
+initial acceleration.
+
+The rough tangent block has weak norm
+at most 15; the rank-one complement gains
+four spatial derivatives. Combined with
+the uniform strong product bound, the
+resulting weak tangent products grow no
+faster than a constant times \(16^k\).
+Since \(16<\lambda^2\), the forced
+recurrence sums uniformly. The actual
+second variation is bounded by
+\(C\lambda^k q_n^2\) through every local
+depth \(k\le n\). Smooth lifts of the
+actual old-interval germs identify all
+these derivatives with those of the
+normalized return maps.
+
+\clearpage
+\section{Finite-depth uniqueness in the trial bracket}
+
+The three jets needed at a finite return
+are two spatial derivatives of the map,
+one spatial derivative of its time
+velocity, and pointwise time acceleration.
+The local prefix supplies all three
+with one uniform bound. Rescaling its
+time by the fixed matching factor of
+absolute value at most one preserves them.
+
+At each of the finitely many matched
+backward and forward steps, compactness
+supplies a positive lower bound on the
+absolute actual denominator. The two
+inner evaluations remain in the old
+interval. Spatial differentiation of
+the return, its tangent and its quadratic
+forcing carries the three jet bounds
+to the next step, with constants depending
+only on the previous bounds and the
+denominator margin. The schedule is fixed
+uniformly at all late depths, so this
+transport also gives one uniform constant
+for the actual negative endpoint in the
+amplitude variable.
+
+Subtract a fixed quadratic from that
+endpoint. Its second derivative on the
+interior of the extended amplitude
+bracket is nonpositive, and it is
+continuous up to the ends. The checked
+positive limiting slope then gives
+strict increase on the original trial
+bracket at every sufficiently late
+finite depth.
+
+Opposite endpoint signs give a zero
+inside the bracket. The earlier normalized
+scales are nonzero there, so the raw
+critical iterate has least period
+\(2^{n+33}\) precisely when the endpoint
+vanishes. Strict increase gives exactly
+one such center at each late depth.
+First-new selection still requires the
+intervening bulk exclusion.
+
+\paragraph{Four more bulk cells.}
+Cells 116--119 cover
+\([0.36393621,0.37956121]\).
+They join the previous exclusion and
+extend the upper band to
+\([0.36393621,0.413]\) in the same
+physical family as its lower exclusion.
+The remaining open bulk meets 105
+planned cells, indexed 11 through 115.
+
+\clearpage
+\section{Assembling the least-root test in one family}
+
+Use the same calibrated signed family
+for the finite-depth center, the inherited
+equivalence and all supplied bulk replays.
+Write \(T_n(s)=-A(s)r^n\), where
+\(r=\lambda^{-1/2}\). Each \(T_n\) is
+strictly decreasing in trial amplitude.
+At the seam of the brackets,
+\[
+ T_n(\mathrm{lower})=T_{n+1}(\mathrm{high}).
+\]
+Let \(x\) and \(y\) be the unique trial
+centers at depths \(n\) and \(n+1\).
+
+A putative new-period root between
+\(T_n(x)\) and \(T_{n+1}(y)\)
+falls into exactly the necessary
+exclusions. Before the seam it has
+old-depth phase between \(\mathrm{lower}\)
+and \(x\). In the inherited strip the
+new raw equation reduces to the old
+one. The old equation is nonzero below
+the trial bracket and has only the
+center \(x\) inside the bracket.
+In the bulk strip the supplied replay
+cover rules out the new equation.
+After the seam the time has new-depth
+phase in \([y,\mathrm{high}]\), where
+only \(y\) solves that raw equation.
+This proves the least-new rule when
+the full bulk cover is supplied.
+
+The same realization transfers these
+centers, the exclusions, and their
+square-root gap ratio to one physical
+Appendix A shape. The embedded maximum
+has strictly negative second derivative.
+At the centers the return derivative is
+zero, and the return attracts a neighborhood
+of the critical point. A small multiplier
+window around each center retains an
+attracting cycle of the same least period.
+
+\paragraph{Eight more bulk cells.}
+The replays for cells 108--115 join
+the upper exclusion down to \(0.32393621\).
+In the same physical family the lower
+strip still extends through \(0.08923\).
+The same proof includes the certified
+interior strip \([0.218,0.222]\).
+There are 97 planned cells still
+intersecting the uncovered bulk,
+indexed 11 through 107.
+The least-new conclusion for this
+sequence continues to depend on filling
+that interval.
+
+\clearpage
+\section{Extending the lower seam and sharing affine prefixes}
+
+The first twelve open lower cells
+(indices 11--22 in the saved tiling)
+cover the interval
+\[
+ [0.08921344,0.09055786].
+\]
+The new lower band overlaps the
+analytical exclusion through \(0.08923\),
+so the negative-time physical exclusion
+is continuous from the next-bracket seam
+through \(0.09055786\).
+The midpoint band \([0.218,0.222]\)
+and the upper band \([0.32393621,0.413]\)
+are excluded in the same shape.
+Its unique bracketed centers still have
+the square-root gap ratio.
+At this stage 85 planned cells were still
+intersecting the uncovered bulk:
+indices 23 through 107.
+
+The remaining cells need not all
+recompute the same initial returns.
+Suppose a verified parent prefix has
+center \(s\), width \(T\), and affine
+approximation \(c+xv\) at the split
+return. For a child centered at \(s'\)
+with half-width \(T'\), the condition
+\[
+ |s'-s|+T'\le T
+\]
+puts every child parameter inside
+the verified parent interval.
+Keep the parent direction \(v\) and
+round only the shifted center
+\(c+(s'-s)v\). The child's entry
+error is the parent error plus
+the rounding error. The parent
+supplies all earlier return windows;
+the child checks its remaining steps
+and the terminal sign.
+
+Lean verifies this splicing rule and
+its use in the physical least-new
+criterion. It also checks the concrete
+entry budgets for cells 23 and 24,
+conditional on their shared prefix.
+The integer scout can propose
+shared prefixes for the remaining
+intervals. A candidate schedule does
+not exclude parameters until its
+arithmetic and terminal signs have
+been checked.
+
+The ten shared steps and both
+six-step tails for cells 23 and 24
+now pass the complete replay.
+Their terminal signs extend the
+same lower physical exclusion to
+\(0.09115222\). Replaying the other nine
+children of the same prefix extends it to
+\(0.09726369\). Taken together the eleven
+cells require 76 finite steps using the
+common prefix, compared with 176 steps
+for independent replays. At that stage
+74 planned cells remained.
+
+The next ten cells (34--43) also share
+a ten-step prefix. The closed reference
+band joins the existing lower exclusion
+and extends it through \(0.11514148\)
+in the same physical shape. A further
+thirteen-step prefix with six three-step
+tails covers cells 44--49 and extends the
+same lower exclusion through \(0.12862909\).
+Cells 50--55 share a ten-step prefix.
+Their checked join extends the exclusion
+through \(0.14486558\). The next thirteen
+cells (56--68) share a ten-step prefix
+and extend the same exclusion through
+\(0.17997243\). The eleven cells
+69--79 use an eleven-step prefix and
+extend the same exclusion through
+\(0.21167011\). The next eight cells
+80--87 share eleven steps and carry the
+continuous exclusion through the midpoint
+band to \(0.23696126\). The open bulk meets 20 planned cells at this stage. Nine more cells, 88--96,
+share ten steps and extend the same continuous exclusion through
+\(0.26893621\). The open bulk now meets only cells 97--107.
+
+\clearpage
+\subsection{Complete bulk cover and the fixed-seed sequence}\label{sec:fixed-seed}
+
+The three ordinary intervals 97--99 and the two shared-prefix bands
+100--102 and 103--107 extend the lower exclusion to
+\(0.32393621\), exactly the left endpoint of the earlier upper band.
+The union covers the entire bulk, including its endpoints. Together
+with the two analytic edge arguments, this removes the bulk hypothesis
+from the fixed-seed theorem. In one literal multiplier family, the
+successive physical parameters are the first new critical return
+zeros, have the advertised least periods and local attracting
+windows, and have limiting gap ratio \(\sqrt{\delta}\).
+
+This establishes the return-zero rule in the selected family. The
+printed description of actual descendant bifurcations additionally
+requires checking the intervening multipliers between these centers.
+
+\subsection{A local certificate for the finite flips}
+
+For a smooth return \(R(p,x)\) with \(R(p_0,x_0)=x_0\) and
+\(R_x(p_0,x_0)=-1\), the spatial derivative of the fixed point
+equation is \(-2\). The implicit old cycle therefore continues
+uniquely near that point, and the multiplier on it has derivative
+\[
+  R_{px}(p_0,x_0)+\tfrac12 R_p(p_0,x_0)R_{xx}(p_0,x_0).
+\]
+Lean verifies this identity and the crossing when the expression is
+strictly negative. For the physical iterates it also proves that the
+continued cycle retains its exact period. For a scalar return \(g\),
+the exact identity
+\[
+ g(g(x))-x=(g(x)-x)
+ \left(1+\int_0^1 g'\bigl(x+t(g(x)-x)\bigr)\,dt\right)
+\]
+turns an off-diagonal zero of the parenthesized factor into a genuine
+two-cycle. Differentiating that identity gives its genuine return
+multiplier. A cycle of least period two for a dyadic return has the
+corresponding exact doubled period for the physical map. From the
+existing local jet bounds, Lean now transports smooth lifts and
+uniform physical return jet bounds across any checked reference band.
+A separate Taylor bound converts an affine error bound and a second
+derivative bound into a certified error on the true derivative.
+
+The rounded numerical scout locates a candidate for a multiplier
+crossing near trial amplitude \(0.14981\). Its signs and derivatives
+are diagnostics, and no actual crossing of the archived family is
+inferred from them here.
+
+\clearpage
+\subsection{An interval rectangle for the first candidate flip}
+
+In the interior of the old interval, a weighted coefficient error
+of \(e\) gives errors bounded by
+\[
+ \frac25 x^2e\quad\hbox{and}\quad
+ \frac45(|x|+|x|^3)e
+\]
+for the map value and spatial derivative. Lean proves both estimates
+by the power series and its derivative. A second lemma verifies that
+if the return residual is positive and negative on the two spatial
+faces of a rectangle and strictly decreases in space, the interior
+fixed point varies continuously. Opposite multiplier signs on the
+parameter faces then imply the existence of a neutral fixed point.
+A third lemma uses a sign bracket and convexity of the secant factor
+to give an attracting two-cycle on the unstable side. For a dyadic
+return it proves the exact doubled physical period.
+
+The accompanying exact rational readout applies outward interval
+evaluation to the terminal affine rows of cells 53 through 61.
+On trial amplitudes \([0.14,0.16]\) it finds a common fixed-point
+rectangle with spatial faces \(-0.182,-0.151\).
+It bounds the endpoint multipliers at \(0.14\) and \(0.16\) by
+\([-1.051,-1.025]\) and \([-0.968,-0.952]\), respectively.
+Lean replays these signs with a fixed-point integer interval grid and
+zero-pads the finite coefficient and direction lists to the same
+length. The polynomial enclosure and the coefficient error bounds
+then transfer the inequalities to the literal limiting return
+at depth 32 of the certified coefficient orbit.
+
+The orbit is continuous in trial amplitude: the initial segment
+lies in the known forward domain, and the affine tubes check that
+domain through all remaining returns. The value and derivative
+are jointly continuous on the rectangle by the coefficient error
+bounds. The fixed point signs therefore give a neutral period-two
+orbit of the limiting return for an amplitude in \((0.14,0.16)\).
+The orbit has period two because its two spatial points have
+opposite signs. This reference result does not by itself verify a
+finite-depth physical flip, its transversality, or the link to the
+subsequent attracting branch.
+
+The finite-depth signed family does converge uniformly in value on
+this amplitude interval and on compact interior spatial sets away
+from the critical point. Lean extracts this uniform estimate from the
+moving limit and compactness. A separate local estimate upgrades
+value convergence to uniform slope convergence on smaller spatial
+intervals when the second derivative of the error is uniformly
+bounded. The uniform value theorem supplies one of those hypotheses.
+
+\clearpage
+\subsection{A neutral orbit in every physical parameter gap}
+
+Write \(f_u(x)=u f(x)\). The same Appendix A shape and the same
+first-new sequence \((B_n)\) giving the square-root gap ratio admit a
+fixed seed of period \(r>0\) such that, for every \(n\geq0\), there
+are \(B_n<u_n<B_{n+1}\) and \(z_n\) with
+\[
+   \operatorname{per}_{f_{u_n}}(z_n)=r2^n,\qquad
+   \bigl(f_{u_n}^{\,r2^n}\bigr)'(z_n)=-1 .
+\]
+Here the period is the least period. The orbit at \(u_n\) need not
+contain the critical point.
+
+\textbf{From values to slopes.}
+The calibrated family retains its bounds on smooth local extensions.
+Propagating these bounds on the wider trial interval
+\([0.13,0.17]\) gives a common spatial second derivative bound \(C\)
+for the finite returns throughout the test interval \([0.14,0.16]\).
+Let \(H_n\) be such a return, \(H\) the corresponding reference map,
+and \(E_n\) a uniform bound on their value difference on a compact
+spatial interval away from the critical point. For \(x,x+h\) inside
+the interval, \(h>0\), the mean value theorem applied to their
+difference and then to \(H_n'\) gives
+\[
+ |H_n'(x)-H'(x)|\leq \frac{2E_n}{h}+Ch+\omega(h),
+\]
+where \(\omega\) controls variation of the reference derivative.
+Joint continuity gives a uniform choice of \(h\) on compact
+rectangles. This proves convergence of the derivatives on smaller
+intervals, including along sequences of moving points.
+
+\textbf{Persistence of the neutral orbit.}
+Both points of the limiting two-cycle lie strictly inside the old
+interval, on opposite sides of zero. The convergence applies at
+the input and its moving image. The two-step residual signs,
+strict decrease in space and multiplier signs at the endpoint
+fixed points persist by compactness. The fixed-point rectangle
+argument thus gives a neutral two-cycle at every sufficiently
+late finite depth.
+
+\textbf{Return to the physical parameter.}
+The nonzero critical orbit scale undoes the dyadic normalization.
+The two-cycle lifts to least period \(2^{n+33}\) before the seed
+shift. On the intersection of the invariant collar and the
+preimage of the physical trapping interval, the coordinate map
+is injective with nonzero derivative at the orbit. Its derivative
+cancels from the multiplier identity. The trial amplitude lies
+strictly between the current bracket and the rescaled next one,
+so the physical neutral parameter lies inside the stated gap.
+
+The following argument identifies the old branch and selects its
+first neutral parameter, which may precede the one located by
+the rectangle.
+
+\clearpage
+\subsection{From a superstable center to a repelling orbit}
+
+Write \(k=r2^n\), \(p=B_n\), and \(b=B_{n+1}\). There are
+\(p<v<w<b\) and a continuous marking \(X:[p,w]\to\mathbb R\)
+of least period \(k\) with \(X(p)=c\), the critical point.
+Writing \(D(q)=(f_q^k)'(X(q))\), one has
+\[
+ |D(q)|<1\quad(p\le q<v),\qquad D(v)=-1,\qquad
+ D'(v)\le0,\qquad D(w)<-1 .
+\]
+
+\textbf{Continuing the old orbit.}
+For the normalized return \(H\) use the full amplitude interval from
+\(0.14\) to the exact center. The checked prefix and endpoint bounds
+give \(H(0)=1\), \(-1<H(1)\le0\) and \(H(H(1))>0\) there.
+On \(J=[H(1),0]\), evenness and monotonicity give
+\(0<H(x)\le1\); thus \(H^2\) is nonincreasing on \(J\).
+Its residual is nonnegative at the left endpoint and nonpositive
+at zero. Its unique zero \(x_H\) has least period two because
+\(H(x_H)>0\). For any \(y\le0\), monotonicity gives
+\[
+ |x_H-y|\le |H^2(\max\{H(1),y\})-y|.
+\]
+Putting the root at one parameter in the right side for nearby
+parameters proves continuity, even as \(J\) collapses at the center.
+The rectangle's neutral point belongs to this same interval, so
+uniqueness identifies it with the marked point.
+
+\textbf{Physical coordinates.}
+With seed shift \(N\), put \(j=n+N+32\) and let \(a_j\) be the
+critical return scale. Since \(a_{j+1}=a_j H(1)\), the lifted point
+\(a_j x_H\) lies between zero and \(a_{j+1}\) in either orientation.
+This segment is inside the invariant coordinate domain. Injectivity
+preserves the exact period, and the physical parameter is continuous
+and strictly decreasing in trial amplitude. Its inverse on this
+compact interval gives a continuous marking \(X\) from \(p\) to
+the parameter \(w\) of trial amplitude \(0.14\). The strict endpoint
+bound there persists at finite depth and gives \(D(w)<-1\).
+
+\textbf{First contact.}
+The marked point cannot reach zero or one: both map to the fixed
+point zero and \(k>1\). Its iterates therefore stay in \((0,1)\).
+For \(p<q\le w\) none can equal \(c\), since that would make \(c\)
+periodic for the \(2k\)-th iterate before its first new return at
+\(b\). Each iterate stays on one side of the peak. Corresponding
+derivative factors at \(q\) and \(w\) have nonnegative product,
+so \(D(q)D(w)\ge0\), hence \(D(q)\le0\). Continuity and \(D(p)=0\)
+give the claimed bound up to the first solution of \(D(v)=-1\).
+
+\textbf{Slope at contact.}
+For \(R(q,x)=f_q^k(x)\), the spatial derivative of \(R-x\) is
+\(-2\) at \((v,X(v))\). Local uniqueness identifies the marking with
+the implicit branch. Thus \(D'(v)=R_{qx}+R_{xx}R_q/2\) there.
+The left difference quotients are negative, giving \(D'(v)\le0\).
+The following arguments establish strict negativity and
+connect the doubled branch to \(b\).
+
+\clearpage
+\subsection{An orbit of doubled period before the next center}
+
+At the repelling parameter \(w\), let \(F=f_w\), \(g=F^k\),
+and \(c_0=X(w)\). Then \(g(0)=0\), \(g(c_0)=c_0>0\) and
+\(g'(c_0)<-1\). There exists a point \(y\) satisfying
+\[
+ 0<y<c_0<g(y),\qquad
+ \operatorname{per}_{F} y=2k,\qquad (F^{2k})'(y)\le 1 .
+\]
+In particular, an orbit of the next exact period already exists
+at the same parameter where the old orbit is repelling.
+
+\textbf{A local sign test.}
+Write \(T=g^2\). Since \(T'(c_0)=g'(c_0)^2>1\), the left
+difference quotients of \(T\) at \(c_0\) exceed one sufficiently
+close to \(c_0\). The corresponding quotients of \(g\) are
+negative. Hence one can choose \(z\in(0,c_0)\) with
+\[
+ g(z)>c_0,\qquad T(z)<z .
+\]
+Continuity and \(g(0)=0\) give \(a\in(0,z)\) with \(g(a)=c_0\).
+In particular \(T(a)=c_0>a\).
+
+\textbf{Selecting the pair.}
+Consider the nonempty compact set
+\[
+ K=\{t\in[a,z]:T(t)\ge t\},\qquad y=\max K .
+\]
+Then \(y<z\) and \(T(t)<t\) on \((y,z]\). Continuity forces
+\(T(y)=y\). If \(g(y)\le c_0\), some \(t\in[y,z]\) satisfies
+\(g(t)=c_0\) and therefore \(T(t)=c_0>t\). This contradicts
+either maximality of \(y\) or \(T(y)=y\). Thus \(g(y)>c_0>y\),
+so \(y\) has least period two for \(g\). The right difference
+quotients of \(T\) at \(y\) are strictly below one for nearby
+arguments, giving \(T'(y)\le1\).
+
+\textbf{Exact period and scope.}
+The least period for \(F\) divides \(2k\) but does not divide
+\(k\), since \(F^k(y)\ne y\). As \(k\) is a power of two, the
+least period is exactly \(2k\). The derivative estimate is
+one-sided: it allows equality at \(1\) and does not exclude
+values at or below \(-1\). It does not show that this orbit
+attracts or that it continues to the next superstable center.
+
+\clearpage
+\subsection{Following the doubled cycle back from its center}
+
+Fix consecutive centers \(p=B_n\), \(b=B_{n+1}\), and \(r'=B_{n+2}\),
+and put \(k=r2^n\), \(m=2k\), \(F_t(x)=t f(x)\). There is an
+\(a\in[p,b)\) and a continuous marking \(Y:(a,b]\to(0,1)\) with
+\[
+ Y(b)=c,\quad \operatorname{per}_{F_t}Y(t)=m,\qquad
+ 0\le (F_t^m)'(Y(t))<1 \quad(a<t\le b).
+\]
+Here \(c\) is the peak. No closed interval \([l,b]\) with
+\(p\le l<a\) carries a continuous attracting marking of that exact
+period through \(c\). This gives a maximal interval relative to the
+preceding center, without yet identifying \(a\) with the first
+neutral point of the old cycle.
+
+\textbf{Existence and uniqueness.}
+At an attracting point the derivative in space of the equation
+\(F_t^m(x)-x=0\) is nonzero. The implicit function theorem gives
+a unique local graph. Attraction persists by continuity of the
+derivative, and all shorter returns stay excluded by finitely many
+strict inequalities. Two such markings agreeing at the center
+agree on the entire overlap of their intervals: equality is closed
+by continuity and open by local uniqueness. Take the infimum of
+the left endpoints of the closed continuation intervals and join
+the graphs on their union above this infimum. The cycle cannot
+touch zero or one, since both map to the fixed zero. No iterate
+can hit the peak inside the gap by the first-new return rule.
+
+\textbf{On which side is the marked point?}
+Put \(A(t)=F_t^k(c)\), \(B(t)=F_t^m(c)\). On \((p,b)\) neither
+equals \(c\). At \(p\) the \(k\)-return has derivative zero at
+the peak. Thus for \(t\) sufficiently close to \(p\) on the right,
+\[
+ |B(t)-A(t)|\le \tfrac12 |A(t)-c|.
+\]
+The displacements of \(A\) and \(B\) from \(c\) have the same
+sign there and hence throughout the gap. At \(b\) the doubled
+return has derivative zero at the peak, so on the left near \(b\)
+\[
+ |Y(t)-B(t)|\le \tfrac12 |Y(t)-c|.
+\]
+It follows that \(Y(t)\) is on the side of \(A(b)\) throughout
+\((a,b)\), since \(A(b)\ne c\) and \(Y(t)\ne c\) there.
+
+\clearpage
+\subsection{Multiplier sign and possible boundary orbits}
+
+\textbf{Comparison across the center.}
+The next gap provides a marked orbit \(Z\) of the same period
+\(m\) from \(Z(b)=c\) to a parameter \(w'\in(b,r')\) with
+\((F_{w'}^m)'(Z(w'))<-1\). Undoing normalization gives a
+marked point that is a negative multiple of the half-return scale.
+The physical change of coordinates is increasing, hence
+\[
+  (Z(w')-c)\bigl(F_{w'}^k(c)-c\bigr)<0.
+\]
+The half return cannot hit \(c\) between \(b\) and \(w'\), by
+exact period at \(b\) and the next first-new condition. Thus the
+two marks \(Y(t)\) and \(Z(w')\) are on opposite sides of \(c\)
+for \(a<t<b\). All corresponding iterates numbered \(1,\ldots,m-1\)
+are on the same side: both markings approach the same cycle at
+\(b\), where those iterates avoid the peak, and no crossing of the
+peak is possible on either open arc. In the two derivative products,
+the first factors have nonpositive product and all remaining pairs
+have nonnegative product. Since the multiplier at \(w'\) is negative,
+the multiplier on the incoming branch is nonnegative. This argument
+allows stationary points off the peak.
+
+\textbf{Boundary alternatives.}
+Compactness supplies a sequence \(t_j\downarrow a\) for which
+\(Y(t_j)\to x\). For every such convergent sequence the limit is
+periodic for the \(m\)-return, with multiplier in \([0,1]\).
+If its least period is still \(m\) and \(p<a\), the multiplier
+must be \(+1\): otherwise a local attracting graph through the
+limit would agree with the incoming mark at a nearby sequence
+point, and joining there would extend the arc below \(a\).
+
+If the least period drops, it divides \(k\), since \(m=2k\) is
+a power of two. The distinct points \(Y(t_j)\) and
+\(F_{t_j}^k(Y(t_j))\) are exchanged by the half return and now
+both tend to \(x\). The secant slope between them is \(-1\).
+The mean value theorem and joint continuity give
+\[
+ (F_a^k)'(x)=-1,\qquad (F_a^m)'(x)=1.
+\]
+A further period drop would make the first derivative a square.
+Thus the limiting least period is exactly \(k\). The limit cannot
+be \(c\): in the gap this would violate first-newness and at \(p\)
+the critical \(k\)-return has derivative zero.
+
+These general alternatives alone would allow continuation back to
+\(p\). The specific order of the critical iterates, checked next,
+excludes that possibility.
+
+\clearpage
+\subsection{The critical itinerary at consecutive centers}
+
+For the physical maps \(F_p,F_b\) of least critical periods
+\(k=2^{n+1}\) and \(2k\), the following comparisons hold for every
+\(0<j<k\):
+\[
+ F_p^j(c)<c\quad\Longleftrightarrow\quad F_b^j(c)<c
+ \quad\Longleftrightarrow\quad F_b^{k+j}(c)<c.
+\]
+Here \(n\) counts normalizations before the seed reindexing.
+These comparisons use all iterates of the two critical cycles.
+
+\textbf{The interval bounds.}
+At each nonterminal step the normalized map \(H\) is even on
+\([-1,1]\), has \(H(0)=1\), is nonincreasing on \([0,1]\), and
+satisfies \(-1<H(1)<0<H(H(1))\). For the early steps the local
+estimates give a perturbation of size at most \(1/10\) of the
+reference map \(F\). Thus \(-1/2<H(1)<0\). Apply the mean value
+theorem to \(F\) on the two halves of \([1/2,1]\). Using
+\(-F'(x)\ge1.94x\) and \(F(1)>-0.4\) gives
+\[
+ F(1/2)>-0.4+1.94(1/2+3/4)/4>0.1 .
+\]
+Hence \(H(H(1))\ge H(1/2)>0\). The estimates for the finite
+matching steps and the final 32 returns follow from the same
+compact interval bounds used for the smooth lifts. The terminal
+map still has critical value one.
+
+\textbf{Recovering every sign.}
+Write \(s=H(1)\) and \(J(x)=H(H(sx))/s\). For \(|x|\le1\)
+one has \(0<H(sx)\le1\). For each integer \(i\ge0\),
+\[
+ H^{2i}(0)=sJ^i(0),\qquad H^{2i+1}(0)=H(sJ^i(0)).
+\]
+Inducting from the last map keeps the orbit in the old interval
+up to the tested return. Every positive odd index gives a point
+to the right of zero. An even index is halved and the side is
+reversed. The rule at \(j<k\) is unchanged by one extra step
+and by adding \(k\) at that extra depth. Initial normalization
+uses a positive scale. The increasing physical coordinate carries
+these comparisons to the peak \(c\).
+
+\clearpage
+\subsection{The boundary lies strictly inside each gap}
+
+The attracting doubled branch from \(b\) terminates at a parameter
+\(a\) satisfying
+\[
+ p<a<b,\qquad \lim_{t\downarrow a}(F_t^{2k})'(Y(t))=1 .
+\]
+The limit is along the whole incoming branch. The argument does
+not require a unique limiting point of the orbit.
+
+\textbf{Excluding the preceding center.}
+Suppose \(a=p\). Put \(V(t)=F_t^k(Y(t))\). Throughout \((p,b)\)
+the point \(Y(t)\) lies between \(c\) and \(V(t)\): the side of
+\(Y(t)\) was determined above, and \(V(t)-Y(t)\) has the sign
+of \(V(b)-c\) by continuity and exact doubled period. Choose a
+sequence \(t_i\downarrow p\) with \(Y(t_i)\to x\). Write
+\(y=F_p^k(x)\); then \(V(t_i)\to y\), \(F_p^k(y)=x\), and \(x\)
+lies between \(c\) and \(y\).
+
+For \(0<j<k\) the point \(F_t^j(V(t))\) stays on the side of
+\(F_b^{k+j}(c)\), since an intervening visit to the peak would
+give a forbidden critical return. By the verified itinerary,
+\(F_p^j(y)\) and \(F_p^j(c)\) lie on the same closed side of the
+peak. Thus \(F_p^k\) maps the segment between \(c\) and \(y\)
+into the segment between \(c\) and \(x\): each individual step
+maps between the endpoint images by monotonicity. In particular
+\(y\) lies between \(c\) and \(x\), so \(x=y\).
+
+This forces period loss, with \(x\ne c\) and \((F_p^k)'(x)=-1\).
+But now \(F_p^k\) preserves the nondegenerate segment between \(c\)
+and \(x\), fixing its endpoints. The difference quotients from
+inside at \(x\) are nonnegative, a contradiction.
+
+\textbf{Multiplier limit.}
+With \(a>p\), both remaining boundary alternatives give doubled
+multiplier \(+1\). If convergence failed, a sequence avoiding a
+neighborhood of \(1\) would have a subsequence with convergent
+marked points, contradicting continuity of the return derivative.
+
+The next step excludes a full-period limit at \(+1\) using the
+two points exchanged by the half-return.
+
+\clearpage
+\subsection{A strict comparison of slopes}
+
+For the fixed reference map write \(F(x)=1-x^2 S(z)\), where
+\(z=(2/5)(x^2-1)\). The coefficient enclosure gives, on
+\(|z|\le 2/5\),
+\[
+ S'(z)\le -1/4,\qquad S''(z)\le -13/500,\qquad
+ |S'''(z)|\le 9/10.
+\]
+For the last two inequalities separate the constant, linear and
+quadratic terms. The quadratic coefficient is at most \(-0.103\),
+and the sum of absolute values of the remaining coefficients is
+at most \(0.060\). For each monomial of degree \(j\ge3\) the
+first three derivatives on \(|z|<1/2\) are bounded in absolute
+value by \(1,3,15\), respectively. For example, the last bound
+uses \(j(j-1)(j-2)2^{3-j}\le15\), by comparing successive terms.
+After multiplication by coefficient magnitudes these bounds
+are summable. Termwise differentiation gives
+\(S''\le-0.206+3(0.060)\) and \(|S'''|\le15(0.060)\).
+
+\textbf{Control at the peak.}
+Differentiation gives
+\[
+ F'''(x)=-\tfrac{48}{5}x S'(z)-\tfrac{144}{25}x^3 S''(z)
+         -\tfrac{64}{125}x^5 S'''(z)
+ \ \ge\ \tfrac{1212}{625}x \qquad(0\le x\le1).
+\]
+Together with \(-F'(x)\ge 1.94x\), this implies that for all
+sufficiently small signed times the analytic map \(G=G_t\)
+has \(G'<0\) and \(G'''>0\) on a common interval \((0,1+\rho]\).
+Indeed, each of \(-G'\) and \(G'''\) vanishes at zero by evenness.
+Its spatial derivative at time and space zero is at least one by
+the right quotient estimate. Joint continuity preserves positive
+spatial derivative near zero. Away from zero the strict signs
+persist by compactness. Thus \(G'\) is strictly convex on
+\([0,1+\rho]\).
+
+\textbf{The chord estimate.}
+For \(0<x<y\le1+\rho\), subtract from \(G\) a quadratic whose
+derivative is the chord of \(G'\) over \([x,y]\). The difference
+is strictly decreasing, giving
+\[
+ G(y)-G(x)<\tfrac12\bigl(G'(x)+G'(y)\bigr)(y-x)<0 .
+\]
+Squaring and comparing the arithmetic and geometric means gives
+\(G'(x)G'(y)(y-x)^2<(G(y)-G(x))^2\).
+Evenness gives the same strict inequality on the negative side.
+
+\clearpage
+\subsection{Coalescence of the attracting doubled cycle}
+
+For every consecutive pair \(p,b\), the incoming branch has an
+interior endpoint \(p<a<b\) and a point \(x\ne c\) with
+\[
+ \lim_{t\downarrow a}Y(t)=\lim_{t\downarrow a}F_t^k(Y(t))=x,
+ \quad \operatorname{per}_{F_a}(x)=k,\quad (F_a^k)'(x)=-1 .
+\]
+The orbit has exact period \(2k\) and multiplier in \([0,1)\)
+throughout \((a,b]\), with \(Y(b)=c\).
+
+\textbf{Why the full-period alternative fails.}
+The marked point and its partner lie on the same side of the peak.
+For iterates \(1,\ldots,k-1\) the same holds by the repeated
+critical itinerary at \(b\) and avoidance of the peak throughout
+the gap. These comparisons persist at any limiting orbit:
+an iterate equal to the peak at \(a\) would violate the first-new
+condition. Suppose the limiting period were \(2k\). The points
+in each of these \(k\) pairs would then be distinct.
+
+Every point is strictly below the first critical image \(F_a(c)=a\).
+The minimum is strictly below its own image. Its predecessor must
+be on the decreasing side, since otherwise monotonicity would give
+the reverse inequality. As the predecessor is below \(a\), the
+minimum exceeds \(F_a(a)\). The whole orbit therefore lies strictly
+between the first two critical images. These images belong to the
+invariant coordinate interval, where the chart is increasing
+with nonzero derivative.
+
+Lift the two points to \(u,v\) in signed coordinates, with
+\(G^k(u)=v\) and \(G^k(v)=u\). Multiplying the strict chord
+inequalities along the two orbit segments cancels all intermediate
+squared distances. The initial and final distances agree, so
+\[
+ (G^{2k})'(u)=(G^k)'(u)(G^k)'(v)<1 .
+\]
+The coordinate derivatives cancel at a periodic point. This
+contradicts the doubled multiplier \(+1\) at the boundary.
+
+\textbf{A single limit.}
+Every cluster point now has least period \(k\) and multiplier
+\(-1\). Each is isolated among fixed points of the half-return
+because the residual has derivative \(-2\). A bounded continuous
+mark with one isolated cluster point must converge to it: repeated
+excursions would produce another cluster point at each sufficiently
+small positive distance. Continuity gives the same limit for the
+partner. We next identify this limiting orbit with the one
+continued from the preceding center.
+
+\clearpage
+\subsection{The two cycles meet on the same branch}
+
+Let \(p<b\) be consecutive centers, \(k\) the period at \(p\),
+and \(a\in(p,b)\) the boundary of the attracting doubled cycle.
+There is one continuous mark \(Z:[p,b]\to(0,1)\) with \(Z(p)=c\)
+and least period \(k\) throughout the closed gap, such that
+\[
+ (F_t^k)'(Z(t))\le0,\qquad
+ \lim_{t\downarrow a}Y(t)=\lim_{t\downarrow a}F_t^k(Y(t))=Z(a),
+ \qquad (F_a^k)'(Z(a))=-1 .
+\]
+
+\textbf{Matching the itinerary.}
+Use the limiting point \(z\) at \(a\) as reference. A point
+\(v\in[0,1]\) matches at \(t\) when
+\[
+ \bigl(F_t^j(v)-c\bigr)\bigl(F_a^j(z)-c\bigr)\ge0
+ \qquad(0\le j<k).
+\]
+No reference iterate is the peak. Weak inequalities keep the
+matching condition closed at the preceding center. The critical
+point at \(p\) matches: the first product vanishes, and for
+\(0<j<k\) the incoming signs agree with the critical itinerary
+at \(b\), hence also at \(p\).
+
+\textbf{Uniqueness and exact period.}
+For two matching points \(v\le w\), induction on \(j\) gives
+\[
+ (F_a^j)'(z)\bigl(F_t^j(w)-F_t^j(v)\bigr)\ge0 .
+\]
+Each step uses the same monotone side for all three points. At
+\(j=k\) the multiplier \(-1\) forces the return to reverse
+order. There is at most one matching fixed point of the return.
+For \(p<t\le b\) no such orbit visits the peak, by the first-new
+rule and exact period at \(b\). If it had period \(l<k\), its
+repeating itinerary would make \(F_a^l(z)\) another matching
+fixed point at \(a\), contrary to the least period of \(z\).
+
+\textbf{Continuation.}
+The graph of matching fixed points is compact. Over \((p,b]\)
+all sign tests are strict, so the return is locally nonincreasing
+and its multiplier is nonpositive. The implicit function theorem
+makes the projection open there. Compactness makes it relatively
+closed, and it contains \(a\). Connectedness gives every parameter;
+the critical point supplies \(p\). The continuous bijection from
+the compact graph to \([p,b]\) has continuous inverse.
+
+By local uniqueness this mark agrees with the earlier continuation
+from \(p\). Its first contact \(u\) satisfies \(u\le a\).
+The final interval estimates establish equality and transversality.
+
+\clearpage
+\subsection{The merger is the last neutral contact}
+
+For \(a<t<b\), let \(v=Y(t)\) and \(w=F_t^k(v)\). Both points
+match the limiting itinerary. For \(v\) this follows by continuity
+and avoidance of the peak; for \(w\) use the repeated itinerary of
+the exchanged pair. Since \(F_t^k\) exchanges \(v,w\) and reverses
+order on the matching set, its fixed point \(Z(t)\) lies strictly
+between them. In fact
+\[
+                  (F_t^k)'(Z(t))<-1\qquad (a<t<b).
+\]
+
+\textbf{Three-point estimate.}
+Work first in signed coordinates with \(0<x<z<y\) in the common
+collar. Write \(h=z-x\), \(l=y-z\), \(A=G(x)-G(z)\),
+\(B=G(z)-G(y)\), \(d=-G'(z)\). All five numbers are positive.
+Strict convexity of \(G'\) gives
+\[
+ l^2 A+h^2 B < dhl(h+l).
+\]
+Indeed, replace \(x,y\) on the left by \(z-sh,z+sl\), keeping the
+weights fixed, and subtract \(sdhl(h+l)\). The resulting function
+vanishes at \(s=0\) and has strictly negative derivative for
+\(0<s<1\) by the chord inequality for \(G'\) at \(z\).
+Multiplication by \(A+B\) and the identity
+\[
+ (l^2 A+h^2 B)(A+B)-(h+l)^2 AB=(l A-h B)^2
+\]
+then yield, with \(L(x,z,y)=1/|x-z|+1/|z-y|\),
+\[
+ L(x,z,y)<|G'(z)|\,L(G(x),G(z),G(y)).
+\]
+The inequality is symmetric in the endpoints. Evenness extends
+it to triples on the negative side.
+
+\textbf{Iteration and sign.}
+Lift the three physical marks through the increasing coordinate.
+At every step the two outer points stay on a common side, and
+strict monotonicity keeps the middle point between them.
+After \(k\) steps the outer points have exchanged positions and
+the middle one is fixed. Cancelling the positive spacing \(L\)
+gives an absolute multiplier strictly above one. Conjugacy
+preserves it, and the old multiplier is nonpositive.
+
+Thus the merger at \(a\) is the last contact in the open gap.
+Right difference quotients give a nonpositive multiplier derivative
+there. To sharpen this, we study parameter chords below.
+
+\clearpage
+\subsection{Parameter chords in the limiting flip rectangle}
+
+Now use the trial amplitude \(s\), which increases as the physical
+parameter decreases. Write \(Q(s)\) for the limiting coefficient
+orbit at return 32 and \(H_s\) for its real map. On
+\[
+ I=[0.14,0.16],\qquad J=[-0.182,-0.151]
+\]
+the equation \(H_s^2(x)=x\) has a unique solution \(x=X(s)\) in
+\(J\). The face signs and the strictly decreasing residual give
+continuity of \(X\). Its image under \(H_s\) is positive, so this
+is a two-cycle. Its multiplier meets \(-1\) exactly once on \(I\).
+
+\textbf{A bound that survives division by the step.}
+On a cell of half-width \(T>0\) the checked affine step has value
+error \(e_j\), derivative norm bound \(L\), direction error \(\eta\)
+and center error \(\epsilon\ge0\). Its stored budget gives
+\[
+ Le_j+\epsilon+T\eta\le e_{j+1}
+ \quad\Longrightarrow\quad L(e_j/T)+\eta\le e_{j+1}/T .
+\]
+Apply the mean value estimate on the segment joining the two
+coefficient vectors, which lies in the checked ball. Hence an
+error \(e_j/T\) in a coefficient chord propagates to \(e_{j+1}/T\).
+The initial estimate at return 16 includes rounding. Restricting
+a shared prefix to a smaller cell preserves its direction. The
+nine terminal cells have chord error at most \(25/8\). For each
+fixed \(s\), every sufficiently close \(t\in I\) shares a closed
+cell with \(s\), including when \(s\) is a common endpoint.
+
+\textbf{The contact expression.}
+Fix \(x\in J\), put \(H=H_s\), \(y=H(x)\) and write
+\[
+ A=H'(x),\quad B=H'(y),\quad C=H''(x),\quad D=H''(y).
+\]
+Let \(U\) denote the variation of the real map in the direction
+\((Q(t)-Q(s))/(t-s)\). The checked expression is
+\[
+ \mathcal L=
+ B U'(x)+A\bigl(U'(y)+D U(x)\bigr)
+ +\tfrac12\bigl(U(y)+B U(x)\bigr)(CB+DA^2).
+\]
+The coefficient bounds and outward interval arithmetic give
+\(\mathcal L>1/10\) in every cell. In bounding the value error of
+the factored series at \(\zeta=(2/5)(x^2-1)\), the factor
+\(\max(1/10,|\zeta|)\) accounts for the weighted constant
+coefficient. The same bound is used at the moving image \(y\).
+
+\clearpage
+\subsection{Uniqueness of the limiting neutral parameter}
+
+Write \(M(s)=H_s'(H_s(X(s)))H_s'(X(s))\). At each interior
+contact \(M(s)=-1\), every sufficiently close \(t\ne s\) satisfies
+\[
+ \frac{M(t)-M(s)}{t-s}>\frac1{20}.
+\]
+This is a bound on actual two-sided secants of the moving cycle.
+It does not assume differentiability of the coefficient graph.
+
+\textbf{Accounting for motion of the cycle.}
+Use the preceding notation at \(x=X(s)\). Put \(u=X(t)\),
+\(v=H_t(u)\), \(\Delta=t-s\). Let \(a,b\) be the spatial secants
+of \(H_t\) on the pairs \((x,u),(y,v)\), and \(c,d\) the
+corresponding secants of \(H_t'\), using the derivative at
+coincident points. The return equations give
+\[
+ v-y=a(u-x)+\Delta U(x),\qquad
+ u-x=b(v-y)+\Delta U(y).
+\]
+Write \(B_t=H_t'(v)\) and set
+\[
+ W=\frac{B_t c+A d a}{1-ba},\qquad
+ W_0=\frac{BC+ADA}{2}.
+\]
+The spatial derivative bounds and continuity imply
+\((a,b,c,d,B_t)\to(A,B,C,D,B)\). Since \(BA=-1\),
+the denominator tends to two. Solving for the displacements
+and expanding the multiplier difference gives the exact identity
+\[
+\begin{aligned}
+ \frac{M(t)-M(s)}{\Delta}-\mathcal L
+ &= (B_t-B)U'(x)+(W-W_0)U(y)\\
+ &\quad+\bigl(Wb+Ad-W_0B-AD\bigr)U(x).
+\end{aligned}
+\]
+The three variation terms are bounded by the coefficient chord
+estimates. Their prefactors tend to zero, proving the secant bound.
+
+\textbf{Uniqueness and finite-depth localization.}
+The multiplier is below \(-1\) at the left endpoint and above
+\(-1\) at the right endpoint. Two contacts would force a first
+return to the level from above, contradicting the positive
+left secants there. Thus there is one neutral pair in \(I\times J\).
+
+Every sufficiently deep normalized return has a neutral solution
+in that rectangle. All such solutions concentrate at the unique
+limiting pair: otherwise compactness and convergence of the maps
+and their spatial derivatives would give a second limiting solution.
+The next step is to control the parameter derivative at finite
+depth without differentiating the limiting coefficient graph.
+
+\clearpage
+\subsection{A transverse contact at finite depth}
+
+Let \(\alpha(s)\) be the increasing conversion from trial amplitude to
+scaled time magnitude. Write \(F_n(T,x)\) for the normalized return
+at depth \(n+32\) and signed time \(-T(\sqrt{\lambda})^{-n}\).
+The map used at trial \(s\) is \(F_n(\alpha(s),\cdot)\).
+The contact derivative below is with respect to \(T\), not \(s\).
+
+\textbf{Transferring the chord estimate.}
+Fix a sequence of depths \(n_j\to\infty\) and points
+\((s_j,x_j)\to(s,x)\) in the rectangle, with \(s\) interior.
+Put \(T_j=\alpha(s_j)\). For \(t>s\) sufficiently close to \(s\),
+\[
+ 0<\ell_t=\frac{\alpha(t)-\alpha(s)}{t-s}\le L.
+\]
+For fixed spatial argument \(z\) near either cycle point, write
+\(f_j(T)=F_{n_j}(T,z)\). The uniform time acceleration bound gives
+\[
+ \left|\ell_t f_j'(T_j)-
+ \ell_t\frac{f_j(\alpha(t))-f_j(T_j)}{\alpha(t)-T_j}\right|
+ \le LM|\alpha(t)-T_j|.
+\]
+For fixed \(t\), the second term on the left tends to
+\((H_t(z)-H_s(z))/(t-s)\). The right side can be made arbitrarily
+small by choosing \(t\) close enough to \(s\), then \(j\) large enough
+depending on \(t\). No joint rate in the two limits is required.
+
+The return bounds retain three spatial derivatives of the map and
+two of its time velocity. Thus the comparison also holds for the
+first spatial derivative of the velocity: replace each derivative by
+a spatial secant of fixed small step, using the uniform curvature
+bounds on both sides. The same argument applied to the first spatial
+derivative of the return gives convergence of its second derivative.
+These estimates hold at the moving points \(x_j\) and
+\(F_{n_j}(T_j,x_j)\).
+
+Let \(\mathcal C_j\) be the preceding contact expression with the
+finite map and its time velocity in place of \(H\) and \(U\).
+The product estimates give, in the order of limits above,
+\[
+ \ell_t\mathcal C_j-\mathcal L(s,t,x)\longrightarrow 0 .
+\]
+Since \(\mathcal L>1/10\) and \(\ell_t>0\), we get \(\mathcal C_j>0\)
+eventually. Compactness and localization now give positivity at
+every neutral pair in the rectangle for all sufficiently large depths.
+
+\clearpage
+\subsection{The sign in the physical family}
+
+\textbf{Uniqueness at finite depth.}
+At a neutral pair, abbreviate \(F=F_n(T,\cdot)\), \(y=F(x)\) and
+\(V=\partial_T F_n(T,\cdot)\). The equation \(F^2(x)-x=0\) has
+spatial derivative \(-2\), so its local solution is differentiable
+in \(T\). With \(A,B,C,D\) now evaluated on this finite map,
+\[
+ \dot x=\tfrac12\bigl(V(y)+B V(x)\bigr),\qquad
+ \dot y=V(x)+A\dot x.
+\]
+Consequently the derivative of the multiplier along the cycle is
+\[
+ B\bigl(V'(x)+C\dot x\bigr)+A\bigl(V'(y)+D\dot y\bigr)
+ =\mathcal C_j>0.
+\]
+The local solution agrees with the continuous mark in the rectangle.
+Strict increase of \(\alpha\) gives positive two-sided multiplier
+secants in the trial variable at each contact. The same first-return
+argument as for the limiting map gives uniqueness. The marked point
+is negative and its image positive, so the period is exactly two.
+
+\textbf{Returning to the old branch.}
+The continuation from the critical center agrees with this mark
+by uniqueness in the spatial interval. Undoing the return
+normalizations and the coordinate changes preserves its multiplier
+on a neighborhood of the contact. If \(M\) is the old-cycle multiplier
+in physical coordinates, the corresponding parameter is
+\[
+ P(T)=p_* \exp\!\left(-\frac{T}{\epsilon(\sqrt{\lambda})^n}\right),
+ \qquad P'(T)<0.
+\]
+Continuity and strict increase of \(\alpha\) send a neighborhood of
+the trial contact onto a set containing a neighborhood in \(T\).
+Hence the multiplier identity holds there and
+\(M'(P(T))P'(T)=\mathcal C_j>0\). In particular \(M'(P(T))<0\).
+
+\textbf{What follows in each seeded gap.}
+Write \(u\) for first contact, \(a\) for merger with the doubled
+branch and \(w\) for the repelling mark at trial \(0.14\).
+The physical contact \(v=P(T)\) satisfies
+\[
+ u\le v\le a,\qquad v<w,\qquad M(v)=-1,\qquad M'(v)<0 .
+\]
+Indeed the old branch attracts before \(u\) and is strictly repelling
+after \(a\) up to the next center. To identify these three parameters it remains to
+exclude contacts outside the rectangle.
+
+\clearpage
+\subsection{Excluding all other contacts}
+
+Use \(s\) for trial amplitude, increasing toward the old center.
+For all sufficiently large depths the normalized return \(H\)
+has the following property at every marked point with
+\(-1<x<0\), \(0<H(x)\le1\) and \(H^2(x)=x\):
+\[
+\begin{array}{lc}
+\toprule
+\text{Trial interval}& H'(H(x))H'(x)\\
+\midrule
+{[0.0884,0.14]} & <-1\\
+{[0.16,0.4140380141]} & >-1\\
+\bottomrule
+\end{array}
+\]
+On both intervals \(x>-1/5\). The two end regions require
+different estimates.
+
+\textbf{The finite tests.}
+For each of 43 cells covering \([0.08923,0.14]\) and 82 cells
+covering \([0.16,0.4114]\), the terminal affine enclosure at depth
+32 gives a spatial interval \([l,r]\subset[-1/5,0)\). The two
+tables in \texttt{OuterFlipCells011} and \texttt{OuterFlipCells061}
+specify all four rational endpoints. For the limiting map \(H\)
+the fixed-grid tests verify
+\[
+ H^2(l)>l,\qquad H^2(r)<r,\qquad 0<H([l,r])<1
+\]
+and the indicated multiplier inequality throughout the strip.
+The image inequality is pointwise. The bounds include the coefficient
+errors and interval rounding. Each trial interval is checked to lie
+inside its own affine enclosure, and consecutive intervals meet.
+
+A marked point outside the strip is impossible. On the negative side
+\(H\) is nondecreasing and on the positive side it is nonincreasing.
+If \(x\le l\), then \(x=H^2(x)\ge H^2(l)>l\); the other end is
+similar. The strict face and image inequalities and the multiplier
+test persist at all sufficiently large finite depths. Indeed along
+every converging sequence of trial parameters the maps converge at
+moving nonzero arguments. Uniform spatial curvature gives derivative
+convergence there by fixed spatial secants. A failing sequence in a
+closed strip would have a convergent subsequence, contradicting one
+of the strict inequalities.
+
+\textbf{The lower edge.}
+Every \(s\in[0.0883,0.08923]\) is the previous amplitude of
+some \(t\in[0.4114,5/12]\), by the inverse-phase bounds and
+continuity. The identity \(Q_{32}(s)=Q_{31}(t)\) for the coefficient
+orbits reduces the missing strip to a single fixed enclosure.
+The depth-31 tube passes the repelling test on \([-1/5,-0.18]\).
+
+\clearpage
+\subsection{The old center and the printed ratio}\label{sec:printed-ratio}
+
+\textbf{The upper edge.}
+On \([0.4114,5/12]\) the depth-32 tube gives the limiting bounds
+\[
+ H(1)>-0.01,\qquad
+ |H'(x)|<0.1\quad(-0.01<x<0),\qquad
+ |H'(y)|<5\quad(0<y<1).
+\]
+For sufficiently deep finite returns in the required closed trial
+interval, the last two bounds hold with \(0.15\) and \(6\).
+To include arguments tending to an endpoint, choose a fixed interior
+argument near that endpoint, apply derivative convergence there and
+use the common curvature bound to control the displacement.
+The marked point satisfies \(x=H(H(x))\ge H(1)\). Thus the product
+has magnitude at most \(0.9\) when \(H(x)<1\). If \(H(x)=1\),
+the derivative at \(x\) vanishes by maximality. The Lipschitz bound
+on the outer map then gives zero derivative of the composition.
+
+\textbf{One flip per gap.}
+The normalized mark continues from the old critical center down to
+trial \(0.0884\). Its physical parameter at that end is strictly past
+the following center, by the previous-amplitude inequalities. Exact
+return dilation and the smooth coordinate change preserve the period
+and the multiplier on the open gap. The bound \(x>-1/5\) keeps the
+mark inside that coordinate chart. In the central rectangle the
+negative mark with positive image is unique by the same order argument.
+Consequently every physical contact comes from the single neutral
+pair in the rectangle. In the earlier notation,
+\[
+                   u=v=a,\qquad M'(a)<0 .
+\]
+The old orbit attracts up to this flip. The attracting doubled
+orbit from the next center merges there, and the old orbit is
+repelling on the intervening open interval after the flip.
+
+\textbf{Conclusion.}
+The exact critical periods are \(r2^n\) for one fixed seed \(r\).
+Every center is superstable and is followed by the first new zero
+of the doubled return. Taylor's theorem gives a positive quadratic
+coefficient \(-f''(c)/2\) at the maximum. For this fixed shape,
+\[
+ \lim_{n\to\infty}
+ \frac{B_{n+1}-B_n}{B_{n+2}-B_{n+1}}
+ =\sqrt{\lambda}<3,\quad
+ 4.669201609101\le\lambda\le4.669201609105 .
+\]
+This contradicts the rate beginning \(4.669\) on printed p.~30.
+The argument needs neither a rounded definition of the universal
+constant nor an identification of the seed with the first period-one
+window. It concerns parameter gaps, not spatial scaling.
+
+\paragraph{Source.} \href{https://doi.org/10.1007/BF01020332}{Mitchell Feigenbaum (1978), parameter scaling}.
+\href{../../reasoning_traces/parameter-scaling.pdf}{One-page proof summary.}
+
+\end{document}

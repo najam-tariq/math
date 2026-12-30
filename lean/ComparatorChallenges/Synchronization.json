@@ -1,0 +1,14 @@
+{
+  "challenge_module": "ComparatorChallenges.Synchronization",
+  "solution_module": "NT.DynamicalSystems.Synchronization.Statement",
+  "theorem_names": [
+    "Mirollo.mirollo_strogatz_counterexample"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

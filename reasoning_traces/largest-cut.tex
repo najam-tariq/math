@@ -1,0 +1,48 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\hypersetup{unicode=true,
+  pdftitle={Proof summary: Three-body Bell dephasing and the Sekino–Susskind scrambling-time bound},
+  pdfsubject={The three-body construction beats the logarithmic time bound.},
+  pdfkeywords={Quantum information, mathematics, Lean 4}}
+\title{Controlling the last cut below one half}
+\author{}
+\date{Proof summary for manuscript 049}
+\begin{document}
+\maketitle
+
+A bound for each fixed fraction below one half need not cover a
+fraction approaching one half with system size. The necessary estimate
+is at the largest permitted cut. The construction uses two hubs and
+spectator sites, with each interaction supported on at most three sites.
+
+\paragraph{From a mixed to a pure reservoir.}
+Generalized Bell dephasing first gives estimates with a mixed
+reservoir. To choose one pure reservoir, the two-copy Haar calculation
+expresses the relevant fluctuation through the purity of the
+complementary mixed output. At the largest cut, keeping this
+complementary dimension in the estimate gives the required gain.
+The uniform estimates cover the cuts and inputs with the same
+reservoir at each size.
+
+\paragraph{Two precision regimes.}
+A fixed target accuracy can be obtained by choosing a sufficiently
+large local dimension once. To make the absolute error tend to zero
+the second family lets the dimension grow slowly. These are different
+claims. Neither follows from a bound only at a fixed fraction of the
+system size.
+
+\medskip
+\noindent\emph{Source.} \href{../preprints/sekino-susskind-2008-bell-injection-sustained-dephasing/paper.pdf}{Three-body Bell dephasing and the Sekino–Susskind scrambling-time bound}.
+\end{document}

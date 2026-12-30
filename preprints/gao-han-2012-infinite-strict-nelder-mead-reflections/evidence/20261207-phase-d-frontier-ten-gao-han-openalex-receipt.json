@@ -1,0 +1,12 @@
+{
+  "retrieved_date_pacific": "2026-12-06",
+  "retrieved_date_utc": "2026-12-07",
+  "index": "OpenAlex",
+  "request": "https://api.openalex.org/works/W2169369819?select=id,doi,display_name,cited_by_count,biblio,primary_location",
+  "id": "https://openalex.org/W2169369819",
+  "doi": "https://doi.org/10.1007/s10589-010-9329-3",
+  "display_name": "Implementing the Nelder-Mead simplex algorithm with adaptive parameters",
+  "cited_by_count": 1396,
+  "biblio": {"volume": "51", "issue": "1", "first_page": "259", "last_page": "277"},
+  "primary_location": {"version": "publishedVersion", "source": "Computational Optimization and Applications"}
+}

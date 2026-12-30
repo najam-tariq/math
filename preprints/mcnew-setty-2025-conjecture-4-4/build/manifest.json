@@ -1,0 +1,62 @@
+{
+  "number": "064",
+  "title": "An additive bound for covering numbers of coprime products",
+  "source": "source/main.tex",
+  "pdf": "../paper.pdf",
+  "source_sha256": "206e7541fea6b90b2be0d3763c56070149ea6dcf4dc4854ea144db9127b78ec6",
+  "pdf_sha256": "d007b20250fdf94f1147d185793444ada88bbf7746d833a6eff399275a26b84a",
+  "compiler": "Tectonic 0.17.0",
+  "source_reference": "https://arxiv.org/html/2507.23041v2",
+  "locator": "Section 4, Conjecture 4.4",
+  "evidence": [
+    {
+      "file": "REVIEW.md",
+      "sha256": "6a9041e6de6472a6627f507a345bb942c76090a4d300cf9edc48e81fe6843687"
+    },
+    {
+      "file": "record-f091.json",
+      "sha256": "8ed4c1eacfeb38c76a4e59c4f8266f8f6662505a2fd5b1af8ecd50b27c301487",
+      "description": "Residue relocation and rectangle count",
+      "archive_digest": "e4c0c7ecd7b2d3cec4576e4a5e45d20962d1fd01736c92873e636c966fb02872"
+    }
+  ],
+  "pages": 2,
+  "archive_source_sha256": "d052fb36194e471156b930542a8fdda39c00d7d03a9f9d6e55f02080878604f1",
+  "archive_pdf_sha256": "314955775e6471131641ac73f3b9b89157ad4236e64b9a8f34df9ad886892630",
+  "proof_summary": {
+    "source": "../../../reasoning_traces/coprime-coverings.tex",
+    "source_sha256": "cb5de6706203f8163b816368e2630300f65aa9f2ae7e23ed2c3e44e339216410",
+    "pdf": "../../../reasoning_traces/coprime-coverings.pdf",
+    "pdf_sha256": "afa961ff75abc28b084e2eb161247386f4ff7d7b2d5059b3a452168bb6a5f6e0",
+    "research_record": "../evidence/REVIEW.md",
+    "declaration": "McNewSetty.mcnew_setty_conjecture_4_4"
+  },
+  "proof_sources": {
+    "file": "proof-sources.json",
+    "sha256": "f8cfd282407a1257d96d00a8ad9613bc470446e42d8e126b433c73df1f067af5",
+    "count": 13
+  },
+  "authors": [
+    "Najam Tariq"
+  ],
+  "subject": "Number theory",
+  "abstract": "We prove an additive inequality for the normalized covering function of McNew and Setty. For coprime factors the value at the product is at most the sum of the two values minus one. After normalizing the prime-power classes, the Chinese remainder theorem turns the remaining mixed moduli into rectangles in the uncovered set. Bounding their total contribution proves the conjectured multiplicative inequality and improves it for nontrivial factors.",
+  "question": "Is the normalized covering function submultiplicative on coprime integers?",
+  "outcome": "An additive inequality implies the conjectured product bound.",
+  "result_type": "Theorem",
+  "source_name": "McNew and Setty (2025), Conjecture 4.4",
+  "citations": {
+    "citation.bib": "e3d9bf0fd1ceb15d9dcee92a43ff55b40e6d4e239292f2a51347f8d15208231e",
+    "citation.ris": "19c042bfbb4000a4d377923068a5661efe18b54add90669074aad46453b9a76e"
+  },
+  "proof_date": "2026-12-03",
+  "date_record": {
+    "date": "2026-12-03",
+    "basis": "dated mathematical record",
+    "source": "../evidence/REVIEW.md",
+    "note": "The original coprime product argument.",
+    "record_timestamp": "2026-12-03T19:50:26Z",
+    "scope": "Historical record of the argument, not a publication date or an independent timestamp certification."
+  },
+  "coverage": "full-result"
+}

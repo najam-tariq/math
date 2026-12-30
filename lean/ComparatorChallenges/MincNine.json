@@ -1,0 +1,14 @@
+{
+  "challenge_module": "ComparatorChallenges.MincNine",
+  "solution_module": "NT.Combinatorics.MincNine.Replay.Complete",
+  "theorem_names": [
+    "Minc.order_nine_minimum"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

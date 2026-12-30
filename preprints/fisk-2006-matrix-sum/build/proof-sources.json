@@ -1,0 +1,30 @@
+{
+  "number": "012",
+  "declaration": "FiskMatrixSum.question213_false",
+  "toolchain": "leanprover/lean4:v4.29.1",
+  "archive_build_sha256": "4abf581e892bd37a9cf3723d3d75788b9d574651257d01904cfad68443b20738",
+  "archive_statement_note_sha256": "7c358316302a5f31d4ea9c94ab76bbc3fef494dba1c9bc2e2b704dc4bd9fb16d",
+  "archive_exit_code": 0,
+  "archive_markers": {
+    "sorry": 0,
+    "admit": 0,
+    "Admitted": 0,
+    "axiom_declarations": 0
+  },
+  "source_root": "../../../lean",
+  "current_receipt": "build-receipt.json",
+  "sources": {
+    "Witness/Arithmetic.lean": {
+      "archive_sha256": "9d68c710b9d8236ef5b12d7ec2a43ae61793f6faea65147968c247a514d5523d",
+      "file": "NT/PolynomialTheory/MatrixSum/Arithmetic.lean"
+    },
+    "Witness/Statement.lean": {
+      "archive_sha256": "b604693fbe87417065754eb371f874ce6fd32b8f9f5b61d88930f8e7b8adc7f0",
+      "file": "NT/PolynomialTheory/MatrixSum/Statement.lean"
+    },
+    "Witness.lean": {
+      "archive_sha256": "98c5f864f115051058515922da2679996617e28f1a50a3731e75617d00d0cbfa",
+      "file": "NT/PolynomialTheory/MatrixSum.lean"
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "number": "066",
+  "title": "The minimum permanent of nonnegative integer matrices of order nine with line sum three",
+  "source": "source/main.tex",
+  "pdf": "../paper.pdf",
+  "source_sha256": "0af7848e8e4301486a011deabe2e29998ea6e3ec09218dee8d8b8ca7cb4a0144",
+  "pdf_sha256": "85ac07bef19aa7747b82633e018e8b95e07a125fbaa530ff012348786a9cade2",
+  "compiler": "Tectonic 0.17.0",
+  "source_reference": "https://doi.org/10.1080/03081088308817488",
+  "locator": "Conjecture 24; Cheon–Wanless restatement Eq. (22) and binary comparison in Table 1",
+  "evidence": [
+    {
+      "file": "REVIEW.md",
+      "sha256": "5e98d25882d13258202e30188d28b3980cf9a61c4afa1b43c202db4c7fe0920c"
+    },
+    {
+      "file": "record-f135.json",
+      "sha256": "cdc1e6479c6136340fdcf070ffcbe2cb0ed03d69d5ed44b30ab1dd95708f08ab",
+      "description": "Independent review of the order-nine reduction",
+      "archive_digest": "7f01e951d75900a9478b11fea41e3f808302875f194447027e4bb6b6869fafa9"
+    }
+  ],
+  "pages": 2,
+  "archive_source_sha256": "5a50316ada948af41426adee70749cc31ff0028a4368f7621c78283ba16ec3d8",
+  "archive_pdf_sha256": "4ecead9bcf768a6d3daba66a00d375a2ca666896bd96cbe32ce4e99988a9a94e",
+  "proof_summary": {
+    "source": "../../../reasoning_traces/permanent-nine.tex",
+    "source_sha256": "8040edb900eabbced279ab76d7ad4b84b0139c181b579967fe04a88d03324b4a",
+    "pdf": "../../../reasoning_traces/permanent-nine.pdf",
+    "pdf_sha256": "ace8d989ed14cc95b5e1c38bb9af535b342aa4ac547370c2b507499a5520b1fc",
+    "research_record": "../evidence/REVIEW.md",
+    "declaration": "Minc.order_nine_minimum"
+  },
+  "proof_sources": {
+    "file": "proof-sources.json",
+    "sha256": "0783ad9784737d97b4022c15fad445d6aaa78f8c378681d4771ff06a96631507",
+    "count": 204
+  },
+  "authors": [
+    "Najam Tariq"
+  ],
+  "subject": "Combinatorics",
+  "abstract": "The minimum permanent of a nonnegative integer matrix of order nine with every row and column sum three is 42. A binary matrix attains this value. We reduce the nonbinary case to a capacity estimate and two smaller orders. An independent Lean proof treats the same nonnegative integer class by a complete finite enumeration. The result concerns this order and line sum only.",
+  "question": "At order nine and line sum three, is the minimum permanent over nonnegative integer matrices attained by a binary matrix?",
+  "outcome": "For nonnegative integer matrices of order nine with line sum three, the minimum permanent is 42.",
+  "result_type": "Restricted theorem",
+  "source_name": "Henryk Minc (1983), Conjecture 24",
+  "citations": {
+    "citation.bib": "9d03f017f306ef01d5899e5b9f8b65c01cda5d09d9b24d90343f99f9244ae106",
+    "citation.ris": "2691420c1a48ba9f918855453a5dcc7f0256fb117e263af4798ae5700894c1ea"
+  },
+  "proof_date": "2026-12-03",
+  "date_record": {
+    "date": "2026-12-03",
+    "basis": "dated mathematical record",
+    "source": "../evidence/REVIEW.md",
+    "note": "The minimum in order nine with line sum three.",
+    "record_timestamp": "2026-12-03T22:41:07Z",
+    "scope": "Historical record of the argument, not a publication date or an independent timestamp certification."
+  },
+  "coverage": "full-result"
+}

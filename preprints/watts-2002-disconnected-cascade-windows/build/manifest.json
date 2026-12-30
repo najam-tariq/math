@@ -1,0 +1,64 @@
+{
+  "number": "028",
+  "title": "Arbitrarily many cascade windows in Watts’s threshold model",
+  "source": "source/main.tex",
+  "pdf": "../paper.pdf",
+  "source_sha256": "3aaa917fda9fd943be0bd6671db6cf1a45803aa10685ef594de3f111b0409b6b",
+  "pdf_sha256": "ec9a52b2c749a38537fb47b1b447e93bcb636430260d08b0d3378edf39d09c24",
+  "compiler": "Tectonic 0.17.0",
+  "source_reference": "https://snap.stanford.edu/class/cs224w-readings/watts02randomnetworks.pdf#page=3",
+  "locator": "p. 5768, author expectation immediately after Eq. (5)",
+  "evidence": [
+    {
+      "file": "20261205-ten-distinct-papers-watts-many-cascade-windows.md",
+      "sha256": "dd97901c21d7f911f56236263f0488b5bc242b8dd82d510df97d3809bb67335a"
+    },
+    {
+      "file": "20261205-ten-distinct-papers-watts-window-admission.md",
+      "sha256": "86f68ff5e98fa89e5a3246b45be369893ccd7eb32cc607c154f714643c15782b"
+    },
+    {
+      "file": "20261205-ten-distinct-papers-watts-window-prior-art.md",
+      "sha256": "87732d2849b8a4f994935311d871a6601a7b25fbf7a9e934d0c89cbc72b503cd"
+    }
+  ],
+  "pages": 5,
+  "archive_source_sha256": "6ca6507515ae0b5421202ccb67fd7b0f0bbd1f40d9a68a2f9347640e41401831",
+  "archive_pdf_sha256": "f827090a4c90a7323a6d40b16027f0b8934f8a5f076d1cd6acf26d39e59c7832",
+  "proof_summary": {
+    "source": "../../../reasoning_traces/cascade-windows.tex",
+    "source_sha256": "75d81ee1a78bcc0e71a28089deca3ece3b215039e5508089416ac9008fac60f5",
+    "pdf": "../../../reasoning_traces/cascade-windows.pdf",
+    "pdf_sha256": "528c77817decfe4b1b8a4010b4189f653a007fe098db7e4b83041776f9d278cd",
+    "research_record": "../evidence/20261205-ten-distinct-papers-watts-many-cascade-windows.md",
+    "declaration": "Watts.complete_result"
+  },
+  "proof_sources": {
+    "file": "proof-sources.json",
+    "sha256": "9a68da26571e0ae05c5b817b4c1ab7fa0422d2f1274622448b58bbe7c46e7f20",
+    "count": 49
+  },
+  "authors": [
+    "Najam Tariq"
+  ],
+  "subject": "Network science",
+  "abstract": "The transition equation for a Poisson random graph need not have only two positive roots or none. A smooth threshold law can produce exactly two cascade windows, and a family of laws gives any prescribed positive number. A Poisson tail representation controls the crossings. We also distinguish the probabilities of a large cascade from a uniform seed on the two sides of each transition.",
+  "question": "As mean degree varies, must the cascade equation have either two positive transition points or none?",
+  "outcome": "A threshold law can have any positive number of cascade windows.",
+  "result_type": "Counterexample",
+  "source_name": "Duncan Watts (2002), equation 5",
+  "citations": {
+    "citation.bib": "e931519e73453da855bcae526dc40651c5f47ba2b8d13227390557715bee4da9",
+    "citation.ris": "be8b8de9e816eb6bf892b8623439f80d50f94f44fe267d3eb95b4b285fa168ce"
+  },
+  "proof_date": "2026-12-05",
+  "date_record": {
+    "date": "2026-12-05",
+    "basis": "recorded proof edit",
+    "source": "../evidence/20261205-ten-distinct-papers-watts-many-cascade-windows.md",
+    "note": "Dated proof manuscript.",
+    "record_timestamp": "2026-12-05T03:53:05-08:00",
+    "scope": "Historical record of the argument, not a publication date or an independent timestamp certification."
+  },
+  "coverage": "full-result"
+}

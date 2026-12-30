@@ -1,0 +1,70 @@
+{
+  "number": "057",
+  "title": "A 24-regular counterexample to the minimum maximal matching bound",
+  "source": "source/main.tex",
+  "pdf": "../paper.pdf",
+  "source_sha256": "4550288fb2a4952ae45c9348f24693e16f9216f23a5112c67d66cc0437a29ac5",
+  "pdf_sha256": "b936908331371925eda3b4a63dd16c409fa9bff13414575d60e82951a76c0e7e",
+  "compiler": "Tectonic 0.17.0",
+  "source_reference": "https://arxiv.org/pdf/1905.12241v1#page=2",
+  "locator": "Conjecture 1 (2019), numerical clause",
+  "evidence": [
+    {
+      "file": "baste-numerical.tex",
+      "sha256": "6fc0cb71e13aeaa5ef442c30196197e4a2a82bac08bf04703a655a85122a3e6e"
+    },
+    {
+      "file": "REVIEW.md",
+      "sha256": "6597a658a27c80103652ece43666db422f65d128b3eba25cfdea59f90b7073b7"
+    },
+    {
+      "file": "degree24-independent-referee.json",
+      "sha256": "df154d4eb6b812bf63f02b0336f4dc5eb5db036ad4fe70379ab55f1e4d2bf719"
+    },
+    {
+      "file": "record-f056.json",
+      "sha256": "96396359aaeca5866541e7cde7ceb1c06b31db22e7574c4b6efacc396fe31308",
+      "description": "Matching witness and port count",
+      "archive_digest": "38f271af30d49895261f8110fd2f06c343dc5fbc5c587c27fcd41d355fc3daec"
+    }
+  ],
+  "pages": 2,
+  "archive_source_sha256": "3601f3a1c76f8836fe3c978cef0c166d152623305c460bc7554214c4f188c257",
+  "archive_pdf_sha256": "569350550d2b5762e1fb4933b584f0769681b3074e99088b6ee0468cf9113f51",
+  "proof_summary": {
+    "source": "../../../reasoning_traces/matching-bound.tex",
+    "source_sha256": "c47e90c53f112c5c59eb3d5afbba3fa8dbd1c03f20012e9dbee90c3ee6fcbb12",
+    "pdf": "../../../reasoning_traces/matching-bound.pdf",
+    "pdf_sha256": "69df444ba71852ef7106427d1d4aca12b6bc66138b259b1206eb7e86d568feff",
+    "research_record": "../evidence/baste-numerical.tex",
+    "declaration": "BasteMatching.conjecture1_numerical_false"
+  },
+  "proof_sources": {
+    "file": "proof-sources.json",
+    "sha256": "ea88e3c6813892d26865279085bd99e9c7b8ee4763b36747e2fac77bc0902acd",
+    "count": 5
+  },
+  "authors": [
+    "Najam Tariq"
+  ],
+  "subject": "Graph theory",
+  "abstract": "In a connected 24-regular graph on 7,105 vertices, every maximal matching has at least 3,479 edges. This exceeds the proposed numerical bound by at least 1/96. We bound the number of unmatched vertices by counting the matched edges at the ports of each block. A weighted sum cancels the internal contributions and leaves only the terms incident with the hub.",
+  "question": "Does every connected regular graph of degree at least three admit a maximal matching within the proposed numerical bound?",
+  "outcome": "The numerical bound falls short by at least 1/96.",
+  "result_type": "Counterexample",
+  "source_name": "Baste, Fürst, Henning, Mohr and Rautenbach (2019), Conjecture 1",
+  "citations": {
+    "citation.bib": "f8310eaea09220dd0722fa6ca7a4aa12a12cb9bab96c90686e3a7ed0c48c26e9",
+    "citation.ris": "71b0339788f76aa4895ff494aee3c190074d512c4ef4e9355830cd2655ebc541"
+  },
+  "proof_date": "2026-12-03",
+  "date_record": {
+    "date": "2026-12-03",
+    "basis": "dated mathematical record",
+    "source": "../evidence/degree24-independent-referee.json",
+    "note": "Dated confirmation of the 24-regular example, rather than the earlier 32-regular version.",
+    "record_timestamp": "2026-12-03T18:05:24Z",
+    "scope": "Historical record of the argument, not a publication date or an independent timestamp certification."
+  },
+  "coverage": "full-result"
+}

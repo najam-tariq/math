@@ -1,0 +1,14 @@
+{
+  "challenge_module": "ComparatorChallenges.InfiniteReflections",
+  "solution_module": "NT.Optimization.InfiniteReflections.SourceClaim",
+  "theorem_names": [
+    "GaoHan.gao_han_convex_finiteness_false"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

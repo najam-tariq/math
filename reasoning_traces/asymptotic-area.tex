@@ -1,0 +1,50 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\hypersetup{unicode=true,
+  pdftitle={Proof summary: Failure of asymptotic area minimization in hyperbolic three-space},
+  pdfsubject={A competitor with the same boundary costs a third of the area in the limit.},
+  pdfkeywords={Geometry, mathematics, Lean 4}}
+\title{Matching the boundary at finite radius}
+\author{}
+\date{Proof summary for manuscript 006}
+\begin{document}
+\maketitle
+
+Two spherical catenoids with different waists can have the same
+opening at infinity. Choose such a disjoint pair in hyperbolic
+three-space and include the two geodesic planes bounded by their ideal
+circles. The resulting smooth minimal surface has three ends approaching
+each of the two circles.
+
+\paragraph{A boundary constraint.}
+A comparison with the two planes alone would change the truncated
+boundary. For large radius $R$, the geodesic sphere meets each end in
+one circle. On each side the two catenoid circles are close enough
+to join by a thin annulus inside the ball. Together with the two planar
+disks these annuli give a competitor with all six required circles.
+
+\paragraph{Comparing the leading terms.}
+Let $A_P(R)$ be the total area of the planar disks. Each catenoid
+contributes $A_P(R)+O(1)$, whereas the joining annuli cost only
+$O(e^{-R})$. The area ratio therefore tends to three. The usual
+exponential growth bound alone does not imply asymptotic minimization.
+
+\paragraph{Formal scope.}
+The Lean proof is conditional. It assumes the classical minimal-surface,
+boundary and area formulas for the catenoids.
+
+\medskip
+\noindent\emph{Source.} \href{../preprints/gromov-1983-asymptotic-area/paper.pdf}{Failure of asymptotic area minimization in hyperbolic three-space}.
+\end{document}

@@ -1,0 +1,20 @@
+{
+  "intent": {
+    "id": "i044",
+    "from": [
+      "origin",
+      "f042"
+    ],
+    "to": "f044",
+    "description": "O25 — request a referee distinct from the proposer. The f042 record lists the same worker as creator and referee. Can a different reader invalidate the witness by reconstructing the forbidden relation from the sets alone? Take integer intervals, H={7,8}, A=([0,15]∖H)∪{−2,17}, B=[0,15], C=[2,28]∖{7,8,22,23}, and R={(a,t)∈A×B:a+t∉C}. Check the direction of the degree hypothesis first: the admitted card bounds the number of forbidden a for each fixed t, not the number of forbidden t for each fixed a. Independently bound |(A+t)∖C| on the two endpoint ranges and the interior range, checking where reduction modulo 15 ceases to account for all losses. Then determine the restricted sumset itself: 0,15∈A suffices to test whether every member of C has an allowed representation. The decision is whether all column losses are at most 3 and the exact sizes give 23<16+16−1−⌊15/2⌋=24. Report a specific failed hypothesis or implication if there is one; otherwise retain the independently checked certificate without a priority claim. Leave the strict M19 numerical-bound investigation running.",
+    "creator": "native-astra-b",
+    "worker": "native-astra-b",
+    "last_heartbeat_at": "2026-12-03T17:04:22Z",
+    "created_at": "2026-12-03T17:03:57Z",
+    "concluded_at": "2026-12-03T17:04:22Z"
+  },
+  "fact": {
+    "id": "f044",
+    "description": "[O25; candidate] Retain f042 as an independently checked counterexample to the admitted Conjecture 1.10. The degree hypothesis fixes t∈B and bounds |R_t|, where R_t={a∈A:a+t∉C}. Translation by t gives |R_t|=|(A+t)∖C|. There is no bound in the reverse direction: for example, a=−2 is forbidden at all four shifts 0≤t≤3.\n\nTake the integer sets A={−2}∪[0,6]∪[9,15]∪{17}, B=[0,15], and C=[2,28]∖{7,8,22,23}. Both summands are finite and nonempty, and |B|=|A|=16. The earlier exclusion requiring |C|=|A| does not apply.\n\nFor 0≤t≤3, the largest sum is 17+t≤20, so neither the upper cutoff nor the holes 22,23 cause a loss. Below 2 one loses −2+t and exactly max(2−t,0) points of [t,6+t]. Only that interval can meet {7,8}, and it contains exactly min(t,2) of those two points. These losses are disjoint and total 1+max(2−t,0)+min(t,2)=3. For 12≤t≤15, the reflections a↦15−a and s↦30−s preserve A and C respectively. Since (15−a)+(15−t)=30−(a+t), the first reflection bijects R_t with R_{15−t}. Thus each upper endpoint column also loses exactly three.\n\nFor 4≤t≤11, both extremes t−2 and t+17 lie in [2,28]. Here, unlike at the endpoints, reduction modulo 15 accounts for every loss: an input is forbidden exactly when its residue lies in {7−t,8−t} modulo 15. In A the only residues occurring twice are 13,0,2, represented by {−2,13}, {0,15}, {2,17}. No two of those residues are consecutive modulo 15. Hence the two consecutive forbidden residues contain at most three inputs. This proves the column hypothesis for every t with Δ=3.\n\nBy definition of R, no allowed sum lies outside C. Conversely, 0,15∈A and (0+B)∪(15+B)=[0,30] contains C. Every such representation of a member of C is allowed, so A+_R B=C exactly. Its size is 27−4=23, strictly below the conjectured 16+16−1−⌊15/2⌋=24. No priority claim is made. The separate strict M19 numerical-bound investigation remains open."
+  }
+}

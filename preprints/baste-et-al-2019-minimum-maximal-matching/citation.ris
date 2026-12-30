@@ -1,0 +1,9 @@
+TY  - UNPB
+AU  - Tariq, Najam
+TI  - A 24-regular counterexample to the minimum maximal matching bound
+PY  - 2026
+DA  - 2026/12/03
+AB  - In a connected 24-regular graph on 7,105 vertices, every maximal matching has at least 3,479 edges. This exceeds the proposed numerical bound by at least 1/96. We bound the number of unmatched vertices by counting the matched edges at the ports of each block. A weighted sum cancels the internal contributions and leaves only the terms incident with the hub.
+KW  - Graph theory
+N1  - Manuscript 057 in najam-tariq/math
+ER  -

@@ -1,0 +1,50 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\hypersetup{unicode=true,
+  pdftitle={Proof summary: A restricted sumset of size 23 contradicting Ouyang’s Conjecture 1.10},
+  pdfsubject={The restricted sumset has 23 elements instead of at least 24.},
+  pdfkeywords={Additive combinatorics, mathematics, Lean 4}}
+\title{Removing seven sums at cost three per column}
+\author{}
+\date{Proof summary for manuscript 058}
+\begin{document}
+\maketitle
+
+Use integer intervals and set
+\[
+ \begin{aligned}
+ A&=([0,15]\smallsetminus\{7,8\})\cup\{-2,17\},\\
+ B&=[0,15],\\
+ C&=[2,28]\smallsetminus\{7,8,22,23\}.
+ \end{aligned}
+\]
+Forbid a pair exactly when its sum lies outside $C$. It is the
+number of forbidden inputs for each fixed $b\in B$ that must be
+controlled.
+
+\paragraph{Checking the cap.}
+For $0\leq b\leq3$ one outlier is lost. The lower endpoint removes
+$\max(2-b,0)$ more inputs and the first two holes remove $\min(b,2)$.
+Reflection gives the other end. In middle columns the forbidden
+classes are consecutive modulo $15$, while the doubled classes of
+$A$ are pairwise nonconsecutive. At most three inputs are lost.
+
+Both $0$ and $15$ lie in $A$, so their translates of $B$ cover
+$[0,30]$. Every element of $C$ is attained. The restricted sumset
+has size $23$, one less than the predicted minimum $24$.
+
+\medskip
+\noindent\emph{Source.} \href{../preprints/ouyang-2025-restricted-sumsets/paper.pdf}{A restricted sumset of size 23 contradicting Ouyang’s Conjecture 1.10}.
+\end{document}

@@ -1,0 +1,60 @@
+{
+  "number": "054",
+  "title": "Total domination and path covers: a counterexample to Graffiti.pc 247",
+  "source": "source/main.tex",
+  "pdf": "../paper.pdf",
+  "source_sha256": "019da27bd4c5627a4934eedf23abe044b8210f2970110cdcdf4a7a33e3ba53dc",
+  "pdf_sha256": "0c28313fa84bca163f019b57d973ad6627257bc48217655a0023c4ef32e017c1",
+  "compiler": "Tectonic 0.17.0",
+  "source_reference": "https://www.uhd.edu/documents/academics/sciences/total-dom-2007.pdf",
+  "locator": "Conjecture 247 (2007)",
+  "evidence": [
+    {
+      "file": "PROOF.md",
+      "sha256": "a77d09e4da1deb4cffd5b024952891c6181332205e38b65fdd269fd6bdf44dbe"
+    },
+    {
+      "file": "f175-audit.json",
+      "sha256": "8686073436561dc17b5886d34b9f685f32ca777d269aaf609029834754279e16"
+    }
+  ],
+  "pages": 1,
+  "archive_source_sha256": "db72b7b66a5fd6df4a67b4faea04ae1c226844a7b7950ddf00757339e83f86ee",
+  "archive_pdf_sha256": "9ae6274c6f898e284902712222990e07ef4c5e561590162d153c4be17ee3addc",
+  "proof_summary": {
+    "source": "../../../reasoning_traces/total-domination.tex",
+    "source_sha256": "cb2cc5343986cc310e3aee076e290d72a13473965cb6c4352d5c79567a4ae820",
+    "pdf": "../../../reasoning_traces/total-domination.pdf",
+    "pdf_sha256": "04ab1d98f5cb78a94751a02311ac470bc4c7cc4f6c223b06446c54a7c85107a6",
+    "research_record": "../evidence/PROOF.md",
+    "declaration": "W247.conjecture247_false"
+  },
+  "proof_sources": {
+    "file": "proof-sources.json",
+    "sha256": "8fa96cfef3617359ff3454f4ea48b824b3738297471cc34758c071a6511d2602",
+    "count": 4
+  },
+  "authors": [
+    "Najam Tariq"
+  ],
+  "subject": "Graph theory",
+  "abstract": "A connected regular graph can have total domination number less than twice its path-cover number. We join four almost complete graphs to a common hub, obtaining an eight-regular graph on 37 vertices. Direct domination estimates give total domination number five, while removing the hub and joining Hamiltonian paths gives path-cover number three. The argument extends to a family with a variable number of blocks.",
+  "question": "Is the total domination number of every connected regular graph at least twice its path-cover number?",
+  "outcome": "Total domination number 5 is less than twice the path-cover number 3.",
+  "result_type": "Counterexample",
+  "source_name": "DeLaViña (2007), Graffiti.pc 247",
+  "citations": {
+    "citation.bib": "ab74c2545d0685f2ac8ed9949f0d6e0a52d0d3f374389ca6a631df43d1b9aa38",
+    "citation.ris": "073b611cc0c7690368cb43dd15bb11ee3d4cf067bd9b7da5b0790c1b5c786741"
+  },
+  "proof_date": "2026-12-03",
+  "date_record": {
+    "date": "2026-12-03",
+    "basis": "dated mathematical record",
+    "source": "../evidence/PROOF.md",
+    "note": "The original hub and cliques construction.",
+    "record_timestamp": "2026-12-04T01:57:02Z",
+    "scope": "Historical record of the argument, not a publication date or an independent timestamp certification."
+  },
+  "coverage": "full-result"
+}

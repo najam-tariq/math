@@ -1,0 +1,423 @@
+{
+  "number": "060",
+  "declaration": "KNSV.knsv_conjecture_8_1_false",
+  "toolchain": "leanprover/lean4:v4.29.1",
+  "archive_build_sha256": "b71a5b648eec9b4a14f0d68b7f4127f16432889ca1c68c6ce820b7918dca6e4a",
+  "archive_statement_note_sha256": "b482d38d7005dcd9bd592b84a6c19c4acd5491d12a3a3f3e9aed4e4a48c00684",
+  "archive_exit_code": 0,
+  "archive_markers": {
+    "sorry": 0,
+    "admit": 0,
+    "Admitted": 0,
+    "axiom_declarations": 0
+  },
+  "source_root": "../../../lean",
+  "current_receipt": "build-receipt.json",
+  "sources": {
+    "Witness/ActualG.lean": {
+      "archive_sha256": "f6ed3b860f241ff945f54f35be73f0847778b11cb604de44685f39e0b1779f11",
+      "file": "NT/GraphTheory/LoopyGames/ActualG.lean",
+      "note_lines": [
+        19
+      ]
+    },
+    "Witness/ActualH.lean": {
+      "archive_sha256": "8de1d0d28bce68aca38ae9220a43e6a0650db5cc509e4dde915b0e209e605096",
+      "file": "NT/GraphTheory/LoopyGames/ActualH.lean",
+      "note_lines": [
+        23
+      ]
+    },
+    "Witness/Bookkeeping.lean": {
+      "archive_sha256": "ed5d0b7f7e4d703b95487f97793deed498ff20ac8af22409ded901df1855e802",
+      "file": "NT/GraphTheory/LoopyGames/Bookkeeping.lean",
+      "note_lines": [
+        9
+      ]
+    },
+    "Witness/Buckets.lean": {
+      "archive_sha256": "8ccc52d417b4943e96f8176581b1079a0fe5aa2700a3c1b8ac2144298071ee7d",
+      "file": "NT/GraphTheory/LoopyGames/Buckets.lean",
+      "note_lines": [
+        15
+      ]
+    },
+    "Witness/Checkpoint.lean": {
+      "archive_sha256": "bee778725d315b80916fa1d4c47c0821717990ff750615d727b63a028f0da8f4",
+      "file": "NT/GraphTheory/LoopyGames/Checkpoint.lean",
+      "note_lines": [
+        13
+      ]
+    },
+    "Witness/CloseReplay.lean": {
+      "archive_sha256": "10a0bbcf7597accc42001faa94a4eed647eaff89bc029400c422eadef03b15e4",
+      "file": "NT/GraphTheory/LoopyGames/CloseReplay.lean",
+      "note_lines": [
+        17
+      ]
+    },
+    "Witness/Compression.lean": {
+      "archive_sha256": "eca84b0d4efad78428ed7611c5332c8e50fa286de94d132920da37ea60ea4d31",
+      "file": "NT/GraphTheory/LoopyGames/Compression.lean",
+      "note_lines": [
+        13
+      ]
+    },
+    "Witness/Connectivity.lean": {
+      "archive_sha256": "d6ddcac0b1e48fac95c1833a9483b95e1256947aaeed64fb224f4a5da27faffb",
+      "file": "NT/GraphTheory/LoopyGames/Connectivity.lean",
+      "note_lines": [
+        9
+      ]
+    },
+    "Witness/ForestTrace.lean": {
+      "archive_sha256": "a03b88647d103555b6b6562bce2f8b2380235886e4d38c0c0cc8b9a7b30dd4c5",
+      "file": "NT/GraphTheory/LoopyGames/ForestTrace.lean",
+      "note_lines": [
+        9
+      ]
+    },
+    "Witness/FullReplay.lean": {
+      "archive_sha256": "836f6428a95aa037b711034ce5e11c44ef929f61e94085c5f8c69ea81f6c6d9d",
+      "file": "NT/GraphTheory/LoopyGames/FullReplay.lean",
+      "note_lines": [
+        23
+      ]
+    },
+    "Witness/Histogram.lean": {
+      "archive_sha256": "f3f1acbddf75a9b9e59152d86006db70797e000c7ced452dd9ba4b8d18f14ccf",
+      "file": "NT/GraphTheory/LoopyGames/Histogram.lean",
+      "note_lines": [
+        13
+      ]
+    },
+    "Witness/Input.lean": {
+      "archive_sha256": "be76d06fa391702796042f7a0a3b4be45433613f65f1012659103106ca779864",
+      "file": "NT/GraphTheory/LoopyGames/Input.lean",
+      "note_lines": [
+        7,
+        9
+      ]
+    },
+    "Witness/KeyCalc.lean": {
+      "archive_sha256": "8f064e3c1892f895b547e875e78238af6691a617876351d3c7222cde3085cbeb",
+      "file": "NT/GraphTheory/LoopyGames/KeyCalc.lean"
+    },
+    "Witness/NumericU.lean": {
+      "archive_sha256": "8244aec2eca51cd8c41da7c2fca3338750a3f863e130c59e6451aa8ab8554bdd",
+      "file": "NT/GraphTheory/LoopyGames/NumericU.lean"
+    },
+    "Witness/Prefix.lean": {
+      "archive_sha256": "ed0e649d37fb08df3eff2b76cd4ec6a39ca8df88bf33e9446c26fa8a73ec3a1c",
+      "file": "NT/GraphTheory/LoopyGames/Prefix.lean",
+      "note_lines": [
+        13
+      ]
+    },
+    "Witness/Profile.lean": {
+      "archive_sha256": "88059b1535393e408194c611c7fe2360af00da51aa31dbc0ce0c3a8201d40f8b",
+      "file": "NT/GraphTheory/LoopyGames/Profile.lean"
+    },
+    "Witness/Replay.lean": {
+      "archive_sha256": "9683b0fd2bec367fc20feaa10e757f208b564fb5c069bdd29b52c1ddc2d581d1",
+      "file": "NT/GraphTheory/LoopyGames/Replay.lean"
+    },
+    "Witness/ScalarEnd/Compare.lean": {
+      "archive_sha256": "e7ad97c81b7fbefb265116855cb2c0d214ec68af03497053ccfa220185c8c7d8",
+      "file": "NT/GraphTheory/LoopyGames/ScalarEnd/Compare.lean",
+      "note_lines": [
+        21
+      ]
+    },
+    "Witness/ScalarEnd/Compare0.lean": {
+      "archive_sha256": "77d0fae1fba704d4e3368caf945f4d8fc89c1adda7f2ae5ad8c7913494c99b2a",
+      "file": "NT/GraphTheory/LoopyGames/ScalarEnd/Compare0.lean"
+    },
+    "Witness/ScalarEnd/Compare12.lean": {
+      "archive_sha256": "025c10f6f34884baac6431702ef05886b08e72223bf176c2bef89e7a745f9448",
+      "file": "NT/GraphTheory/LoopyGames/ScalarEnd/Compare12.lean"
+    },
+    "Witness/ScalarEnd/Compare16.lean": {
+      "archive_sha256": "4f0e810662a0f3d976936f7e7f74da7b7c367754d022bde9e25b8d103a7101f4",
+      "file": "NT/GraphTheory/LoopyGames/ScalarEnd/Compare16.lean"
+    },
+    "Witness/ScalarEnd/Compare20.lean": {
+      "archive_sha256": "eb659c4fae14e6895c6d87f2694d65d995fb2fdbeffcfdc63afaa6f19fb2e77c",
+      "file": "NT/GraphTheory/LoopyGames/ScalarEnd/Compare20.lean"
+    },
+    "Witness/ScalarEnd/Compare24.lean": {
+      "archive_sha256": "486025ba6ba604a62ed2b7878f9b6beea7b992cb069bf76334c14700cfc9380e",
+      "file": "NT/GraphTheory/LoopyGames/ScalarEnd/Compare24.lean"
+    },
+    "Witness/ScalarEnd/Compare28.lean": {
+      "archive_sha256": "dc86c8bbe3c5a79ffcc0358c488fa64d2bcc27a6206ac594d736b4136b07331a",
+      "file": "NT/GraphTheory/LoopyGames/ScalarEnd/Compare28.lean"
+    },
+    "Witness/ScalarEnd/Compare4.lean": {
+      "archive_sha256": "e27e7d71e11246f06e9efdec4eaff0865d5396bee0509a9b326f9cb4e033d58c",
+      "file": "NT/GraphTheory/LoopyGames/ScalarEnd/Compare4.lean"
+    },
+    "Witness/ScalarEnd/Compare8.lean": {
+      "archive_sha256": "06042ddaa281451184537c8dc6f418be0f6af8fa9f00996258635677425f0679",
+      "file": "NT/GraphTheory/LoopyGames/ScalarEnd/Compare8.lean"
+    },
+    "Witness/ScalarEnd/G0.lean": {
+      "archive_sha256": "59c7adb66effff801ccf9072341e6bde31843977f34b1a853ec6bd89e202325e",
+      "file": "NT/GraphTheory/LoopyGames/ScalarEnd/G0.lean"
+    },
+    "Witness/ScalarEnd/G12.lean": {
+      "archive_sha256": "3ddc03263a47fefc3b9d42f332becf77b283a233457edd299a4291945f7f80f3",
+      "file": "NT/GraphTheory/LoopyGames/ScalarEnd/G12.lean"
+    },
+    "Witness/ScalarEnd/G4.lean": {
+      "archive_sha256": "581561ab06d9515f7ffec0b7a4f2a8ef2a53fb767bffbe2b64c15b792460e10f",
+      "file": "NT/GraphTheory/LoopyGames/ScalarEnd/G4.lean"
+    },
+    "Witness/ScalarEnd/G8.lean": {
+      "archive_sha256": "957e2cd4ab2a99d04b2871b4e3b402e5b4e6a4545689b6adbc77b8dcff197b3e",
+      "file": "NT/GraphTheory/LoopyGames/ScalarEnd/G8.lean"
+    },
+    "Witness/ScalarEnd/GraphG.lean": {
+      "archive_sha256": "455845352e0551ca98cabc97f97ecbf41bd31aee89933093ec47aa532beb3cbb",
+      "file": "NT/GraphTheory/LoopyGames/ScalarEnd/GraphG.lean"
+    },
+    "Witness/ScalarEnd/GraphH.lean": {
+      "archive_sha256": "afe88fc0f45cc1f95f8c29694cffe2ff9d5ec5fcb2025fcfadf0946287a0eae3",
+      "file": "NT/GraphTheory/LoopyGames/ScalarEnd/GraphH.lean"
+    },
+    "Witness/ScalarEnd/H0.lean": {
+      "archive_sha256": "d02811124e2cd86d275332741b5b211ab81e14477ba55c8d74d47816d5e8f70e",
+      "file": "NT/GraphTheory/LoopyGames/ScalarEnd/H0.lean"
+    },
+    "Witness/ScalarEnd/H12.lean": {
+      "archive_sha256": "35d57ecfbec63f908d61cd28e2b95fb69c0b1c1c150a467d0bb31579f5c2bda3",
+      "file": "NT/GraphTheory/LoopyGames/ScalarEnd/H12.lean"
+    },
+    "Witness/ScalarEnd/H4.lean": {
+      "archive_sha256": "c7351b83dbc230254de74b791b8e38eadfc153af2bd3561c4320c6e2d5d9f4de",
+      "file": "NT/GraphTheory/LoopyGames/ScalarEnd/H4.lean"
+    },
+    "Witness/ScalarEnd/H8.lean": {
+      "archive_sha256": "b703cdf32e88839da7ef0aff5d4bfa12304818f25483bb933a010355234b37b5",
+      "file": "NT/GraphTheory/LoopyGames/ScalarEnd/H8.lean"
+    },
+    "Witness/Statement.lean": {
+      "archive_sha256": "e8184fd8412f34f62040bf9a42f50aa60fbbf9d438d5250097324bde9a5d73ad",
+      "file": "NT/GraphTheory/LoopyGames/Statement.lean",
+      "note_lines": [
+        5,
+        7
+      ]
+    },
+    "Witness/TerminalCore.lean": {
+      "archive_sha256": "aa9eeff1c9611e7538174d6bf63cf23c636bb1068298f79d1d037862121b39d0",
+      "file": "NT/GraphTheory/LoopyGames/TerminalCore.lean",
+      "note_lines": [
+        17
+      ]
+    },
+    "Witness/Trials/G10.lean": {
+      "archive_sha256": "4edbab70b67c870221433427241fde4ef8c63c6f5518e10703352140ea4f37f5",
+      "file": "NT/GraphTheory/LoopyGames/Trials/G10.lean"
+    },
+    "Witness/Trials/G11.lean": {
+      "archive_sha256": "2b4b4fd6f924530b0b9dac54cb7998479043df766e193be2dee45937055deba6",
+      "file": "NT/GraphTheory/LoopyGames/Trials/G11.lean"
+    },
+    "Witness/Trials/G12.lean": {
+      "archive_sha256": "bfa479c5ae1b1484dde1250e0618d7e416cb03803a0210fcd0cabe62969e0cf1",
+      "file": "NT/GraphTheory/LoopyGames/Trials/G12.lean"
+    },
+    "Witness/Trials/G13.lean": {
+      "archive_sha256": "ae7f0c635dbb10e90d8452b532696679d1b57949556b84f7e01f4bb35232c764",
+      "file": "NT/GraphTheory/LoopyGames/Trials/G13.lean"
+    },
+    "Witness/Trials/G14.lean": {
+      "archive_sha256": "0d17f4a4acb6b37f672aa8a71d202c577d099f8dde12624832b3477ac99331db",
+      "file": "NT/GraphTheory/LoopyGames/Trials/G14.lean"
+    },
+    "Witness/Trials/G15.lean": {
+      "archive_sha256": "fc2afe362d09b623b5b82756d35b92f2118200e21183860b7ad7d1b2ab62e6b4",
+      "file": "NT/GraphTheory/LoopyGames/Trials/G15.lean"
+    },
+    "Witness/Trials/G16.lean": {
+      "archive_sha256": "455edadf584d19e3cb29ebcd4b1061e0eadb0fd43d0c25474f69a9cf7af09336",
+      "file": "NT/GraphTheory/LoopyGames/Trials/G16.lean"
+    },
+    "Witness/Trials/G17.lean": {
+      "archive_sha256": "630f0fa5b3eb9a9d58d946584507a1f795e1759a2c0ad877294e228326679534",
+      "file": "NT/GraphTheory/LoopyGames/Trials/G17.lean"
+    },
+    "Witness/Trials/G18.lean": {
+      "archive_sha256": "f12d05241c3eebf3ce274d7c93834a24f40aac57f761cb71736ff49a9b8ed064",
+      "file": "NT/GraphTheory/LoopyGames/Trials/G18.lean"
+    },
+    "Witness/Trials/G19.lean": {
+      "archive_sha256": "4c42de74c4dd584f0460123f9a4a9c085a2fb11107e0022ddecc16e6b31ae9d0",
+      "file": "NT/GraphTheory/LoopyGames/Trials/G19.lean"
+    },
+    "Witness/Trials/G20.lean": {
+      "archive_sha256": "4e70f5bf2832abf8e92edb65c04db6e988bef6193563c7bf26310572bfd40cdb",
+      "file": "NT/GraphTheory/LoopyGames/Trials/G20.lean"
+    },
+    "Witness/Trials/G21.lean": {
+      "archive_sha256": "02790301b36b608546c8a2f133b7078a6255b91ef0bfa25fb9ab5a06b3f9e1d2",
+      "file": "NT/GraphTheory/LoopyGames/Trials/G21.lean"
+    },
+    "Witness/Trials/G22.lean": {
+      "archive_sha256": "e8673f9e57f45cca4b4b6fa47b28318f2c2f2c4972dc2fd12dafc41d30c3e492",
+      "file": "NT/GraphTheory/LoopyGames/Trials/G22.lean"
+    },
+    "Witness/Trials/G23.lean": {
+      "archive_sha256": "c13a8be90dd54ed791fdfb3b4b0bc7052b6dcc0a3976bfd1e5097122ff34b680",
+      "file": "NT/GraphTheory/LoopyGames/Trials/G23.lean"
+    },
+    "Witness/Trials/G4.lean": {
+      "archive_sha256": "cd4c191597e129acc701d273c312497e477280e7553b7257f3e7ffb797460a90",
+      "file": "NT/GraphTheory/LoopyGames/Trials/G4.lean"
+    },
+    "Witness/Trials/G5.lean": {
+      "archive_sha256": "2a1c5522c4649a21e66ce607fb83b808b7d018c63e7d65ec37fc40b235383ca7",
+      "file": "NT/GraphTheory/LoopyGames/Trials/G5.lean"
+    },
+    "Witness/Trials/G6.lean": {
+      "archive_sha256": "39ef83d83523f09c446313ab6a88fab97cc474f41da4d7a2cdeb6edfc674da9d",
+      "file": "NT/GraphTheory/LoopyGames/Trials/G6.lean"
+    },
+    "Witness/Trials/G7.lean": {
+      "archive_sha256": "4db15a8c338987c93ae6b0b81cc523776640bbf70b700017e6f14f549dc05614",
+      "file": "NT/GraphTheory/LoopyGames/Trials/G7.lean"
+    },
+    "Witness/Trials/G8.lean": {
+      "archive_sha256": "a55c725cbd321b4471f73779191894716deb4a4e672d8b4e20eb3183d117de0d",
+      "file": "NT/GraphTheory/LoopyGames/Trials/G8.lean"
+    },
+    "Witness/Trials/G9.lean": {
+      "archive_sha256": "488b4ee459544f519c6c3b07bd07b2a0091b5eb8c3d41ab3b3a3385a2aa9f46c",
+      "file": "NT/GraphTheory/LoopyGames/Trials/G9.lean"
+    },
+    "Witness/Trials/H10.lean": {
+      "archive_sha256": "96be5c6f8fd60b73c442c44dc3d708320b9f207b6a672cf338406270683d5174",
+      "file": "NT/GraphTheory/LoopyGames/Trials/H10.lean"
+    },
+    "Witness/Trials/H11.lean": {
+      "archive_sha256": "a35d0af1618f0bbf4a645a2e8e8c54e9f51fd69116d8393675e13d8d5e0f1f6e",
+      "file": "NT/GraphTheory/LoopyGames/Trials/H11.lean"
+    },
+    "Witness/Trials/H12.lean": {
+      "archive_sha256": "38d22773b0d42f4488ba59b97a38744eec40885cab968dcac2c3fb12827b7855",
+      "file": "NT/GraphTheory/LoopyGames/Trials/H12.lean"
+    },
+    "Witness/Trials/H13.lean": {
+      "archive_sha256": "7d42325a0c765fbc0d1b3ba76b9291234349d96d911eb69c612991be39a3525d",
+      "file": "NT/GraphTheory/LoopyGames/Trials/H13.lean"
+    },
+    "Witness/Trials/H14.lean": {
+      "archive_sha256": "75fa3ca6c41d2c4f2d6830bd91be73f899c4dd34110adbe542b44cdba8c6f03f",
+      "file": "NT/GraphTheory/LoopyGames/Trials/H14.lean"
+    },
+    "Witness/Trials/H15.lean": {
+      "archive_sha256": "8ea12741f655d4fd91dcf7055b3ff8cbfd04c3a67eae2f4999addbf43f25eb2d",
+      "file": "NT/GraphTheory/LoopyGames/Trials/H15.lean"
+    },
+    "Witness/Trials/H16.lean": {
+      "archive_sha256": "e582040ca23993cc9908f46f4047ef04e42375aa855e81d39cf21731dd0aa0bd",
+      "file": "NT/GraphTheory/LoopyGames/Trials/H16.lean"
+    },
+    "Witness/Trials/H17.lean": {
+      "archive_sha256": "8109c47bd3d83aeb4fc11072c2d8ed7ded3127838410c9f6984e3145452cd482",
+      "file": "NT/GraphTheory/LoopyGames/Trials/H17.lean"
+    },
+    "Witness/Trials/H18.lean": {
+      "archive_sha256": "361ca2925f35cbfe4e18704efda672a0dd3b0227a974d15100cfe2b86b78bcc8",
+      "file": "NT/GraphTheory/LoopyGames/Trials/H18.lean"
+    },
+    "Witness/Trials/H19.lean": {
+      "archive_sha256": "f84665f4db231ac74f680fa47a41fbbac281175d00f6c6f99c8ebfbb20f44cb8",
+      "file": "NT/GraphTheory/LoopyGames/Trials/H19.lean"
+    },
+    "Witness/Trials/H20.lean": {
+      "archive_sha256": "24aa73dc80d47b4fa22aab0e1963ebecef041dbd3f7584cfd5c2318d3a14daa4",
+      "file": "NT/GraphTheory/LoopyGames/Trials/H20.lean"
+    },
+    "Witness/Trials/H21.lean": {
+      "archive_sha256": "d9848e3d81d029a8e899dbde19a7daa72222df17fd560584a6dcaa6e95061480",
+      "file": "NT/GraphTheory/LoopyGames/Trials/H21.lean"
+    },
+    "Witness/Trials/H22.lean": {
+      "archive_sha256": "ff45452d32852f25a469a423537bf5c162d821b27e2e7433438ffba0fa751497",
+      "file": "NT/GraphTheory/LoopyGames/Trials/H22.lean"
+    },
+    "Witness/Trials/H23.lean": {
+      "archive_sha256": "d7d9bd38ae42b99526c256d3637cb3fc810ebd338c706bf09b6d3f66cba256c8",
+      "file": "NT/GraphTheory/LoopyGames/Trials/H23.lean"
+    },
+    "Witness/Trials/H4.lean": {
+      "archive_sha256": "facb0938712a1fe3e65d40db128df52f18664b3a70e614fae12b52ee364b0449",
+      "file": "NT/GraphTheory/LoopyGames/Trials/H4.lean"
+    },
+    "Witness/Trials/H5.lean": {
+      "archive_sha256": "8ecb92ae4d9028e68eef81559a233d9c336833c060a661b59d04d4c5628a45b9",
+      "file": "NT/GraphTheory/LoopyGames/Trials/H5.lean"
+    },
+    "Witness/Trials/H6.lean": {
+      "archive_sha256": "bdc0b6399c48491ec0a07235967d4cba2941d86e0e66ffb4c402533a767a4e11",
+      "file": "NT/GraphTheory/LoopyGames/Trials/H6.lean"
+    },
+    "Witness/Trials/H7.lean": {
+      "archive_sha256": "0111f03fc396d8a9c43da530af9649c4bcfd127781c8b9be43b909cb677a86a0",
+      "file": "NT/GraphTheory/LoopyGames/Trials/H7.lean"
+    },
+    "Witness/Trials/H8.lean": {
+      "archive_sha256": "85a8fe827284d2c8aae94838de210ef75035d2ac07141af35510be670503b2e2",
+      "file": "NT/GraphTheory/LoopyGames/Trials/H8.lean"
+    },
+    "Witness/Trials/H9.lean": {
+      "archive_sha256": "bb143659ee7595c1bc2a54b7713a939311326304d1aa68e59d3e8790f080f556",
+      "file": "NT/GraphTheory/LoopyGames/Trials/H9.lean"
+    },
+    "Witness/Trials/PrefixG14.lean": {
+      "archive_sha256": "e1803a7b6b6cb23f52f3a11dce9ca1cf91ff69bc3bf88443432c51c3435a701e",
+      "file": "NT/GraphTheory/LoopyGames/Trials/PrefixG14.lean",
+      "note_lines": [
+        15
+      ]
+    },
+    "Witness/Trials/PrefixG24.lean": {
+      "archive_sha256": "fe24a6a30c771bda5b25f99ccabf39d634fe23809c5ed6e42c44125688a8ffbf",
+      "file": "NT/GraphTheory/LoopyGames/Trials/PrefixG24.lean",
+      "note_lines": [
+        19
+      ]
+    },
+    "Witness/Trials/PrefixH14.lean": {
+      "archive_sha256": "53b9a88509968aea5c6e38a23b276420d7a506e599eb52082476745f407db798",
+      "file": "NT/GraphTheory/LoopyGames/Trials/PrefixH14.lean",
+      "note_lines": [
+        15
+      ]
+    },
+    "Witness/Trials/PrefixH24.lean": {
+      "archive_sha256": "7642434c8b9d9dacea208b6a1bce614a18a591d15992cc683b9ee7f1293b9ef1",
+      "file": "NT/GraphTheory/LoopyGames/Trials/PrefixH24.lean",
+      "note_lines": [
+        23
+      ]
+    },
+    "Witness/Trie.lean": {
+      "archive_sha256": "cdee5bc00074dd3ca6a58cac203225e266685ddd5f1a2c3ecd02619875eae30e",
+      "file": "NT/GraphTheory/LoopyGames/Trie.lean",
+      "note_lines": [
+        13
+      ]
+    },
+    "Witness/Wire.lean": {
+      "archive_sha256": "6a07d13964f06dde3df8d56b1dd9be05a19aa2cbb49436bdbe6cc0d5a5c63724",
+      "file": "NT/GraphTheory/LoopyGames/Wire.lean"
+    },
+    "Witness.lean": {
+      "archive_sha256": "7e978ce043f38ae8dc147dbf8fa570303275b812499641baac733d44ea844a63",
+      "file": "NT/GraphTheory/LoopyGames.lean"
+    }
+  }
+}

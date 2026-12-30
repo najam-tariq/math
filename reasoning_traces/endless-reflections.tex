@@ -1,0 +1,47 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\hypersetup{unicode=true,
+  pdftitle={Proof summary: Endless Nelder–Mead reflections on a smooth strongly convex function},
+  pdfsubject={A strongly convex objective permits infinitely many strict reflections.},
+  pdfkeywords={Optimization, mathematics, Lean 4}}
+\title{An infinite sequence of strict reflections}
+\author{}
+\date{Proof summary for manuscript 048}
+\begin{document}
+\maketitle
+
+Anchor one vertex of a regular tetrahedron at zero. Reflecting any
+other vertex in the opposite face is exactly the ordinary Nelder--Mead
+reflection, because the perpendicular foot is the face centroid.
+Every resulting tetrahedron is congruent to the first.
+
+\paragraph{Choosing the path.}
+A nonbacktracking word in the three allowed moves never reintroduces
+a previous vertex. The selected infinite word also makes each visited
+point isolated in the set of visited points. This stronger property
+is what permits independent local adjustments.
+
+\paragraph{Realizing the comparisons.}
+Start with a quadratic objective, constant on the unit sphere.
+Disjoint smooth bumps at the visited points prescribe strict inequalities
+that make the reflected point acceptable at every step. Their amplitudes
+decay fast enough to preserve smoothness and strong convexity.
+A separate perturbation at the anchor gives a nonzero gradient there
+without changing any comparison. The anchor stays best and the
+diameter remains one for the entire run.
+
+\medskip
+\noindent\emph{Source.} \href{../preprints/gao-han-2012-infinite-strict-nelder-mead-reflections/paper.pdf}{Endless Nelder–Mead reflections on a smooth strongly convex function}.
+\end{document}

@@ -1,0 +1,9 @@
+TY  - UNPB
+AU  - Tariq, Najam
+TI  - Unbounded degrees of freedom at the last two-variable Lasso fit
+PY  - 2026
+DA  - 2026/12/05
+AB  - The last Lasso knot with two nonzero coefficients can have arbitrarily large covariance degrees of freedom. For a full-rank design with four centered predictors, two neighboring response regions select different affine fits. Their jump has a nonzero normal component. Gaussian means approaching the switching plane give an unbounded covariance ratio although ties have probability zero. A finite example exceeds 25,000 degrees of freedom.
+KW  - Statistics and learning
+N1  - Manuscript 046 in najam-tariq/math
+ER  -

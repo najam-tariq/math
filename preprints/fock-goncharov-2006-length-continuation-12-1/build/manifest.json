@@ -1,0 +1,65 @@
+{
+  "number": "016",
+  "title": "Lamination length beyond the quasifuchsian domain",
+  "source": "source/main.tex",
+  "pdf": "../paper.pdf",
+  "source_sha256": "13ac56f8650f6ee563c940006398ed8f45a46214ac3b4fe70f18bc858d7302b6",
+  "pdf_sha256": "68b470a3a71cb7027d2be7c555b59870f1a6a37e8bac837723efdea88711a35d",
+  "compiler": "Tectonic 0.17.0",
+  "source_reference": "https://www.numdam.org/article/PMIHES_2006__103__1_0.pdf#page=171",
+  "locator": "p. 171, §12, Conjecture 12.1; pairing on p. 169, Definition 12.3(2)",
+  "evidence": [
+    {
+      "file": "20261204-new-1001-fock-goncharov-length-counterexample.md",
+      "sha256": "3d2c681a1ef89820fb5d55d106d9b8ab36646703a7ac95068906af19c323ccb5"
+    },
+    {
+      "file": "20261204-new-1001-fock-goncharov-length-source.md",
+      "sha256": "dc4f0378961e8adbfe7db6bf68effaac572a4534c5b04dd86b5387cd6da25891"
+    },
+    {
+      "file": "20261204-new-1001-fock-goncharov-length-prior-art.md",
+      "sha256": "0f567cb79f74de3afa88c1e360fd60c848d44c53e67319c08ab114b92a2ddd73"
+    }
+  ],
+  "pages": 2,
+  "archive_source_sha256": "3b1c761e22b2f2c544707c35fa90e64d56b5862d6ffc23c8e8f22908f43c4953",
+  "archive_pdf_sha256": "a083704fbd1730403dc2fb9cbd1b39ac7bafe838ac3a8bfb81e9d7ecebe0d5cc",
+  "proof_summary": {
+    "source": "../../../reasoning_traces/lamination-length.tex",
+    "source_sha256": "f173a3dff6701ca3e456826919907e54d233488dbd3b9e2dedb86440b57fb970",
+    "pdf": "../../../reasoning_traces/lamination-length.pdf",
+    "pdf_sha256": "8ba5ce7e8533fdd6f36b71e1ac415a8d8a698964be5365e620a071e700701c38",
+    "research_record": "../evidence/20261204-new-1001-fock-goncharov-length-counterexample.md",
+    "declaration": "FGLength.not_published_exclusion"
+  },
+  "proof_sources": {
+    "file": "proof-sources.json",
+    "sha256": "d0c2089502ad6eb3a406e186407ba7eed12dccc085019c6d3ab4a20fc50bb323",
+    "count": 22
+  },
+  "authors": [
+    "Najam Tariq"
+  ],
+  "subject": "Geometry and topology",
+  "abstract": "The length of a simple generator on a once-punctured torus admits a holomorphic continuation beyond the quasifuchsian domain. A squared trace gives a single-valued formula on an open set of framed representations. We vary the second generator while keeping the peripheral commutator fixed. The path ends at a nonfaithful representation where the formula is still holomorphic.",
+  "question": "Is the quasifuchsian domain the largest possible domain of analytic continuation for every real lamination length?",
+  "outcome": "One loop's length continues beyond the quasifuchsian domain.",
+  "result_type": "Counterexample",
+  "source_name": "Fock and Goncharov (2006), Conjecture 12.1",
+  "citations": {
+    "citation.bib": "5a8ac2fcd4c4af5a51a991a77dc772461c61a537c844d226eba4d66afabe3379",
+    "citation.ris": "610cb35652dd2256f3c76e04c16ebe1d4888fd44cdf272bfbdc601a64d347ee3"
+  },
+  "proof_date": "2026-12-05",
+  "date_record": {
+    "date": "2026-12-05",
+    "basis": "recorded proof edit",
+    "source": "../evidence/20261204-new-1001-fock-goncharov-length-counterexample.md",
+    "note": "The saved counterexample and the initial confirmation are just after midnight on December 5, Pacific time.",
+    "record_timestamp": "2026-12-05T00:00:36-08:00",
+    "scope": "Historical record of the argument, not a publication date or an independent timestamp certification."
+  },
+  "external_hypotheses": "The marked Fricke criterion and the identification of geodesic length with minimum displacement in the source geometry.",
+  "coverage": "conditional"
+}

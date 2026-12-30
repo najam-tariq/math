@@ -1,0 +1,64 @@
+{
+  "number": "055",
+  "title": "Independent domination and maximum degree: Graffiti.pc 422a",
+  "source": "source/main.tex",
+  "pdf": "../paper.pdf",
+  "source_sha256": "107a05e6cb9242b1f99d5b2de2565edffb38bd813b398705413be2dc53846c1b",
+  "pdf_sha256": "4da04031470acb6edc795435393fb452b1e52cfdeb433e108a9e3f8e8bf987b8",
+  "compiler": "Tectonic 0.17.0",
+  "source_reference": "https://www.uhd.edu/documents/academics/sciences/dpw-cn2011.pdf",
+  "locator": "Graffiti.pc 422a; paper Conjecture 2.3",
+  "evidence": [
+    {
+      "file": "PROOF.md",
+      "sha256": "8f97c5406f51430c77931e63f3b6398084f9662311501e927ac47b3adafbc1fb"
+    },
+    {
+      "file": "f181-f182-audits.json",
+      "sha256": "1c5e9f7592b3e52ef55aea6872b036055c09bd5d514ac82452d50a023562366e"
+    },
+    {
+      "file": "source.json",
+      "sha256": "481117ebdb54db1e97f6706f00c5ca0480d729b667b97a425c5d8e9b14e71ff4"
+    }
+  ],
+  "pages": 1,
+  "archive_source_sha256": "c8e6223747744d3c39d4ecba0e0908f00d6d2cc1447fc0bd1f55c0b1b42bc8aa",
+  "archive_pdf_sha256": "7bfa0ec5260cdcc9e0427f877facbd69cb4ceb982fa12b8fdce9605eda4e1ed0",
+  "proof_summary": {
+    "source": "../../../reasoning_traces/maximum-degree-cliques.tex",
+    "source_sha256": "569bbf15f5c9a6c5735e44eaee6a288fcf42bf5a13c04d35277daa5c09d66363",
+    "pdf": "../../../reasoning_traces/maximum-degree-cliques.pdf",
+    "pdf_sha256": "d88ad2fdaeea2358b7146763a36567668c556ac2fe739e3531bf151cbad6d16c",
+    "research_record": "../evidence/PROOF.md",
+    "declaration": "W422.A.conjecture422a_false"
+  },
+  "proof_sources": {
+    "file": "proof-sources.json",
+    "sha256": "5ad6b9e3fd9e84233d2ffe31e69d67c5bbaff8d0981e7b757297570525dbc387",
+    "count": 4
+  },
+  "authors": [
+    "Najam Tariq"
+  ],
+  "subject": "Graph theory",
+  "abstract": "We give a connected 32-vertex graph whose maximum-degree vertices form an independent set. Deleting them leaves three cliques, yet the original graph needs four vertices in every independent dominating set. The added vertices encode binary triples. Each choice of one vertex per clique leaves a matching triple undominated, which accounts for the gap in the proposed bound.",
+  "question": "Does the proposed bound on independent domination hold when the maximum-degree vertices form an independent set?",
+  "outcome": "Four vertices are needed where the bound predicts three.",
+  "result_type": "Counterexample",
+  "source_name": "DeLaViña (2010), Graffiti.pc 422a",
+  "citations": {
+    "citation.bib": "8c046e4836759ccb9085ab938a81890022630924bfc4b1e67ce6f78c58b05177",
+    "citation.ris": "ea13b2148de3e0553030ca5502785c263f124f4bfa5f67c358cde4f50394841c"
+  },
+  "proof_date": "2026-12-03",
+  "date_record": {
+    "date": "2026-12-03",
+    "basis": "dated mathematical record",
+    "source": "../evidence/PROOF.md",
+    "note": "The 32-vertex maximum-degree example.",
+    "record_timestamp": "2026-12-04T02:27Z",
+    "scope": "Historical record of the argument, not a publication date or an independent timestamp certification."
+  },
+  "coverage": "full-result"
+}

@@ -1,0 +1,483 @@
+{
+  "number": "022",
+  "declaration": "SeparableVolume.complete_result",
+  "toolchain": "leanprover/lean4:v4.29.1",
+  "archive_build_sha256": "5f26890319e6971e0416ff98ca4abeaf0de8263166fe743450566ae7bd5a5df9",
+  "archive_statement_note_sha256": "4b385f804e0b382920f338c36e8f8c4ef1d5df31f13b06e1db0d6e2a9533b9eb",
+  "archive_exit_code": 0,
+  "archive_markers": {
+    "sorry": 0,
+    "admit": 0,
+    "Admitted": 0,
+    "axiom_declarations": 0
+  },
+  "source_root": "../../../lean",
+  "current_receipt": "build-receipt.json",
+  "sources": {
+    "Witness/BalancedBudget.lean": {
+      "archive_sha256": "dbcd7db340908416a9ef737bc7fe36ac2e98edae5c9a52e0d5fa98b9f1d94214",
+      "file": "NT/QuantumInformation/LocalRanks/BalancedBudget.lean",
+      "note_lines": [
+        16
+      ]
+    },
+    "Witness/BalancedExperiment.lean": {
+      "archive_sha256": "64ebbba31bb13b86b80c41351c673809a39bcc76563e706f8478dcc681a43642",
+      "file": "NT/QuantumInformation/LocalRanks/BalancedExperiment.lean",
+      "note_lines": [
+        16
+      ]
+    },
+    "Witness/FlatTailAsymptotic.lean": {
+      "archive_sha256": "886deaec2b587a66bda8a37886442ccbb36a731c2cd3e38431be7e0ea74e0794",
+      "file": "NT/QuantumInformation/LocalRanks/FlatTailAsymptotic.lean",
+      "note_lines": [
+        7
+      ]
+    },
+    "Witness/FlatTailProbability.lean": {
+      "archive_sha256": "5ff1e48c150c3c73e5f820aca219a8e3970f2243cb05ca8445c93ca1a33ab2b8",
+      "file": "NT/QuantumInformation/LocalRanks/FlatTailProbability.lean",
+      "note_lines": [
+        7
+      ]
+    },
+    "Witness/GrowingFactorizations.lean": {
+      "archive_sha256": "c6c814825e01b4c59058b16d3e23614d4688e6eabe838345ee8fbd7ce8485c3c",
+      "file": "NT/QuantumInformation/LocalRanks/GrowingFactorizations.lean",
+      "note_lines": [
+        21
+      ]
+    },
+    "Witness/HaarDiagonalMean.lean": {
+      "archive_sha256": "c7db4a61fb1c3858701b54a602cd3fe432a76c68a9a85087456e836e3d4ac7a5",
+      "file": "NT/QuantumInformation/LocalRanks/HaarDiagonalMean.lean",
+      "note_lines": [
+        14
+      ]
+    },
+    "Witness/HaarOrbitTests.lean": {
+      "archive_sha256": "c50a2e7803a91c17a1f34fcaa397478a74895233a4dd4532bd04f8757b3adef2",
+      "file": "NT/QuantumInformation/LocalRanks/HaarOrbitTests.lean",
+      "note_lines": [
+        14
+      ]
+    },
+    "Witness/HaarSpectralSplit.lean": {
+      "archive_sha256": "cd62038d38208b810a5d0ba3a81594264bc8acd6da31128902a9189d7ce90c3b",
+      "file": "NT/QuantumInformation/LocalRanks/HaarSpectralSplit.lean",
+      "note_lines": [
+        13
+      ]
+    },
+    "Witness/HaarTailBound.lean": {
+      "archive_sha256": "1dd164dca0797c8d03ff81f2069382ab314ff02f73cef6186c521d7d7578fd57",
+      "file": "NT/QuantumInformation/LocalRanks/HaarTailBound.lean",
+      "note_lines": [
+        15
+      ]
+    },
+    "Witness/HaarUnitary.lean": {
+      "archive_sha256": "4233a8936f8daafa4c483c2681c3fc000d0c6a2ff8a04075bf0e1c1193c8ebbb",
+      "file": "NT/QuantumInformation/LocalRanks/HaarUnitary.lean",
+      "note_lines": [
+        13
+      ]
+    },
+    "Witness/HerbstConcentration.lean": {
+      "archive_sha256": "0a3070f2a05b926181c77e9710842626823fe4276cbea03a475f6a1a8d93eb98",
+      "file": "NT/QuantumInformation/LocalRanks/HerbstConcentration.lean",
+      "note_lines": [
+        15
+      ]
+    },
+    "Witness/MatrixKillingTrace.lean": {
+      "archive_sha256": "f03209d4da28344db34f31418fdc08c6eb9578ee1f86c29b2a8bd95274e45dcf",
+      "file": "NT/QuantumInformation/LocalRanks/MatrixKillingTrace.lean",
+      "note_lines": [
+        28
+      ]
+    },
+    "Witness/OrbitPhaseInvariance.lean": {
+      "archive_sha256": "ba8baeed20a3c184c079856af36db62d556170ffecd41802ba40ce509c752580",
+      "file": "NT/QuantumInformation/LocalRanks/OrbitPhaseInvariance.lean",
+      "note_lines": [
+        15
+      ]
+    },
+    "Witness/PPTGeometry.lean": {
+      "archive_sha256": "0d72b368092760aab732a451cd7d67126c46bcaa0675ceec94f6150124d29190",
+      "file": "NT/QuantumInformation/LocalRanks/PPTGeometry.lean",
+      "note_lines": [
+        22
+      ]
+    },
+    "Witness/PPTHaarBound.lean": {
+      "archive_sha256": "26f939c72dddc570b1a7be1ccd9efd12331e0fc9ee33c07eb3113843a132e315",
+      "file": "NT/QuantumInformation/LocalRanks/PPTHaarBound.lean",
+      "note_lines": [
+        15,
+        24
+      ]
+    },
+    "Witness/PPTNet.lean": {
+      "archive_sha256": "e26ab785bde988cc2371ff806a32a933c6c5f63acd760f7e7b9721dff40978b0",
+      "file": "NT/QuantumInformation/LocalRanks/PPTNet.lean",
+      "note_lines": [
+        24
+      ]
+    },
+    "Witness/PPTProbability.lean": {
+      "archive_sha256": "a47f3e3813738c4e2fcd3157baafc937efe7f300811aca62d3e09af42188d012",
+      "file": "NT/QuantumInformation/LocalRanks/PPTProbability.lean",
+      "note_lines": [
+        25
+      ]
+    },
+    "Witness/PauliBall.lean": {
+      "archive_sha256": "6fb59dffce293247ffcaffe2e779e8f3922fb0ce4b96f2d0aa326eabbe978cab",
+      "file": "NT/QuantumInformation/LocalRanks/PauliBall.lean",
+      "note_lines": [
+        19
+      ]
+    },
+    "Witness/PauliCoefficients.lean": {
+      "archive_sha256": "a47bef3b3f6177182466994c889555b3b59f73b4d0c37f32d875d86b9c9fac28",
+      "file": "NT/QuantumInformation/LocalRanks/PauliCoefficients.lean",
+      "note_lines": [
+        18
+      ]
+    },
+    "Witness/PauliFrame.lean": {
+      "archive_sha256": "78bcf4f4722de0a3b93c749476c817c10ec1ce955b5267dc4606102c7910d3e9",
+      "file": "NT/QuantumInformation/LocalRanks/PauliFrame.lean",
+      "note_lines": [
+        18
+      ]
+    },
+    "Witness/PositiveProducts.lean": {
+      "archive_sha256": "9ec2ac8b2791c8175650902eafb1ea6192cb1dae2bb98b9f1697dc919ab46273",
+      "file": "NT/QuantumInformation/LocalRanks/PositiveProducts.lean",
+      "note_lines": [
+        19
+      ]
+    },
+    "Witness/ProductNets.lean": {
+      "archive_sha256": "6b8db51ef64fa3ebc801c23c1a972f88962b8fcc9fc929322d61f4739be8bd35",
+      "file": "NT/QuantumInformation/LocalRanks/ProductNets.lean",
+      "note_lines": [
+        14
+      ]
+    },
+    "Witness/ProductTests.lean": {
+      "archive_sha256": "2cf4908cd73127e14d75c86a57f045835645c966081c02739982891594ff305a",
+      "file": "NT/QuantumInformation/LocalRanks/ProductTests.lean",
+      "note_lines": [
+        14
+      ]
+    },
+    "Witness/SeparableCompact.lean": {
+      "archive_sha256": "55d1653402e53100ad9653208e390758e24247c3d7c86b9c986503dd8c6d37b6",
+      "file": "NT/QuantumInformation/LocalRanks/SeparableCompact.lean",
+      "note_lines": [
+        26
+      ]
+    },
+    "Witness/SeparableDistance.lean": {
+      "archive_sha256": "26e0dbba4d67589f18bcc17677f7f43eb35507e0b5ca3c26d50a59d3d958271e",
+      "file": "NT/QuantumInformation/LocalRanks/SeparableDistance.lean",
+      "note_lines": [
+        9
+      ]
+    },
+    "Witness/SeparableVolumeLower.lean": {
+      "archive_sha256": "6deae3800311b395af07e8504739fb5e80089d10a6f83072956a3231108b67f7",
+      "file": "NT/QuantumInformation/LocalRanks/SeparableVolumeLower.lean",
+      "note_lines": [
+        21
+      ]
+    },
+    "Witness/SimplexMarginal.lean": {
+      "archive_sha256": "604d7e3373eb3fae8455c24ca48cd51bc7864625555c3e6431619e7c56a03369",
+      "file": "NT/QuantumInformation/LocalRanks/SimplexMarginal.lean",
+      "note_lines": [
+        6
+      ]
+    },
+    "Witness/SimplexVolume.lean": {
+      "archive_sha256": "d860f5993fd14623c2ca191edec39fde8f2ef4b55fce9044db2297cab760289d",
+      "file": "NT/QuantumInformation/LocalRanks/SimplexVolume.lean",
+      "note_lines": [
+        6
+      ]
+    },
+    "Witness/SpecialUnitaryBochner.lean": {
+      "archive_sha256": "f05eb72f74faa7c87e6a3708bdba12e396eba87592bcb50d4cc702fa18ebc5cf",
+      "file": "NT/QuantumInformation/LocalRanks/SpecialUnitaryBochner.lean",
+      "note_lines": [
+        40
+      ]
+    },
+    "Witness/SpecialUnitaryConcentration.lean": {
+      "archive_sha256": "359dee93f8a8f23bddc73c2c894af03205b9337dc933467ec0c930f0206dde8d",
+      "file": "NT/QuantumInformation/LocalRanks/SpecialUnitaryConcentration.lean",
+      "note_lines": [
+        15
+      ]
+    },
+    "Witness/SpecialUnitaryCurvature.lean": {
+      "archive_sha256": "a78ac7d52ee0383f4c2e459fcc313f399577996b758143fd5009ac5ff4cf20b2",
+      "file": "NT/QuantumInformation/LocalRanks/SpecialUnitaryCurvature.lean",
+      "note_lines": [
+        30
+      ]
+    },
+    "Witness/SpecialUnitaryDerivations.lean": {
+      "archive_sha256": "d9261aaa41077ef0bfc1e9a0c52c7a18e71253c8afe88abbfb1b2d910ac2ebdc",
+      "file": "NT/QuantumInformation/LocalRanks/SpecialUnitaryDerivations.lean",
+      "note_lines": [
+        34
+      ]
+    },
+    "Witness/SpecialUnitaryDiffusion.lean": {
+      "archive_sha256": "e13f20d6a99b0d6f2f00655f8435f23345fafa44b255d31a4a01637f47ff12d5",
+      "file": "NT/QuantumInformation/LocalRanks/SpecialUnitaryDiffusion.lean",
+      "note_lines": [
+        34
+      ]
+    },
+    "Witness/SpecialUnitaryEntropyLimit.lean": {
+      "archive_sha256": "bc87ef61cde19e096a28e47be43c48af4123a351c3356cf86800882f2295c8f4",
+      "file": "NT/QuantumInformation/LocalRanks/SpecialUnitaryEntropyLimit.lean",
+      "note_lines": [
+        46
+      ]
+    },
+    "Witness/SpecialUnitaryExponentialOnto.lean": {
+      "archive_sha256": "75843cc400b78bae151b340916cb82166a89199381c0c9de5fed7fae3b28e666",
+      "file": "NT/QuantumInformation/LocalRanks/SpecialUnitaryExponentialOnto.lean",
+      "note_lines": [
+        44
+      ]
+    },
+    "Witness/SpecialUnitaryFisher.lean": {
+      "archive_sha256": "99e9ab9a1d42992460ed92edb75cbcaad4bb1c85b0debebc359a5a34bdb45e35",
+      "file": "NT/QuantumInformation/LocalRanks/SpecialUnitaryFisher.lean",
+      "note_lines": [
+        42
+      ]
+    },
+    "Witness/SpecialUnitaryFisherDecay.lean": {
+      "archive_sha256": "3019714983a00b9172273d4ecc01e94055a824c9eae389b6f7cd6260b26b6d3f",
+      "file": "NT/QuantumInformation/LocalRanks/SpecialUnitaryFisherDecay.lean",
+      "note_lines": [
+        42
+      ]
+    },
+    "Witness/SpecialUnitaryFisherDissipation.lean": {
+      "archive_sha256": "08699359d194efcce636f842e5f0c8944283732d4c42280ffc4740033812cc28",
+      "file": "NT/QuantumInformation/LocalRanks/SpecialUnitaryFisherDissipation.lean",
+      "note_lines": [
+        42
+      ]
+    },
+    "Witness/SpecialUnitaryFlows.lean": {
+      "archive_sha256": "c66c144171fc81420d5b7f93ac32d5fa1c08ddab4ca96af689629c371bbd4f11",
+      "file": "NT/QuantumInformation/LocalRanks/SpecialUnitaryFlows.lean",
+      "note_lines": [
+        34
+      ]
+    },
+    "Witness/SpecialUnitaryFrame.lean": {
+      "archive_sha256": "7f65d9622551e206e916642f6675117fb23be9be8148a9d00960fabc0b70d520",
+      "file": "NT/QuantumInformation/LocalRanks/SpecialUnitaryFrame.lean",
+      "note_lines": [
+        34,
+        40
+      ]
+    },
+    "Witness/SpecialUnitaryHaar.lean": {
+      "archive_sha256": "8a2cef9c52da07bc63174a2b5451e0bee87357fc42c4d5d2f8a571bee9868f3c",
+      "file": "NT/QuantumInformation/LocalRanks/SpecialUnitaryHaar.lean",
+      "note_lines": [
+        15
+      ]
+    },
+    "Witness/SpecialUnitaryHeatEntropy.lean": {
+      "archive_sha256": "fdd2172bcb04d9e117f779854b6fa9e3d508271a7b9e84fb3f14924104d75c84",
+      "file": "NT/QuantumInformation/LocalRanks/SpecialUnitaryHeatEntropy.lean",
+      "note_lines": [
+        34
+      ]
+    },
+    "Witness/SpecialUnitaryKernel.lean": {
+      "archive_sha256": "f05c4a972a144ad203fd27666dbb366003759068947d5ba32a594a6b5c35a952",
+      "file": "NT/QuantumInformation/LocalRanks/SpecialUnitaryKernel.lean",
+      "note_lines": [
+        50
+      ]
+    },
+    "Witness/SpecialUnitaryKernelPolynomial.lean": {
+      "archive_sha256": "a4e7bc7f4fd99334a25faf2497f06aa719c1033a55b20e2096b8b1068bd8478e",
+      "file": "NT/QuantumInformation/LocalRanks/SpecialUnitaryKernelPolynomial.lean",
+      "note_lines": [
+        50
+      ]
+    },
+    "Witness/SpecialUnitaryKernelUniform.lean": {
+      "archive_sha256": "55ddbd27cd48e2f5817f8c33632a45716cdcf63c71a16fd910179291b7744cb2",
+      "file": "NT/QuantumInformation/LocalRanks/SpecialUnitaryKernelUniform.lean",
+      "note_lines": [
+        50
+      ]
+    },
+    "Witness/SpecialUnitaryKilling.lean": {
+      "archive_sha256": "01eba27701a0233029c6bff20784e9068ee4d64f8d0f074e3bb81717c0d89509",
+      "file": "NT/QuantumInformation/LocalRanks/SpecialUnitaryKilling.lean",
+      "note_lines": [
+        28
+      ]
+    },
+    "Witness/SpecialUnitaryLogSobolev.lean": {
+      "archive_sha256": "a00d95ded0822e1dd5051591a4fdb756603292df5edc1fde5eef3e4ef977c889",
+      "file": "NT/QuantumInformation/LocalRanks/SpecialUnitaryLogSobolev.lean",
+      "note_lines": [
+        15
+      ]
+    },
+    "Witness/SpecialUnitaryMaximum.lean": {
+      "archive_sha256": "376645cdc9f81bdc0497a5b9a6733f690194128d8ae2ce53dc2dec273b4e368f",
+      "file": "NT/QuantumInformation/LocalRanks/SpecialUnitaryMaximum.lean",
+      "note_lines": [
+        38
+      ]
+    },
+    "Witness/SpecialUnitaryPolynomialGap.lean": {
+      "archive_sha256": "16ff3538cd1dd99bf5100c2fb1e3a0f702cdec0246b1d6e2b7e05aae83aacfd8",
+      "file": "NT/QuantumInformation/LocalRanks/SpecialUnitaryPolynomialGap.lean",
+      "note_lines": [
+        44
+      ]
+    },
+    "Witness/SpecialUnitaryPolynomialHeat.lean": {
+      "archive_sha256": "ec8b2f4e33b93a59554a67af2cb552cc1d6230f266608016f4ca7c197465dbbb",
+      "file": "NT/QuantumInformation/LocalRanks/SpecialUnitaryPolynomialHeat.lean",
+      "note_lines": [
+        36
+      ]
+    },
+    "Witness/SpecialUnitaryPolynomialLimit.lean": {
+      "archive_sha256": "75c41041d0486a89a25b8ce09028a287fca9e534d803f8faa27987501c95c642",
+      "file": "NT/QuantumInformation/LocalRanks/SpecialUnitaryPolynomialLimit.lean",
+      "note_lines": [
+        46
+      ]
+    },
+    "Witness/SpecialUnitaryPolynomialLogLip.lean": {
+      "archive_sha256": "d1057d693d070b5c2d53fac23d7d6258e77d3ea495f285943f479f1a04d976dc",
+      "file": "NT/QuantumInformation/LocalRanks/SpecialUnitaryPolynomialLogLip.lean",
+      "note_lines": [
+        46
+      ]
+    },
+    "Witness/SpecialUnitaryPolynomialRange.lean": {
+      "archive_sha256": "3d05fc84920e94d7755b5340c7628d8c65e2f80cf025452f5c11aa737e98d0be",
+      "file": "NT/QuantumInformation/LocalRanks/SpecialUnitaryPolynomialRange.lean",
+      "note_lines": [
+        44
+      ]
+    },
+    "Witness/SpecialUnitarySlopeEnergy.lean": {
+      "archive_sha256": "a8df263292e8a1913f5ca32e7e4e8b867645089072574ee58c8f8946df8b82fa",
+      "file": "NT/QuantumInformation/LocalRanks/SpecialUnitarySlopeEnergy.lean",
+      "note_lines": [
+        46
+      ]
+    },
+    "Witness/SpecialUnitaryTangent.lean": {
+      "archive_sha256": "bd01af3d180c5d56216236fdc60e2f9b0384d3dc5cb6d675c0f745242baf0425",
+      "file": "NT/QuantumInformation/LocalRanks/SpecialUnitaryTangent.lean",
+      "note_lines": [
+        30
+      ]
+    },
+    "Witness/SpectralBandProbability.lean": {
+      "archive_sha256": "f5acdab0af8ce6f2a83836936dc0b1a1f4c72ca5a8be9f4165e1a32235cdbd5a",
+      "file": "NT/QuantumInformation/LocalRanks/SpectralBandProbability.lean",
+      "note_lines": [
+        20
+      ]
+    },
+    "Witness/SpectralCubeBand.lean": {
+      "archive_sha256": "f9cf834b0db30bd05b3dd3484714a621fdea0e574b792d1699a545e5782fc911",
+      "file": "NT/QuantumInformation/LocalRanks/SpectralCubeBand.lean",
+      "note_lines": [
+        20
+      ]
+    },
+    "Witness/SpectralCubePairs.lean": {
+      "archive_sha256": "62355af6388c23e8646208c608db47abb71dd058b21c2fa360215f3e4474a8c9",
+      "file": "NT/QuantumInformation/LocalRanks/SpectralCubePairs.lean",
+      "note_lines": [
+        20
+      ]
+    },
+    "Witness/SpectralEventMeasurable.lean": {
+      "archive_sha256": "68f44a00f46c021bf5e37c278280a708e2c49524b80b7e7f361b60c5d4d6e35f",
+      "file": "NT/QuantumInformation/LocalRanks/SpectralEventMeasurable.lean",
+      "note_lines": [
+        26
+      ]
+    },
+    "Witness/SpectralWitness.lean": {
+      "archive_sha256": "3fede44ab170625dbfff0f995a9620663612cdfdf99e3d09aa420d8ee883ed23",
+      "file": "NT/QuantumInformation/LocalRanks/SpectralWitness.lean",
+      "note_lines": [
+        8
+      ]
+    },
+    "Witness/SpectrumEmbedding.lean": {
+      "archive_sha256": "57fc179fa9be15837737521d753c7730b2d10adec6b6557a80d3c6e55c3fe696",
+      "file": "NT/QuantumInformation/LocalRanks/SpectrumEmbedding.lean",
+      "note_lines": [
+        16
+      ]
+    },
+    "Witness/SpectrumHaarBound.lean": {
+      "archive_sha256": "30d8dc668662f3b6a0f78258c4c09a021c2f7746dec6b2cf224c683c05fa1d05",
+      "file": "NT/QuantumInformation/LocalRanks/SpectrumHaarBound.lean",
+      "note_lines": [
+        16
+      ]
+    },
+    "Witness/SpectrumMeasurable.lean": {
+      "archive_sha256": "384d99ef3566bbcd7db3ee58c853195af6bb96ee20c9ab9340460d700ca4b6d5",
+      "file": "NT/QuantumInformation/LocalRanks/SpectrumMeasurable.lean"
+    },
+    "Witness/SpectrumTail.lean": {
+      "archive_sha256": "1eaf6e63c1b5ea6f28fcf0680dafa2d3841d414fe1c1aca5619cc840b5ae7999",
+      "file": "NT/QuantumInformation/LocalRanks/SpectrumTail.lean",
+      "note_lines": [
+        5
+      ]
+    },
+    "Witness/Statement.lean": {
+      "archive_sha256": "94c7402676b1d69e49637bc265899ed816441476030f7874768fa97230f66d06",
+      "file": "NT/QuantumInformation/LocalRanks/Statement.lean",
+      "note_lines": [
+        52
+      ]
+    },
+    "Witness/TraceGeometry.lean": {
+      "archive_sha256": "ac51a7a7f5cd4830941a530712676dc16ba218895f3b6e1778c5a66ba542dc7a",
+      "file": "NT/QuantumInformation/LocalRanks/TraceGeometry.lean",
+      "note_lines": [
+        9
+      ]
+    },
+    "Witness.lean": {
+      "archive_sha256": "31fe16a1a65f8b379edecc378450cedae6837bad649be4783d14be1c53d91529",
+      "file": "NT/QuantumInformation/LocalRanks.lean"
+    }
+  }
+}

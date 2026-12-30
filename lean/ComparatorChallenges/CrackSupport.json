@@ -1,0 +1,14 @@
+{
+  "challenge_module": "ComparatorChallenges.CrackSupport",
+  "solution_module": "NT.Analysis.CrackSupport.SpliceConstruction",
+  "theorem_names": [
+    "MumfordShah.fixed_smooth_archived_counterexample"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

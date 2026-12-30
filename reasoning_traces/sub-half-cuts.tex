@@ -1,0 +1,49 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\hypersetup{unicode=true,
+  pdftitle={Proof summary: Fixed-fraction cut estimates do not control the largest cut below half},
+  pdfsubject={Fixed fractions miss the largest cut below half.},
+  pdfkeywords={Quantum information, mathematics, Lean 4}}
+\title{The missing uniformity at one half}
+\author{}
+\date{Proof summary for manuscript 051}
+\begin{document}
+\maketitle
+
+There are two different quantifier orders in a cut estimate. In
+the first, the fraction $\alpha<1/2$ is fixed before the system
+size grows. In the second, the cut may depend on system size and
+approach half the system arbitrarily closely.
+
+\paragraph{A monotone profile.}
+Take $N_k=2k+2$ and set
+\[
+ e_k(S)=\mathbf1_{\{|S|\geq k\}} .
+\]
+Enlarging a set cannot decrease this error. For any fixed
+$\alpha<1/2$, the inequality
+$k>2\alpha/(1-2\alpha)$ implies $\alpha N_k<k$.
+All cuts of size at most $\alpha N_k$ then have zero error.
+
+\paragraph{The moving cut.}
+At every $k$, a set of exactly $k$ elements has error one and
+$2k<N_k$. This is the largest size strictly below half. The
+threshold on $k$ diverges as $\alpha$ approaches one half.
+Monotonicity alone cannot make the first estimate uniform.
+This example is an error profile, not a proposed physical evolution.
+
+\medskip
+\noindent\emph{Source.} \href{../preprints/sekino-susskind-2008-fixed-fraction-bell-injection/paper.pdf}{Fixed-fraction cut estimates do not control the largest cut below half}.
+\end{document}

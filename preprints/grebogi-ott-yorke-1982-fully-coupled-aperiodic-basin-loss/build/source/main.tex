@@ -1,0 +1,4207 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\usepackage{longtable,booktabs,array,calc}
+\usepackage{graphicx,fvextra}
+\usepackage{xurl}
+\newsavebox{\ArchiveBox}
+\newcommand{\ArchiveFit}[1]{%
+  \sbox{\ArchiveBox}{$\displaystyle #1$}%
+  \ifdim\wd\ArchiveBox>\linewidth
+    \resizebox{0.98\linewidth}{!}{\usebox{\ArchiveBox}}%
+  \else\usebox{\ArchiveBox}\fi}
+\providecommand{\passthrough}[1]{#1}
+\makeatletter
+\providecommand*\pandocbounded[1]{#1}
+\makeatother
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\hypersetup{unicode=true,
+  pdftitle={An aperiodic basin crisis with no autonomous proper coordinate subsystem},
+  pdfauthor={Najam Tariq},
+  pdfsubject={No proper coordinate subsystem is autonomous, and the critical core has no irrational rotation factor.},
+  pdfkeywords={Dynamical systems, mathematics, Lean 4}}
+\title{An aperiodic basin crisis with no autonomous proper coordinate subsystem}
+\author{Najam Tariq}
+\date{December 5, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We construct smooth coupled maps in which a chaotic attractor meets its
+basin boundary along an aperiodic rotating circle. No nonempty proper subset
+of the coordinates evolves autonomously. An interior fixed point excludes an
+irrational rotation factor of the entire critical upper core. After contact,
+almost every point in the specified window eventually stays in a lower band.
+These exclusions do not rule out other symmetries.
+\end{abstract}
+
+\paragraph{Question.}
+Can a basin crisis occur on an aperiodic circle without an autonomous coordinate subsystem or a global irrational rotation factor on the critical core?
+
+The \href{evidence/20261205-phase-c-harder-ten-goy-physical-basin-collision.md}{physical-component construction} needs one further property. On the precritical side a full neighborhood must have the same forward limit for almost every starting point. Positive basin volume alone would not give this.
+
+\section{Two branches reach the stable manifold of the same
+point}\label{two-branches-reach-the-stable-manifold-of-the-same-point}
+
+Use the reference of the physical-component note, with \(\nu\) in a
+closed subinterval of \((\delta/(8\pi),\delta/(4\pi))\) and \(|\mu|\)
+small relative to \(\eta\). The reference sheet at the fixed base value
+\(x_1=1/4\) has angular update
+\(H_{x_1}(\theta)=\theta+\nu+(\delta/(2\pi))\sin(2\pi\theta)\). It has
+one sink and one repeller \(\rho\), where
+\(\sin(2\pi\rho)=-2\pi\nu/\delta\) and \(\cos(2\pi\rho)>0\). The height
+update on the precritical upper band at \(x_1\) has a unique attracting,
+strictly positive fixed height: \(p\) is increasing there,
+\(q_*(x_1)=\eta\), and the endpoint drifts have opposite strict signs.
+The interval is invariant and converges uniformly to that fixed height.
+The reference fixed point \(p_1\) at the phase sink and fixed height is
+a hyperbolic saddle of unstable dimension one. A reference point of this
+sheet with phase away from \(\rho\) enters a fixed local stable disk of
+\(p_1\) in uniformly bounded time, by compactness and the attracting
+dynamics in both sheet coordinates.
+
+Choose an inverse of \(x_1\) under \(x\mapsto mx\) at a point \(q\)
+within \(1/m\) of \(3/4\). At phase \(\rho\), the lifted angular
+displacement \(H_q(\rho)-\rho\) tends uniformly to \(2\nu\) as \(m\)
+increases, as the limiting branch has \(a=-1\), \(b=0\). This separates
+the angular image from the repeller by a fixed multiple of \(\delta\).
+On a cone graph of horizontal length two, with angular slope at most
+\(4\delta/(m-2)\), select interior crossings over \(x_1\) and \(q\) (use
+the lift values in a central interval of length one). Their initial
+phases differ by at most \(8\delta/(m-2)\). There is a small fixed
+margin \(\beta>0\) such that either the first phase is at distance at
+least \(\beta\) from \(\rho\), or the point over \(q\) maps to the sheet
+\(x=x_1\) at phase at distance at least \(2\beta\) from \(\rho\). For
+the latter implication use the slope bound, the displacement at
+\(\rho\), and \(|H'_q|\le 1+2\delta\), taking \(m\) large and then
+\(\beta\) small. These are strict finite inequalities. Angular values
+may be lifted locally; all displacements used are less than half a turn.
+Neither branch requires a favorable initial height.
+
+The sheet at \(x_1\) persists under full perturbation by the same
+contracting-normal inverse-branch argument as at \(x=0\). On it, the
+fixed point persists and its local stable disk is relatively open in the
+sheet. For a perturbed plaque determine the crossings by the actual
+surfaces: the sheet and its preimage branch near \(q\). Transversality
+follows from the expanding cone and small slopes of these surfaces over
+the two center coordinates. They are in the interior of the plaque (a
+central interval of length greater than one can be used to avoid
+endpoint cuts). Continuity of the finitely many iterates on compact
+coordinate slices preserves the two-branch margin and entry into the
+local stable disk. Thus every such plaque contains an interior
+transverse intersection with \(W^s(p_1)\). The angular slope bound
+applies to images of initial horizontal arcs and to limits of pieces
+starting on \(W^u_{\rm loc}(p_1)\), by the angular derivative recurrence
+in the physical-component note. Height bounds are those of the trapping
+band throughout. This is a finite accessibility check, not an assertion
+that points initially close to a repelling phase eventually reach the
+saddle by that same branch.
+
+\section{Transport a single physical basin to every long cone
+plaque}\label{transport-a-single-physical-basin-to-every-long-cone-plaque}
+
+For a fixed small perturbation and precritical parameter, start the
+invariant full-plaque construction on a short unstable interval with the
+fixed-point prehistory at \(p_1\), contained inside the upper trapping
+band. Its resulting invariant lift has negative center exponents and
+absolutely continuous unstable conditionals, just as in the
+physical-component note. Choose an ergodic component \(\xi\), and in its
+plaque disintegration choose a full plaque \(D\) with positive length of
+\(\xi\)-typical points in one Pesin stable block. Such a plaque may be
+chosen in the support of the original limiting distribution on plaques:
+almost every component disintegration is carried by that support.
+Restrict to a compact positive-length subset on a small interior subarc.
+The stable disks through it extend with a uniform radius in a local box.
+Absolute continuity of their stable holonomy in the Pesin block gives a
+uniform positive length of intersection on every sufficiently
+\(C^1\)-close transversal across that subarc. Points so obtained are
+asymptotic to \(\xi\)-typical orbits. Here the stable block and the
+length bound can depend on the fixed map and parameter. Only uniformity
+in the nearby transversal is used; the holonomy statement is the local
+stable-block form for local diffeomorphisms in
+\href{https://doi.org/10.1007/978-3-642-01954-8}{Qian--Xie--Zhu, Ch. V}.
+
+Because \(D\) belongs to the support of the limiting plaque
+distribution, some \textbf{finite} forward subarc \(J\) of the chosen
+unstable interval of \(p_1\) crosses this holonomy box \(C^1\)-close to
+the relevant subarc of \(D\). Compactness of plaque graphs in \(C^1\)
+here follows from the bounded curvatures already proved. The holonomy
+crossing persists for all arcs in a \(C^1\) neighborhood of \(J\). An
+arbitrary length-two cone plaque in the trapped band has a transverse
+crossing of \(W^s(p_1)\) by the two-branch check. Its iterates contain
+subarcs arbitrarily close to the chosen finite \(J\): apply the
+inclination lemma near the fixed point on its invertible local chart,
+then apply the fixed finite forward segment defining \(J\). Equivalently
+the local graph transform sends an arc transverse to the stable disk to
+arcs converging in \(C^1\) to the fixed-point unstable interval. The
+finite iterates are regular along the arc, even though the global map is
+a covering. This gives a positive-length subset on the original cone
+plaque that shadows \(\xi\)-typical orbits. Its relative length has a
+strictly positive lower bound in a \(C^1\) neighborhood of that plaque:
+keep the finite itinerary, the stable-holonomy length lower bound and a
+finite upper bound on the forward horizontal Jacobian. Accessible
+plaques of length two in the trap with the fixed cone and curvature
+bounds have compact closure in \(C^1\), also allowing the horizontal
+starting value to vary modulo one. The strict interior crossing and the
+preceding argument hold at every limit plaque. A finite subcover
+therefore gives a common positive relative length \(b\) for all such
+plaques. This argument needs neither a global stable foliation nor a
+prior uniqueness theorem for SRB measures.
+
+Suppose the complement of the set of points shadowing \(\xi\)-typical
+orbits had positive length on any initial horizontal interval in the
+band. At an interior density point of that complement, pull back the
+length-two subarc centered at its \(n\)th image for arbitrarily large
+\(n\). The subarcs in the original interval shrink to the point. The
+existing distortion proof works unchanged for width two, since its sum
+of earlier widths is merely doubled. As a result at least a fixed
+fraction of each pullback shadows a typical orbit, a contradiction. The
+subarcs need not be exactly centered on the original interval; a density
+point gives the same limit for all intervals containing it. Fubini gives
+full volume in the upper band. The basin set used in this density
+argument may equivalently be taken as the Borel set of points with
+\(\omega\)-limit equal to \(\operatorname{supp}\xi\) and empirical
+measures converging to \(\xi\): it contains the stable shadowing points
+and is invariant under shifting the forward orbit. The argument proves
+full measure for that Borel set, without any measurability assumption on
+the union of all stable disks.
+
+Thus almost every point of the trapping band has the \textbf{same}
+chaotic forward limit \(\operatorname{supp}\xi\). Before contact the
+trapping inequalities are strict; the support lies in the interior and
+has an open neighborhood with this property. Ergodic typical points on
+the support are recurrent and dense there, with a positive maximal
+exponent by the expanding direction. The physical-support collision
+argument applies to this component, so its support approaches the entire
+aperiodic boundary circle. After contact the high survivor set has zero
+volume. The reference proof and the finite margins also work in the
+upper closed band at the critical parameter: the support contains the
+circle, which lies on the basin boundary. At that parameter no assertion
+of an open trapping neighborhood of the support is necessary. No result
+here requires that the maximal trapping set equal the physical support.
+
+\clearpage
+\section{What Lean checks after the threshold}
+
+For a coupled lift, the checked derivative estimates preserve the
+horizontal cone and bound the curvature of forward images of a
+horizontal line. The logarithm of the horizontal Jacobian of an
+iterate has uniformly bounded oscillation over arcs of bounded image
+width. These estimates follow for large \(m=4k+1\) when the first derivative
+of the lift differs from the reference derivative by at most one in operator norm, and the lift is
+\(C^2\) and equivariant under the two deck translations.
+
+Uniform downward drift on the invariant sheet produces, by compactness
+and continuity, an open tube that enters the lower trap in finite
+time. Each sufficiently large iterate of a horizontal line maps a
+short interval through a translate of that tube. Bounded distortion
+gives a fixed lower bound on the fraction of the interval that
+escapes. These intervals shrink to their base point, so Lebesgue
+density excludes a positive-measure survivor set. Fubini gives
+eventual permanent entry into the low trap for almost every point of
+the physical band.
+
+In particular, write \((X_0,\Theta_0,Z_0)\) for the reference lift.
+The checked example is
+\[
+  (X_0+\kappa z\sin(2\pi x),\;
+   \Theta_0+\kappa z,\;
+   Z_0+\kappa\sin(2\pi\theta)).
+\]
+For each fixed \(0<\mu<\rho\) in the reference parameter window, the
+physical band and low trap remain invariant for sufficiently small
+positive \(\kappa\), and the sheet \(x=0\) has downward drift at least
+\(\varepsilon\mu/2\). This checks the postcritical escape step. The
+analytic continuation of the neutral circle and positive-measure
+parameter selection remain outside the Lean certificate. The precritical
+upper-band basin is checked below.
+
+\section{What Lean checks before the threshold}
+
+For the exact reference, the angle over each forward image of a
+horizontal line has Lipschitz constant \(4\delta/(m-2)\) in the
+new horizontal coordinate. At sufficiently large degree this keeps
+the mean log of the angular derivative at most \(-\delta^2/16\)
+on every unit piece, even though its phase varies along the piece.
+The affine reference expansion sends one full circle to an integral
+number of these pieces. The same angular bound holds for every
+finite pushforward of the original line probability, which retains
+its uniform horizontal marginal.
+
+For an invariant reference law on the upper band with that marginal,
+the exact radial formula gives \(p'(z)\ge z\). Invariance and the
+forcing mean \(\eta\) give mean height at least \(\varepsilon\eta\);
+the mean log of the height derivative is therefore at most
+\(-\varepsilon^2\eta\).
+
+For a coupled lift, the normalized horizontal length pushed to a
+full unit piece instead lies between \(e^{-D}\) and \(e^D\) times
+Lebesgue measure there. The checked constant is
+\[
+ D=\frac{H_x+A\bigl(2H/(\lambda^2-A-B)\bigr)}
+          {\lambda(\lambda-1)} ,
+\]
+where \(H_x\) bounds the horizontal Hessian on cone directions,
+\(A\) and \(B\) are the derivative block bounds, and \(H\) bounds
+the full Hessian. The proof uses the change-of-variables formula on
+each individual piece. Passing to invariant distributions of
+whole history plaques and constructing a common physical basin
+remain separate steps.
+
+\clearpage
+\section{Limits of complete history plaques}
+
+Lean cuts the actual horizontal image of a unit input line at
+integer values. The complete pieces are disjoint when taken
+half open. At time \(n\) the two incomplete ends remove at most
+\(2/\lambda^n\) of the original length. The pushed law is exactly
+the sum of the normalized complete-piece laws weighted by their
+input lengths, plus the pushforward of that remainder. On each complete piece
+the present horizontal coordinate parametrizes the past: points at
+distance \(r\) in this coordinate are at distance at most
+\(\lambda^{-i}r\) at age \(i\le n\). This uses the expansion and the
+cone for the coupled lift. The physical quotient does not increase
+distances.
+
+For a sequence of deeper pieces, Arzelà--Ascoli gives compactness
+of each past coordinate as a function on the unit interval.
+The graph and its normalized length law have a common subsequence.
+The limiting graph wraps once around the expanding circle, satisfies
+the map equation at every past step, and keeps the exponential
+backward bound. Its horizontal law is still between the same
+two multiples of Lebesgue measure. There is also a checked weak
+limit lemma for density bounds on a joint law of graph and
+horizontal coordinate, relative to the product of its varying graph
+marginal and the fixed horizontal length law.
+
+\section{Invariant law of complete plaques}
+
+For every sufficiently late time the checked decomposition assigns
+each full history chart the original length of its input piece.
+Its chart parameter has the normalized pushforward of that input
+length. Evaluating the chart at the parameter gives the original
+orbit record. To obtain a probability on the compact space of
+charts and parameters, put the discarded mass on a retained
+chart for that time with uniform horizontal law. The discarded mass
+is at most \(2/\lambda^n\), so its replacement alters the
+integral of a bounded observation by at most
+\(4\lVert f\rVert_\infty/\lambda^n\).
+
+Take a weak subsequential limit of time averages of these joint
+probabilities. The exact history laws shift by one time step
+under the operation that appends the next state. Their averages
+therefore have a shift error given by the first and last terms
+divided by the averaging length. The replacement error also
+tends to zero in the averages. The limiting joint law thus
+projects to an invariant history law. The density comparison is
+linear in the joint law and its horizontal reference
+product, so it holds for the averages and passes to the weak
+limit. At every fixed age the chart constraints are closed and
+hold after finitely many sample times. Consequently the limiting
+joint law is carried by complete compatible charts with the
+backward contraction bound.
+
+\clearpage
+\section{Ergodic components retain their complete plaques}
+
+Along a complete plaque, two histories approach each other
+coordinate by coordinate under the backward shift. Compactness
+then gives convergence of the difference of each continuous test
+to zero, and the same holds for the time averages. Lean proves
+pointwise convergence for bounded tests under an invariant law
+by applying the maximal ergodic inequality at the invariant
+upper and lower limits. A countable family of continuous tests
+distinguishes the weak empirical laws. The resulting measurable
+component assignment is constant along each compatible plaque.
+
+The conditional history law given the empirical assignment is
+the assigned empirical law: integrate each test over a measurable
+set of assignments, pull back to an invariant set of histories,
+and use the time-average integral identity on that set. The
+selected law is ergodic, since almost all of its histories have
+that same empirical law. On consistent histories the forward
+and backward shifts are inverse, and taking the present state
+preserves ergodicity.
+
+To retain the horizontal density, condition the joint law of
+complete charts and their horizontal parameter on the chart's
+component assignment. Its reference product law has the same
+component marginal. Disintegration of that product keeps the
+same unit length law on the horizontal parameter. The two
+measure inequalities pass to almost every conditional law,
+now relative to the product of its own chart marginal and
+unit length. The conditional law of a component therefore still
+uses complete compatible plaques, with the original bounds on
+their horizontal density.
+
+\section{Center contraction at reference}
+
+The sharper cone bound in the angle coordinate is
+\(4\delta/(m-2)\). It is preserved along actual lifted images
+when the first derivative is within \(\delta\) of the reference
+and the other center slopes lie in the original unit cone.
+On a projected chart this is a bound in circle distance, a
+closed condition that survives both the weak limit and conditioning.
+The angular mean estimate uses circle distance directly and
+therefore also applies to the limiting charts.
+
+At reference, the horizontal cross derivative and horizontal
+Hessian vanish. The two density bounds are both one, so unit
+horizontal length is exactly the conditional law. The ergodic
+present-state distribution then has Haar horizontal marginal,
+angular log mean at most \(-\delta^2/16\), and height log
+mean at most \(-\varepsilon^2\eta\). The derivative of a
+reference lift iterate on the center plane is diagonal, with
+entries given by the two corresponding products along the orbit.
+Their almost-sure logarithmic rates are the two means. The
+center operator norm in the max norm gives the larger of the
+two rates, bounded by \(-\min(\delta^2/16,\varepsilon^2\eta)\).
+
+\clearpage
+\section{Transfer of the negative center rate}
+
+A block derivative with sufficiently large horizontal expansion
+has a continuous invariant center graph. Lean proves this by
+the inverse graph transform on a unit ball of slopes. The
+transform is a contraction; when the horizontal cross block
+is bounded by \(\rho\), the fixed slope has norm at most
+\(2\rho\). Its forward block is the derivative on this graph.
+As the cross coupling vanishes and the ordinary center block
+converges, the forward block converges to the reference center
+field.
+
+An arbitrary invariant reference plaque law with the angular
+bound and uniform horizontal length has a negative finite-block
+mean. The proof applies the reference estimate on its ergodic
+components and then integrates over the mixture. Under the
+stated compact-open convergence of the maps and center fields,
+the plaque laws are weakly precompact. The chart equations,
+backward-width bounds, and history invariance pass to a limit.
+An upper density bound tending to one forces equality with
+the uniform horizontal product law in that limit.
+
+For a fixed block, the integrated logarithm of the center
+operator norm passes to the limit. A uniform positive lower
+bound on center action keeps the logarithm continuous; an
+upper bound controls the normalized costs. The subadditive
+ergodic theorem then bounds the almost-sure rate by the
+negative finite-block mean. In particular, along any sequence
+satisfying these convergence and plaque-law hypotheses and
+the stated center bounds, the top center rate is eventually
+less than \(-\tfrac12\min(\delta^2/16,\varepsilon^2\eta)\).
+
+\paragraph{Concrete lift neighborhood.}
+Differentiating the deck equation makes the literal derivative
+periodic, so it descends to a continuous field on the physical
+band. Common block and Hessian bounds at large degree give the
+required graph and plaque estimates for shrinking C\textsuperscript{2}
+comparisons. The first and second derivatives of the reference
+are unchanged when the height parameter varies: only a constant
+height translation is added to the map. Compactness of the
+reference height interval therefore gives one positive comparison
+radius for the entire interval, for each fixed sufficiently large
+degree. The physical map of the nearby lift is assumed to preserve
+the upper band.
+
+On the invariant center graph of the selected ergodic law,
+the cocycle product is exactly the restriction of the derivative
+of the lifted iterate. The graph coordinates at both ends are
+isometries for the product max norm, so the two operator norms
+agree. This establishes the negative rate for the true restricted
+derivative. It leaves the moving barrier, stable holonomy and
+the common physical basin to be verified separately.
+
+\paragraph{Typical points on complete plaques.}
+On the ergodic law, forward empirical probabilities converge to
+that law. The joint density lower bound carries both this
+convergence and the negative rate back to horizontal length on
+almost every complete chart. A countable union over starting
+times, followed by inner regularity, gives a compact
+positive-length subset of one chart's interior. On this subset
+the restricted derivative has a common eventual exponential
+bound. Separately, the reference derivatives have trivial
+kernels. The minimum norm of their action on unit vectors is
+positive by compactness; a smaller common comparison radius
+gives smooth local inverses of the lift throughout the upper
+band. Forward-asymptotic points have the same empirical limit,
+and a positive family of positive-length tracking sections
+would give positive basin volume by Fubini. The local stable
+disks and their holonomy are still needed to supply those sections.
+
+\clearpage
+\section{Contraction from every starting time}
+
+The lifted local inverse proof gives an injective derivative on
+the upper band. Its restriction to the invariant center graph
+is injective, so compactness gives a positive lower bound for
+the center block on unit vectors. With the upper bound on this
+block, the normalized logarithms of finite center products are
+uniformly bounded. Dominated convergence along the ergodic law
+then gives a finite block length \(q\) with a negative mean for
+the normalized block log norm.
+
+For a segment of length \(n\), average the subadditive estimates
+over the \(q\) placements of its first complete block. The two
+partial ends contribute a bounded error. The remaining term is
+the sum of the normalized block cost at consecutive starting
+times. Along a generic orbit its prefix sum \(S(N)\) has mean
+slope \(-a<0\). For every positive tolerance \(\tau\) there is a
+constant \(M\) such that
+\[
+ |S(N)+aN|\le M+\tau N.
+\]
+Thus the difference \(S(j+n)-S(j)\) is at most
+\(2M+2\tau j-(a-\tau)n\). The lower chart density and inner
+regularity give a positive-length compact subset of a complete
+plaque with one such constant for all its points. In particular,
+for each positive delay tolerance \(\theta\) there is a common
+\(C>0\) and a fixed \(\gamma>0\) such that the center products
+\(P(j,n)\) there satisfy
+\[
+ \|P(j,n)\|\le C\exp(\theta j-\gamma n)
+ \qquad (j,n\ge 0).
+\]
+The products represent the actual lifted iterated derivatives on
+the invariant center graphs for every lift of the starting point.
+
+For \(0<\beta\le\gamma\), the norms
+\[
+ |v|_j=\sup_{n\ge 0} e^{\beta n}\|P(j,n)v\|
+\]
+satisfy \(\|v\|\le |v|_j\le C e^{\theta j}\|v\|\).
+They contract at each step: \(|A_j v|_{j+1}\le e^{-\beta}|v|_j\).
+These estimates control the linear part of the orbit charts below.
+
+\clearpage
+\section{Nonlinear stable graphs in the lifted coordinates}
+
+Along the chosen lifted orbit, propagate the horizontal tangent
+and divide each image by its first coordinate. The lower blocks
+of the derivative and the horizontal expansion give a center
+slope of norm at most \(1/4\). Together with the invariant center
+graph, whose slope is at most one, this gives a uniformly
+invertible change of coordinates. The derivative in these
+coordinates is the scalar horizontal expansion and the center
+action from the preceding section.
+
+Take a decay exponent \(\kappa\) strictly between the age loss
+\(\theta\) and the adapted contraction exponent \(\beta\).
+Use at time \(j\) a displacement of size \(e^{-\kappa j}\) times
+the rescaled coordinate. A Hessian bound on a wider height band
+controls differences of Taylor remainders even at the ends of
+the trapped band. The adapted norm grows at most
+\(C e^{\theta(j+1)}\) at the next time. The additional
+\(e^{-\kappa j}\) in the nonlinear error cancels this loss.
+Consequently, on a rescaled box of radius \(r\), the remainder
+has Lipschitz constant at most a fixed constant times \(r\),
+uniformly in time.
+
+Write a rescaled step as
+\[
+ (x_{j+1},y_{j+1})=(a_jx_j,B_jy_j)+R_j(x_j,y_j),
+ \qquad a_j\ge\Lambda>1 .
+\]
+The stable linear block \(B_j\) contracts in the moving norms.
+Fix \(y_0\), update \(y_{j+1}\) by its forward equation, and
+update \(x_j\) as \((x_{j+1}-R_j^{(1)})/a_j\). For small
+\(r\) this is a contraction on sequences in the moving box.
+The solution is Lipschitz in \(y_0\), vanishes for \(y_0=0\),
+and gives a graph through the base point. Its orbits for the
+original lift stay within \(2r e^{-\kappa j}\) of the base orbit
+at time \(j\).
+
+The same radius and initial norm bound apply at every point of a
+compact positive-length generic subset of a complete plaque.
+The stable family through a fixed point depends on its center
+parameter by a Lipschitz estimate. Comparison with the zero
+solution bounds its full rescaled orbit by the size of that
+parameter. The quadratic remainder and the backward expanding
+equation then give a quadratic bound for the initial horizontal
+coordinate, identifying the graph's tangent at the base point.
+
+The projected graph lies in the basin of the physical ergodic
+law: the generic orbit and its shadow remain in a common compact
+enlarged slab, where bounded continuous tests are uniformly
+continuous. Their empirical averages therefore have the same
+limit. The shadow need not stay in the original upper band.
+
+\paragraph{Comparison of paired Jacobians.}
+For two tracking lifted orbits in a common cone band, propagate
+a unit horizontal component on each and compare its normalized
+center slope. The slope difference at the next time is bounded
+by half the previous difference plus a constant times the
+difference of the two derivative operators. The operator
+differences are summable by the Hessian bound and exponential
+tracking. The differences of the logarithms of the two expanding
+factors are consequently summable as well. The chain rule
+identifies their products with the horizontal Jacobians of the
+actual iterates. Their log ratio has a bound independent of
+the time, even if the initial cone directions differ. The next step compares lengths of actual paired intervals.
+
+\clearpage
+\section{From tracking to transverse lengths}
+
+For lifted endpoints \(x,y\), use the average of \(DL\) along
+the straight segment from \(x\) to \(y\). It sends \(y-x\)
+exactly to \(L(y)-L(x)\) and satisfies the same cone
+inequalities. Positive horizontal separation therefore grows,
+and the horizontal widths of all earlier iterates have sum at
+most the terminal width divided by \(\Lambda-1\). This argument
+uses the endpoints themselves, with no smoothness assumption
+on the base plaque.
+
+Match each endpoint to a point on one nearby horizontal slice,
+with a small uniform bound on the tracking distances. Stop at
+the first time the base width reaches a prescribed small size.
+The two terminal widths are comparable: the tracking errors
+are much smaller than the stopping width, and the common
+derivative bound controls the last step. The differences of the
+two averaged derivatives sum to a bounded quantity before
+this stop, by the width sum estimate, the Hessian bound and
+exponential tracking. Applying the paired logarithmic estimate
+to the averaged secants gives two-sided control of the
+original horizontal lengths.
+
+The initial splitting preserves the center coordinate of a
+displacement, so each stable graph meets a nearby horizontal
+slice at the requested center coordinate. Its tracking bound
+shrinks with that displacement. For a lifted base of positive
+horizontal length in a common cone tube, the inverse length
+bound on each matched slice preserves positive length. Fubini
+then gives positive lifted volume for any measurable set
+containing these stable graphs. The ambient basin is Borel, by continuity of the finite empirical
+measures and metrizability of weak convergence in physical space.
+
+\paragraph{A positive-volume basin for the physical map.}
+Choose a support point of length restricted to the compact plaque
+subset, and cut an arbitrarily short positive-length piece around
+it. Lift the angles closest to a fixed representative at that
+point. On this short piece their differences have the exact
+circle distances, so the horizontal parameter and the unit cone
+bound both survive lifting. The cone extends to a slightly
+wider height band: compare the derivative there to the derivative
+at the clamped height, using the periodic Hessian bound of the
+actual lift. Take tracking radii smaller than this wider margin.
+
+The lifted volume criterion now applies to the preimage of the
+physical basin. Each pair of unit angle intervals projects with
+product Lebesgue measure to the two circles, leaving the height
+coordinate unchanged. Countably many such tiles cover the lift,
+so a physical null set cannot have a preimage of positive lifted
+volume. Lean therefore obtains an ergodic physical law with a
+basin of positive volume throughout the specified precritical
+neighborhood, conditional on upper-band invariance. A common
+forward limit on almost every point of the upper band remains
+to be established.
+
+\clearpage
+\section{Reference access and the common-basin criterion}
+
+At \(x=1/4\) the lifted angle map is
+\(\theta\mapsto\theta+\nu+\delta\sin(2\pi\theta)/(2\pi)\).
+Write \(\rho\in(-1/4,0)\) for the repelling fixed phase.
+The second branch is explicit:
+\[
+ q=\tfrac34-\tfrac1{2m},\qquad mq=3k+\tfrac14,\qquad m=4k+1.
+\]
+The phase displacement at \(\rho\) above \(3/4\) is \(2\nu\),
+and the checked dependence on the first coordinate controls the
+error at \(q\). Every length-two reference plaque with the stated
+angular slope bound crosses \(1/4\) and \(q\) in its interior.
+The phase difference of the two crossings is small. Either the
+first phase is already separated from \(\rho\), or the second
+crossing maps to the fixed sheet with phase separated from
+\(\rho\) by the larger checked margin.
+
+Between adjacent lifts of \(\rho\), the increasing angle map has
+a unique interior fixed phase, at \(1/2-\rho\). The sign of the
+difference of the two sines gives the direction of drift on
+each side of this phase. The height map on the fixed sheet is
+increasing and has one strictly interior fixed height: its
+endpoint drifts have opposite signs and the radial term is
+strictly increasing on the upper band. Monotone convergence
+therefore sends at least one of the two reference crossings to
+the same sheet fixed point. This does not continue the sheet
+or the crossings for the perturbed map.
+
+For the full-volume argument, a measurable subset occupying a
+uniform positive length fraction of a forward image window has
+a pullback occupying a uniform positive fraction of its source
+interval. This follows from the one-dimensional area formula
+and uniform derivative distortion. The source intervals shrink
+by expansion. At a Lebesgue density point of the complement
+these uniform holes are impossible. Applied on each horizontal
+line and then by Fubini, this proves a full-volume basin once
+the image-window fraction is supplied.
+
+The criterion can use the supported basin: empirical
+convergence to the chosen law, together with convergence in
+distance to its support. The first condition gives visits to
+every neighborhood of each support point, and the second
+excludes any other orbit limit point. The set is Borel and
+invariant under dropping finitely many initial iterates.
+This criterion requires uniform occupancy for the same law in the coupled family; see Section~\ref{sec:basin}.
+
+\clearpage
+\section{The continued saddle and uniform finite entry}
+
+At the quarter-sheet fixed point, the literal lift has
+horizontal multiplier \(m=4k+1\). The angular sink multiplier
+is in \((0,1)\) since its cosine is negative, and the height
+multiplier is in \((0,1)\) by the radial derivative bounds and
+the strictly positive fixed height. The center block is
+diagonal. The derivative of the fixed displacement is therefore
+invertible.
+
+Keep the horizontal deck shift \(b=(k,0,0)\) fixed. If \(J\)
+is the derivative of the reference displacement at its solution,
+the map
+\[
+ x\longmapsto x-J^{-1}\bigl(L(x)-x-b\bigr)
+\]
+is a contraction on a small closed ball for a sufficiently
+small uniform perturbation of the map and its first derivative.
+Its fixed point projects to an interior physical fixed point.
+For sufficiently large degree, the dominated graph transform
+at that fixed point gives an invariant center plane. Its
+forward block stays strictly contracting. The remaining
+horizontal scalar expands; the corresponding transverse
+eigenline is obtained by solving an affine contraction in
+the center coordinates. Thus the continued point is a saddle
+for the actual derivative.
+
+Reference convergence into a fixed neighborhood of the saddle
+is uniform for phases separated from the repeller, and for
+all heights in the upper band. Bound the angle and height
+iterates between those starting at the two ends of each
+closed interval. The two-branch test consequently yields a
+single finite entry time for every qualifying length-two
+reference plaque. A finite orbit error bound transfers this
+visit to nearby continuous physical maps with the stated lifts
+and the invariant upper band.
+
+A finite visit alone does not prove membership in the stable set.
+The following construction provides the actual crossing surfaces.
+
+\clearpage
+\section{The invariant quarter graph and its second branch}
+
+The lift has the same deck displacement as the reference.
+Indeed, applying a deck translation \(n\) times multiplies any
+discrepancy of the displacement by \(n\), while the difference
+between the maps is uniformly bounded on the whole lifted band.
+Thus its horizontal component is well defined over the
+physical angle and height. Distance-minimizing real angle
+representatives transfer the derivative bounds to that center
+domain.
+
+Write \(X(x,z)\) for the horizontal lift, \(Y(x,z)\) for its
+physical center output, and \(g(z)\) for a candidate horizontal
+sheet. Solve the horizontal inverse equation
+\[
+ X(x,z)-k=g(Y(x,z)).
+\]
+For a candidate with Lipschitz constant \(\tau\), its residual
+increases in \(x\) at rate at least \(\Lambda-\tau B\). At the
+two ends of a small interval around the quarter value the
+residual has opposite signs. The root is unique and depends
+Lipschitz-continuously on \(z\). As a map on candidate graphs,
+the inverse update contracts the uniform distance by at most
+\(1/(\Lambda-\tau B)\). The fixed graph is invariant over
+the whole upper center band. Using the same target graph
+and the reference shift \(3k\) near the second preimage gives
+a second graph that maps into it.
+
+At the continued fixed point the residual equals the signed
+horizontal displacement from the graph, since the center
+point is fixed. The residual expansion is greater than one,
+so this displacement must vanish. Both actual graphs cross
+every qualifying length-two plaque at interior points close
+to its central reference crossings. When the center curve
+has unit cone slope, the difference between its horizontal
+coordinate and the small-slope sheet is strictly increasing.
+
+The graph identities give actual entry into the invariant
+quarter sheet. The next step is to select an entry whose
+phase leads to the continued saddle.
+
+\clearpage
+\section{A perturbed crossing reaches the saddle}
+
+The two central reference crossings bound the phase of the
+actual crossings. The horizontal shift is at most the sheet
+width. The angular chart bound and the uniform error of the
+lift therefore preserve a positive part of the reference
+margin away from the repeller. One actual crossing is on
+the invariant quarter sheet at time zero or one, with a phase
+separated from that repeller.
+
+Near the continued fixed point, the ordinary center block
+has norm bounded by \(d<1\). If the horizontal feedback into
+the center is at most \(B\) and the sheet slope is at most
+\(\tau\), the restriction to the sheet contracts distance to
+the fixed center by a factor at most \(d+B\tau<1\). The
+argument uses distance-minimizing lifts and does not require
+differentiability of the sheet. The resulting closed center
+neighborhood is invariant, and the physical orbit converges
+to the continued saddle.
+
+Start the comparison orbit on the reference quarter sheet
+with the same center coordinates as the selected actual
+entry. The reference entry time is uniform over all phases
+satisfying the margin and all heights in the upper band.
+The actual starting points differ horizontally by at most
+the sheet width. The finite orbit error is bounded by the
+map error summed along the segment and the initial
+horizontal error multiplied by the finite expansion bound.
+Shrinking the width and map error puts the actual orbit
+into the contracting center neighborhood at that time.
+
+Thus every qualifying long plaque of the nearby coupled
+map has an interior point converging to the same continued
+saddle, under the upper-band invariance hypothesis. A
+uniform fraction of the basin of the selected physical law
+still requires the transport from this saddle to the
+appropriate finite forward arc.
+
+\clearpage
+\section{A physical law selected from the saddle seed}
+
+For a horizontal interval of width \(w>0\) with center
+coordinates \(z\), cut its \(n\)-th image into complete unit pieces, using the
+inverse of the increasing horizontal image coordinate.
+The two endpoints of each complete piece pull back into
+the original interval. The unnormalized length discarded
+at its ends is at most \(2/\Lambda^n\), and the discarded
+probability is at most \(2/(w\Lambda^n)\). The finite
+density distortion bound does not depend on \(w\).
+For each integer \(N\), let
+\(\mathcal C_N\) be the uniform closure of the physical
+charts of these pieces over all \(n\ge N\).
+
+Every sample at time \(n\ge N\) is carried by histories
+whose present chart lies in \(\mathcal C_N\). The finitely
+many earlier samples have vanishing weight in the time
+average. The weak limit therefore retains this closed
+condition for every \(N\). Their countable intersection
+also has full measure in almost every conditional ergodic
+law. This argument keeps each tail condition on the same
+chart distribution as the density and backward estimates.
+
+The center-rate and stable graph arguments allow any
+seed interval whose height is in the upper band.
+The width only changes how late sampling starts. Hence
+each perturbation in the rate comparison may have a
+different seed width, even tending to zero. Fix the
+center coordinates of the continued saddle and choose
+any interval containing its horizontal coordinate
+in the interior. The resulting
+ergodic law has positive physical basin volume by the
+stable graph comparison. Its selected complete chart,
+including the compact positive-length generic subset,
+is uniformly approximated by complete forward pieces of
+that exact seed interval at arbitrarily late times.
+The increasing input parameter is continuous, and the
+output horizontal lift is exactly the unit parameter
+plus an integer.
+
+The compact selection can be made inside the support
+of the chosen law, since that condition has full law
+measure. Continuity and invariance keep every forward
+iterate of a support point within the support. Thus
+the tracking bound on its stable graph gives distance
+to the support tending to zero, in addition to convergence
+of empirical measures. Each of these graphs belongs to
+the supported basin of the same physical law.
+
+This identifies a particular law and its actual finite
+approximants. To transfer the basin to the other plaques,
+one still has to match their forward subarcs to an
+appropriate portion of the saddle seed and establish a
+uniform fraction in the supported basin.
+
+\clearpage
+\section{The local forward graph transform}
+
+Write the centered map as \((X(x,z),Y(x,z))\), with fixed
+point \((0,c)\). On a closed rectangle of horizontal radius
+\(r\) and center radius \(\rho\), suppose the horizontal
+coordinate expands at rate \(\Lambda\) along each constant
+center. Let \(A\) bound horizontal feedback from the center,
+\(B\) bound center feedback from the horizontal coordinate,
+and \(d\) bound the center contraction. A graph \(g\) of
+slope at most \(\tau\) has horizontal expansion at least
+\(P=\Lambda-A\tau\). The endpoint condition
+\[
+ r+A\rho\le \Lambda r
+\]
+makes its horizontal image cover the whole interval
+\([-r,r]\). Solve \(X(x,g(x))=u\) for each output \(u\)
+in this interval.
+
+The inverse input satisfies
+\( |x|\le (r+A\rho)/\Lambda\).
+The image center remains in the ball if
+\[
+ B(r+A\rho)/\Lambda+d\rho\le \rho,
+\]
+and the image graph has slope at most \((B+d\tau)/P\).
+Thus the transform stays in the same closed graph class
+if this slope is at most \(\tau\).
+
+For two input graphs, solve their horizontal equations
+at the same output. The two roots are within
+\(A/P\) times their uniform graph distance. Comparing
+the outputs first with the same graph and then at the
+same input position bounds the distance of the output
+graphs by
+\[
+ \left(d+\frac{A(B+d\tau)}{P}\right)
+ \|g_1-g_2\|_\infty.
+\]
+When this factor is below one, the transform has a fixed
+graph and all graphs in the class converge uniformly
+to it. Starting with the constant graph at \(c\) keeps the
+fixed point on every iterate and hence on the limit.
+If \(P>1\), the inverse horizontal coordinate contracts
+toward zero by \(1/P\). Repeated inversion gives an
+actual backward orbit on the graph converging to the
+fixed point.
+
+\clearpage
+\section{The continued saddle and its shrinking prefixes}
+
+The continued saddle has a max-norm neighborhood
+in the upper band on which the ordinary center block
+has norm at most \(d<1\). The three other block bounds
+on the same neighborhood come from the uniform
+reference comparison. Integrating each derivative along
+a straight coordinate segment gives the four secant
+bounds on the lifted rectangle. Subtract the continued
+saddle's exact horizontal deck displacement when
+defining the centered map.
+
+Set \(e=(1-d)/(4(B+1))\) and use radius \(r=e\rho\)
+for a center radius \(\rho\) within the neighborhood.
+Shrink the comparison radius so that \(A\le e\).
+The large-degree margin \(\Lambda\ge 8(B+1)\)
+then implies horizontal coverage,
+center containment, and slope at most one.
+The graph transform contracts by at most \(d+A<1\).
+Its fixed graph is therefore a local unstable graph of the
+actual lift; each point has a local backward orbit.
+
+Start the transform with the horizontal graph through
+the saddle. At each step the inverse horizontal
+coordinate is increasing and contracts. Composing the
+first \(m\) inverse coordinates pulls the full rectangle
+interval back to a horizontal seed \(W_m\). These
+intervals are nested, have the saddle in their interior,
+and have widths tending to zero. The exact \(m\)-th
+lifted image of \(W_m\) is the \(m\)-th transformed
+graph plus a deck displacement. Its integer satisfies
+\[
+ d_0=0,\qquad d_{m+1}=k+(4k+1)d_m.
+\]
+The full physical images converge uniformly to the
+local unstable graph.
+
+There is also a bound on probability lost after such a
+prefix. For any prefix of horizontal image width \(w>0\),
+the mean-value derivative is \(w/|W_m|\).
+The logarithmic distortion bound compares it to each
+derivative on that interval. After \(n\) further iterates
+the input derivative is at least
+\[
+ \frac{\Lambda^n e^{-D w}w}{|W_m|},
+ \qquad D=C/(\Lambda-1).
+\]
+Accordingly the normalized incomplete end loss is at
+most \(2e^{Dw}/(w\Lambda^n)\) once the horizontal
+width is large enough for a complete piece. For the
+nested prefixes \(w=2r\) is fixed.
+
+This supplies the exact local prefixes and a uniform
+end-loss estimate for subsequent sampling. It does not
+yet select a basin-carrying law from the actual unstable
+graph or transfer that law to the other long plaques.
+
+\clearpage
+\section{Exact samples after the unstable prefix}
+
+The two trim endpoints are still the inverse images of
+the same ceiling and floor. Injectivity of the
+horizontal coordinate identifies them with the cuts
+used to split the original probability into complete
+pieces. Thus the normalized prefix bound substitutes
+directly for the old end-loss bound. The weights of the
+complete pieces and their chart densities are unchanged.
+
+At prefix time, use the actual lifted horizontal
+coordinate after subtracting the integer translation.
+On the original seed this is the inverse of the
+increasing input parametrization of the whole local
+graph. Push normalized seed length forward by this
+coordinate to get a probability on the common interval.
+It is not assigned uniform length. The local graph and
+this probability together give exactly the law of every
+fixed ensuing observation window. Coordinates beyond
+the window are clamped to its earliest recorded point.
+
+Take a subsequential weak limit of these input
+probabilities on the common compact interval. Uniform
+convergence of the local graphs and weak convergence of
+the probabilities allow each continuous observation on a
+fixed window to pass to the limit. This gives the exact
+comparison laws on the actual unstable graph, using one
+input probability for all window lengths. Adding the
+next observation gives the usual history shift.
+
+Clamping the joint chart histories to that same window
+leaves the horizontal parameter unchanged. The density
+bounds therefore pass through clamping, since the
+reference product uses the corresponding pushed chart
+marginal and the original horizontal length. The wrap
+and the backward equations within the window remain
+valid. The shared part and its two error measures are
+pushed by the same map; the total error masses are
+unchanged. Consequently the bounded-observable
+comparison survives a weak limit of both samples.
+
+\clearpage
+\section{An invariant law with unstable arc provenance}
+
+The probability map from the compact band history
+space into physical histories is a closed embedding.
+Consequently convergence of the physical records
+gives convergence of the same records inside the band.
+For each fixed additional age, the comparison limit
+is the finite history from the actual unstable graph
+with its limiting input probability.
+
+A lifted complete chart from a horizontal seed at time
+\(m+n\) is a complete chart from the \(n\)-th image
+of the \(m\)-th local graph. To see this, remove from its
+integer chart index the deck translation at prefix
+time multiplied by the degree to the power \(n\).
+The remaining index stays in a fixed finite set at
+each given \(n\), by compactness of the local rectangle.
+
+For any one such index, a chart parameter has a point
+of the image graph at the prescribed lifted horizontal
+coordinate and at the prescribed physical chart point.
+These are closed equations. Projecting out the input
+coordinate in the compact interval preserves
+closedness. Taking the intersection over chart
+parameters and the finite union over indices gives
+a jointly closed condition on the graph and chart.
+
+At each fixed additional age take a weak joint chart
+limit along the prefix subsequence. Pairing each
+sample with its own local graph preserves the closed
+arc condition when the graphs converge to the
+unstable graph. The error in bounded observations
+then tends to zero as the additional age grows.
+
+The Cesàro limit of the joint laws has an invariant
+evaluated history law. Along the same subsequence
+it is the weak limit of the exact time averages
+from the unstable graph input. For every finite age
+cutoff, the closed tail of exact forward charts
+has full mass; finitely many earlier ages contribute
+vanishing weight. Ergodic conditioning retains all
+these tails on the same complete joint chart law.
+
+\clearpage
+\section{The physical law selected by the unstable graph}
+
+The center-rate argument needs the exact invariant
+history law, the angular and density bounds, and the
+backward estimates. It does not need the chart law to
+come from a horizontal interval. Supply the component
+chosen from the actual unstable graph instead. The
+angular comparison holds for each of its finite
+approximation charts and survives the chart and
+ergodic limits.
+
+In a sequence of progressively smaller perturbations,
+the supplied chart laws retain their individual
+sources. The block comparison with the reference
+forces a negative top center rate for the selected
+law. The center field is realized by the actual lifted
+derivative. The uniform neighborhood proof keeps
+the same source condition while it takes a subsequence
+in the precritical height parameter.
+
+Now select the compact generic set in a complete
+plaque of this law. It retains every closed tail of the
+forward arcs of the same unstable graph. The
+exponentially tracking stable graphs through this set
+belong to the supported basin. Intersect them with
+nearby horizontal slices and apply the transverse
+length estimate and Fubini. The supported basin
+itself has positive physical volume.
+
+Thus the saddle approached by the other qualifying
+plaques and the unstable graph supplying the basin
+belong to the same actual perturbed map. What remains
+is to transport the basin to a uniform positive fraction
+of those plaques.
+
+\clearpage
+\section{Uniform saddle entry and local basin capture}
+
+The two central reference crossings lie between one
+half and one and a half units from the left endpoint.
+The actual crossing moves by at most one quarter unit,
+so the crossing selected by the phase comparison
+retains room on both sides. A common finite entry time
+puts it in the contracting part of the quarter sheet.
+There the distance to the saddle is bounded by
+\(Cq^n\) after \(n\) more iterates, with \(q<1\) and
+both constants independent of the plaque. An extra
+iterate lets the same starting time cover either branch.
+
+For a lifted cone plaque the two horizontal distances
+from the crossing to the endpoints expand by at least
+\(\Lambda^n\). A nearest choice of the two integer
+translations brings the crossing near the real saddle
+representative. At a common sufficiently late time the
+horizontal image covers the full interval of the local
+rectangle. Its increasing inverse gives a continuous
+crop parametrization. The unit secant bound keeps
+the cropped centers within the center ball. Iterating
+the contracting graph transform gives subsets of
+actual forward images. The diameter of the graph
+class is bounded by twice the center radius, so
+convergence to its fixed graph is uniform over the
+choice of initial crop.
+
+The unit cone and the cross and center derivative
+bounds also preserve the cone of slope two when
+\(2(A+B)\le\Lambda\). It expands by at least
+\(\Lambda-A>1\). Two points of a stable graph track the
+same orbit, so their displacement cannot lie in that
+expanding cone. Hence the stable graph, as a horizontal
+coordinate over its center ball, has Lipschitz
+constant at most one half. A nearby unit-slope graph
+crosses it by opposite signs at the ends of a small
+horizontal interval.
+
+The lower length bound does not require measurable
+dependence of the matching points on the stable base.
+The paired secant estimate applies to the matched
+cone graph in either orientation. It bounds the inverse
+matching map by one uniform Lipschitz constant.
+The one-dimensional Hausdorff measure bound gives a
+measurable set of points in the supported basin whose
+length is at least the selected plaque length divided
+by this constant.
+
+The same law supplies the stable plaque and the
+capture bound. The selected base points have a
+common collar inside the complete chart.
+
+\clearpage
+\section{The fixed itinerary and the common upper-band basin}
+
+The fixed graph of the local transform is retained
+with the selected chart law. At a finite age choose
+an exact forward arc of that graph uniformly close
+to the selected complete chart. Keep a closed
+horizontal collar around the compact stable piece
+inside the unit arc. Uniform continuity of this
+fixed iterate compares the forward images of all
+sufficiently close local graph crops on the whole
+rectangle. The images still span the collar.
+
+At a prescribed horizontal coordinate, compare
+the new center to the reference center at the same
+input point, then use the cone bound on the
+reference secant to correct the horizontal error.
+On the small stable piece a single integer angular
+translation matches the lifts: each angle difference
+stays within half a turn of that representative.
+Applying the local capture result gives a fixed
+positive length of the supported basin on the
+resulting forward arc, independent of the original
+length-two plaque.
+
+The cropped forward iterates remain in the actual
+forward image. Integer translations are accumulated
+by the exact deck equation. The horizontal map
+over this one fixed total itinerary has a finite
+upper Lipschitz bound, from the derivative bound
+on the trapped band. Pulling back the measured
+arc set therefore gives a uniform positive basin
+length on the original plaque. Membership in the
+supported basin is unchanged by discarding that
+finite orbit segment.
+
+The image of each horizontal seed is a cone graph
+with the uniform angular bound. Apply the same
+fraction in each horizontal window of width two.
+The measurable plaque fraction criterion then gives
+full relative volume in the stated forward-invariant
+upper band for the unstable-selected physical law.
+Almost every point there has its support as the
+forward cluster set.
+
+For each fixed strictly precritical parameter, the
+reference image of the compact upper band has a
+positive margin from both height boundaries. The
+same comparison yields strict trapping for nearby
+maps, at a radius that may depend on the parameter.
+The invariant probability is carried by the compact
+image of the band, so its support lies inside the
+open upper band. At the critical parameter the
+full-volume theorem still assumes band invariance.
+Neutral-circle continuation, parameter selection
+and contact with the moving barrier are separate
+parts of the crisis argument.
+
+\clearpage
+\section{The physical support at the critical contact}
+
+Unit length on the closed chart interval gives
+positive mass to every nonempty relatively open
+set. The comparison between chart length and the
+joint law therefore puts a complete chart inside
+the closed physical support. The middle half of
+the chart lifts to a real unit-slope graph: lift the
+angle near its central value and use the short
+distance formula on the circle.
+
+The near-zero center sheet is obtained by the
+contracting horizontal inverse graph transform on
+the upper band. The image of the supported half
+chart expands until it crosses a translate of this
+sheet. All these forward images stay in the same
+support. On the critical sheet, any point of
+minimum height in its compact support intersection
+has height zero if the drift above zero is strictly
+downward. The circle rotation then puts every
+phase in the support: a nonempty compact invariant
+core on the circle has a dense integer rotation orbit.
+
+For the exact reference map these hypotheses hold
+on the sheet at horizontal coordinate zero.
+The support is contained in the maximal upper
+trapping core. Its intersection with the lower edge,
+and with the upper entry frontier, is precisely the
+aperiodic contact circle. For a normalized coupled
+map the same argument gives exact lower-edge
+contact when the moving barrier excludes any
+other zero-height preimage.
+
+Before contact a quadratic upper drift bound and
+vertical monotonicity give a trapped strip of
+height proportional to the square root of the
+distance to the critical parameter. A nonempty
+forward-invariant part of the support lies in that
+strip. If these strips shrink to the critical circle
+and the maps converge, every phase is approached
+along the full parameter sequence: from a bad
+subsequence, choose one point in each shrinking
+strip, pass to a limiting phase, and follow finitely
+many iterates to a neighborhood of the phase that
+was supposed to be missed.
+
+For the perturbed family the analytic continuation
+and the derivative bounds for the actual barrier
+still have to supply the normalized critical and
+precritical hypotheses.
+
+\clearpage
+\section{Moving-barrier signs and Diophantine angles}
+
+Write \(G(x,\theta,w)\) for the output height
+measured from the moving barrier and
+\(R(x,\theta)=G(x,\theta,0)\). The slope equation
+gives a double zero in \(x\) on the contact
+circle. If \(R_{xx}\ge\kappa>0\) near that circle,
+integration on each side gives
+\(R(x,\theta)\ge \kappa x^2/2\).
+Away from this tube, a positive reference margin
+and a uniform residual error of at most half that
+margin give \(R(x,\theta)\ge c x^2\) throughout a
+bounded horizontal fundamental interval.
+Strict vertical monotonicity of the whole shifted
+update, together with a strict top margin, implies
+trapping. The only preimages of the lower edge
+have \(x=w=0\).
+
+For each \(k\ge1\), exclude angles \(\alpha\) with
+\( |k\alpha-j|<\gamma/k^\tau\) for an integer \(j\).
+In a bounded interval only \(O(k)\) such intervals
+are relevant; each has length
+\(2\gamma/k^{\tau+1}\). When \(\tau>1\), their
+total length is less than the original interval
+for small enough \(\gamma>0\). The remaining
+angles form a closed set of positive measure and
+are irrational. Rounding \(k\alpha\) to the
+nearest integer and using the sine chord bound
+gives
+\[
+ |e^{2\pi i k\alpha}-1|\ge 4\gamma/|k|^\tau
+ \qquad(k\in\mathbb{Z}\smallsetminus\{0\}).
+\]
+Division gives the unique zero-mean solution at
+the level of Fourier coefficients. A map from
+these angles to physical angular parameters of
+the form identity plus a correction of Lipschitz
+constant less than one retains positive measure
+because its inverse on the image is Lipschitz.
+
+The perturbed family still needs the analytic
+circle, the Lipschitz bound on its actual parameter
+correction, and the derivative estimates for its
+actual shifted height update.
+
+\clearpage
+\section{The scalar equation on analytic strips}
+
+For a period-one holomorphic function \(f\),
+shift the contour defining its Fourier coefficient
+\(f_k\) to height \(-t\) for positive \(k\) and
+\(+t\) for negative \(k\). The vertical edges
+cancel by periodicity. If \(|f|\le M\) on the
+closed strip of width \(t\), then
+\[
+ |f_k|\le M e^{-2\pi t|k|}.
+\]
+At width \(r<t\), summing the two geometric tails
+bounds the absolute weighted coefficient sum by
+\(M(1+q)/(1-q)\), where \(q=e^{-2\pi(t-r)}\).
+This factor is at most \(1+2/[2\pi(t-r)]\).
+
+For an integer \(p\ge\tau\), a further strip
+loss \(\sigma=r-s>0\) absorbs the divisor's
+polynomial cost using
+\[
+ |k|^p e^{-2\pi\sigma |k|}\le
+ \frac{p!}{(2\pi\sigma)^p}.
+\]
+Consequently the coefficient solution defines a
+periodic holomorphic function \(u\) on width
+\(s\). Circle Fourier convergence on each
+horizontal line reconstructs the original datum.
+For zero mean the pointwise equation there is
+\(u(z+\alpha)-u(z)=f(z)\).
+
+On the uniform Diophantine set the reciprocal
+divisor difference is bounded by
+\[
+ \frac{2\pi |k|\,|\alpha-\beta|}
+ {(4\gamma/|k|^\tau)^2}.
+\]
+Thus variation of the angle costs at most
+\(2p+1\) powers of the frequency. The same
+exponential buffer bounds this loss and the
+change in the right-hand side in terms of wider
+strip supremum bounds. These are scalar estimates;
+the coupled Newton step and its parameter control
+still have to be proved for the continued circle.
+
+\clearpage
+\section{The slow line and the expanding inverse}
+
+On a complex strip preserved by the real shift
+\(\varphi\mapsto\varphi+\alpha\), let the
+normal block in fast, slow order be
+\(\bigl(\begin{smallmatrix}\lambda&b\\c&a\end{smallmatrix}\bigr)\).
+Assume its entries are bounded and holomorphic
+and within \(1/8\) of the entries of
+\(\operatorname{diag}(L,1)\), where \(L\ge3\).
+Write \(+\) for the shift on functions.
+The graph slope satisfies
+\[
+ P=\frac{aP^+-b}{\lambda-cP^+}.
+\]
+On the quarter ball the denominator has modulus
+at least \(5/2\), and the update has supremum
+norm at most \(13/80\) and Lipschitz constant at
+most \(1/2\). Its uniform fixed point is
+holomorphic, and is periodic if the entries are.
+The exact multipliers are
+\(n=a+cP\) and \(\Lambda=\lambda-cP^+\);
+the first satisfies \(|n-1|\le5/32\).
+The equation \(\Lambda u-u^+=f\) has a
+holomorphic inverse with supremum bound
+\(\|u\|\le2\|f\|/3\) on the same strip.
+
+For a block change \((\delta\lambda,\delta b,\delta c,\delta a)\)
+at a fixed angle, the linear slope correction
+\(V\) solves
+\[
+ \Lambda V-nV^+=
+   \delta a\,P^+-\delta b-\delta\lambda\,P
+     +\delta c\,P^+P .
+\]
+The norm of \(V\) is at most \(5d/4\) when
+each block entry changes by at most \(d\).
+For the new slope \(Q\), the residual of
+\(Q-P-V\) in the same linear equation consists
+of products of block changes and slope changes,
+and of one quadratic slope term. The contraction
+and the bound \(\|Q-P\|\le 2d\) give
+\(\|Q-P-V\|\le 5d^2\).
+These estimates retain the two normal shears.
+The coupled frame correction and the three mean
+equations are still needed for the nonlinear
+continuation.
+
+\clearpage
+\section{The three mean equations}
+
+Take the period integral as the mean. For the
+periodic holomorphic data here it is unchanged by
+real shifts or restriction to a smaller strip. The
+cohomology inverse can be normalized by subtracting
+the mean of its solution. Write \(C u=u-u^+\).
+
+The fast inverse first gives the three responses
+\(x_0,x_m,x_v\) to the fast residual and the two
+parameter columns. Substitution leaves the slow
+columns \(s_m=B_{s\mu}+D x_m\) and
+\(s_v=B_{s\nu}+D x_v\). The mean of \(s_m\)
+determines the height parameter correction
+\(m=m_0+v m_v\). Two mean-free solves then give
+the slow correction \(y=y_0+v y_v+q\).
+
+In the tangent row, the coefficient of \(v\)
+retains \(U\) times the new fast response,
+\(T y_v\), and both parameter contributions.
+Its mean determines \(v=v_0+q v_q\). The
+tangent cohomology equations give the rest of
+the direction as \(p=p_0+q p_q\), with the
+slow mean of \(p_q\) equal to one.
+The shears \(U,T,D\) need not vanish.
+
+For the supplied linear log-multiplier response
+\(J\), the last equation is
+\(C\eta+Jp=g\). Its mean sets
+\[
+ q=\frac{\operatorname{mean}(g-Jp_0)}
+ {\operatorname{mean}(Jp_q)}.
+\]
+A final mean-free solve gives \(\eta\), allowing
+a narrower strip for \(J\) and a further loss
+for the cohomology inverse. At the exact
+reference the three pivots are
+\(-\varepsilon,\ 1,\ -2\varepsilon\).
+The last value follows by differentiating
+\(\log(1-2\varepsilon z)\) at zero.
+For nearby inputs the slow pivot differs from
+\(-\varepsilon\) by at most
+\(\|B_{s\mu}+\varepsilon\|+
+(2/3)\|D\|\|B_{f\mu}\|\).
+The tangent pivot has a similar direct bound
+in the retained responses and columns.
+The analytic assembly takes the pivots as
+nonzero inputs; verifying uniform bounds in
+the actual nearby frame remains part of the
+continuation proof.
+
+\clearpage
+\section{The actual frame and the updated defect}
+
+For the phase map \(K\) write
+\(E(\varphi)=F(K(\varphi))-K(\varphi+\alpha)\).
+Then \(E'=DF(K)K'-(K')^+\).
+Use the frame with columns
+\(K',e_x,e^h(Pe_x+e_z)\). Its fast and slow
+entries obey the exact slow-line identity, so the
+third column has zero fast component. The shear
+terms are retained. The difference between the
+actual conjugated derivative and the retained
+linear operator on \(\xi\) is
+\[
+  \xi_t (M^+)^{-1}E' +(0,0,(e^d-1)\xi_s),
+  \qquad d=\log(a+cP)+h-h^+ .
+\]
+
+After solving the retained rows, the actual next
+conjugacy defect is the sum of \(\xi_t E'\), the
+second omitted term pushed through \(M^+\), and
+the Taylor remainder in the embedding and the two
+parameters. Cauchy's estimate gives
+\(\|E'\|\le 2\|E\|/(R-s)\) on the smaller strip.
+For \(|d|\le1\), the slow omission is bounded
+by \(2\|M^+\||d|\|\xi\|\).
+The ambient Taylor estimate uses one derivative
+on the product of state and parameters, and
+bounds its remainder by the derivative variation
+constant times the squared length of the joint
+increment.
+
+For the scale equation let \(n=a+cP\).
+If \(V\) is the linear slope correction, then its
+logarithmic response is
+\[
+  \frac{\delta a+\delta c\,P+cV}{n}.
+\]
+Both nearby multipliers lie in the right half
+plane, so the principal logarithm gives this
+Taylor expansion without changing branches.
+A block change of size \(d_0\) leaves a
+logarithmic remainder at most \(8d_0^2\)
+in the same strip norm. The checked step bounds
+do not yet establish uniform estimates for the
+response pivots and the nonlinear iteration.
+
+\clearpage
+\section{The moving block and the new scale defect}
+
+A normal entry of an ambient derivative column
+is read in the tangent frame as
+\(u-(a/t)p\). Here \(t\) is the phase entry of
+the tangent, \(a\) its chosen normal entry,
+and \(p,u\) are the phase and normal entries of
+the column. If \(k=t^{-1}\), the response to
+changes in all four entries is
+\[
+  \delta u-ka\,\delta p-k(\delta a-ka\,\delta t)p.
+\]
+This keeps the phase entry of the column even
+at a coupled map where it need not be zero.
+
+Suppose both inverse phase entries are bounded
+by two, the normal tangent entries by one, and
+the phase entries of the two ambient columns
+by \(B\). If the column increment is bounded by
+\(d_0\) and its error from the ambient prediction
+is bounded by \(e_0\), then the actual block
+change and its prediction error are at most
+\[
+  (3+6B)d_0,\qquad
+  (6+12B)d_0^2+(3+6B)e_0,
+\]
+respectively. The tangent increment is exactly
+linear in the embedding increment and loses one
+Cauchy width. The normal column prediction uses
+the derivative of the ambient derivative in
+the joint embedding and parameter increment.
+Its Taylor error is quadratic under the stated
+derivative variation bound.
+
+Write \(d\) for a bound on the actual block
+change and \(e\) for its error from the predicted
+block. The linear slow solve transports that
+prediction error to the log response with factor
+at most \(5/3\). When the retained scale row
+uses the predicted response, the new scale defect
+therefore has norm at most \(8d^2+(5/3)e\).
+Together with the conjugacy estimate this gives
+bounds for both errors of a solved step.
+Uniform solution estimates and convergence of
+the nearby iteration still have to be proved.
+
+\clearpage
+\section{A linear scale response and its strip loss}
+
+The frozen slow variation operator is invertible
+on the same strip: after division by \(\Lambda\),
+the shifted coefficient \(n/\Lambda\) has norm
+at most one half. The bounded inverse is linear.
+It gives slope response at most \(5d/4\) and log
+response at most \(5d/3\) for a block direction
+bounded by \(d\) entrywise.
+
+A Newton direction first gives the physical
+embedding increment in the old frame. Its
+shifted derivative gives the tangent increment.
+The two ambient derivative columns are computed
+by applying the old ambient Hessian to the
+physical correction, including both parameter
+increments. If the five Hessian columns used
+in each such computation are bounded by \(C\),
+then the ambient column term is bounded by
+\[
+ C\bigl(3\|\Delta K\|+|m|+|v|\bigr).
+\]
+The tangent term is bounded by
+\(2\|\Delta K\|/(R-s)\).
+Together with the moving block formula, these
+bounds give a linear scale-row operator from
+the larger strip to the smaller one.
+
+For the third pivot, compare the log response
+in the free slow direction with
+\(-2\varepsilon\) times its slow component,
+whose mean is one. If the comparison error has
+norm at most \(\varepsilon\), the pivot has
+modulus at least \(\varepsilon\).
+The sufficient bound for that error keeps the
+direct slow derivative, the graph response,
+and the variation of the inverse multiplier.
+
+For a strip gap \(0<\sigma\le1\) and any integer
+\(p\ge\tau\), the normalized scalar inverse has
+norm at most
+\[
+ \frac{p!}{2\gamma\pi^p}
+ \left(1+\frac4\pi\right)\sigma^{-(p+1)}.
+\]
+This accounts for the Fourier divisor and the
+conversion from the analytic supremum norm.
+The corresponding uniform estimates for the iteration require the pivot and correction bounds developed below.
+
+\clearpage
+\section{Correction bounds and a fixed interior pivot}
+
+Give a common budget \(K\ge2\) for the retained
+columns, reciprocal pivot lower bounds, scalar
+inverse costs and log-response norm. Write \(E\)
+for the residual bound. Track the inhomogeneous
+and free directions separately. After the first
+two mean divisions and the tangent solves, the
+componentwise maximum of the inhomogeneous
+direction is at most \(K^{26}E\), and the free
+slow direction is at most \(K^{16}\), independent
+of \(E\). The free slow direction retains its
+unit slow mean.
+
+The scale row fixes the last scalar at size at
+most \(K^{29}E\). The full direction is then at
+most \(K^{46}E\) and the scale correction at most
+\(K^{48}E\). These coarse powers suffice for
+a Newton estimate with losses. If the scalar
+gaps are at least \(\sigma\), a budget of the form
+\(K_0/\sigma^{p+1}\) covers both the cohomology
+and one Cauchy derivative loss on these gaps.
+
+For the tangent pivot, estimate the normalized
+angular response on a fixed interior strip.
+Normalized solutions are unique: a
+rotation-invariant function has zero Fourier
+coefficient at every nonzero mode, since the
+corresponding divisor is nonzero; its mean
+fixes the zero mode. Consequently the angular
+response on any smaller strip is the restriction
+of the fixed-width response, and the mean of
+the tangent column is unchanged. For sufficiently
+small coefficient changes the slow pivot has
+modulus at least \(\varepsilon/2\) and the
+tangent pivot at least \(1/2\), using the fixed
+interior loss in the explicit smallness condition.
+The actual logarithmic pivot still has to be
+controlled through the nearby nonlinear iteration.
+
+\clearpage
+\section{The fixed interior log pivot}
+
+Construct the free slow response twice on fixed
+interior strips: the angular slow cohomology
+response and then the free tangent response.
+Both have zero mean. The free direction itself
+has slow mean one and differs from the pure
+reference slow direction by a bound linear in
+the coefficient error. Normalized uniqueness
+identifies the angular and tangent responses
+on any smaller active strips with their
+restrictions. The same is true of the complete
+free direction.
+
+The actual logarithmic response also commutes
+with restriction. The shifted embedding
+derivative agrees at interior points; the
+ambient column computations are pointwise;
+and the bounded slow-graph derivative is unique.
+Thus neither a shrinking tangent solve nor a
+shrinking derivative gap is needed to estimate
+the mean pivot.
+
+For the pure slow input the physical variation
+is \((0,Pe^h,e^h)\). Compare that with the
+vertical unit vector. The tangent change is
+bounded by the tilt and scale error times the
+fixed Cauchy cost. The two ambient Hessian
+column changes are then compared with the
+reference vertical responses: zero in the
+fast column and \(-2\varepsilon\) in the slow
+output of the slow column. The log response
+comparison keeps the actual small coupling
+coefficient in the slope term.
+
+If the pure-input log comparison error is
+\(b\), the fixed operator bound is \(L\),
+and the free vector differs by at most \(d\),
+then \(b+Ld\le\varepsilon\) gives modulus at
+least \(\varepsilon\) for the log mean at the
+active width. The frame and ambient column
+estimates give explicit sufficient terms in
+\(b\). The nonlinear proof still has to keep
+these smallness conditions valid along the
+iteration.
+
+\clearpage
+\section{Reference initialization and the iteration tube}
+
+Complexifying the literal real lift preserves the
+reference circle \((\theta,0,0)\) in phase, fast,
+slow order. Along the vertical axis the fast
+column retains its phase shear
+\[
+ \delta\bigl(\sin(2\pi\theta)+2\cos(2\pi\theta)\bigr).
+\]
+The normal block on the circle is diagonal.
+The two parameter columns are the vertical
+vector of size \(-\varepsilon\) and the unit
+phase vector. The fast column has zero vertical
+derivative; the slow one has vertical derivative
+\(-2\varepsilon\) in its slow output.
+
+Start the perturbed map at the reference
+embedding and zero logarithmic scale. If the
+value and first derivative errors there are
+at most \(\sigma\le1/8\), the first conjugacy
+defect is at most \(\sigma\). The actual
+normal block gives a holomorphic slow slope of
+norm at most \(2\sigma\). Its log multiplier
+is at most \(2\sigma\), which bounds the second
+residual. For nearby data the shifted-frame
+inverse differs from the identity by at most
+\(4\rho\) in operator norm under the stated
+tangent, tilt and scale bounds. This controls
+the two retained parameter columns and the
+three shear inputs to the first two pivots.
+
+The mesh \(s_n=s_*+w2^{-n}\) has gap
+\(w2^{-n-1}\). If an admissible correction costs
+at most \(Bb^n E_n\) and produces residual
+\(E_{n+1}\le Ab^n E_n^2\), use
+\[
+ T_n=\frac{q^{2^n}}{Ab^{n+1}} .
+\]
+Then \(Ab^nT_n^2=T_{n+1}\), and the total
+displacement is at most
+\((B/(Ab))q/(1-q)\). Taking \(q\) small
+leaves room for a strictly positive perturbation
+tolerance. The checked dependent iteration
+stays in the tube and converges if the step is
+available on the evolving admissible strips.
+It does not yet provide that uniform step
+for the full nearby family.
+
+\clearpage
+\section{One paired step on the shrinking mesh}
+
+Evaluate the solved strip rows in the physical
+frame in tangent, fast, slow order. The
+parameter columns are read in the shifted
+frame, and the fourth row is the mean-free
+scale solve with the restricted log response.
+The new conjugacy defect uses the actual
+updated embedding and parameter pair. The
+new normal block is read at those same ambient
+points, and its predicted columns use the
+same joint increment.
+
+With a common budget \(K\ge2\) and residual
+size \(E\), the solved direction is bounded by
+\(K^{46}E\). The joint physical increment is
+bounded by \(K^{49}E\). The Cauchy estimate for
+the old defect or embedding derivative consumes
+one work-strip loss. Under the stated ambient
+Taylor and frame bounds, the new conjugacy
+error is at most \(K^{101}E^2\) and the new log
+scale error at most \(K^{114}E^2\). The limiting
+strip norm, including the embedding derivative,
+has displacement at most \(K^{50}E\).
+
+Each geometric gap can be split evenly into
+finitely many adjacent work gaps. The fixed
+pivot strips are chosen below the positive
+limiting width, independently of the mesh.
+For \(K=K_0a^n\), use the common exponential
+base \(a^{114}\) for residual and correction
+costs. The successive-square tolerance ensures
+\(K^{49}E\le q\) at every step, leaving a
+fixed ambient radius for the Taylor estimate.
+
+These estimates are for solved and realized
+steps. The convergence theorem applies once
+each admissible point of the actual nearby
+family provides such a step. That construction,
+its real structure, and its angle dependence
+are separate remaining obligations.
+
+\clearpage
+\section{Sampling the actual analytic lift}
+
+Write the phase lift as a linear phase plus a
+periodic displacement. Sampling its derivative
+gives the actual tangent on each narrower strip.
+For the ambient lift the deck equation holds
+inside the open tube. Differentiating it once
+and twice gives periodic first and second jets.
+Consequently the actual conjugacy defect, the
+four first derivative columns, and the ten
+normal Hessian response columns are periodic
+functions of the lifted phase. Their inner-strip
+bounds can be taken on a compact fundamental
+rectangle. The literal complex reference lift
+and its analytic periodic perturbations have
+this deck formulation.
+
+The analytic samples construct the normal block
+in the shifted tangent frame. If it lies in the
+stated neighborhood, its slow graph is the
+checked periodic analytic graph. Its log scale
+and the actual ambient columns then give the
+retained linear rows. A solved direction
+constructs the new periodic displacement and
+the new physical parameters directly.
+If the joint increment lies in the prescribed
+ambient ball, the corrected path stays in the
+actual tube and can be sampled there.
+
+The fixed pivot comparison need not be on a
+wider strip than the active solve. Restrict
+both responses to an overlap strip. Uniqueness
+of the normalized solve identifies the angular
+response there, and the logarithmic operator
+has the same restriction law. Since the mean
+is preserved by restriction, the fixed pivot
+bound applies with either ordering of widths.
+
+This constructs the analytic inputs and the
+updated path from the actual sampled map.
+The Newton iteration still requires a uniform
+nearby neighborhood in which the numerical
+bounds persist, as well as the real and
+angle-dependent estimates.
+
+\clearpage
+\section{Real corrections on the complex strip}
+
+For a periodic strip function \(f\), define
+\[
+   (\mathcal Rf)(z)=\overline{f(\bar z)}.
+\]
+This is an isometric conjugate-linear involution.
+It commutes with differentiation, restriction
+and translation by the real angle, and takes
+the period mean to its complex conjugate.
+On a conjugation-invariant tube, the literal
+reference lift and any real periodic analytic
+perturbation respect coordinatewise conjugation.
+Their first derivative and the second derivative
+columns in real directions therefore sample to
+real strip functions along a real lifted path.
+A real normal block has a real slow graph by
+uniqueness. The affine inverse for its linear
+variation commutes with reflection, as does the
+log response to normal-block increments.
+
+Suppose the retained row coefficients and
+right-hand sides are fixed by \(\mathcal R\)
+and the linear log response commutes with it.
+If \((p,h)\) solves the four retained rows
+with \(h\) of mean zero, the conjugate pair
+also solves them. Thus
+\[
+ \left(\frac{p+\mathcal Rp}{2},
+       \frac{h+\mathcal Rh}{2}\right)
+\]
+solves the same rows in the same gauge. Here
+\(\mathcal R\) conjugates the two scalar
+parameter components of \(p\). The triangle
+inequality preserves both correction bounds,
+and the two averaged scalar increments are
+real. The physical embedding update and the
+scale update preserve reality when the old
+tangent, slow frame and log scale are real.
+
+For the actual sampled rows these symmetry
+conditions follow from the real lifted path
+and old log scale. The two Hessian tables and
+the shifted tangent derivative give a reflected
+normal prediction. Composing it with the log
+response preserves reflection. Consequently
+the quantitative four-row solve has real
+corrections with its existing bounds. Any
+converging mesh of such admissible real steps
+also has a real limit, since evaluation at a
+point of the limiting strip is continuous.
+
+The remaining conditions on the iteration
+are uniform admissibility of the nearby steps,
+the angle estimates, and the derivative bounds
+for the actual moving barrier.
+
+\clearpage
+\section{Uniform estimates for a moving frame}
+
+Compare the sampled first derivative of the
+actual lift with the literal axis jet, and
+suppose the jet error, the reference phase
+shear and the shifted tangent error are each
+at most \(\rho\le 1/16\). For the moving normal
+block \(\left(\begin{smallmatrix}\lambda&b\\c&a\end{smallmatrix}\right)\),
+the two entries read from the fast column obey
+\[
+ \lvert\lambda-L\rvert,\ \lvert c\rvert\le\rho+4\rho^2.
+\]
+Those read from the slow column obey
+\[
+ \lvert b\rvert,\ \lvert a-1\rvert\le\rho+2\rho^2.
+\]
+The normal correction is the phase entry times
+the normal tangent divided by the phase tangent.
+The literal slow column has zero phase entry,
+which accounts for its sharper bound.
+
+The slow projective map contracts by at most
+one half. Its value at zero has norm at most
+\(2\lvert b\rvert/5\), so the solved slope satisfies
+\[
+ \|P\|\le \tfrac45\|b\|\le\rho.
+\]
+The diagonal in the retained fast equation
+therefore differs from \(L\) by at most
+\(2\rho\), and has modulus at least \(5/2\).
+With log scale at most \(\rho\), the same
+neighborhood supplies the existing smallness
+tests for the slow and tangent response pivots.
+The expanding responses and the normalized
+angular slow response are solved on fixed
+work strips for these actual sampled rows.
+
+A fixed ball of radius \(r\) at each seed
+point is enough to obtain the moving jet bound.
+A perturbed path at distance at most \(d\le r\)
+lies in that ball. A uniform Hessian bound
+\(M\) gives moving first-jet error at most
+\(\sigma+Md\) from a seed error \(\sigma\).
+The radius \(r-d\) at the moving point stays
+inside the seed ball and inherits the same
+derivative variation bound. These estimates
+apply on every nested work strip where the
+displacement and tangent bounds hold. The
+iteration still has to supply those bounds
+at each active width and verify the third pivot
+and angle estimates there.
+
+\clearpage
+\section{Keeping the bounds on the active strips}
+
+Let \(s_n\searrow s_\infty>0\) be the work
+widths. The state on \(s_n\) records the
+periodic embedding displacement, its actual
+tangent, the log scale, and both physical
+parameters. Restriction from \(s_n\) to
+\(s_{n+1}\) decreases the supremum distance.
+The reference state, with zero displacement
+and scale and constant unit tangent, restricts
+to the same reference on each new strip.
+
+Write \(x_n^0\) for that reference and
+\(R_n\) for the restriction. For a correction
+bounded by \(a_n\) on the next work strip,
+\[
+ \operatorname{dist}(x_{n+1},x_{n+1}^0)
+ \le \operatorname{dist}(x_n,x_n^0)+a_n.
+\]
+The geometric majorant already used for the
+corrections bounds the sum of the \(a_n\),
+so the tube estimate holds on each active
+strip. Restriction to \(s_\infty\) is used
+to take the limit and read the two residuals.
+
+For the actual corrected embedding, the old
+tangent on the next strip is the derivative
+of the restricted old embedding. Its change
+is precisely the derivative of the periodic
+correction. When that correction is defined
+on an intermediate strip of width \(T>s_{n+1}\),
+Cauchy's estimate with gap \(T-s_{n+1}\)
+bounds the change on \(s_{n+1}\). One more
+factor of the strip cost bounds this tangent
+change. The scale and parameter estimates
+use the same correction, with no derivative
+loss. The forward frame has norm at most two
+in the small moving neighborhood, so the
+canonical correction supplies the distance
+bound required on the next strip.
+
+This controls the moving-frame neighborhood
+as the widths shrink, provided admissible
+steps with the paired residual estimate can
+be constructed. Section~\ref{sec:pivots} treats the third pivot. Angle control and the moving barrier require separate estimates.
+
+\clearpage
+\section{The third pivot on fixed strips}\label{sec:pivots}
+
+At the literal seed, differentiate the actual
+first fast and slow columns in the slow
+normal direction. Their Hessian responses are
+\[
+  0,\qquad (0,0,-2\varepsilon),
+\]
+respectively. The fast response vanishes
+even when the reference phase shear is
+nonzero. If these two columns have seed
+error at most \(\sigma_2\), and their
+derivatives on the fixed seed balls have
+norm at most \(N\), then at a path within
+distance \(d\) of its seed the sampled
+column errors are at most \(\sigma_2+Nd\).
+The other Hessian columns need only the
+original bound on the second derivative.
+
+The old slow slope, the exponential scale,
+the frame reciprocal and the normal entries
+are controlled by the moving-frame estimate.
+Thus the pure slow logarithmic response is
+close to \(-2\varepsilon\) on a fixed
+interior strip. The actual free response
+on the comparison strips comes from the
+normalized slow and tangent solves. Its
+difference from the pure slow direction is
+bounded by the coefficient error times the
+fixed strip costs. The sum of the two
+errors bounds the third pivot away from
+zero whenever it is at most \(\varepsilon\).
+
+The same numerical tests work uniformly:
+enlarging the outer strip above a fixed
+lower width improves the fixed comparison
+gap, and all the perturbation terms tend
+to zero with the two input errors. The
+fixed and active pivot means agree when
+their free responses agree on a common
+positive-width inner strip. This comparison
+does not depend on the ordering of the
+active and fixed response widths.
+
+\clearpage
+\section{The solved rows on the residual strip}
+
+The quantitative top solve records its two
+normalized free responses. The slow response
+is solved on the first inner strip and the
+tangent response on the direction strip.
+This identifies the direction used in the
+fourth row with the one compared on the fixed
+strips. Each retained residual is no larger
+than twice the physical conjugacy residual,
+by the inverse of the shifted frame.
+
+On the next residual strip the new path is
+still the path constructed from the correction
+on the wider direction strip. The old
+coefficients, frame reads and direction values
+restrict to that residual strip. Applying the
+conjugacy Taylor bound to this literal path
+gives the estimate \(K^{101}E^2\) for the new
+conjugacy defect, with \(K\) the step budget
+and \(E\) the old residual budget.
+
+The fourth equation restricts with the same
+direction and with the principal log of the
+same old slow multiplier. The predicted
+tangent change is exactly the derivative of
+the periodic correction on the smaller strip.
+The two predicted normal columns are the
+actual ambient Hessian applied to the joint
+embedding and physical parameter increment.
+Thus the log cancellation concerns the
+normal prediction of the physical step.
+
+With the new sampled frame admitted to
+the slow graph solve, and the ambient jet
+and Hessian variation bounds on the same
+Taylor ball, the corrected logarithmic
+residual is at most \(K^{114}E^2\). The
+conjugacy bound also lies below this
+quantity. The two residuals are for the
+same actual corrected path and updated
+log scale.
+
+Section~\ref{sec:mesh} explains how the stepwise hypotheses enter the analytic limit.
+Angle control and the derivative bounds
+for the physical moving barrier are separate.
+
+\clearpage
+\section{Uniform jet bounds and the next step}
+
+The ambient space has five coordinates: the
+three lifted coordinates and the two physical
+parameters. A Hessian is determined by its
+twenty-five evaluations on pairs of coordinate
+unit vectors. If each such evaluation changes
+by at most \(N\) times the displacement on a
+ball, its full operator norm changes by at most
+\(25N\) times that displacement.
+
+For a fixed analytic lift, the first derivative,
+the Hessian, and the derivatives of all
+twenty-five Hessian entries are bounded on a
+compact phase rectangle times the closed seed
+offset ball. Deck periodicity transports these
+bounds along the full inner strip. The constants
+therefore hold on every smaller active strip
+and on every remaining ball at the moved
+points. They supply the Hessian variation for
+the scale Taylor estimate, as well as the two
+projected comparisons for the third pivot.
+
+A real solved direction with enough remaining
+room defines an admitted real path on its
+direction strip. The active distance bound on
+the next work strip supplies its new sampled
+normal frame. With the solved rows as inputs,
+the same fixed seed data give both quadratic
+residual estimates for this corrected path.
+
+To start the following solve, first restrict
+the path to the strip where the new residuals
+were measured. The sampled normal block on
+the next inner strip is the restricted block.
+The bounded holomorphic slow graph is unique,
+so recomputing it there gives the restriction
+of the measured graph. Thus both residual
+bounds, reality, and the distance to the seed
+are preserved. The factor two needed in the
+conjugacy row budget can be absorbed by
+using a common cost twice as large.
+
+The passage from solved rows to the analytic limit is discussed in Section~\ref{sec:mesh}. The physical angle and the moving barrier enter separately.
+
+\clearpage
+\section{Mesh costs and the analytic limit}\label{sec:mesh}
+
+Divide each geometric mesh gap into five
+equal work gaps. The slow solve, tangent
+solve and logarithmic solve use three
+specified gaps. The height response is
+formed between the tangent and residual
+strips, and the remaining gap separates
+the next measured width from the next
+active width. The two Cauchy losses, the
+three cohomology costs and the ambient
+log response are bounded by a single
+exponential mesh cost. A fixed prefactor
+also dominates the inverse pivot bounds.
+
+The fixed comparison strips can be chosen
+below the limiting work width. Construct
+the normalized free response there using
+the same outer rows as the active solve.
+Restriction to a common strip identifies
+the normalized directions. This transfers
+the fixed logarithmic mean to the active
+direction, after which symmetrization
+gives a real correction. A padded cost
+absorbs the restart factor of two and
+gives a summable displacement allowance
+and successive-square tolerances.
+
+For a convergent realized mesh, the
+bounded strip observations converge
+uniformly on the common open strip.
+The locally uniform limit theorem for
+holomorphic maps applies to the lifted
+embedding and the logarithmic scale.
+Derivative convergence identifies the
+tracked tangent with the derivative of
+the limit. The lift and the scale retain
+their period identities, so the limiting
+observations reconstruct an actual
+periodic analytic displacement and scale.
+
+When conjugacy residuals tend to zero,
+continuity at the limiting path in the
+tube gives the actual conjugacy equation.
+For the scale equation, convergence of
+the sampled normal block gives convergence
+of its unique bounded slow graph. The
+principal log is Lipschitz on the near-one
+disk, so under that convergence the limiting
+scale residual vanishes as well.
+
+With the stated seed and tube bounds, the
+literal initialization and restart construct
+the real mesh, and both residual budgets
+tend to zero. The limiting analytic lift
+solves the actual ambient conjugacy equation.
+For the full critical normal form, it remains
+to identify the sampled normal blocks at
+that limit and use the scale continuity
+estimate there. Angle variation and the
+physical moving barrier are separate.
+
+\clearpage
+\section{The scale equation at the actual limit}
+
+On every smaller positive-width strip, the
+tracked tangent converges to the derivative
+of the reconstructed lift, evaluated at the
+shifted phase. The fast and slow derivative
+columns converge uniformly to the actual
+ambient columns along the limit path: the
+sampled points and the limit point lie in the
+same fixed seed ball at each phase.
+
+The phase tangent has modulus at least
+\(1/2\). Inversion on these sampled tangents
+satisfies
+\[
+ \|u^{-1}-v^{-1}\|\le 4\|u-v\|.
+\]
+Thus the four entries of the sampled normal
+block converge to the entries read from the
+limit embedding. The bounded slow graph
+of that block is the uniform limit of the
+bounded graphs of the stages. The scale
+continuity estimate applies to these actual
+blocks, and gives zero log defect on the
+smaller strip.
+
+Writing \(n(\theta)\) for the resulting
+slow multiplier and \(h\) for the limit
+log scale, the equation is
+\[
+ \log n(\theta)+h(\theta)-h(\theta+\alpha)=0.
+\]
+The associated scaled slow normal vector
+is carried to the next such vector with
+multiplier one. This is a statement in the
+normal quotient by the tangent direction.
+The sampled line and scale are real on the
+real axis.
+
+The phase projection of the limit is
+strictly increasing and onto on the real
+lift, because its derivative is within the
+tangent budget of one and its displacement
+is bounded. The resulting invariant lift
+is therefore a graph over the phase.
+Uniform variation in the rotation parameter
+and the physical moving-barrier estimates
+are still required for the basin-loss result.
+
+\clearpage
+\section{Comparing two rotation angles}
+
+Write \(T_\alpha u(\theta)=u(\theta+\alpha)\), and let
+\(\|\cdot\|_R\) be the supremum norm on the strip of width \(R\).
+For \(s<R\), set \(\delta=(R-s)/2\). The checked shift estimate is
+\[
+ \|(T_\alpha-T_\beta)u\|_s
+ \le \delta^{-1}\|u\|_R\,|\alpha-\beta|.
+\]
+Subtracting the actual equations for the two expanding solutions
+gives a residual with a forcing difference, a coefficient difference
+times the old solution, and this translated old solution. The same
+comparison works for the bounded slow affine inverse and its
+actual slope response. For normalized cohomology the old solution is
+translated on an intermediate strip and the inverse at the new angle
+takes a separate inner loss.
+
+For two slow graphs \(P_\alpha,P_\beta\), suppose all four corresponding
+normal entries differ by at most \(D\) on the wider strip, and both
+blocks satisfy the same reference bounds. Applying projective
+contraction to the difference gives
+\[
+ \|P_\alpha-P_\beta\|_s
+ \le 2D+\delta^{-1}\|P_\beta\|_R\,|\alpha-\beta|.
+\]
+The resulting multiplier difference is bounded by \(5D/4\) plus
+one eighth of the right-hand side. The principal log estimate and
+the shift bound then control the actual sampled scale residual.
+
+The mean is unchanged by restriction. If \(m\) denotes that common
+mean and both denominators have modulus at least \(b>0\), Lean proves
+\[
+ \left|\frac{m(f)}{m(a)}-\frac{m(g)}{m(c)}\right|
+ \le \frac{\|f-g\|_s}{b}+\frac{\|g\|_s\,\|c-a\|_s}{b^2}.
+\]
+In the height row, the numerator is the actual scale right-hand side
+minus the log response of the retained particular direction.
+
+The checked estimates compare individual stages. The dependence
+of the full correction and paired nonlinear residuals on the angle,
+the resulting positive-measure parameter image, and the physical
+center and moving-barrier bounds are addressed in the sections that follow.
+
+\clearpage
+\section{The log row in two moving frames}
+
+Use widths \(s<t<R\). Let \(D\) bound the differences of the four
+frozen normal entries, and write \(d\) for a bound on the old
+predicted normal increment and \(E\) for a bound on the difference
+of the two predicted increments. All three bounds are on the
+widest strip. Set
+\[
+ V=D+\frac{\|P_\beta\|_R}{(R-t)/2}|\alpha-\beta|,
+ \qquad
+ B=\frac{|\alpha-\beta|}{(t-s)/2}.
+\]
+On width \(t\), the differences of the slow slopes and of the
+shifted slopes are at most \(2V\). The fast and slow multipliers
+and their inverses can therefore be compared on that strip.
+Expanding the four terms of the moving affine forcing gives a
+bound proportional to \(E+dV\). The existing affine solve
+comparison uses the second gap to translate the old solution.
+
+Let \(\mathcal J_\alpha H\) and \(\mathcal J_\beta K\) be the
+logarithmic responses to the two actual predicted normal increments.
+Lean verifies
+\[
+ \|\mathcal J_\alpha H-\mathcal J_\beta K\|_s
+ \le 8E+64d(V+B).
+\]
+The same theorem applies to the ambient height row with the
+predictions from the sampled Hessian and the moving tangent.
+
+The normal read uses the reciprocal of the phase tangent.
+Under its half-modulus bound, if the raw tangent and normal
+column differences are at most \(A\), and the magnitudes of
+the relevant raw columns are at most \(M\), the difference of
+each frozen normal entry is at most \((1+2M)^2A\).
+The two normal columns follow the old physical paths inside
+the same balls. Their differences are bounded by the Hessian
+norm times the physical path difference. For the shifted
+tangent, changing the embedding uses one Cauchy gap and
+changing the angle in the derivative of the old displacement
+uses two.
+
+The bound still takes the difference \(E\) of the actual
+normal predictions as an input. Controlling those predictions
+in terms of the paths and directions is needed to use the log
+row in a comparison of two full Newton steps.
+
+\clearpage
+\section{The moving normal prediction}
+
+For either ambient normal unit vector \(w\), the corresponding
+predicted column along an old path \(x\) is the Hessian
+\(D^2F(x)[u,w]\), where \(u\) is the actual joint embedding and
+parameter correction. If two old paths \(x,y\) lie in the same
+seed balls, the bound \(N\) on the derivatives of the 25 Hessian
+entries gives
+\[
+ \|D^2F(x)-D^2F(y)\|\le 25N\|x-y\|.
+\]
+With \(C\) a bound on \(\|D^2F(x)\|\), the two actual columns
+therefore differ by at most
+\[
+ C\|u-v\|+25N\|x-y\|\,\|v\|.
+\]
+The tangent prediction is the shifted derivative of the
+embedding correction. Its comparison uses one strip gap for
+the change of correction and two for translating the derivative
+of the old correction.
+
+The moving normal read differentiates an entry of the form
+\[
+ b-(ka)p,
+\]
+where \(k\) is the reciprocal phase tangent, \(a\) is a normal
+tangent entry, and \(p,b\) are coordinates of an ambient column.
+Suppose the old frame inputs and reciprocals have norm at most
+\(K\), and their differences have norm at most \(D\). If the
+predicted columns differ by at most \(E\) and the old predicted
+jet is bounded by \(W\), Lean checks the entrywise bound
+\[
+ (1+K^2)^2 E+4K(1+K^2)D W.
+\]
+This is the difference of the actual normal predictions used
+in the logarithmic row.
+
+The physical correction comes from the solved direction in the
+tangent and scaled slow frame. A second comparison bounds its
+change by the change of solved coordinates and the frame change
+times the old direction size. The exponential scale comparison
+uses the difference of the actual analytic log scales. The
+retained top rows and three mean pivots still have to be
+combined to bound the whole correction.
+
+\clearpage
+\section{Variation of the retained top equations}
+
+The retained coefficient read consists of the reciprocal phase
+tangent, a base-frame read of the ambient column, and the tilt
+and scale of the shifted frame. Suppose their primitive magnitudes
+are bounded by \(K\ge1\) and the corresponding differences
+by \(D\). If the new and old raw columns differ by at most \(A\)
+and the old column is bounded by \(E\), their base reads differ
+by at most
+\[
+ (1+K^2)A+2KDE.
+\]
+For the full shifted read the bound is \(1+K\) times this
+quantity plus \(D(1+K^2)E\). The same comparison applies to the
+raw conjugacy defect. In particular the part caused by moving
+the read frame is multiplied by the old defect size. These
+bounds compare all retained top coefficients, the true expanding
+diagonal, and the three residuals.
+
+The slow mean division uses the actual column
+\(a_m=s_m+D_0x_m\), with \(D_0\) the retained fast-to-slow
+coefficient and \(x_m\) the expanding response to the height
+parameter. The two numerators are the mean of the particular
+slow datum and the negative mean of the free angle column.
+The three expanding responses compare on a narrower strip; this
+restriction leaves both original scalar quotients unchanged.
+
+The tangent mean similarly uses the actual denominator,
+including the fast and slow responses, the height-to-phase
+shear and the free angle column. Let \(L\) bound a denominator
+difference, \(P\) the corresponding numerator difference and
+\(N_0\) the old numerator magnitude, with both mean denominators
+bounded below in modulus by \(b>0\). The comparison is
+\[
+ \frac{P}{b}+\frac{N_0 L}{b^2}.
+\]
+Here the numerator and denominator differences may be bounded
+before taking means. Lean carries the resulting comparisons
+through the actual normalized data for the next cohomology
+solve. Section~\ref{sec:solves} combines the two top cohomology stages and the height division to bound the whole correction.
+
+\clearpage
+\section{Combining the normalized solves}\label{sec:solves}
+
+The top solve retains the two actual slow cohomology responses
+and the two actual tangent responses, together with their
+means and equations. The particular and free directions are
+formed from these same responses. After comparing their
+right-hand sides at the respective working widths, the
+cohomology comparison gives the differences of the solutions
+on a common inner strip. Restriction preserves the formulas
+that assemble the two directions.
+
+Write \(p_0,p_q\) for the actual particular and free directions,
+and \(\mathcal J\) for their logarithmic response. If
+\(p=p_0+a p_q\) solves the fourth row, taking its mean yields
+\[
+ a=\frac{m(g-\mathcal J p_0)}{m(\mathcal J p_q)} .
+\]
+The mean of the scale cohomology term is zero. Thus this scalar
+is determined by the actual solved row whenever the third pivot
+is nonzero.
+
+Compare two steps with height datum difference bounded by \(A\)
+and particular and free log-column differences bounded by
+\(B\) and \(C\), respectively. If \(b>0\) bounds both pivot
+moduli from below and the old height numerator has norm at most
+\(N\), the scalar difference is at most
+\[
+ Q=\frac{A+B}{b}+\frac{NC}{b^2}.
+\]
+With \(P,D\) bounding the particular and free direction
+differences and \(K\) bounding the new free direction, the
+assembled direction difference is bounded by
+\[
+ P+KQ+D\,N/b.
+\]
+The scale datum uses the same scalar and log-column responses.
+Its comparison feeds the actual normalized scale solve on a
+smaller strip. Real averaging does not increase either
+difference.
+
+The linear estimates still require bounds for their inputs
+along two realized meshes. Section~\ref{sec:paired} begins the comparison of nonlinear paired residuals needed to sum the angular correction.
+
+\clearpage
+\section{Mixed comparisons of the nonlinear errors}\label{sec:paired}
+
+For the ambient map write the genuine Taylor error as
+\[
+ R(x,w)=F(x+w)-F(x)-DF(x)w.
+\]
+Suppose the two bases and their correction segments lie in a
+common ball, with each base at least \(M\) inside that ball.
+If the corrections have norm at most \(M\), the Hessian has
+norm at most \(B\), and the Hessian has Lipschitz constant \(L\),
+Lean proves
+\[
+ \|R(x,w)-R(y,v)\|
+ \le BM\|w-v\|+L\|v\|^2\|x-y\|.
+\]
+The first term comes from changing the correction at a fixed
+base. For the second, two mean-value estimates control the
+change of base while keeping the old correction fixed.
+
+In the actual conjugacy defect the solved top rows cancel all
+retained terms. The remaining terms are the old defect derivative
+times the phase correction, the old exponential scale defect
+times the slow correction in the shifted frame, and the ambient
+Taylor error. The old derivative difference costs a Cauchy gap
+on the actual old defect difference. These identities give a
+mixed estimate of the actual next conjugacy defects on the
+common ball.
+
+For the scale row, let \(x\) be the old slow multiplier, \(w\)
+its actual increment, and \(p\) the predicted logarithmic response.
+After solving the scale row, the next defect has the exact split
+\[
+ \left(\log(x+w)-\log x-\frac{w}{x}\right)
+   +\frac{w-xp}{x}.
+\]
+The first term satisfies the mixed Taylor bound for the principal
+logarithm. The second is estimated by the difference of the two
+multiplier prediction errors, plus the old prediction error
+times the change in the reciprocal old multiplier.
+
+The remaining scale estimate is the mixed change of
+\(w-xp\) for the actual nonlinear slow graphs. Both components
+must then be put into one uniform estimate along two realized
+iterations.
+
+\clearpage
+\section{The mixed slow-multiplier prediction error}
+
+Let \(P,Q\) be the old and new normalized slow graphs at
+one angle, \(H\) the exact normal-block increment, and
+\(W=Q-P\). Subtract the two cross-multiplied graph equations.
+The finite slope difference solves a contractive affine
+equation with the new fast denominator and a cross multiplier
+using the new block at \(P\). Its forcing is the actual linear
+forcing in \(H\) evaluated at \(P\). This lets the affine
+comparison bound the finite increment at two rotation angles
+without putting an unknown quadratic term on the right-hand
+side.
+
+Let \(d\) bound the sizes of both exact increments,
+\(E\) their difference, \(V\) the old and new frame differences,
+and \(C\) the differences of the two finite slope increments
+and their translates on a common work strip. The mixed
+quadratic forcing is bounded by
+\[
+ 3dC+5dE+12d^2V.
+\]
+The old affine inverse then controls the mixed Taylor error
+of the slow graph on an inner strip. Its angle-change term
+uses the old graph error, which is already quadratic.
+
+If \(Z\) is the graph change minus its linear response to
+the exact block increment, the exact multiplier remainder
+is \(H_cW+N_cZ\), with \(N_c\) the old normal entry. When
+the solver uses a predicted block increment, the actual
+multiplier error is this exact remainder plus the linear
+multiplier response to the exact increment minus the
+predicted one.
+
+Lean compares these two contributions and applies the bound to
+the actual solved scale rows. The remaining second-order input
+is the mixed change of the error in the predicted ambient
+normal block. The estimates have still to be verified
+uniformly along the realized Newton iterations.
+
+\clearpage
+\section{Mixed error of the ambient normal block}
+
+Let \(r=ka\) be the ratio of a normal tangent entry to the
+phase tangent, where \(k\) is its reciprocal. Let \(p\) be
+the phase component of an ambient normal column. For one step
+write \(\Delta t,\Delta p,\Delta r\) for the changes of the
+phase tangent, phase component and ratio. The exact Taylor
+error of the normal read is
+\[
+ \Delta r\,(k\,\Delta t\,p-\Delta p).
+\]
+Thus each factor is first order in the increment. In the
+two-step comparison a change of increment is multiplied
+by one small factor; a change of frame is multiplied by
+two. The discrepancy between the actual and predicted
+ambient columns adds its linear normal read.
+
+For each normal column the projected derivatives of the
+ambient map have uniform bounds on the common seed balls.
+The proof applies compactness to the phase and offset, and
+bounds the derivatives by evaluating on the finite ambient
+basis. For two base points and corrections in those balls,
+let \(M\) bound the correction norms, \(D\) their difference
+and \(B\) the distance between the base points. The mixed
+prediction error of the sampled ambient columns is bounded
+by
+\[
+ C_{\rm jet} M D+C_{\rm jet} M^2B.
+\]
+The tangent prediction is the exact tangent change, so its
+error is zero. The bound therefore applies to the raw
+ambient error in the actual scale data.
+
+Lean combines these two estimates for the normal-block
+prediction error used in the solved scale row. The exact
+block increments also follow by adding the predicted increments
+and their errors. The remaining parameter estimate must put
+these bounds and the conjugacy estimate on two realized
+iterations, with costs that can be summed through the mesh.
+
+\clearpage
+\section{A mixed mesh budget and the physical angular limit}
+
+Each original work gap can be subdivided into \(m\) pieces
+without changing its endpoints. Each refined Cauchy cost is
+\(m\) times the original, and each refined cohomology cost
+is \(m^{n+1}\) times the original for the inverse with
+exponent \(n+1\). A fixed subdivision therefore preserves
+the geometric growth rate of the mesh costs.
+
+Center the physical angular coordinate at its bare rotation
+angle before comparing two actual mesh states. Their literal
+seed observations then agree. For \(\Delta=|\alpha-\beta|\),
+assume a residual difference at most \(E_i\Delta\) and a
+centered-state difference smaller than \(\Delta\). If \(L_i\)
+bounds the mixed step cost, the checked induction uses
+\[
+ 3L_i E_i\Delta
+ \quad\text{and}\quad
+ 3L_i E_i^2\Delta
+\]
+as bounds for the movement difference and the next residual
+difference. The mixed step estimates must supply these costs
+for the two actual successors. The centered-state observation
+on the next active strip uses contractive restriction.
+
+A common double-exponential tolerance can absorb every fixed
+power of the geometric cost, while the sum of the movement
+allowances is at most one half. Lean verifies that under
+the mixed step hypotheses the limit angular correction then
+has Lipschitz constant at most one half on the good rotation
+set. The resulting image of the actual physical angular
+parameter is compact and has positive Lebesgue measure.
+
+At the seed the conjugacy-defect comparison is controlled
+by the derivative of the actual seed defect in the angle:
+the ambient angular column minus the reference phase unit.
+The initial log-scale comparison and the uniform mixed
+estimates for successive actual corrections remain to be
+connected to this induction.
+
+\clearpage
+\section{The literal seed and the actual restart}
+
+At the reference seed the log scale is zero. The initial
+scale defect is therefore the principal log of the actual
+slow multiplier. The four normal entries are the normal
+coordinates of the actual ambient first jet. A uniform
+bound on the ambient Hessian applied to the angular
+direction bounds the variation of those entries along
+the real seed segment.
+
+Take a wider seed width \(t\), with the active width
+\(s<t\). If \(D\) bounds the variation of the seed normal
+entries per unit angle and \(\sigma\) bounds the ordinary
+normal-jet error at the old seed, its normalized slope
+has norm at most \(2\sigma\). The mixed scale residual
+on width \(s\) is then at most
+\[
+ \left(3D+\frac{\sigma}{t-s}\right)|\alpha-\beta|.
+\]
+Uniqueness of the bounded projective graph identifies the
+restricted wider graph with the solver's active seed
+graph. Along with the angular-column test for the seed
+conjugacy defect, this gives the two initial comparisons
+under their stated jet bounds.
+
+Each link of the realized iteration now retains its
+actual solved direction and scale correction, their
+solved row equations, and the admitted corrected path.
+The next mesh state is its restart. Its observed
+movement is the restricted displacement increment,
+its differentiated tangent increment, the log-scale
+correction, and the two physical parameter increments.
+The next conjugacy residual agrees at the measured outer
+width, and the next scale residual is the restriction
+of the corrected scale defect to the next active width.
+
+These identities let the mixed estimates be applied to
+the corrections actually used by the iteration. One
+uniform mixed step bound for those witnessed pairs remains
+to be assembled.
+
+\clearpage
+\section{Uniform inputs to the two-angle linear solve}
+
+Consider two actual old stages at rotations \(\alpha,\beta\).
+Write \(d\) for the distance between their centered
+observations plus \(|\alpha-\beta|\), and \(E_\Delta\)
+for a bound on the mixed pair of physical residuals.
+If the old stages have room in a common seed ball,
+their physical paths differ by at most \(d\) there.
+The bound on the ambient Hessian controls the changes
+of the two normal and two parameter columns.
+
+On the first narrower strip the shifted tangent is
+compared by a Cauchy estimate. On the next strip the
+projective graph estimate controls the actual slow
+line and its translate. The exponential scales are
+read from the small actual logarithmic scales.
+Restriction commutes with all these coefficient reads,
+so the inputs are the retained rows of the original
+solver, restricted to the comparison width.
+
+If \(K\ge2\) bounds the fixed jet magnitudes and both
+inverse gaps, Lean bounds the differences of every
+retained top coefficient and the expanding diagonal
+by \(K^{21}d\). With \(E_{\rm old}\) bounding the older
+physical residual, the three retained conjugacy data differ
+by at most
+\[
+ K^{16}\bigl(E_\Delta+E_{\rm old}\,d\bigr).
+\]
+The second term comes from applying a changing frame to
+the old defect. The fourth actual datum has difference
+at most \(E_\Delta\) directly, by restriction of the
+sampled logarithmic defect.
+
+These bounds supply the input weights for the two-angle
+linear solve. The comparison of the actual solved directions
+and the actual next residuals still has to be combined
+with them at the work widths used in the iteration.
+
+\clearpage
+\section{Exact forcing for the correction difference}
+
+The normalized top equations are injective after
+fixing the slow and tangent means. In the homogeneous
+system the fast solve expresses the fast coordinate in
+terms of the two scalar parameters. The first mean
+then expresses the height scalar in terms of the
+angle scalar. The mean-zero slow cohomology response
+is thereby fixed, and the second mean makes the angle
+scalar zero. The normalized tangent coordinate also
+vanishes.
+
+Without fixing the slow mean, the homogeneous top
+solution is its slow mean times the actual mean-one
+free response. The third pivot removes this remaining
+constant when the fourth row is imposed. Lean proves
+uniqueness of the full normalized correction and
+retains the tangent and scale gauges in the actual
+real step. The pivot means and their kernel data are
+preserved under restriction.
+
+For two actual corrections, subtract the retained
+equations using the operator of the new side. If
+\(q\) is the older correction, the forcing consists of
+the right-hand-side difference minus the operator
+difference applied to \(q\). The extra translation in
+each row is controlled on a smaller strip. With the
+input bounds from the preceding page and the older
+direction bound, the exact three top data have norm
+at most
+\[
+ K^{71}(E_\Delta+E_{\rm old}d).
+\]
+Here \(K\) also bounds the additional inverse Cauchy
+gap. The exact fourth datum additionally contains the
+translation difference of the older scale solution.
+That term has zero mean, so it does not alter the
+third scalar division.
+
+The resulting linear norm estimates transfer to the
+actual witnessed difference by uniqueness once the
+bounded comparison solve for these data is constructed
+on the common work widths.
+
+\clearpage
+\section{Solving the exact mixed equations}
+
+Changing the forcing on the top rows does not change the
+two expanding parameter responses or the mean-zero free slow
+response. Their uniqueness identifies the free direction in
+the bounded comparison solve with the restriction of the
+retained one. Both mean pivots therefore have the
+same values on the new widths. The third mean also stays
+unchanged when both the direction and the output of the
+actual log response are restricted.
+
+The direction comparison uses three interior widths in the
+original gap from direction to height. It retains control
+of the correction above the old height width. The comparison
+scale solve uses two widths below the old scale solution
+and above the next active mesh point. Dividing both gaps
+into four gives a Cauchy cost factor of four and a
+cohomology cost factor of \(4^{n+1}\).
+
+On these widths the inhomogeneous particular solution is
+constructed with the exact mixed right-hand sides, and the
+fourth row is solved with the restricted ambient log
+operator. The two zero means are inherited from the
+witnessed real steps. Uniqueness identifies the constructed
+solution with the restricted difference of the actual
+corrections. If \(E\) bounds the comparison forcing and
+\(K\) bounds the inverse costs, the direction difference is
+bounded by \(K^{46}E\) and the scale difference by
+\(K^{48}E\).
+
+The height datum difference is bounded directly by the
+older paired scale residual. The other fourth-row inputs
+are the log operator difference applied to the older
+direction and the translation of the older scale solution.
+The translation has its own inverse-gap bound. The next
+page bounds the operator mismatch from the actual old
+stages before applying the solved comparison along the mesh.
+
+\clearpage
+\section{The log operator on the older correction}
+
+At the comparison strip the two log rows act on the same Newton
+coordinates. Their physical meanings differ because the old tangent,
+slow line and exponential scale are different. Write
+\(d=D+|\alpha-\beta|\) for the centered state separation plus the
+angle separation, and let \(P\) bound the older direction. A common
+strip loss bound \(K\) controls the perturbation of the physical
+direction by \(K^{15}dP\), while its older size is bounded by
+\(K^3P\).
+
+The ambient map is the same for both stages. Their physical paths
+fit in the same balls of the older seed tube. Evaluating the Hessian
+on the older direction therefore separates the change in the
+direction from the change in the Hessian. Together with the
+shifted tangent estimate, this gives a mixed bound for the
+predicted normal increment. The slow graph and log response change
+on two further strips. In particular, on the final comparison strip
+the log row difference on the older direction is bounded by
+\[
+  K^{36}dP.
+\]
+
+For the recorded step, the older direction is bounded by
+\(K^{46}E_{\rm old}\), so its contribution to the fourth-row
+forcing is at most \(K^{82}E_{\rm old}d\). The height datum
+difference is measured directly by the paired old residual.
+The translation of the older scale correction is bounded on the
+same working strip from its wider analytic value. Transporting
+the checked estimates to the exact saved operators gives
+the fourth-row forcing bound
+\[
+ K^{84}\bigl(E_\Delta+E_{\rm old}d\bigr).
+\]
+
+Lean checks this forcing bound for the original saved operators
+of the two witnessed steps. The same comparison keeps the
+original log-scale translate and the two sampled height data.
+
+\clearpage
+\section{Forcing at the saved Newton steps}
+
+Let \(E_\Delta\) bound the pair residual, \(E_{\rm old}\) the
+older residual, and \(d\) the centered state distance plus the
+angle distance. Write \(K\) for a common budget for the
+refined strip gaps and the inputs of the linear solve.
+The stored older correction has size at most
+\(K^{46}E_{\rm old}\); the stored older log correction has
+size at most \(K^{48}E_{\rm old}\).
+
+For the top three rows the sampled coefficient and fast diagonal
+differences act on the saved older correction. Their contribution
+retains both the older residual and the stage separation.
+On the inner source strip the three exact forcing terms have
+a common bound
+\[
+ K^{71}\bigl(E_\Delta+E_{\rm old}d\bigr).
+\]
+For the fourth row the two narrower log gaps are both one eighth
+of the old residual-to-restart gap. Their combined endpoint is
+exactly the first quarter subdivision already used for the
+refined height source. On that strip the exact height forcing
+is bounded by
+\[
+ K^{84}\bigl(E_\Delta+E_{\rm old}d\bigr).
+\]
+
+The two top pivot bounds survive restriction in their mean
+form. The height pivot uses the actual normalized free direction
+of the selected top trace. The refined log response costs at most
+sixteen times the original inverse-gap budget because its
+direction and response strips are still separated by the
+original height-to-residual gap. The seed-tube tests supply those
+inputs for the actual sampled operators. The refined solve then
+bounds the differences of the recorded corrections:
+\[
+ \|\Delta p\|\le K^{130}\bigl(E_\Delta+E_{\rm old}d\bigr),
+ \qquad
+ \|\Delta\eta\|\le K^{132}\bigl(E_\Delta+E_{\rm old}d\bigr).
+\]
+The nonlinear update and the physical center chart require
+additional bounds.
+
+\clearpage
+\section{Movement and the next conjugacy residual}
+
+Let \(d\) denote the centered distance of the two old observations
+plus the angle separation. Write \(e\) for a common single-step
+residual bound, \(E_\Delta\) for the old mixed residual bound, and
+\(W=E_\Delta+ed\). The refined direction and scale strips have
+different widths. Restricting either recorded correction to its
+respective refined strip preserves its observed displacement,
+its tangent on the common inner strip, and both of its physical
+parameter increments.
+
+The two physical increments differ by at most \(K^{134}W\).
+This includes the difference of the solved coordinates and
+the change in the old frame acting on the older coordinates.
+Taking one derivative to observe the tangent costs one more
+inverse gap. On the actual next active strip, the movement
+difference is therefore at most \(K^{135}W\). This gives the
+corresponding increment bound for the centered state distance.
+
+On the old residual strip the retained top rows cancel
+exactly. The omitted tangent column is a derivative of the
+old ambient conjugacy defect on its wider strip. The shifted
+slow vector is compared using the inverse exponential already
+present in the retained read. The remaining Taylor remainders
+use the same seed balls and the physical increments of the
+actual saved steps. When the common seed balls have room for
+both increments, Lean checks
+\[
+  \|\Delta \mathcal E_{\mathrm{next}}(z)\|
+     \le K^{188}e\bigl(E_\Delta+ed\bigr)
+\]
+on the entire next outer strip. This is the conjugacy part of
+the mixed nonlinear step. The next page bounds the scale part
+using the corresponding multiplier prediction errors. The
+saved fourth rows cancel exactly, and the three predicted
+scale columns have absolute bound \(K^{50}e\) and mixed bound \(K^{136}W\).
+
+\clearpage
+\section{The mixed scale residual}
+
+The recorded tangent prediction is exact. The two transverse
+columns leave projected Taylor remainders. On the common seed
+balls, bounds on the projected third jets and their variation
+give absolute error \(K^{99}e^2\) and mixed error bounded by
+\(K^{185}eW\), where \(W=E_\Delta+ed\) as on the preceding page.
+
+Reading the columns in the actual old and new tangent frames
+preserves the quadratic factors. The two actual normal increments
+are bounded by \(K^{56}e\), their difference by \(K^{253}W\),
+the older normal prediction error by \(K^{110}e^2\), and the
+mixed normal prediction error by \(K^{252}eW\).
+
+The scale comparison then uses three interior points of the last
+width gap. The first controls the slow graph reads; the other
+two absorb the changes of the phase translations. The separate
+bound on the older multiplier prediction error matters because
+that error is multiplied by the change in the old multiplier.
+The two solved scale rows cancel before restriction to the next
+active strip. Under the shared seed-tube and smallness hypotheses,
+the resulting next scale residual difference is bounded by
+\[
+   K^{1820}e\bigl(E_\Delta+ed\bigr).
+\]
+The exponent is a coarse uniform loss budget. The estimate retains
+the factor of the old defect needed by the paired mesh recurrence.
+Lean checks the two residuals and the centered movement together for
+the same recorded steps. The next page discharges the uniform
+bounds and runs the paired induction under the common seed tests.
+
+\clearpage
+\section{A compact family of physical angles}
+
+On a common seed tube, restrict the phase to one deck period
+and an interior strip. The angle interval and the closed offset
+ball are compact. Periodicity and continuity give a single bound
+for the ambient derivatives and for the two projected higher
+jets, on the whole angle interval. In the mixed solve the same
+constant works for both members of each pair.
+
+Use one tolerance schedule for all angles. The movement budget
+pays for the refined scale smallness test and leaves room for the
+two physical increments in their common seed balls. The mixed
+residual estimate starts at the literal seed: its conjugacy
+part comes from the angle column, and its scale part comes from
+the angle derivative of the first jet and one fixed strip loss.
+The induction applies to the same saved steps that produce the
+limiting observations.
+
+If \(q=\tfrac12\) is the total movement allowance for the centered
+difference, the limiting observations have centered distance
+at most \(q|\alpha-\beta|\). In particular
+\[
+  \tfrac12|\alpha-\beta|
+   \le |\nu(\alpha)-\nu(\beta)|
+   \le \tfrac32|\alpha-\beta|.
+\]
+The compact Diophantine set has positive measure, and the image
+in the actual angular coordinate has positive measure too.
+The same limit for each rotation carries the real analytic
+conjugacy and the normalized neutral slow line. The phase
+homeomorphism extends to a chart straightening the real circle
+and commuting with the deck translation. This chart does not
+construct an invariant center surface. These conclusions use the
+common tube, small reference-jet tests, and angle interval room
+specified in the theorem.
+
+\clearpage
+\section{Moving-barrier coordinates and derivative bounds}
+
+A moving graph \(b\) changes the height coordinate by
+\(w=z-b(x,\theta)\). For the full coupled map the shifted output
+is
+\[
+  Y(x,\theta,w+b)-b\bigl(X(x,\theta,w+b),\Theta(x,\theta,w+b)\bigr).
+\]
+The derivative in \(w\) is the actual vertical derivative of
+\(Y\) minus the derivative of the outgoing graph applied to
+\((X_z,\Theta_z)\). Thus a lower vertical margin \(m\) survives
+if the product of the graph slope bound and the base feedback
+bound is strictly below \(m\). This gives the trapping and
+zero-edge criterion when the lower residual and upper margin
+are supplied.
+
+On a normalized circle let \(g=\log\Lambda\), where
+\(g\ge L>0\), and let \(d\) be the forcing in the barrier slope
+equation. The periodic solution of
+\(e^{g(\theta)}l(\theta+\alpha)=l(\theta)+d(\theta)\)
+is the backward series
+\[
+ l(\theta)=\sum_{j\ge1}d(\theta-j\alpha)
+   \exp\!\left(-\sum_{i=1}^{j}g(\theta-i\alpha)\right).
+\]
+The term and its first two derivatives have summable majorants
+given by a polynomial in \(j\) times \(e^{-Lj}\).
+Lean differentiates this real series twice and bounds both
+derivatives. The remaining physical work is a smooth invariant
+center surface and the uniform margins in its actual chart.
+
+\clearpage
+\section{Smoothness of the invariant center sheet}
+
+Write the real forward map as
+\[
+ (z,x)\longmapsto \bigl(Y(z,x),\ \Lambda x+P(z,x)\bigr).
+\]
+The center variable \(z\) can include passive parameters.
+The existing inverse graph transform gives a small Lipschitz
+sheet. A bounded forward orbit in the same branch belongs
+to that sheet: the transverse distance from the graph expands
+by at least \(\Gamma-\tau B_0>1\) at each step.
+
+A smooth inverse root preserves the regularity of an input
+graph by the implicit function theorem. Its second derivative
+has an exact denominator given by the horizontal derivative
+minus the input slope applied to horizontal-to-center feedback.
+Its numerator contains the preceding graph curvature pulled
+back twice by the center derivative, plus the two ambient
+Hessian terms. This gives a uniform curvature bound when
+the squared center cost is smaller than the denominator.
+
+For the third derivative of the limit, iterate instead
+\[
+  g_{j+1}(z)=\frac{g_j(Y(z,g_j(z)))-P(z,g_j(z))}{\Lambda}.
+\]
+Its fixed equation is the same. With the stated uniform
+fourth-order bounds on \(P\) and \(Y\) in the slab,
+the large linear expansion pays for the fourth-order bound
+of each smooth iterate. A finite-difference estimate and
+geometric convergence then give convergence of all three
+derivatives. Lean checks that the original Lipschitz sheet is
+\(C^3\) under these assumptions.
+
+Subtracting the sheet makes the horizontal output vanish
+on the zero section, together with its derivative in
+every center direction. The next section applies the construction
+to the parameterized physical lift.
+
+\clearpage
+\section{The parameterized physical zero sheet}
+
+Put \(z=((\theta,h),(\mu,\nu))\); the reference center map includes
+both unchanged parameters. Shifts of \(x,\theta,h\) by integer multiples
+of \(1,1,2\pi\), and arbitrary shifts of \(\mu,\nu\), change this map by
+a constant vector. Each positive derivative is therefore unchanged.
+Reduce \(x,\theta\) to the unit interval, \(h\) to \([0,2\pi]\), and both
+parameters to zero. Compactness gives a common bound on the first
+four derivatives, independent of the horizontal degree.
+
+Write an actual physical lift in these coordinates as
+\[
+  (z,x)\longmapsto
+  \bigl(Y(z,x),\ (4k+1)x+P(z,x)\bigr).
+\]
+Assume joint derivative bounds of size \(\rho\) on the horizontal
+residual \(P\) through order four and on the positive derivatives of
+the center perturbation through order four. The first derivative
+bounds give the separate Lipschitz inequalities for the true center map
+and horizontal expansion at least \(4k\) for \(\rho\le1\).
+For \(0<w\le1\), \(0\le\tau\le1\), \(0\le\rho\le\min(w,\tau)\)
+and sufficiently large \(k\), the graph theorem gives the small \(C^3\) graph \(x=g(z)\). Equivariance under one physical turn
+makes the graph periodic: shifting a graph orbit gives a bounded
+orbit in the same branch, so it must also lie on the graph.
+
+On the real part of the analytic tube, require that the ambient
+Newton lift and the physical lift agree after reading the coordinates
+in physical order. The analytic limit's real orbit then has exactly
+the same physical parameters and rotation equation. Its horizontal
+coordinate is bounded by the norm of its strip displacement, so it
+lies on \(g\). No bound on the unwrapped angle is needed.
+
+After subtracting \(g\), the zero section is invariant. Its
+linearization has zero horizontal component on center vectors;
+on a unit transverse vector the horizontal coefficient exceeds one
+uniformly. Hence any bounded transverse component of a forward
+derivative orbit is zero. The formalized statements use joint
+four-jet bounds and real lift agreement. The next section
+identifies the normalized slow direction in this chart.
+
+\clearpage
+\section{The actual neutral direction in the physical chart}
+
+The zero scale residual makes the normalized slow vector
+\(v=(0,e^u P,e^u)\), in phase, horizontal, and height order, satisfy
+\[
+   D G(K(\theta))v(\theta)
+     =v(\theta+\alpha)+b(\theta)K'(\theta+\alpha).
+\]
+Here the passive parameter increments are zero. The scalar \(b\)
+is the readout in the tangent direction of the same sampled derivative.
+The real and complex lifts agree on an open tube, so differentiation
+on its real part transports this equation to the physical map. The real
+readback of a complex multiple of a real tangent uses its real scalar.
+
+Let \(Z\) subtract the smooth physical graph and let \(T\) be the
+conjugate map. Differentiating \(Z\circ F=T\circ Z\) transports the
+equation. The error is still tangent to the circle, and its transverse
+component is zero because the circle lies on the sheet. The
+transverse coordinate of \(D Z\,v\) therefore evolves by the same
+uniformly expanding scalar as an exact derivative orbit. The strip
+bound for \(v\) and the sheet's slope bound keep this coordinate
+bounded, so it vanishes. The real slow representative in the graph
+chart has zero phase component and positive height \(\sigma=e^{\Re u}\).
+
+Write the phase and height of the critical circle as \(\phi(\theta)\)
+and \(H(\theta)\). The small phase displacement makes \(\phi\) a
+homeomorphism with nonvanishing derivative. Use the normalized height
+\[
+  (\vartheta,h)\longmapsto
+      \frac{h-H(\phi^{-1}(\vartheta))}
+           {\sigma(\phi^{-1}(\vartheta))}.
+\]
+At the output circle its differential annihilates the circle tangent
+and sends the transported slow representative to one. Thus the
+normalized output height has derivative one along the input ray with
+fixed phase and horizontal coordinate, adding \(y\,\sigma\) to the
+input height. This is the actual unit height derivative used by the
+barrier equation. The construction below supplies the joint
+perturbation bounds from local data. The second derivative and
+trapping estimates still remain.
+
+\clearpage
+\section{The local perturbation supplies the sheet bounds}
+
+Let \(q=(h,\mu,\nu)\) retain height and the two passive
+parameters, and let \(Q\) read \(q\) from the physical input.
+The phase and horizontal lift coordinates are both discarded by \(Q\).
+Choose a smooth bump \(\chi(q)\) equal to one on a closed
+inner ball with support in a larger closed ball. The latter is
+strictly inside the open slab on which the joint derivatives of the
+physical perturbation are bounded. For the literal reference \(F_0\)
+and the original lift \(F\), use the extension
+\[
+     \widetilde F=F_0+(\chi\circ Q)(F-F_0).
+\]
+It equals \(F\) on the inner slab and is \(C^4\) everywhere.
+Off the support the added term vanishes on a neighborhood, so all
+of its iterated derivatives there vanish.
+
+The fixed bump has compact support in the \(q\) coordinates.
+The first four derivatives, together with its value, have a common
+bound \(A\). Pulling back by \(Q\), whose operator norm is at most
+one, preserves this bound. Translating a cutoff with the same radii
+does not change its derivative budget. If the error \(F-F_0\) and
+its first four derivatives have norm at most \(\sigma\) on the
+open slab, the product estimate gives \(2^j A\sigma\) at order \(j\).
+Projection to the horizontal residual and augmented center error
+does not enlarge the bound. Thus \(16A\sigma\) suffices for both
+inputs of the smooth sheet proof. The phase deck law is preserved
+because \(Q\) does not depend on the lifted angle.
+
+The graph is locally invariant for the original lift and contains
+every bounded forward orbit in the inner slab. At the continued
+critical circle, the tracked seed distance bounds
+\(\|(h,\mu,\nu)-(0,0,\alpha)\|\).
+If that distance is smaller than the inner radius, the real circle
+never sees the cutoff. The extended and original lifts also agree
+on neighborhoods of each real critical point. The normalized
+height derivative on the previous page therefore holds for the
+original local map. This supplies the smooth-sheet step from local
+four-jet smallness. The next section controls the graph chart
+and its effect on the height update.
+
+\clearpage
+\section{Quantitative bounds in graph coordinates}
+
+The graph iterates have value and derivatives through order four
+bounded by the chosen width \(w\). The limit proof now retains
+convergence of the first three derivatives of those same iterates.
+Passing to the limit in their norms gives
+\[
+   \|D^j g\|\le w,\qquad 0\le j\le3.
+\]
+Consequently the horizontal chart displacement
+\(a(z,x)=(0,g(z))\) has the same bound, since the projection onto
+\(z\) and the inclusion of the horizontal component have norm at
+most one.
+
+Let \(R\) be the augmented reference map, \(F\) the augmented
+perturbed map, and \(J=\mathrm{id}+a\). Suppose that the positive
+derivatives of \(R\) through order three have norm at most \(B\),
+and \(F-R\) has all derivatives through order two bounded by \(e\).
+There is no value bound on \(R\). The conjugate \(T\) satisfies
+\[
+ T-R=(R\circ J-R)+(F-R)\circ J-a\circ(F\circ J).
+\]
+For \(w\le1\), \(J'\) has norm at most two.
+The difference \(R\circ J-R\) has two-jet norm at most \(5Bw\).
+At order two the four terms are the two changes in the input
+directions, the change of the reference second derivative at
+the shifted point, and the term with \(J''\).
+The other two summands give a combined bound
+\[
+   \|D^j(T-R)\|\le 5Bw+8e+2w\bigl(8(B+e)\bigr)^2,\qquad 0\le j\le2.
+\]
+This holds for the original map on the inner physical slab:
+undoing the graph chart changes only the horizontal coordinate,
+so it preserves membership in that slab.
+
+The horizontal second derivative of the reference height is
+\(\varepsilon\eta(2\pi)^2\cos(2\pi x)\), at least
+\(\varepsilon\eta(2\pi)^2/2\) when \(|x|\le1/6\) and
+\(\varepsilon\eta\ge0\). The error bound transfers to this
+component of the original map in graph coordinates. The next section
+passes through the phase and height normalization; the moving
+barrier and trapping margins still need their own estimates.
+
+\clearpage
+\section{Quantitative phase and height normalization}
+
+Read the phase displacement, circle height \(H\), and log scale
+\(u\) from the same Newton limit. At each differentiation restrict
+to half the remaining strip width. The strip Cauchy estimate then
+bounds the real derivatives through order three by a constant
+depending only on the initial width times the saved Newton
+distance. The complex estimates
+\(\lvert e^{\pm u}-1\rvert\le2\lvert u\rvert\), for
+\(\lvert u\rvert\le1\), give the corresponding bounds for the
+positive scale and its reciprocal.
+
+Write \(\phi=\mathrm{id}+a\) for the actual phase and
+\(r=\phi^{-1}\). If the derivatives of \(a\) through order three
+are bounded by \(d\le1/2\), let \(q=(1+a'(r))^{-1}\).
+The inverse has
+\[
+   r'=q,\qquad r''=-a''(r)q^3,\qquad
+   r'''=3a''(r)^2q^5-a'''(r)q^4.
+\]
+Together with \(r-\mathrm{id}=-a\circ r\), these formulas bound
+the inverse phase displacement through order three by \(64d\).
+Using the actual height chart
+\[
+    N(\theta,z)=(\phi(\theta),\,H(\theta)+e^{u(\theta)}z)
+\]
+and its inverse, both directions differ from identity in \(C^3\)
+by a constant times \(d\) on every bounded height band. The
+horizontal coordinate and physical parameters are left unchanged.
+The critical circle becomes the zero axis, rotating by \(\alpha\),
+and the earlier unit height derivative holds on its exact
+normalized height line.
+
+To compare the normalized physical map with the reference,
+write \(N=\mathrm{id}+a_0\), \(N^{-1}=\mathrm{id}+b_0\) and let
+\(F\) be the map in graph coordinates. With \(R\) the reference,
+\[
+ N^{-1} F N-R=(R\circ N-R)+(F-R)\circ N+b_0\circ F\circ N .
+\]
+If the forward chart error at the input is \(w_0\le1\), the
+map error at the shifted input is \(e\), and the inverse chart
+error at the actual output is \(v\), the two-jet bound is
+\(5Bw_0+8e+2v(8(B+e))^2\). Here \(B\) bounds the positive
+reference derivatives through order three. Only the heights at
+the actual input and output need to be bounded. The comparison
+holds on the original map wherever the shifted input is in the
+unchanged inner slab. The next section constructs the moving
+lower edge in these coordinates.
+
+\clearpage
+\section{The actual lower edge and its moving barrier}
+
+At the physical parameters of the continued circle, write
+\(F=(X,\Theta,Y)\) in the normalized coordinates. On the critical
+axis the map is \((0,\theta,0)\mapsto(0,\theta+\alpha,0)\);
+\(X_z=0\) and \(Y_z=1\) there. The physical cutoff extension
+satisfies the same equations and agrees with the original map
+on neighborhoods of the axis. Set
+\[
+ \lambda(\theta)=X_x(0,\theta,0),\qquad
+ d(\theta)=Y_x(0,\theta,0).
+\]
+The reference has constant \(\lambda_0=4k+1\) and zero \(d\).
+The first and second jet estimates control \(d,d'\), and the
+first jet keeps \(\lambda\ge2\). A uniform third derivative
+bound controls the second derivatives of the coefficients.
+The backward series therefore supplies the periodic \(C^2\)
+slope \(l\) with
+\[
+ \lambda(\theta)l(\theta+\alpha)=l(\theta)+d(\theta).
+\]
+Its value and first phase derivative are proportional to the
+small errors in \(d,d'\). Its second derivative uses a separate
+uniform bound.
+
+Take \(\psi(x)=\sin(2\pi x)/(2\pi)\) and
+\(b(x,\theta)=\psi(x)l(\theta)\). The shifted bottom residual is
+\[
+ R(x,\theta)=Y(x,\theta,b(x,\theta))-
+   b(X(x,\theta,b(x,\theta)),\,\Theta(x,\theta,b(x,\theta))).
+\]
+On the axis \(R=0\) and
+\(R_x=d+l-\lambda l(\theta+\alpha)=0\).
+Let \(v=(1,0,l(\theta))\), \(W=D^2F(0,\theta,0)[v,v]\), and
+\(\beta=(DF(0,\theta,0)v)_\Theta\). The exact second derivative is
+\[
+ R_{xx}(0,\theta)=W_Y-W_Xl(\theta+\alpha)
+    -2\lambda(\theta)\beta\,l'(\theta+\alpha).
+\]
+The terms with \(l''\) vanish because their profile factor
+\(\psi\) is zero on the axis. If \(M,B\) bound the second
+and first derivatives of the map, and \(|l|\le a\le1\),
+\(|l'|\le b_1\), the error below the unshifted height curvature
+is at most \(3Ma+2B^2b_1\). The reference height curvature on the axis is
+\(\varepsilon\eta(2\pi)^2\), so a second-jet error of \(e\) lowers the
+explicit curvature margin by at most \(e\).
+
+A positive uniform axis margin gives a quadratic bound on a
+common neighborhood by periodicity, compactness and Taylor's
+inequality. This near-edge bound transfers to the original
+map on a possibly smaller interval: the added physical
+height is \(e^u\psi(x)l(\theta)\), so the whole interval stays
+inside the unchanged slab. The next section fixes the
+near-edge radius before choosing the perturbation size.
+
+\clearpage
+\section{Uniform radius and critical trapping}
+
+A positive axis curvature alone gives a neighborhood that can
+depend on the perturbation. For trapping, choose the neighborhood
+first. Along the lower edge let \(a,b_1,c\) bound
+\(|l|,|l'|,|l''|\), with \(a\le1\), and let \(B,M\) bound the first
+and second derivatives of \(F\). Write \(C=2\pi\) and
+\(S=M+BCa\). The exact differentiated lower edge, on \(|x|\le r\),
+has curvature at least
+\[
+ \kappa-2Ma-BCa-(CB^2+S)a-2B^2b_1
+          -(Br)(cB^2+b_1S).
+\]
+Here \(\kappa\) bounds the unshifted horizontal height curvature
+at the perturbed input. In the last term the profile is evaluated
+at \(X\), and \(|\psi(X)|\le |X|\le B|x|\). This is why a
+uniform bound on \(l''\) suffices. For the literal reference one
+can use \(\kappa=\varepsilon\eta C^2/2-e\) on
+\(r\le1/6\), with second-jet error at most \(e\).
+
+At \(e=0\) the slope and its first derivative vanish in these
+bounds, since \(a,b_1\le Ke\). Choose \(r>0\) so that
+\(Br\,cB^2\) uses at most one quarter of the reference lower
+curvature. Taylor's inequality then gives quadratic bottom
+growth inside that fixed \(r\) for small \(e\). Outside it, on
+the fundamental interval, the reference bottom margin is
+\(\varepsilon\eta(1-\cos(Cr))>0\).
+
+At the top \(H=1/4\) the inward reference margin is
+\(\varepsilon(\operatorname{radial}(H)-2\eta)\).
+On the whole shifted band the height-value error is at most
+\(e+(2+\varepsilon D_r)a\), where \(D_r\) bounds the radial
+derivative on the enlarged height range. The vertical derivative
+of the shifted height is at least
+\[
+   1-\varepsilon D_r-e-(a+b_1)e.
+\]
+The last term pays for both outgoing base coordinates. A single
+positive error threshold preserves all three margins. The shifted
+height is then in \([0,H)\), with value zero exactly at
+\(x=w=0\) in the fundamental interval.
+
+If the shifted physical height fits in the inner slab, the
+entire comparison transfers to the original normalized map.
+Horizontal deck equivariance extends it to all lifts: the lower
+contact is at \(w=0\) and integer \(x\), which is one circle on the
+quotient. The next section moves the physical height parameter
+away from that critical value.
+
+\clearpage
+\section{Parameter drift and the local basin brackets}
+
+Keep the phase, scale and moving barrier fixed at the critical
+circle while allowing the invariant sheet to depend on the two
+physical parameters. In the normalized augmented map, changing
+only the height parameter \(\mu\) changes the reference
+height at rate \(-\varepsilon\) and has no reference effect on
+the outgoing base. The full shifted derivative is the outgoing
+height derivative minus the derivative of the barrier applied to
+both outgoing base derivatives. If the first jet error is at most
+\(e\) and the barrier slope data are bounded by \(a,b_1\), then
+\[
+   \partial_\mu G\le-\chi,\qquad
+   \chi=\varepsilon-e-(a+b_1)e.
+\]
+For \(\chi>0\), the critical nonnegative lower edge implies a
+strict lower margin of \(\chi(\mu_c-\mu)\) at \(\mu<\mu_c\).
+The inward top and the positive vertical derivative persist under
+the stated value and derivative budgets. This gives strict
+precritical trapping for the original map. Both parameter fibres
+and all intermediate inputs stay in the unchanged slab by the
+explicit height and parameter excursion bound.
+
+On the invariant centre sheet, use the original phase-height map
+at horizontal coordinate zero. The literal radial term has
+\(\operatorname{radial}''(0)=2\) and its second derivative
+lies in \([1,3]\) on a fixed small interval. The critical height
+map has value zero and first derivative one at height zero.
+Using first and second jet errors bounded by \(e<\varepsilon\),
+put
+\[
+  m=c=\varepsilon-e,\qquad M=\varepsilon+e,\qquad C=3\varepsilon+e.
+\]
+For \(d=\mu_c-\mu>0\) the drift is between
+\(md-Cw^2/2\) and \(Md-cw^2/2\).
+The positive bracket has endpoints
+\(A=\sqrt{m/C}\sqrt d\) and \(B=\sqrt{4M/c}\sqrt d\).
+The update sends \([A,B]\) strictly inward. From \(-A\) the
+first crossing goes up into \([0,B]\); from \(-B\) the first
+crossing leaves the local height strip downward.
+The phase can move with the height at every step.
+
+For \(d=\mu-\mu_c>0\) the drift is at most
+\(-md-cw^2/2\). Every centre point in the local strip therefore
+leaves it downward in finitely many steps. All earlier points
+stay on the invariant rectangle, and the centre iterates are the
+actual physical iterates up to the exit. Transfer from this local
+exit to the low trapping band is handled in the next section.
+
+\clearpage
+\section{Postcritical capture in the low band}
+
+Fix the postcritical height parameter and the angular parameter
+of the continued circle. The local centre comparison gives
+downward drift of at least
+\((\varepsilon-e)(\mu-\mu_c)>0\).
+To extend it through the middle height range, compare values
+with the literal zero-parameter reference: its centre height
+drift is \(-\varepsilon\,\operatorname{radial}(z)\).
+On \([-3/4,2]\) outside the fixed local fold interval,
+\(\operatorname{radial}\) has a positive compact minimum.
+Sufficiently small value error therefore gives downhill motion on
+that entire part of the same centre sheet. The sheet is exactly
+invariant on the unchanged physical slab.
+
+On the full normalized height range \([-2,2]\), the reference
+endpoint margins give an inward physical band, an inward low
+band \([-3/2,-3/4]\), and an invariant open region below
+\(-3/4\) within the physical band. On \([-2,-3/2]\) the
+reference radial term is strictly negative, so a separate uniform
+upward drift persists there. Thus a point arriving below the
+cutoff cannot miss the low trap by overshooting its lower
+edge: it reaches the low band in uniformly bounded additional
+time.
+
+The normalized lift has the integer deck law in both circle
+coordinates. It descends to a continuous map on the physical
+quotient of the smooth extension. The centre descent gives an
+open escape tube uniform in angle and height. The previously
+checked horizontal cone and bounded-distortion argument applies
+on the full invariant band and shows that almost every orbit
+enters the open region below the cutoff. The uniform additional
+entry argument then puts it in the closed low trap, where it
+stays thereafter. This avoids applying an inverse image
+argument to an exceptional set at an entrance time.
+
+The normalized original lift and its extension agree on the
+whole physical band under the explicit inner-slab and jet
+budgets. Their induced quotient maps and every forward iterate
+coincide there. Hence both the open escape tube and almost-sure
+low-band capture hold for the original normalized dynamics,
+under those same budgets.
+
+The original physical coordinates use the smooth forward chart
+and its smooth inverse, with their integer deck laws. On the
+real lift a differentiable map sends volume-zero sets to
+volume-zero sets. Passing through product quotient tiles gives
+absolute continuity for the inverse coordinate change on the
+physical quotient. Thus the almost-sure statement also holds
+in the unnormalized physical band given by the forward image
+of the normalized band, with capture in the forward image of
+the low trap. The coordinate change intertwines every iterate.
+
+\clearpage
+\section{The physical basin frontier and core contact}
+
+The periodic moving graph defines a change of height on the
+physical quotient. Its upper closed band and upper open
+strip are the inverse images of the corresponding horizontal
+bands under this change of height. On the centre axis the
+graph is zero, so these sets have the usual height intervals
+there. Before the critical parameter, strict trapping makes
+the entry basins of the closed traps equal to the entry basins
+of their interiors. They are open and disjoint.
+
+The square-root brackets give two actual entries on each
+vertical centre fibre. The first upward crossing from \(-A\)
+lands in \([0,B]\), hence in the upper band when \(B\le1/4\).
+The downward crossing from \(-B\) leaves the local strip.
+It stays on the actual centre axis and the outer radial margin
+takes it below the low cutoff; from there the checked finite
+entry argument takes it into the low band. Consequently the
+connected vertical interval \([-B,-A]\) meets the frontier of
+the upper entry basin, at every phase. These points are at
+most \(B\) from the normalized critical circle. Carrying them
+through the smooth chart gives points on the original physical
+frontier. The chart varies continuously with the physical
+height parameter, so the shrinking brackets approach the
+actual critical circle in the original coordinates as well.
+
+The positive bracket \([A,B]\) also gives a compact inward
+centre strip. Its forward-image intersection is nonempty
+and invariant onto, and lies in the full upper trapping core.
+For a continuous sequence of these maps converging to the
+critical map, the shrinking centre cores approach every
+phase of the irrational critical circle along the full
+sequence.
+
+At criticality the exact moving lower-edge preimage is the
+contact circle. It rotates onto itself, so the maximal upper
+core meets the moving lower edge precisely there. All other
+points of the core enter the open upper strip in one step.
+Arbitrarily small negative heights on the same centre fibre
+enter the low trap, by the negative quadratic critical drift
+and the outer radial estimate. Thus the intersection of the
+critical core with the upper basin frontier is exactly the
+contact circle. Conjugacy carries that set equality to the
+original physical coordinates. These statements use the
+whole-band closeness, slab-width, and local fold budgets
+specified in the corresponding theorems.
+
+\clearpage
+\section{Entropy and the fixed point in the moving core}
+
+The actual normalized lift has horizontal degree
+$m=4k+1>1$ and phase degree one. Its first coordinate has the
+form $mx+\phi$ with a continuous real defect $\phi$ that
+descends to the quotient: either deck translation changes
+the horizontal output and $mx$ by the same amount. Work on
+the compact forward invariant upper band, where $\phi$ is
+bounded. If $F$ is the quotient map, the uniform sum
+\[
+  \Pi(p)=x(p)+\sum_{j\geq 0}m^{-j-1}\phi(F^j p)
+       \pmod{1}
+\]
+intertwines $F$ and multiplication by $m$. A horizontal loop
+in the moving band is obtained by taking the lower edge at
+fixed phase. A real lift of $\Pi$ on this loop increases by
+one, so the intermediate value theorem gives surjectivity.
+Every forward image of the band still covers the circle.
+The compact nested fibres over each target point show that
+the maximal upper core also covers the circle.
+
+The $m^n$ points $j/m^n\bmod 1$, $0\leq j<m^n$, all
+map to zero by time $n$. For two distinct points, one step
+before their first collision their difference is a nonzero
+$m$-torsion point, at circle distance at least $1/m$.
+Thus balls of radius $1/(2m)$ about their length-$n$ orbits
+are disjoint. The resulting entropy lower bound is $\log m$.
+Uniform continuity of the factor on the compact trap
+transfers this bound to the upper core, and conjugacy
+transfers it to the upper core in the original physical
+coordinates. The argument applies to both strict
+precritical trapping and the closed critical trapping test.
+
+The nondegenerate reference fixed point at horizontal
+coordinate $1/4$ lies strictly inside the reference upper
+strip. Let $c>0$ be the smaller of its distances to the
+two height endpoints. The continuation fits inside the
+height window $(c/2,\,\mathrm{highTop}-c/2)$ under a
+single $C^2$ tolerance. If the barrier slope has absolute
+value at most $c/2$, its actual displacement is at most
+$c/2$, so the continued point lies strictly inside the
+moving band. Its quotient is fixed and therefore belongs to
+every forward image of that band. The physical conjugacy
+preserves this fixed point. Any factor on the whole core
+intertwining with an irrational rotation would send it to a
+fixed point of that rotation, a contradiction.
+
+Finally, the normalized quotient is jointly continuous in
+the physical height parameter and the state. Indeed the
+normalized real lift is jointly continuous, and the product
+of the real parameter line with the lift projection is an
+open quotient map. Currying gives compact-open continuity,
+so parameter convergence supplies the map convergence used
+for the positive-bracket centre cores. These deductions use
+the specified trapping, fixed-point, and chart hypotheses;
+they do not select common parameters realizing all of them.
+
+\clearpage
+\section{A physical law on the moving upper band}
+
+The second phase derivative of the barrier slope matters
+when the entire moving band is straightened. A bound on
+the third jet of the normalized lift gives a bound on
+the second derivative of the horizontal-to-height
+forcing. Its difference from the reference is read by
+applying the third derivative difference to two unit
+phase vectors and one unit horizontal vector. The
+reference forcing and both its phase derivatives are
+zero. If the actual forcing is bounded by \(e\) through
+order two, apply the convergent backward series to the
+forcing divided by \(e\), then multiply the solution by
+\(e\). This gives bounds proportional to \(e\) for the
+slope and both phase derivatives without requiring the
+multiplier derivatives to be small. At \(e=0\) the
+slope is zero. Agreement of germs gives the same contact
+equation for the original lift.
+
+Write \(a(x,\theta,z)=(0,0,\psi(x)l(\theta))\).
+If \(l,l',l''\) are bounded by \(e\), the product rule
+gives \(\|a\|_{C^2}\leq 8\pi e\), using the supremum
+of the operator norm in each order. If \(w\leq 1\)
+bounds those three jets of \(a\), the full conjugate is
+\((\mathrm{id}-a)\circ F\circ(\mathrm{id}+a)\).
+Given a fixed reference with positive jets through
+order three bounded by \(B\), and \(C^2\) map error
+\(\sigma\) on the band enlarged by one in height, the
+conjugated error on the usual upper band is at most
+\[
+  5Bw+8\sigma+2w\bigl(8(B+\sigma)\bigr)^2.
+\]
+This compares both outgoing base coordinates of the
+actual lift. The exact moving-band test supplies the
+strict upper trapping of this conjugate.
+
+Apply the supported-basin theorem at reference height
+zero and choose its radius before choosing the actual
+height. The displayed bound then gives one tolerance
+for all strictly precritical maps meeting the stated
+budgets. The selected ergodic law has compact support in
+the open moving upper band, has full relative basin
+volume there, and its support is the common forward
+cluster set almost everywhere. A complete chart in the
+support supplies a point of that same support on the
+centre axis. Both coordinate changes preserve the
+claims about support and empirical measures; the
+inverse maps carry volume-null exceptional sets to
+volume-null sets in the original physical coordinates.
+
+On the centre axis set \(B_*=\sqrt{4M/c}\sqrt d\),
+where \(d\) is the precritical parameter distance.
+At heights at least \(B_*\), the local fold bound
+gives a positive uniform drop until the outer drop
+bound applies. The minimum height of the nonempty
+compact intersection of the support with the centre
+axis must therefore lie below \(B_*\). The part of
+the support on that axis below \(B_*+Md\) is forward
+invariant: above \(B_*\) height decreases, and below
+it the possible increase is at most \(Md\). These
+pieces shrink to the critical circle as the widths
+go to zero. Compact-open convergence and irrational
+rotation then bring the selected supports to each
+phase of the contact along the full sequence. The
+normalizing charts also vary continuously with height,
+so this conclusion holds in the original coordinates.
+The cubic axis comparison and the stated family
+budgets still have to be realized in a common
+perturbation construction.
+
+\clearpage
+\section{Deriving the cubic and whole-band budgets}
+
+The chart comparison through third order can be made
+without assuming that a real lift is bounded in value.
+At a positive order \(j\leq 3\), use the chain rule
+written as a sum over ordered partitions of the \(j\)
+directions. Every summand uses positive derivatives of
+the inner and outer maps. For the change from the
+identity to \(\mathrm{id}+a\), the positive inner
+derivatives are bounded by two and change by at most
+\(w\), if the displacement has derivatives bounded by
+\(w\leq 1\) through order three. The outer jets at the
+two inputs differ by at most \(Bw\), from the bound
+\(B\) through order four and the mean value inequality.
+The multilinear comparison on each partition gives
+an error at most \(32Bw\). The zeroth order uses the
+ordinary mean value inequality. With \(K\) a fixed
+upper bound on the number of relevant partitions, the
+input comparison is therefore bounded by \(32KBw\).
+
+For the two-sided change
+\((\mathrm{id}+b)\circ F\circ(\mathrm{id}+a)\),
+the same splitting reads the map error \(\sigma\) at
+the shifted input and the output displacement bound
+\(v\) at the actual output. The complete error through
+order three is bounded by
+\[
+  32KBw+48\sigma+6v\bigl(48(B+\sigma)\bigr)^3 .
+\]
+The reference has bounded positive jets through order
+four: the expanding coordinate is linear and the
+centre terms have the previously bounded fourth
+derivatives. Apply the comparison first to the
+horizontal graph and then to the phase and height
+normalization. On the actual critical axis, the
+continued orbit supplies the precise output of the
+graph chart, so the output height budget is the
+height displacement bound of that same orbit.
+Consequently the original normalized lift's cubic axis
+estimate follows from the local four-jet perturbation,
+the graph width, and the analytic displacement budget.
+Making those inputs small gives any prescribed bound
+on the moving slope and its first two phase derivatives.
+
+On the full normalized height window \([-2,2]\),
+the shifted input is still in the unchanged slab when
+the physical excursion test holds. The zeroth-order
+graph comparison and the elementary trigonometric
+bound on the reference height give a common output
+height bound. The same cubic estimate now applies
+throughout the window, including derivatives with
+respect to both passive parameters before freezing
+them. The barrier and band thresholds can be taken
+simultaneously, before choosing the continued angle,
+height, and graph. To compare with a fixed reference,
+shifting its angular offset and height threshold adds
+only a constant to the real lift. The additional
+zeroth-order error is at most
+\(\max\{|\nu-\nu_0|,|\varepsilon(\mu_0-\mu)|\}\);
+none of its positive derivatives changes.
+
+The continued height parameter differs from zero by at
+most the analytic seed radius, and the continued angular
+parameter differs from the seed angle by at most that
+same radius. Thus one can select a common seed-angle
+interval inside the reference's angular range and a
+two-sided height window around each continued threshold.
+When the inner slab radius exceeds two, these windows
+can also be chosen so all physical excursions stay in
+the unchanged slab and the fixed-reference offset cost
+remains below its allotted tolerance.
+
+These estimates link the axis and whole-band comparisons
+to the same local perturbation. The remaining family
+construction must realize that local perturbation and
+the analytic continuation budgets together, including
+the required set of physical angular parameters.
+
+\clearpage
+\section{An obstruction in the literal pivot test}
+
+The literal Newton mesh and the small physical-angle
+window cannot use the same uncorrected reference frame.
+Write \(\rho\) for the mesh's frame and shear tolerance,
+\(\gamma>0\) for its Diophantine constant, \(\alpha\) for
+the seed angle, and \(\nu\) for the continued physical
+angle. At phase zero the reference shear has norm
+\(2\delta\), so \(2\delta\leq\rho\). The integer test
+\((k,j)=(1,0)\) gives \(\gamma\leq|\alpha|\). Since the
+mesh keeps \(|\nu-\alpha|\leq D\leq\rho\), even the
+larger angle window \(|\nu|\leq\delta\) gives
+\(\gamma\leq 2\rho\). This includes the angular range
+used to continue the physical quarter-sheet saddle.
+
+In the actual first step the strip gap \(g\) is positive
+and at most one. With \(4^n\leq16n!\) and \(\pi<4\),
+the scalar loss used in the literal pivot has the lower
+bound
+\[
+ \frac{n!}{2\gamma\,\pi^n g^{n+1}}
+       \left(1+\frac4\pi\right)\ \geq\ \frac1{16\gamma}.
+\]
+The tangent-pivot cost contains at least six times this
+loss, and its error multiplier is at least \(6\rho\).
+Its product is therefore at least \(9/8\), whereas the
+test requires at most \(1/2\). This is an incompatibility
+of the sufficient bounds used by the current proof, not
+a counterexample to the claimed dynamical phenomenon.
+
+\paragraph{An adapted analytic phase coordinate.}
+The expanding multiplier supplies a different way to
+handle the shear. Put \(c=m\cos(2\pi\nu)-1\) and
+\(d=m\sin(2\pi\nu)\). For real \(\nu\) and \(m>1\),
+\(c^2+d^2\geq(m-1)^2>0\). The analytic coefficient
+\[
+ \kappa(\nu,\theta)=
+ \frac{\delta\bigl((c+2d)\sin(2\pi\theta)
+             +(2c-d)\cos(2\pi\theta)\bigr)}{c^2+d^2}
+\]
+satisfies \(m\kappa(\nu,\theta+\nu)-\kappa(\nu,\theta)
+=\delta(\sin(2\pi\theta)+2\cos(2\pi\theta))\).
+Change only phase, by adding
+\(\kappa(\nu,\theta)\sin(2\pi x)/(2\pi)\). This is
+periodic in the angular displacements, fixes the full
+zero-fast sheet, and does not change either passive
+parameter. Its derivative intertwines the original
+reference and the zero-shear reference at every point
+of the vertical axis. The shear equation divides by
+the expanding multiplier's shifted equation, not by a
+small divisor of the rotation.
+
+The local inverse of this chart is analytic. It can
+also be chosen as one inverse on a thin tube for a
+compact set of real angular parameters and a fixed
+complex phase strip. On each convex phase slice the
+phase displacement's derivative has norm less than
+one, so the phase map is injective and its analytic
+local inverses agree on their common image. On the
+open domain where the reference image stays in this
+chart, the conjugated reference is one real,
+deck-equivariant analytic map. The exact chart identity
+recovers the original reference; the conjugated values
+and first derivatives on the vertical axis agree with
+the zero-shear reference for all designated angles.
+Section~\ref{sec:transport} transfers the perturbation bounds through the chart. The return to physical coordinates is essential to the basin argument in Section~\ref{sec:basin}.
+
+\clearpage
+\section{Seed bounds and transport in the repaired chart}\label{sec:transport}
+
+Use the same forward chart and the same analytic inverse
+for the reference and the actual perturbation. Temporarily
+adjoin the two unchanged physical parameters to the output
+of the original lift. If \(T\) is the chosen chart, \(A\)
+the original augmented map, and \(B\) the map in the new
+coordinates, then \(B=T^{-1}\circ A\circ T\) on the open
+domain where both uses of the chart are defined. In these
+coordinates the full augmented identity \(T\circ B=A\circ T\)
+holds. The chart and its inverse preserve the lifted phase
+translation and complex conjugation; the transported map
+has these properties whenever the original map does.
+
+For the reference, differentiate the checked first-jet
+identity on the complex vertical line. This gives the
+vertical Hessian column of the literal zero-shear
+reference, including its two prescribed normal entries.
+On the interior of a real parameter interval the same
+first-jet identity is constant in the angular parameter.
+Differentiating along that interval shows that the full
+angular Hessian column vanishes at the seed. The reference
+first angular column is the phase unit. These checks use
+the conjugated reference rather than imposing new
+conditions on the original physical coefficients.
+
+One compact phase rectangle is enough to select a common
+closed seed-ball radius in the transported reference's
+open domain. Lifted phase translations recover the balls
+over the full substrip. The reference images of the
+compact input block lie in the open image of the chart.
+A positive thickening of that compact image still fits
+within the chart, and the inverse is uniformly continuous
+there. Thus sufficiently small original value errors on
+one compact block guarantee both that the perturbed
+transported maps are defined on the same seed balls and
+that their value errors are as small as requested.
+
+On an open complex ball of radius \(R\), suppose the
+transported perturbation has norm bounded by \(e\).
+For each derivative, use the Schwarz estimate on smaller
+balls and subtract the value at the center of the smaller
+ball. Each step costs at most \(2/d\) if the usable
+radius is reduced by \(d>0\). Thus the \(j\)-th derivative
+is bounded by \(e(2/d)^j\) on the ball of radius \(R-jd\).
+Taking \(d=R/3\) gives the first and second seed errors
+\(6e/R\) and \(36e/R^2\). A further choice of smaller
+balls gives a common bound through order four, including
+the Lipschitz bounds on the projected third jets. For this
+uniform bound subtract the linear phase term before
+bounding the reference values on the seed balls; its first
+derivative is bounded and its higher derivatives vanish.
+The resulting ordinary and projected jet records give the
+zero-shear Newton tube tests under the stated scalar
+smallness conditions.
+
+Finally, the orbit equation in the repaired chart implies
+the original physical orbit equation by the exact
+conjugacy. Differentiating the conjugacy transports a
+scaled neutral direction modulo the circle tangent. The
+chart only changes phase, so the height component and the
+coefficient of the tangent error are preserved. The
+remaining construction is to choose and run the common
+small-residual mesh in this chart and realize its
+perturbation neighborhood together with the physical
+budgets.
+
+\clearpage
+\section{One analytic family on an open coefficient ball}
+
+Choose the uniform derivative bound and the seed-ball
+radius before narrowing the seed-angle interval. Take
+an inner interval whose diameter fits in the common
+ball, and choose the Diophantine constant for that
+interval. The pivot radius can now be fixed
+independently of the allowed movement \(D\). This
+separates the pivot inequalities from the smallness
+required for the final physical chart.
+
+Choose a positive frame tolerance inside that pivot
+radius, and take \(D>0\) below the requested movement
+bound and small enough that its product with the
+uniform jet constant fits in the same frame tolerance.
+The mixed Newton schedule then sets a positive seed
+threshold. A sufficiently small original value
+perturbation supplies all required errors at once:
+the first derivative costs a fixed multiple of the
+value error, and the Hessian entries and angular Hessian
+column cost a fixed multiple of the same error. The
+reference shear in this analytic step is zero.
+
+The paired induction is applied to this fixed schedule.
+For every permissible original map it produces the
+actual limiting trajectories on the same compact
+Diophantine subset of the inner interval. The correction
+from the seed angle to the physical angle is Lipschitz
+with constant at most \(1/2\). Thus the physical angle
+map is bi-Lipschitz on that set, and its image is
+compact and has positive Lebesgue measure.
+
+For a finite collection of real sine and cosine modes
+in the five lifted variables, an open ball of
+coefficients meets the analytic and real smallness
+conditions simultaneously. Integer frequencies
+preserve the lifted angular translations; each output
+direction can be chosen independently. On the fixed
+compact block from the analytic construction, each
+complex mode has a finite value bound. On the whole
+real lift, its derivatives through order four are
+bounded by the norm of its output direction times
+the fourth power of the larger of one and the norm
+of its real frequency functional. The finite sum
+is therefore small in both tests if the coefficient
+ball is small enough. The real lift is the real read
+of exactly the same entire Fourier perturbation.
+
+On the original side of the phase change, only the
+analytic phase displacement changes. On the saved
+trace the fast coordinate is bounded by \(D\), so
+the phase change is bounded by \(JD\), with \(J\)
+uniform over a compact set of real angular parameters.
+Resampling on a smaller strip gives a real analytic
+read, with the original trace, unchanged log scale,
+and unchanged physical parameters. Thus the movement
+can be chosen in advance to meet an arbitrary positive
+target for the restored read. This gives the original
+analytic orbit on the positive-measure slices. The
+remaining physical step is to connect these reads and
+their transported neutral directions to all the
+trapping, support, and expanding-orbit conclusions
+for the same open family.
+
+\clearpage
+\section{The physical height derivative}
+
+Let \(K\) be the restored rotating circle, \(U=K'\) its
+actual tangent, and \(V\) the gauged slow direction
+transported by the derivative of the phase change.
+Write \(T\) for the original physical lift in the sheet
+variables. Differentiating the orbit conjugacy and
+restricting it to the real axis gives
+\[
+  DT(K(\theta))V(\theta)
+  = V(\theta+\alpha)+b(\theta)U(\theta+\alpha).
+\]
+The phase change preserves the height of \(V\), but can
+give it a phase component. Denote phase and height
+components by subscripts \(\phi\) and \(h\). The
+phase-zero representative and its height are
+\[
+  W=V-\frac{V_\phi}{U_\phi}U,\qquad
+  W_h=e^u\left(1-\Gamma\frac{U_h}{U_\phi}\right),
+  \qquad V_\phi=e^u\Gamma .
+\]
+Here \(u\) is the gauged log scale. The holomorphic
+coefficient \(\Gamma\) is the reference gauge slope
+times the cosine of the fast profile argument times
+the slow graph slope. It is periodic. One bound \(M\)
+works on the compact angular parameter window and the
+bounded fast block. The restored tangent has distance
+at most \(D\) from the seed tangent, so
+\(\lvert U_\phi\rvert\ge 1-D\) and
+\(\lvert U_h\rvert\le D\) on the smaller strip.
+
+For \(D\le 1/2\) and \(2MD\le 1/2\), the argument of
+the principal logarithm stays in the right half-plane.
+Thus
+\[
+  u_{\rm phys}=u+\log\left(1-\Gamma\frac{U_h}{U_\phi}\right)
+\]
+is a real periodic analytic log scale on that strip,
+with \(\|u_{\rm phys}\|\le \|u\|+3MD\). Replacing the
+log scale leaves the embedding, its tangent, and both
+physical parameters unchanged.
+
+On the smooth local sheet the bounded transported
+direction lies in the tangent bundle: the transverse
+component would otherwise grow under iteration, since
+the tangent error is in the sheet. Subtracting a multiple
+of the circle tangent leaves the neutral equation valid
+modulo that tangent. The chart subtracts the height of
+the circle at the outgoing physical phase, which cancels
+this last tangent term. Dividing by the corrected
+positive height scale gives derivative one at the
+critical circle. The cutoff agrees with the original
+lift near the circle, so the derivative is that of the
+original normalized map. This step assumes the common
+local sheet and the stated room bounds. The global basin
+and support conclusions still have to use these same
+corrected reads throughout the coefficient family.
+
+\clearpage
+\section{Critical trapping on the open family}
+
+The order of choices in the local construction matters.
+Fix the reference and the cutoff radii, then take a
+sufficiently large degree. The smallness allowances for
+the sheet, the corrected circle, and the real derivatives
+can depend on this degree. Choose these allowances before
+opening the Fourier coefficient ball. In each coefficient
+slice, the compact positive-measure set of physical
+angles obtained by the paired construction is preserved.
+At each seed angle it gives the sheet built by translating
+the same cutoff, and the same restored circle and unit
+height derivative as in the preceding calculation.
+
+On an interval of real height parameters about the
+continued critical value \(\mu_c\), the corrected chart
+and its inverse have a common room bound. The normalized
+lift, frozen at \(\mu\), can be made arbitrarily close
+through order three to its reference at the same
+parameters throughout the height band \([-2,2]\).
+The comparison on the parameterized chart also controls
+derivatives in the two passive variables. The axis
+comparison and unit height derivative give a periodic
+moving slope \(l\) with arbitrarily small two-jet. On
+the shifted lower edge the feedback height and its first
+horizontal derivative both vanish at the rotating axis.
+
+The trapping tolerance can be fixed before the perturbed
+angle is known. It uses uniform first and second
+derivative bounds and the reference horizontal curvature
+\[
+  \varepsilon\eta(2\pi)^2\cos(2\pi x)
+\]
+at the bottom near the axis. The reference margin away
+from the axis, the upper margin, and the vertical
+monotonicity budget are independent of the angle. For
+the comparison at the critical parameter, replacing the
+reference height \(\mu_c\) by zero costs only
+\(\lvert\varepsilon\mu_c\rvert\) in values; all positive
+derivatives agree. The movement allowance makes this
+cost fit in the fixed trapping tolerance.
+
+Write \(H_l(x,\theta,y)\) for the next shifted height
+under the original normalized critical lift. For some
+\(q>0\), the lower edge satisfies
+\(H_l(x,\theta,0)\ge qx^2\) for \(\lvert x\rvert\le 1/2\).
+For all horizontal representatives and
+\(y\in[0,\mathtt{highTop}]\),
+\[
+  H_l(x,\theta,y)\in[0,\mathtt{highTop}),\qquad
+  H_l(x,\theta,y)=0\;\Longleftrightarrow\; x\in\mathbb Z
+  \ \text{and}\ y=0 .
+\]
+The extension to all representatives uses the exact
+horizontal deck equation of the original Fourier lift.
+This verifies critical trapping and exact lower-edge
+contact for the same positive-measure family. The
+physical basin frontier, selected support, and neighboring
+parameter conclusions require the remaining global
+arguments.
+
+\clearpage
+\section{Physical basin behavior across the critical height}\label{sec:basin}
+
+The frozen-band and joint parameter estimates apply to
+the center strip of the same continued circle. The unit
+height derivative and the radial second derivative give
+a uniform fold radius. Write \(\mu_c\) for the continued
+critical height parameter and \(b\) for the band jet error.
+For \(\mu\ge\mu_c\), the next normalized height on the
+center strip obeys
+\[
+  z_{\mathrm{next}}-z
+    \le -(\varepsilon-b)(\mu-\mu_c)
+       -\frac{\varepsilon-b}{2}z^2 .
+\]
+The corresponding estimate before the fold bounds the
+change above and below by a linear term in
+\(\mu_c-\mu\) minus a quadratic term in \(z\).
+The cutoff is used only to take derivatives; within
+the room bound these estimates apply to the original lift.
+
+At equality \(\mu=\mu_c\), the quadratic descent supplies
+nearby low-side points along every phase. The outer
+margins away from the fold and the exact lower-edge
+contact on the moving upper band identify the critical
+intersection: in the original physical coordinates the
+trapping core meets the frontier of the set of points
+that enter the upper band exactly on the image of the
+rotating circle.
+
+Above \(\mu_c\), choose the height interval small enough
+that the constant shift from the zero-height reference
+fits in the same outer margin. The strict downward
+center step and the expanding cone argument give
+eventual low-band capture for almost every point in the
+normalized physical window. The coordinate map and its
+inverse are quasi-measure preserving, so capture holds
+for actual physical volume on the image of that window.
+
+Below \(\mu_c\), the parameter derivative produces a
+strict positive margin at the moving lower edge while
+the top edge still maps inward. Both hold on every
+horizontal representative by the exact deck equation.
+Choose one quarter-sheet reference angle, then take a
+sufficiently large degree and a narrow seed interval
+around that reference. Shrink the allowed motion and
+height interval before opening the coefficient ball.
+The frozen jet comparison at that fixed reference then
+meets the physical-law tolerance for each strictly
+precritical member. Its ergodic law has compact support
+inside the physical upper band; almost every point of
+that band has empirical limit equal to this law and
+forward cluster set equal to its support.
+
+These conclusions use the same coefficient ball, angle
+set, corrected circle, and moving barrier. The exact
+critical statement is about the trapping core and the
+entry-basin frontier. It does not by itself identify the
+support of a critical physical law.
+
+\clearpage
+\section{Selected supports and the expanding physical orbit}
+
+The physical law construction only needs invariance of
+the closed moving band. Strict trapping is used before
+contact to put the selected support in its interior.
+At criticality, the closed-band construction still
+gives full relative physical basin and a compact
+selected support with a point on the center sheet.
+
+Intersect the normalized critical support with the
+center sheet and minimize height on that compact set.
+The intersection is nonempty and forward invariant.
+A positive minimum would move strictly down: near zero
+the quadratic fold gives descent, and away from zero
+the outer margin gives a definite downward step. The
+minimum is therefore zero. The support contains a point
+of the contact circle and then its entire dense
+irrational rotation orbit, hence the whole circle.
+The physical coordinates carry that inclusion to the
+support of the actual physical law. Separately, the
+continued quarter-sheet fixed point is in the critical
+upper core. Evaluating a proposed irrational-rotation
+factor at that fixed point rules it out.
+
+For a precritical height gap \(d=\mu_c-\mu>0\), write
+\(c=\varepsilon-b\) and \(M=\varepsilon+b\), where \(b\)
+is the joint jet error. The same selected law has a
+nonempty invariant support piece in the center strip
+with cap
+\[
+    \sqrt{4M/c}\sqrt d + Md .
+\]
+Choose the height interval so the square-root part
+fits inside the fold radius. The cap tends to zero,
+and continuity of the frozen maps and density of the
+critical rotation then give support points approaching
+every phase of the contact along any sequence in this
+interval tending to \(\mu_c\) from below. Each selected
+measure and its support are carried to physical space
+using that member's own coordinate change.
+
+Ergodicity gives a recurrent forward orbit dense in the
+same selected support, for the critical law and for
+the approaching precritical laws. On a lift of this
+orbit, iterate a tangent with unit horizontal component
+in the invariant expanding cone of the shifted map.
+The horizontal component grows by at least the fixed
+cone factor at every step. The actual lifted coordinate
+change and its inverse respect both deck translations,
+so the inverse derivative is bounded on the whole
+lifted band by its bound on a compact fundamental
+rectangle. Differentiating the conjugacy therefore
+gives a nonzero initial physical tangent \(v\) and
+constants \(C>0\), \(\Lambda>1\) satisfying
+\[
+    \|D(T^n)(q) v\|\ge \Lambda^n/C
+      \qquad(n\ge 0)
+\]
+for the original physical lift \(T\). This is an
+exponential lower growth bound for the derivative
+along the chosen physical orbit.
+
+\clearpage
+\section{An open family with explicit three-way feedback}
+
+Order the real lifted dynamical coordinates as the
+expanding coordinate \(x\), phase \(\theta\), and height
+\(z\). Add the three independent Fourier coefficients
+\[
+   c_0\sin(2\pi\theta),\qquad
+   c_1\sin(2\pi z),\qquad
+   c_2\sin(2\pi x)
+\]
+to their respective outputs. Compare the two inputs
+at plus and minus a quarter in the varied coordinate,
+holding the other inputs and both parameters fixed.
+For the first two arrows the reference output is
+unchanged in the comparison. For the last arrow the
+reference height depends on the cosine, so its values
+at the two inputs also agree. The three output
+differences are \(2c_0,2c_1,2c_2\). Restrict the open
+coefficient neighborhood to \(0<c_i<1/4\) for all
+three indices. This restriction is open and nonempty
+and the two circle differences survive reduction
+modulo one. Every proper nonempty coordinate subset
+omits an input feeding an output in that subset, so
+no such subset evolves autonomously. The usual deck
+equations identify coordinate representatives; they
+impose no additional symmetry on the three coefficients.
+
+Fix the trapping parameters, analytic widths, and
+cutoff radii as in the checked construction. For every
+sufficiently large degree the feedback family above has
+a nonempty open coefficient set. Every slice has a
+compact positive-measure set of physical angles. The
+proof uses a common positive height interval around each
+member's own continued critical height.
+
+Before contact the upper band maps into its interior.
+The selected compact support lies in the corresponding
+open physical neighborhood, where empirical and forward
+limits agree with the selected law and its support
+almost everywhere. That open neighborhood has positive
+physical volume. The complete plaque makes the support
+infinite, so its recurrent dense expanding orbit cannot
+be periodic. At the critical height the support itself
+meets the upper entry-basin frontier exactly on the
+aperiodic contact circle. The fixed point in the upper
+core excludes a global irrational-rotation factor there.
+Above contact, almost every point in the physical window
+eventually stays in the low band. That band is disjoint
+from the moving upper band, so the set of points in the
+window visiting the upper band infinitely often has
+zero physical volume.
+
+In relation to footnote 14, the two exclusions concern autonomous
+proper coordinate subsystems and global irrational rotation factors
+on the critical upper core. They do not imply absence of symmetry
+in general or prevalence among smooth systems. Expansion is stated as the explicit derivative
+growth bound on the selected orbit.
+
+\paragraph{Source.} \href{https://doi.org/10.1103/PhysRevLett.48.1507}{Grebogi, Ott and Yorke (1982), footnote 14}.
+\href{../../reasoning_traces/aperiodic-crisis.pdf}{One-page proof summary.}
+
+\end{document}

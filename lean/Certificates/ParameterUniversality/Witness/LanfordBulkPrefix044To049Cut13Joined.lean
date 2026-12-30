@@ -1,0 +1,16 @@
+import Witness.LanfordBulkPrefix044To049Cut13Cell044Complete
+import Witness.LanfordBulkPrefix044To049Cut13Cell045Complete
+import Witness.LanfordBulkPrefix044To049Cut13Cell046Complete
+import Witness.LanfordBulkPrefix044To049Cut13Cell047Complete
+import Witness.LanfordBulkPrefix044To049Cut13Cell048Complete
+import Witness.LanfordBulkPrefix044To049Cut13Cell049Complete
+
+namespace FeigenbaumTangency.LanfordGrid.BulkPrefix044To049Cut13
+open Set
+
+theorem reference : LanfordShellReference (Icc ((11514148:ℝ)/10^8) ((12862909:ℝ)/10^8)) :=
+  BulkPrefix044To049Cut13Cell044.reference.join_closed (BulkPrefix044To049Cut13Cell045.reference.join_closed (BulkPrefix044To049Cut13Cell046.reference.join_closed (BulkPrefix044To049Cut13Cell047.reference.join_closed (BulkPrefix044To049Cut13Cell048.reference.join_closed (BulkPrefix044To049Cut13Cell049.reference)))))
+
+#print axioms reference
+
+end FeigenbaumTangency.LanfordGrid.BulkPrefix044To049Cut13

@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-04",
+  "target": {
+    "authors": [
+      "P. Erdős",
+      "J. L. Selfridge"
+    ],
+    "paper": "The product of consecutive integers is never a power",
+    "year": 1975,
+    "doi": "10.1215/ijm/1256050816",
+    "original_edition": "https://doi.org/10.1215/ijm/1256050816",
+    "original_copy_source": "https://combinatorica.hu/~p_erdos/1975-46.pdf",
+    "location": "Section 4, final problem, printed p. 301; convention on repeated indices in Lemma 1, printed p. 293",
+    "statement": "With a_i the largest divisor of n+i whose prime factors are all below k, Erdős and Selfridge suggest that for all n >= 0 and k >= 16 the products a_i a_j cannot all be distinct. The word 'perhaps' marks 16 as a proposed threshold, not as an established theorem.",
+    "citation_index": "OpenAlex",
+    "openalex_id": "https://openalex.org/W2115624046",
+    "citations": 186,
+    "retrieval_date_utc": "2026-12-04",
+    "receipt": "openalex-original.json",
+    "edition_record": "source-edition.json"
+  },
+  "witness": {
+    "proof": "counterexample-k16.tex",
+    "length": 16,
+    "primes": [
+      2,
+      3,
+      5,
+      7,
+      11,
+      13
+    ],
+    "anchor_indices": [
+      3,
+      4,
+      2,
+      8,
+      5,
+      1
+    ],
+    "congruence": "For each prime p in listed order, n is congruent to p^8 minus its listed index modulo p^9. The note also gives a positive closed-form representative.",
+    "claim_verified_by_hand": "All 136 a_i*a_j with 1 <= i <= j <= 16 are different, so both pair conventions are covered.",
+    "origin": "The published length-15 example inspired the high-valuation framework. The length-16 arrangement and the product certificate were developed by hand in this native chat. No worker candidate or computation search was used."
+  },
+  "prior_art_audit": {
+    "scope": "Compared the visible primary source pages with the exact proposed threshold, and separately searched author names, exact phrase, k=16, k=30000, smooth parts and multiplicative Sidon terminology, and the new factor pattern. Also searched campaign research artifacts for an earlier target record.",
+    "finding": "No earlier public solution of this specific threshold or appearance of this witness was found in those checks. This is a bounded search and does not certify global priority.",
+    "nearby_distinctions": "The proved consecutive-power theorem, the fixed-step progression threshold, later primitive-progression conjectures and ordinary multiplicative Sidon bounds are separate results. Neither the stated k>=30000 claim nor the true optimal threshold is resolved by this example.",
+    "publication": "No external publication or messaging; the proof and source are local."
+  },
+  "audit_label": "Pen-and-paper proof checked by readback and manual valuation/product audit. No independent or proof-assistant review claimed."
+}

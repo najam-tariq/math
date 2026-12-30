@@ -1,0 +1,64 @@
+{
+  "number": "036",
+  "title": "Linear growth of normalized asymptotic variance in a bootstrap particle filter",
+  "source": "source/main.tex",
+  "pdf": "../paper.pdf",
+  "source_sha256": "8620bda6ca1df32c877f1faa10f08dfdb1ddd22bf3f3fc73faa1fd9d6d6d9fef",
+  "pdf_sha256": "3096ab44ae85de847c13f4f1efbee16c2873833bfc1f85cda4ce7f834e2e9267",
+  "compiler": "Tectonic 0.17.0",
+  "source_reference": "https://www.stats.ox.ac.uk/~doucet/andrieu_doucet_holenstein_PMCMC.pdf#page=70",
+  "locator": "Authors’ reply, printed p. 338 (PDF p. 70), near Figure 23",
+  "evidence": [
+    {
+      "file": "20261205-ten-distinct-papers-pmcmc-variance-linear-proof.md",
+      "sha256": "68517348aef9777347d73aef219f3c6400c0bf60624eab830402f5b15c8cdd0e"
+    },
+    {
+      "file": "20261205-ten-distinct-papers-pmcmc-variance-source.md",
+      "sha256": "dbedf1630cb3fcca181f6fbdf70bcf6f70bf4f169a8c52bd236d66ae5962ace2"
+    },
+    {
+      "file": "20261205-ten-distinct-papers-pmcmc-variance-audit.md",
+      "sha256": "6fc79a861f17c6a3d2d4b56f32f47850f00ac97ee84fdf532a8435870b92d920"
+    }
+  ],
+  "pages": 7,
+  "archive_source_sha256": "8a52c861af477ccabf49a13182d95f0c92189d9799abf44015d585ae5ba698f9",
+  "archive_pdf_sha256": "bf992378f64229773047bdb5c9e66964fdf0201eb541b5a0d3c3dbf36814d495",
+  "proof_summary": {
+    "source": "../../../reasoning_traces/path-variance.tex",
+    "source_sha256": "0a5a9bef87a1a5b79e0a91b1657d72dcb4bab98c41b748f61ad193605101e264",
+    "pdf": "../../../reasoning_traces/path-variance.pdf",
+    "pdf_sha256": "47278607274474e4114064aa8e970afea5cdd5a0a18f4964cb5f8cd6a9fd3548",
+    "research_record": "../evidence/20261205-ten-distinct-papers-pmcmc-variance-linear-proof.md",
+    "declaration": "ParticleGibbs.documented_particle_results"
+  },
+  "proof_sources": {
+    "file": "proof-sources.json",
+    "sha256": "08e25ec303e1016292a83d67d80004b1628c77f59f9053b0ae81a367431535db",
+    "count": 23
+  },
+  "authors": [
+    "Najam Tariq"
+  ],
+  "subject": "Statistics and learning",
+  "abstract": "For a finite-state bootstrap filter with conditional Gibbs updates, we study the limit of the particle count times the conditional variance, first fixing the observation horizon. The worst such normalized asymptotic variance over joint tests bounded by one grows linearly in the horizon almost surely. An indicator of the first hidden bit attains this order. The raw variance of each bounded empirical estimate is at most one.",
+  "question": "Must the normalized asymptotic variance of a joint parameter and path estimate grow faster than linearly in the observation horizon?",
+  "outcome": "The worst normalized asymptotic variance grows linearly in the horizon.",
+  "result_type": "Restricted theorem",
+  "source_name": "Andrieu, Doucet and Holenstein (2010), authors’ reply",
+  "citations": {
+    "citation.bib": "a2c605d0353835d17cabd5d9805c04f91b3f2fda15240a3c4578d228e637930f",
+    "citation.ris": "f0df772f77afe485264ee9dedd24b970cee5d5dba34b001c2db64406f944a978"
+  },
+  "proof_date": "2026-12-05",
+  "date_record": {
+    "date": "2026-12-05",
+    "basis": "recorded proof edit",
+    "source": "../evidence/20261205-ten-distinct-papers-pmcmc-variance-linear-proof.md",
+    "note": "Dated proof manuscript.",
+    "record_timestamp": "2026-12-05T06:50:35-08:00",
+    "scope": "Historical record of the argument, not a publication date or an independent timestamp certification."
+  },
+  "coverage": "full-result"
+}

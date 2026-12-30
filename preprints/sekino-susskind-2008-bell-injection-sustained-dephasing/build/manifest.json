@@ -1,0 +1,84 @@
+{
+  "number": "049",
+  "title": "Three-body Bell dephasing and the Sekino–Susskind scrambling-time bound",
+  "source": "source/main.tex",
+  "pdf": "../paper.pdf",
+  "source_sha256": "5cf42e1ef3e1e1f75e6f9bbe91f424040296267cb9c8183653e33fdf3beb10cf",
+  "pdf_sha256": "9b4aff64d2473f751ec221b2a7e48c45981659c64080853aea54638f4990efda",
+  "compiler": "Tectonic 0.17.0",
+  "source_reference": "https://doi.org/10.1088/1126-6708/2008/10/065",
+  "locator": "Printed pp. 3–5, appended-qubit scrambling definition and Eq. (2.4), tau >= C(beta) log N under unrestricted fixed support size per term.",
+  "evidence": [
+    {
+      "file": "20261208-phase-d-frontier-ten-sekino-susskind-largest-cut-qudits.md",
+      "sha256": "517e744fbb946d13a471b37bb492ff5ba1b949984e5f7305e03c3da0b1a9316f"
+    },
+    {
+      "file": "20261208-phase-d-frontier-ten-sekino-susskind-bell-scope-audit.md",
+      "sha256": "fdd2725b908f467a6d12a151ca9d1490401cfd0ac461e1952bb2510cda7c4845",
+      "archive_digest": "9405b11f8e33b3f464d69d40b90814673ae0c968e58b84f2e09a2ac44376799e"
+    },
+    {
+      "file": "20261208-phase-d-frontier-ten-sekino-susskind-openalex-receipt.json",
+      "sha256": "6b9d4e3ce5ca8d5fe2651d27c3e0531cee1b4a38c6dd8966d0ee22c24238ce35"
+    },
+    {
+      "file": "20261208-phase-d-frontier-ten-sekino-susskind-largest-cut-qudits-check-receipt.json",
+      "sha256": "c5d46d7707bb17d518523088aa8e5eaca259123f5dbe9cfa50625a7b044deedc",
+      "archive_digest": "cfa3692051cce82f6fdbfbf570c98e3854e1580766ca305069003a8862d84d23"
+    },
+    {
+      "file": "20261208-phase-d-frontier-ten-sekino-susskind-largest-cut-qudits-check.py",
+      "sha256": "445be44bbe84e488107f3153f21767023823b0d5bafe88dadac714fdd9fefeb1"
+    },
+    {
+      "file": "20261208-phase-d-frontier-ten-sekino-susskind-bell-injection-disproof.md",
+      "sha256": "cd03d759c65915f6ce2c8d703eab094d908b0dea562cb5a6150c60f99b5fed0a",
+      "archive_digest": "28870c86635afa071c4b520cb20acaab1113d33d96dc3e89c9700aa7e8ea0429"
+    },
+    {
+      "file": "20261208-phase-d-frontier-ten-sekino-susskind-admission.md",
+      "sha256": "35832cc8a39dcb7998dd1dc294bfd06777d043beb0623436c255b87f311d4d9f",
+      "description": "Statement and hypotheses"
+    }
+  ],
+  "pages": 4,
+  "archive_source_sha256": "6389fece91d076e1df264ddecbc449c67d6f5b4d5a2c1df6b4cde1c5ef2e574b",
+  "archive_pdf_sha256": "d59571205db9b9bd19f603cb99914b09c95486076a6550257ba1ab14e14fd9d3",
+  "proof_summary": {
+    "source": "../../../reasoning_traces/largest-cut.tex",
+    "source_sha256": "0a399e841bc47665f48c35cb88d964f3eef91e55e8c56406654f23107bdd72a8",
+    "pdf": "../../../reasoning_traces/largest-cut.pdf",
+    "pdf_sha256": "5ab1642bd2c7f09b3613e229c557804e771502431b039373ff7edfb99382d13d",
+    "research_record": "../evidence/20261208-phase-d-frontier-ten-sekino-susskind-largest-cut-qudits.md",
+    "declaration": "FastScramblers.appendedInput_below_log_bound"
+  },
+  "proof_sources": {
+    "file": "proof-sources.json",
+    "sha256": "e23691128fe5a32a1ecab3cd0f09d20125ab6102034ced8256a822c6c7dc7f37",
+    "count": 91
+  },
+  "authors": [
+    "Najam Tariq"
+  ],
+  "subject": "Quantum information",
+  "abstract": "We construct a three-body model that rescrambles an appended quantum input faster than the stated logarithmic time bound. A complementary-purity estimate controls every physical cut strictly below half, including the largest permitted cut, using one pure reservoir per size. A fixed local dimension suffices for any specified accuracy. For vanishing error the local dimension grows slowly with system size.",
+  "question": "Must rescrambling after an input is appended to a scrambled reservoir take at least logarithmic time under the stated few-body condition?",
+  "outcome": "The three-body construction beats the logarithmic time bound.",
+  "result_type": "Counterexample",
+  "source_name": "Sekino and Susskind (2008), equation 2.4",
+  "citations": {
+    "citation.bib": "ecd6d86564c8d52c8b17851a7978dfdc0bb8ec57c1ffd9b61b5ac7289e5d92ed",
+    "citation.ris": "bd23e38206a4d1070f7ad85b69d3ab6ff9430a105b477ec76f456f1361192cc0"
+  },
+  "proof_date": "2026-12-08",
+  "date_record": {
+    "date": "2026-12-08",
+    "basis": "original research note",
+    "source": "../evidence/20261208-phase-d-frontier-ten-sekino-susskind-largest-cut-qudits.md",
+    "note": "The corrected largest-cut argument using a qudit reservoir.",
+    "record_timestamp": "2026-12-08T00:49:37-08:00",
+    "scope": "Historical record of the argument, not a publication date or an independent timestamp certification."
+  },
+  "coverage": "full-result"
+}

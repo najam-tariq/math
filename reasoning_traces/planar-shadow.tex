@@ -1,0 +1,46 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\hypersetup{unicode=true,
+  pdftitle={Proof summary: A virtual knot with planar shadow, cyclic group and Jones polynomial one},
+  pdfsubject={A nontrivial virtual knot has cyclic group and Jones polynomial one.},
+  pdfkeywords={Knot theory, mathematics, Lean 4}}
+\title{An invariant that survives the planar shadow test}
+\author{}
+\date{Proof summary for manuscript 040}
+\begin{document}
+\maketitle
+
+The eight-crossing virtual diagram carries three distinct pieces of
+information: its unsigned order of crossings, its over- and
+under-passes, and the directions in its flat arrow diagram. The
+construction realizes the unsigned Gauss code by a polygonal plane
+curve. The Wirtinger presentation reduces to an infinite cyclic
+group, and the normalized Jones polynomial is one.
+
+\paragraph{A remaining obstruction.}
+For each flat arrow count the arrows leaving its oriented open
+interval and subtract those entering. In the order $a,b,d,e,g,h,c,f$
+the signed counts are
+\[
+ -2,\;-2,\;2,\;-4,\;2,\;2,\;0,\;2 .
+\]
+Sorting these counts by absolute value and retaining their signs
+gives the polynomial $u(t)=2t^2-t^4$. Its nonvanishing obstructs
+reduction to the unknot even allowing orientation reversal.
+Planarity of the unsigned shadow is compatible with this obstruction.
+
+\medskip
+\noindent\emph{Source.} \href{../preprints/kauffman-1999-planar-shadow-eight-crossing-virtual-knot/paper.pdf}{A virtual knot with planar shadow, cyclic group and Jones polynomial one}.
+\end{document}

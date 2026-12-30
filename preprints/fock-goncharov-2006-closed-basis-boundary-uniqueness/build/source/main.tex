@@ -1,0 +1,158 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\usepackage{longtable,booktabs,array,calc}
+\usepackage{graphicx,fvextra}
+\usepackage{xurl}
+\newsavebox{\ArchiveBox}
+\newcommand{\ArchiveFit}[1]{%
+  \sbox{\ArchiveBox}{$\displaystyle #1$}%
+  \ifdim\wd\ArchiveBox>\linewidth
+    \resizebox{0.98\linewidth}{!}{\usebox{\ArchiveBox}}%
+  \else\usebox{\ArchiveBox}\fi}
+\providecommand{\passthrough}[1]{#1}
+\makeatletter
+\providecommand*\pandocbounded[1]{#1}
+\makeatother
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\hypersetup{unicode=true,
+  pdftitle={Conditional nonuniqueness of a closed-surface basis from pinching data},
+  pdfauthor={Najam Tariq},
+  pdfsubject={Given one compatible basis, a shear produces a distinct one with the same restrictions.},
+  pdfkeywords={Geometry and topology, mathematics, Lean 4}}
+\title{Conditional nonuniqueness of a closed-surface basis from pinching data}
+\author{Najam Tariq}
+\date{December 5, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Suppose that a closed genus-two surface admits a basis satisfying the
+prescribed labeled pinching restrictions. We construct a distinct
+equivariant basis with the same restrictions. A square-zero operator built
+from cuff traces preserves the finite-limit subspaces and vanishes after
+restriction to each cut. The construction rules out uniqueness but does not
+prove existence of a compatible basis.
+\end{abstract}
+
+\paragraph{Question.}
+Given one compatible closed-surface basis, do its labeled pinching restrictions determine it uniquely?
+
+\section{The assertion and the closed surface}
+
+\href{https://www.numdam.org/article/PMIHES_2006__103__1_0.pdf#page=192}{Fock--Goncharov, p.~192, after (13.6)}
+assert that the closed-surface basis maps are uniquely determined by
+the conditions of Conjecture 13.2 and the canonical maps for surfaces
+with boundary. Conjecture 13.2 requires the basis elements that admit
+finite pinching limits to span the corresponding subspace. The nonzero
+restrictions must form a basis of the cut algebra, the restriction
+must be surjective, and the specified labeled rows must commute with
+the cut-surface maps. The following construction preserves all these
+data for every compatible closed-surface basis.
+
+Take \(S\) closed of genus two and \(G=PGL_2\). Write
+\(V=\mathcal O(\mathcal A_{SL_2,S})\) over \(\mathbb C\), with the
+twisted local system convention of the source. For a simple essential
+curve \(\gamma\), let \(t_\gamma\) be the trace of its tangent lift.
+The products \(b_\beta=\prod_\gamma t_\gamma^{\beta(\gamma)}\),
+indexed by weighted simple multicurves, form a basis. This follows
+from the trace-of-powers basis on p.~192 by the monic Chebyshev
+change on each support; equivalently use the classical
+\href{https://arxiv.org/abs/q-alg/9705011}{multicurve skein basis}.
+Mapping classes permute these monomials.
+
+\section{The exact finite-limit subspace}
+
+For nonempty \(l\), let \(O_l\) consist of the functions with a finite
+limit at every point of the stratum pinching \(l\), and write \(R_l\)
+for the given restriction. If \(\beta\) is disjoint from \(l\),
+allowing shared isotopy classes, each of its traces tends either to
+the component monodromy trace or to a signed unipotent trace.
+Thus \(b_\beta\in O_l\).
+
+For the reverse inclusion, fix \(\gamma\in l\) and use the
+\href{https://arxiv.org/pdf/math/0502528#page=11}{augmented Fenchel--Nielsen neighborhoods}.
+Near a point of the stratum, the unpinched coordinates approach
+their limiting values and the pinched lengths go to zero. There is
+no condition on the pinched twists. In particular all powers of the
+Dehn twist \(D_\gamma\) preserve a neighborhood basis of this end
+on the smooth locus. On any fixed smooth structure \(X\), the
+\href{https://arxiv.org/pdf/math/0304307#page=13}{cut description of twisting}
+conjugates a factor by a power of the cuff holonomy, or multiplies a
+stable letter by it. Diagonalizing that holonomy gives
+\[
+        f(D_\gamma^{2m}X)=\sum_k c_k(a^{2m})^k,\qquad a>1.
+\]
+This sum is finite. If it is nonconstant, an extreme exponent gives
+unbounded modulus as \(m\) tends to \(+\infty\) or \(-\infty\).
+
+If \(f\) is not fixed by \(D_\gamma^2\), its difference under that
+twist is nonzero somewhere in every nonempty positive real open set.
+Indeed a spin choice identifies the twisted character variety with
+the ordinary irreducible \(SL_2\) character variety
+(\href{https://uva.theopenscholar.com/andrei-rapinchuk/publications/representation-varieties-fundamental-groups-compact-orientable}{Rapinchuk--Benyash-Krivetz--Chernousov}).
+The Fuchsian lift is locally open in its smooth real locus, of real
+dimension equal to the complex dimension of the variety. A regular
+function vanishing on a nonempty such open set therefore vanishes
+identically. Choose a point with nonzero difference in each successive
+neighborhood of the end. At each point, choose an even twist power
+making \(|f|\) larger than the neighborhood index. The twisted points
+still converge to the same boundary point, contradicting a finite limit.
+Hence \(D_\gamma^2\) fixes \(f\).
+
+A weighted multicurve crossing \(\gamma\) has infinite orbit under
+\(D_\gamma^2\): its Dehn--Thurston twist coordinate changes by twice
+the nonzero intersection coordinate. Invariance and finite support
+force its coefficient to vanish. Doing this for every \(\gamma\in l\)
+proves that \(O_l=\operatorname{span}\{b_\beta:\beta\text{ disjoint from }l\}\).
+
+\section{A nonzero change with the same boundary rows}
+
+For every pants decomposition \(P\) of \(S\), define
+\[
+        N(b_{4P})=\prod_{\gamma\in P}(t_\gamma^2-4),
+        \qquad N(b_\beta)=0\ \text{on all other labels}.
+\]
+The coefficient of \(b_{2P}\) in the displayed product is one, and
+every term has weights at most two. Hence \(N\ne0\), \(N^2=0\),
+and \(U=1+N\) is invertible with inverse \(1-N\). The same formula for
+every pants decomposition makes \(U\) mapping-class-equivariant.
+
+If \(b_{4P}\in O_l\), all components of \(l\) are disjoint from \(P\).
+Since \(P\) is maximal and \(l\) is nonempty, a component of \(l\)
+is a cuff of \(P\). Its squared trace is \(4\) on the cut variety,
+so \(R_l N(b_{4P})=0\). Every factor is in \(O_l\). Thus for every
+nonempty cut, \(U(O_l)=O_l\) and \(R_l U=R_l\) on \(O_l\).
+
+Given any basis map \(I\) with the asserted data, \(U I\) is distinct
+from \(I\). Both have exactly the same labels admitting finite
+limits, and their labeled restrictions agree, including every
+prescribed zero. Thus the spanning, cut-basis, surjectivity and
+labeled compatibility conditions hold for both. The boundary maps
+themselves never change. This argument takes the first compatible basis as
+input. It does not prove that such a basis exists, nor does it address
+uniqueness under an additional closed-surface normalization.
+
+The integer coefficient table of the same linear shear also works
+over the quantum coefficient ring on a skein basis specializing to
+the trace monomials. Its square is still zero, and it commutes with
+classical specialization. This concerns the basis as a module.
+
+\paragraph{Formal scope.}
+The Lean proof is conditional. It assumes the surface and character-ring
+model; the perturbation requires a compatible basis.
+
+\paragraph{Source.} \href{https://www.numdam.org/article/PMIHES_2006__103__1_0.pdf\#page=192}{Fock and Goncharov (2006), boundary uniqueness after diagram 13.6}.
+\href{../../reasoning_traces/pinching-restrictions.pdf}{One-page proof summary.}
+
+\end{document}

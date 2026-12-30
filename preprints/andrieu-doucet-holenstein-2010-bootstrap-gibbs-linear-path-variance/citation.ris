@@ -1,0 +1,9 @@
+TY  - UNPB
+AU  - Tariq, Najam
+TI  - Linear growth of normalized asymptotic variance in a bootstrap particle filter
+PY  - 2026
+DA  - 2026/12/05
+AB  - For a finite-state bootstrap filter with conditional Gibbs updates, we study the limit of the particle count times the conditional variance, first fixing the observation horizon. The worst such normalized asymptotic variance over joint tests bounded by one grows linearly in the horizon almost surely. An indicator of the first hidden bit attains this order. The raw variance of each bounded empirical estimate is at most one.
+KW  - Statistics and learning
+N1  - Manuscript 036 in najam-tariq/math
+ER  -

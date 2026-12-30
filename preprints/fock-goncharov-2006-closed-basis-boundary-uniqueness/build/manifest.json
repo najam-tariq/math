@@ -1,0 +1,65 @@
+{
+  "number": "021",
+  "title": "Conditional nonuniqueness of a closed-surface basis from pinching data",
+  "source": "source/main.tex",
+  "pdf": "../paper.pdf",
+  "source_sha256": "6d3b778183833277449643f044f0dd8ae0134a60caeaf0ef6d0f72f7b479fb16",
+  "pdf_sha256": "9c7fb46921b1423dbc9e0135b0e0031d89a73b8e5336284bfbb4c2824e17ba55",
+  "compiler": "Tectonic 0.17.0",
+  "source_reference": "https://www.numdam.org/article/PMIHES_2006__103__1_0.pdf#page=192",
+  "locator": "p. 192 following diagram (13.6); explicit uniqueness endorsement also on p. 191 and p. 31, §1.18",
+  "evidence": [
+    {
+      "file": "20261205-new-1001-fock-goncharov-boundary-uniqueness-proof.md",
+      "sha256": "be309326c512dd5e9e068a446c867bbc67b4724f175fa118db3494db88651142"
+    },
+    {
+      "file": "20261205-new-1001-fock-goncharov-boundary-uniqueness-source.md",
+      "sha256": "eb1acf859a801ad55df397879804f8b1bda4b9517999de2613bdae2cc3fa2df5"
+    },
+    {
+      "file": "20261205-new-1001-fock-goncharov-boundary-uniqueness-prior-art.md",
+      "sha256": "859ee88366aaabfbc28a837fc7dab8849e29a5423dfa82791d471f3457a2d5a8"
+    }
+  ],
+  "pages": 2,
+  "archive_source_sha256": "a03ecf071aef3e011480ec5f3d714b21357b0aaf783dc82822b77ad6da37fd03",
+  "archive_pdf_sha256": "ae9dfa44aad416fa67eea1c0cbe77f4390cb7f5377a41ff23bdbb36e03ca6e2a",
+  "proof_summary": {
+    "source": "../../../reasoning_traces/pinching-restrictions.tex",
+    "source_sha256": "181535baa8201d4f1a69ed2dc447e1d80b33bb3582cf87de1c7c0ddc2e69336f",
+    "pdf": "../../../reasoning_traces/pinching-restrictions.pdf",
+    "pdf_sha256": "8fc86730a054d425c754d9f3babbf0b035ced18e57dcc0798ca46849f55ad8d1",
+    "research_record": "../evidence/20261205-new-1001-fock-goncharov-boundary-uniqueness-proof.md",
+    "declaration": "FGBasis.closed_basis_not_uniquely_determined"
+  },
+  "proof_sources": {
+    "file": "proof-sources.json",
+    "sha256": "a7b58b314fb2b504ce19d25b450cacbdffd72f1bffc848076b4a14f6c5b9f5c7",
+    "count": 8
+  },
+  "authors": [
+    "Najam Tariq"
+  ],
+  "subject": "Geometry and topology",
+  "abstract": "Suppose that a closed genus-two surface admits a basis satisfying the prescribed labeled pinching restrictions. We construct a distinct equivariant basis with the same restrictions. A square-zero operator built from cuff traces preserves the finite-limit subspaces and vanishes after restriction to each cut. The construction rules out uniqueness but does not prove existence of a compatible basis.",
+  "question": "Given one compatible closed-surface basis, do its labeled pinching restrictions determine it uniquely?",
+  "outcome": "Given one compatible basis, a shear produces a distinct one with the same restrictions.",
+  "result_type": "Conditional nonuniqueness",
+  "source_name": "Fock and Goncharov (2006), boundary uniqueness after diagram 13.6",
+  "citations": {
+    "citation.bib": "d761114943f72fd348a5d4ab558d14b85f2231bf695c3e0e53265b8881565d7a",
+    "citation.ris": "44d1152e7d449325c9a283f4cc38e6b90e0e12163b4399b7187ca644c61ae6a8"
+  },
+  "proof_date": "2026-12-05",
+  "date_record": {
+    "date": "2026-12-05",
+    "basis": "recorded proof edit",
+    "source": "../evidence/20261205-new-1001-fock-goncharov-boundary-uniqueness-proof.md",
+    "note": "Dated proof manuscript.",
+    "record_timestamp": "2026-12-05T00:51:00-08:00",
+    "scope": "Historical record of the argument, not a publication date or an independent timestamp certification."
+  },
+  "external_hypotheses": "The surface and character-ring model and its boundary data. Producing a second basis requires a first compatible basis.",
+  "coverage": "conditional"
+}

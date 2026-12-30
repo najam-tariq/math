@@ -1,0 +1,55 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\hypersetup{unicode=true,
+  pdftitle={Proof summary: Weighted clique sparsifiers below the fixed-degree Ramanujan ratio},
+  pdfsubject={Weighted subdivisions beat the proposed fixed-degree ratio.},
+  pdfkeywords={Graph algorithms, mathematics, Lean 4}}
+\title{Controlling the spectrum after subdivision}
+\author{}
+\date{Proof summary for manuscript 005}
+\begin{document}
+\maketitle
+
+Start with arbitrarily large cubic expanders obtained by two-sheeted
+lifts. The good-signing theorem preserves the upper bound $2\sqrt 2$
+on the nontrivial positive adjacency spectrum. Replace every edge by
+a path of length $L=1000$, weighting its two end edges by $2/3$ and
+its other edges by one.
+
+\paragraph{Two notions of degree.}
+For $n$ old vertices there are $(3L-1)n/2$ vertices and $3Ln/2$
+edges after subdivision. The ordinary average degree is consequently
+$d=6000/2999$. The maximum weighted degree, by contrast, is at most
+two. This bounds the top Laplacian eigenvalue by four.
+
+\paragraph{The lower end of the spectrum.}
+Compare a function on each path with its endpoint values. The path
+energy controls the variation along it, and the cubic spectral gap
+controls the variation among old vertices. Keeping the constants gives
+a condition number at most $35\,792\,000$, less than
+\[
+ 4\cdot2999^2<
+ \frac{d+2\sqrt{d-1}}{d-2\sqrt{d-1}}.
+\]
+Rescaling now compares the Laplacian with that of a clique on the
+orthogonal complement of the constants.
+
+\paragraph{Formal scope.}
+The Lean proof is conditional. It assumes the cubic good-signing theorem of
+Marcus, Spielman and Srivastava.
+
+\medskip
+\noindent\emph{Source.} \href{../preprints/batson-spielman-srivastava-2009-fixed-degree/paper.pdf}{Weighted clique sparsifiers below the fixed-degree Ramanujan ratio}.
+\end{document}

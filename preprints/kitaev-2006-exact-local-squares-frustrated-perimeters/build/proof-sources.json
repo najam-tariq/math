@@ -1,0 +1,127 @@
+{
+  "number": "039",
+  "declaration": "LocalSquares.exact_local_squares_false",
+  "toolchain": "leanprover/lean4:v4.29.1",
+  "archive_build_sha256": "7588b3298e86ef494270be5186f739a3b9cea0b86dd0bfd3d15eaf0332ac95d4",
+  "archive_statement_note_sha256": "46aa87bee01d7e8c87a1d5fbc604e2cfa51880d9e862c7f81ee994e42c2a4135",
+  "archive_exit_code": 0,
+  "archive_markers": {
+    "sorry": 0,
+    "admit": 0,
+    "Admitted": 0,
+    "axiom_declarations": 0
+  },
+  "source_root": "../../../lean",
+  "current_receipt": "build-receipt.json",
+  "sources": {
+    "Witness/Cycle.lean": {
+      "archive_sha256": "444437616dcde58e11d5eead7205303668df3991f0edc51de383c1a6621beea9",
+      "file": "NT/MathematicalPhysics/KitaevSquares/Cycle.lean"
+    },
+    "Witness/Diagonal.lean": {
+      "archive_sha256": "728c08336feacd5dd82e135c2b6de039b768c6db899abf6f44518ad4065cc06c",
+      "file": "NT/MathematicalPhysics/KitaevSquares/Diagonal.lean",
+      "note_lines": [
+        6
+      ]
+    },
+    "Witness/Exact.lean": {
+      "archive_sha256": "f06508d48f6b7788db004ce56246bab0f46ccf3421d9c1928533629751b771d4",
+      "file": "NT/MathematicalPhysics/KitaevSquares/Exact.lean",
+      "note_lines": [
+        8
+      ]
+    },
+    "Witness/FiniteFlip.lean": {
+      "archive_sha256": "7d3383604736d593b31f8a7807016b6487dd39d8d9d70c81e94f328ec5212f33",
+      "file": "NT/MathematicalPhysics/KitaevSquares/FiniteFlip.lean",
+      "note_lines": [
+        9
+      ]
+    },
+    "Witness/Hamiltonian.lean": {
+      "archive_sha256": "35559520bc6e68f9c7bc77daed75de979785d5734b0daa8af112abd588dc8578",
+      "file": "NT/MathematicalPhysics/KitaevSquares/Hamiltonian.lean",
+      "note_lines": [
+        5
+      ]
+    },
+    "Witness/LatticeMass.lean": {
+      "archive_sha256": "5fdd828fcf840fe9c476f2f7244be1d8cd3768846e2e8f0865d21bef0df314b1",
+      "file": "NT/MathematicalPhysics/KitaevSquares/LatticeMass.lean"
+    },
+    "Witness/LocalTerms.lean": {
+      "archive_sha256": "26741e7a04da9f84180b87bf7989a5f809e566a75d0b014d91578139cd967a45",
+      "file": "NT/MathematicalPhysics/KitaevSquares/LocalTerms.lean",
+      "note_lines": [
+        5
+      ]
+    },
+    "Witness/Obstruction.lean": {
+      "archive_sha256": "b4a8f9a8ef6cb9e97a53422e007e201c969a111c8709837f4ce2aeafd676478d",
+      "file": "NT/MathematicalPhysics/KitaevSquares/Obstruction.lean"
+    },
+    "Witness/Profile.lean": {
+      "archive_sha256": "4389d71e2a5e79b2745c12b2291658c564be14702a7dc64af7ee7dcc077e7e40",
+      "file": "NT/MathematicalPhysics/KitaevSquares/Profile.lean"
+    },
+    "Witness/QuantumReset.lean": {
+      "archive_sha256": "2c589c5148f3e95787f77508e47b26962ae4cee73f44a3871537556c01b2318b",
+      "file": "NT/MathematicalPhysics/KitaevSquares/QuantumReset.lean",
+      "note_lines": [
+        7
+      ]
+    },
+    "Witness/Reset.lean": {
+      "archive_sha256": "f18f6c6e5faf1d60aa309c08f1cae7c65347a2e11d5e223add340ba88118d439",
+      "file": "NT/MathematicalPhysics/KitaevSquares/Reset.lean"
+    },
+    "Witness/ResetLocality.lean": {
+      "archive_sha256": "7675ae7c437e34e614c8953fcac203d058884422e6a440b7e660ad2a4de14122",
+      "file": "NT/MathematicalPhysics/KitaevSquares/ResetLocality.lean",
+      "note_lines": [
+        7
+      ]
+    },
+    "Witness/Resolvent.lean": {
+      "archive_sha256": "1e45d9280fa0b293ec64b6a6303422be852801dda9866abf603756a16ef406b5",
+      "file": "NT/MathematicalPhysics/KitaevSquares/Resolvent.lean",
+      "note_lines": [
+        6
+      ]
+    },
+    "Witness/Result.lean": {
+      "archive_sha256": "5229b01e4f215ef0d7f92f3102ed29cdc490a6061025f989f4e9285b86bad2df",
+      "file": "NT/MathematicalPhysics/KitaevSquares/Result.lean",
+      "note_lines": [
+        9
+      ]
+    },
+    "Witness/SignedTest.lean": {
+      "archive_sha256": "5720a406d8d760b54ec032cb73fd6de8f3c6d0517d0ea03a65b762b300af52cb",
+      "file": "NT/MathematicalPhysics/KitaevSquares/SignedTest.lean"
+    },
+    "Witness/SpinOperators.lean": {
+      "archive_sha256": "a995bd7dce02a72b52131c4241ed14428663dd8f9cf410400a88ad39970a4da7",
+      "file": "NT/MathematicalPhysics/KitaevSquares/SpinOperators.lean",
+      "note_lines": [
+        6
+      ]
+    },
+    "Witness/Square.lean": {
+      "archive_sha256": "de0d056820ba894454bd6144d2d78eb018b8705db07635df3f612857f8161325",
+      "file": "NT/MathematicalPhysics/KitaevSquares/Square.lean",
+      "note_lines": [
+        5
+      ]
+    },
+    "Witness/Tails.lean": {
+      "archive_sha256": "b0957c552c535a4d5813a030196afc82ea044cd887e51c2fecaa637b01189c9b",
+      "file": "NT/MathematicalPhysics/KitaevSquares/Tails.lean"
+    },
+    "Witness.lean": {
+      "archive_sha256": "a18526477535784db4d11554062ae5734cbedc86216ef3eeca59a4fe2f9aa63b",
+      "file": "NT/MathematicalPhysics/KitaevSquares.lean"
+    }
+  }
+}

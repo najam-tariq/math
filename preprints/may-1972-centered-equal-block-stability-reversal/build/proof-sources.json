@@ -1,0 +1,107 @@
+{
+  "number": "034",
+  "declaration": "May.may_block_reversal",
+  "toolchain": "leanprover/lean4:v4.29.1",
+  "archive_build_sha256": "b4d3b8c8c1e4674b765449651449b00e94d1be39093a0516d271a810ae46fe47",
+  "archive_statement_note_sha256": "b56949aeb1f16c6413b455def8b0f24dee4689e1c03fb397376ac044a97d602e",
+  "archive_exit_code": 0,
+  "archive_markers": {
+    "sorry": 0,
+    "admit": 0,
+    "Admitted": 0,
+    "axiom_declarations": 0
+  },
+  "source_root": "../../../lean",
+  "current_receipt": "build-receipt.json",
+  "sources": {
+    "Witness/Blocks.lean": {
+      "archive_sha256": "cd1fab3dc38f41c01c77158b7c7784f9a028143837b93014d5480e8c2d392ad3",
+      "file": "NT/NetworkScience/NetworkStability/Blocks.lean"
+    },
+    "Witness/Comparison.lean": {
+      "archive_sha256": "6d7ec92c0aa9684f89d15610e00407a9502f2ceddc9eb8e899f70d9bd5bbc7cf",
+      "file": "NT/NetworkScience/NetworkStability/Comparison.lean",
+      "note_lines": [
+        8
+      ]
+    },
+    "Witness/Determinant.lean": {
+      "archive_sha256": "82d251ee6b560a80db1998c8f0025f3516a31da96c7a79b013a430fa5c4d1eeb",
+      "file": "NT/NetworkScience/NetworkStability/Determinant.lean",
+      "note_lines": [
+        6
+      ]
+    },
+    "Witness/Matching.lean": {
+      "archive_sha256": "07bcd54b6ddbe304bf643040c209a348e81b8cdda10b73a96188c07ab12071a9",
+      "file": "NT/NetworkScience/NetworkStability/Matching.lean",
+      "note_lines": [
+        5
+      ]
+    },
+    "Witness/Moments.lean": {
+      "archive_sha256": "d5f5768e3b522d596f05ab6f5ae07b518965794f93c6c8da64d731d6a4b22ea1",
+      "file": "NT/NetworkScience/NetworkStability/Moments.lean",
+      "note_lines": [
+        6
+      ]
+    },
+    "Witness/Perron.lean": {
+      "archive_sha256": "e1ce0a1b8d4dff1117dfcbc14808c98e91a5186748b344b3fcc77f5cb6cf35af",
+      "file": "NT/NetworkScience/NetworkStability/Perron.lean",
+      "note_lines": [
+        7
+      ]
+    },
+    "Witness/Placement.lean": {
+      "archive_sha256": "6c64c541f1e87abda148006f5fbf91c63a3686fc30f5f7a61e4e23cdac70f158",
+      "file": "NT/NetworkScience/NetworkStability/Placement.lean",
+      "note_lines": [
+        5
+      ]
+    },
+    "Witness/RareBlock.lean": {
+      "archive_sha256": "9463bce174b168b117068dabfdc3a8f37ccd3ed8018c43cfaa2eaeb02207b9df",
+      "file": "NT/NetworkScience/NetworkStability/RareBlock.lean",
+      "note_lines": [
+        7
+      ]
+    },
+    "Witness/Result.lean": {
+      "archive_sha256": "8e1f1b42dcf017a08a9df2f1c7da5706308d737ce7d2bb45bf2d88cf048780fc",
+      "file": "NT/NetworkScience/NetworkStability/Result.lean",
+      "note_lines": [
+        8
+      ]
+    },
+    "Witness/Sampling.lean": {
+      "archive_sha256": "a753fae0fd30ac746066b3f780307b872989d3c112e6c6c13c3953bbfa6d70a4",
+      "file": "NT/NetworkScience/NetworkStability/Sampling.lean",
+      "note_lines": [
+        5
+      ]
+    },
+    "Witness/Scales.lean": {
+      "archive_sha256": "8be16c17d3446f2b37ca38b6c2018bb5eefb95c3d1e0178355749cb594ed8519",
+      "file": "NT/NetworkScience/NetworkStability/Scales.lean"
+    },
+    "Witness/Stability.lean": {
+      "archive_sha256": "e44dfa0b91889526ac69f3a6a31a92dc8137073e1e52f45219825d4d6d339438",
+      "file": "NT/NetworkScience/NetworkStability/Stability.lean",
+      "note_lines": [
+        7
+      ]
+    },
+    "Witness/Unstructured.lean": {
+      "archive_sha256": "260306208446d097dad6c0e195f28089e9f57c31ab8457055792521f7e53fbac",
+      "file": "NT/NetworkScience/NetworkStability/Unstructured.lean",
+      "note_lines": [
+        6
+      ]
+    },
+    "Witness.lean": {
+      "archive_sha256": "60b69fd8185f1077096c574b149c7b61936bf272574c4a38d56deacc4eb8e916",
+      "file": "NT/NetworkScience/NetworkStability.lean"
+    }
+  }
+}

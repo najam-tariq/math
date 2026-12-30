@@ -1,0 +1,14 @@
+{
+  "challenge_module": "ComparatorChallenges.Graffiti449",
+  "solution_module": "NT.GraphTheory.Graffiti449",
+  "theorem_names": [
+    "W449.alphaTwo_bound"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": false
+}

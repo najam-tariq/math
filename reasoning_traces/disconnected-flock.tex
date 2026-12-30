@@ -1,0 +1,46 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\hypersetup{unicode=true,
+  pdftitle={Proof summary: A disconnected local minimum of Olfati-Saber’s flocking potential},
+  pdfsubject={A local minimum leaves the central agent isolated.},
+  pdfkeywords={Network science, mathematics, Lean 4}}
+\title{A rigid ring around an isolated agent}
+\author{}
+\date{Proof summary for manuscript 041}
+\begin{document}
+\maketitle
+
+Place thirty points in a triangular-lattice ring around an isolated
+central point. The desired distance is one and the interaction
+cutoff is $11/10$. The ring is connected but no central edge lies
+within range. This strict distance gap leaves room to vary the
+configuration without changing the two components.
+
+\paragraph{Turning on confinement.}
+Rigidity controls changes of the ring's shape. A small positive
+quadratic feedback moves the local minimum inward. The estimates
+for the specified feedback keep that displacement below the margin
+required to form a new edge. The central point remains isolated.
+
+\paragraph{From a configuration to trajectories.}
+The local energy comparison includes general planar perturbations,
+not only radial variations. A neighborhood with an energy barrier
+inside the disconnected configurations gives an open set of initial
+states whose trajectories stay disconnected on their forward intervals.
+Thus a local minimum of the stated potential need not connect the flock.
+
+\medskip
+\noindent\emph{Source.} \href{../preprints/olfati-saber-2006-ring-isolated-center/paper.pdf}{A disconnected local minimum of Olfati-Saber’s flocking potential}.
+\end{document}

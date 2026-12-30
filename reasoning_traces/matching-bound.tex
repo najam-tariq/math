@@ -1,0 +1,49 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\hypersetup{unicode=true,
+  pdftitle={Proof summary: A 24-regular counterexample to the minimum maximal matching bound},
+  pdfsubject={The numerical bound falls short by at least 1/96.},
+  pdfkeywords={Graph theory, mathematics, Lean 4}}
+\title{A matching bound missed by one ninety-sixth}
+\author{}
+\date{Proof summary for manuscript 057}
+\begin{document}
+\maketitle
+
+A maximal matching leaves an independent set of unmatched vertices.
+For the $24$-regular graph in the paper, track these vertices in
+$145$ blocks. Let $r_j,c_j$ count unmatched rows and columns,
+and $o_j,i_j$ the outgoing and incoming matched port edges.
+Counting internal matches from both sides gives
+\[
+ c_j+o_j+i_j=r_j+1.
+\]
+Independence forces $c_j\leq1$. The excess number of unmatched
+vertices over one per block is $e_j=r_j+c_j-1$.
+
+\paragraph{Cancellation between blocks.}
+Assign each ordinary group a sign according to which type of port
+can remain unmatched. The resulting upper bound on the excess
+telescopes along matched port edges within a group. Only edges
+incident with the hub can contribute. The hub's own estimate then
+gives $\sum_j e_j\leq2$.
+
+At most $147$ vertices are unmatched. Thus every maximal matching
+has at least $(7105-147)/2=3479$ edges, while the proposed upper
+bound is $3479-1/96$.
+
+\medskip
+\noindent\emph{Source.} \href{../preprints/baste-et-al-2019-minimum-maximal-matching/paper.pdf}{A 24-regular counterexample to the minimum maximal matching bound}.
+\end{document}

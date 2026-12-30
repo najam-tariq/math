@@ -1,0 +1,46 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{lmroman10-regular.otf}[
+  ItalicFont=lmroman10-italic.otf,
+  BoldFont=lmroman10-bold.otf,
+  BoldItalicFont=lmroman10-bolditalic.otf]
+\setmonofont{lmmono10-regular.otf}
+\setmathfont{latinmodern-math.otf}
+\usepackage[hidelinks]{hyperref}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\hypersetup{unicode=true,
+  pdftitle={Proof summary: A degree-four counterexample to equality for minimum maximal matchings},
+  pdfsubject={A maximal matching has ten edges where equality would require eleven.},
+  pdfkeywords={Graph theory, mathematics, Lean 4}}
+\title{A spanning pattern without equality}
+\author{}
+\date{Proof summary for manuscript 067}
+\begin{document}
+\maketitle
+
+Start with three copies of $K_{4,4}$. In each block remove the edge
+$A_{i,0}B_{i,0}$ and add $B_{i,0}A_{i+1,0}$ cyclically. This restores
+degree four and connects the blocks. Deleting the new edges exhibits
+the prescribed spanning pattern.
+
+\paragraph{An explicit maximal matching.}
+Take $A_{i,j}B_{i,j}$ for $j=2,3$ in every block, together with
+\[
+ B_{1,0}A_{2,0},\quad A_{1,0}B_{1,1},\quad
+ A_{2,1}B_{2,0},\quad A_{3,1}B_{3,1}.
+\]
+The four unmatched vertices are $A_{1,1},B_{2,1},A_{3,0},B_{3,0}$.
+The last two form a deleted edge and none of the remaining pairs
+is adjacent. Thus no edge can be added.
+
+Ten edges suffice, below the proposed equality value eleven. This
+example addresses the equality characterization. An earlier cubic
+counterexample is credited in the manuscript.
+
+\medskip
+\noindent\emph{Source.} \href{../preprints/baste-et-al-2019-equality-rediscovery/paper.pdf}{A degree-four counterexample to equality for minimum maximal matchings}.
+\end{document}

@@ -1,0 +1,84 @@
+{
+  "number": "059",
+  "title": "Sixteen consecutive integers and the Erdős–Selfridge small-prime product problem",
+  "source": "source/main.tex",
+  "pdf": "../paper.pdf",
+  "source_sha256": "fea342af9270732b5bdd0ff9d92f0a596711aa7559bcc278aafe645e022e95ea",
+  "pdf_sha256": "2f0424dd7a0d51baa9d8b820d7708c2491356dea55b9228f0fecb56ffb66c874",
+  "compiler": "Tectonic 0.17.0",
+  "source_reference": "https://doi.org/10.1215/ijm/1256050816",
+  "locator": "§4, p. 301 (1975)",
+  "evidence": [
+    {
+      "file": "counterexample-k16.tex",
+      "sha256": "d9fe49235cb9054c6a0a394138f0ab9d2d544f3a619b4e881473e101e2f7b8b5"
+    },
+    {
+      "file": "erdos-selfridge-threshold-16.pdf",
+      "sha256": "661a8c0f1e6c8eb93a17a35465d4709001e96cfefd08f400d8d41d92d4dca926"
+    },
+    {
+      "file": "provenance.json",
+      "sha256": "f7141beef9e9361e03fedbe3505fff0dccf33097b642094e3bf382ff3e5210b4",
+      "archive_digest": "f738a0abfacbc7b58c46e5e4cf39ba35b192495ad72031def68c1e1ecc6dcdea"
+    },
+    {
+      "file": "erdos-selfridge-16.py",
+      "sha256": "007d473d898bf2918c31b846651334e8ca81b97b5c326c8dad32ec69c01f2662"
+    },
+    {
+      "file": "openalex-original.json",
+      "sha256": "e77dbf3ca0d7104e75cf0604913730cbf7beaf6c0947d9d81d24231a5e2274e7",
+      "description": "Bibliographic record"
+    },
+    {
+      "file": "check-congruences.py",
+      "sha256": "29d0bb89bdc8ec92dc6b8974987f37819c6a697f32e1c7a91a353a2cfdc286b5",
+      "description": "Check the paper’s congruence construction"
+    },
+    {
+      "file": "source-edition.json",
+      "sha256": "eea98380315091a3be52e880241ec46c607f5ab7a42afb8e5968634ff4dc0ac5",
+      "description": "Edition and page of the original work"
+    }
+  ],
+  "pages": 3,
+  "archive_source_sha256": "0e0594caa2900c7f7c64cb03dab54b2746efb793c63b0b6191f78148d502146e",
+  "archive_pdf_sha256": "520d621259c1197a0f0de9a01d230c6b23dc6481b102c0496f7a21e70a8ace03",
+  "proof_summary": {
+    "source": "../../../reasoning_traces/small-prime-parts.tex",
+    "source_sha256": "be21fc5e301199d93165c50669c412a7b6e2053215b53ae398a3c40a06bb712c",
+    "pdf": "../../../reasoning_traces/small-prime-parts.pdf",
+    "pdf_sha256": "d799c173dffc0d0b2699beeebffe7df0c4cb1e03552f9f4eefc0c96f847df99f",
+    "research_record": "../evidence/counterexample-k16.tex",
+    "declaration": "ErdosSelfridge.erdos_selfridge_proposed_threshold_false"
+  },
+  "proof_sources": {
+    "file": "proof-sources.json",
+    "sha256": "fc77bc202d8cd3c5de006674b07e1bd430c21b61def5b7c1e66906ccde8d221e",
+    "count": 2
+  },
+  "authors": [
+    "Najam Tariq"
+  ],
+  "subject": "Number theory",
+  "abstract": "For sixteen consecutive integers, take the largest divisor of each supported on primes below sixteen. We use simultaneous congruences with exponent eight to make all 136 unordered products of two such divisors distinct, including squares. The Lean proof verifies the same conclusion with a different block, starting at 22126933374. Both disprove the proposed threshold of sixteen.",
+  "question": "Among sixteen consecutive integers, must two unordered products of their small-prime parts be equal?",
+  "outcome": "Two different blocks each give 136 distinct unordered products, including squares.",
+  "result_type": "Counterexample",
+  "source_name": "Erdős and Selfridge (1975), Section 4",
+  "citations": {
+    "citation.bib": "55fccc1c3922389c4dc9d347cca10516c7e346b123648cb86f36baa581443386",
+    "citation.ris": "7f085fae2a8dcbf8ba13996d4a8c1d958a56086100627046a5ff479e9565b845"
+  },
+  "proof_date": "2026-12-04",
+  "date_record": {
+    "date": "2026-12-04",
+    "basis": "recorded proof edit",
+    "source": "../evidence/counterexample-k16.tex",
+    "note": "Dated proof manuscript.",
+    "record_timestamp": "2026-12-04T03:46:04-08:00",
+    "scope": "Historical record of the argument, not a publication date or an independent timestamp certification."
+  },
+  "coverage": "full-result"
+}

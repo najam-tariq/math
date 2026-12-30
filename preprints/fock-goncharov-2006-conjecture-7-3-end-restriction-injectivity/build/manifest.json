@@ -1,0 +1,65 @@
+{
+  "number": "023",
+  "title": "Four equal end restrictions from distinct Kleinian local systems",
+  "source": "source/main.tex",
+  "pdf": "../paper.pdf",
+  "source_sha256": "28f0f83dc8cb14385ec52352f224e469b84a60d3356cdc259f823ab004bcb88c",
+  "pdf_sha256": "f4257660e16e209db0bacd61fc7aca2ead03e4bca8185997f52f239d4d0c9314",
+  "compiler": "Tectonic 0.17.0",
+  "source_reference": "https://www.numdam.org/article/PMIHES_2006__103__1_0.pdf#page=108",
+  "locator": "p. 108, Conjecture 7.3, equation (7.17), using definitions on pp. 106–107",
+  "evidence": [
+    {
+      "file": "20261205-new-1001-fock-goncharov-end-restriction-proof.md",
+      "sha256": "ff7c46e068a55a3ad53ffa404bbc9bb01ae50f2b190ea2c696bd0569da177e40"
+    },
+    {
+      "file": "20261205-new-1001-fock-goncharov-end-restriction-source.md",
+      "sha256": "bb2f4598bbc5af2f1f6fbe0647c62d516a4df7bbe9a51e221bb2de76481febb7"
+    },
+    {
+      "file": "20261205-new-1001-fock-goncharov-end-restriction-prior-art.md",
+      "sha256": "a3fab628d12545a5a8ce41937d31171b0b23caa15a22416e522edb922aebc7c2"
+    }
+  ],
+  "pages": 2,
+  "archive_source_sha256": "b509ad9c2a163001c44a2f9caac77dc2498ee684e545810750a5606522b82d68",
+  "archive_pdf_sha256": "b11b766703aa40464a90d85d3eda519d4c9543e95861f84a2b746dbe578ad0b0",
+  "proof_summary": {
+    "source": "../../../reasoning_traces/end-restriction.tex",
+    "source_sha256": "e3bc8adc16898a21a26537aebacdc51e8dcefb29afdbf796a3fb07e7e731b886",
+    "pdf": "../../../reasoning_traces/end-restriction.pdf",
+    "pdf_sha256": "0e4e2e039c526593c41614c02211faef311a33c6e0cc8d6ac53f6f31cb6e24ee",
+    "research_record": "../evidence/20261205-new-1001-fock-goncharov-end-restriction-proof.md",
+    "declaration": "FGEnds.not_end_restriction_injective"
+  },
+  "proof_sources": {
+    "file": "proof-sources.json",
+    "sha256": "e0d7703365cd2a673494bc864097def14593daeda0b6f65a98c1f7701b3dfb4b",
+    "count": 6
+  },
+  "authors": [
+    "Najam Tariq"
+  ],
+  "subject": "Geometry and topology",
+  "abstract": "Two distinct product-group representations of a marked four-page book can have the same restriction on every end. We fix a convex-cocompact first projection and vary the relative conjugation of nonadjacent pages in the second projection. No single end sees both changes. The resulting classes remain in the principal deformation interior and disprove the proposed injectivity.",
+  "question": "Do the marked restrictions to all the ends determine a Kleinian local system in the principal deformation interior?",
+  "outcome": "Distinct global classes can agree on all four ends.",
+  "result_type": "Counterexample",
+  "source_name": "Fock and Goncharov (2006), Conjecture 7.3",
+  "citations": {
+    "citation.bib": "1fce61e8348adb3bd63aefc5faf4a3d4f1940fdaf14768fc9680c4a4192841f1",
+    "citation.ris": "0e1a5da440eba6bbc72def8da6fd4736b79972d1ff2168442a60474c4b5e18cb"
+  },
+  "proof_date": "2026-12-05",
+  "date_record": {
+    "date": "2026-12-05",
+    "basis": "recorded proof edit",
+    "source": "../evidence/20261205-new-1001-fock-goncharov-end-restriction-proof.md",
+    "note": "Dated proof manuscript.",
+    "record_timestamp": "2026-12-05T01:08:20-08:00",
+    "scope": "Historical record of the argument, not a publication date or an independent timestamp certification."
+  },
+  "external_hypotheses": "The convex-cocompact four-page book, the rank-one end paths and local path connectedness of the two representation spaces.",
+  "coverage": "conditional"
+}

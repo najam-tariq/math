@@ -1,0 +1,17 @@
+# Source eligibility and prior art
+
+Checked 2026-12-04. Native thread [internal session].
+
+Julius Borcea, Petter Brändén and Thomas M. Liggett, [*Negative dependence and the geometry of polynomials*](https://arxiv.org/abs/0707.2340v1), arXiv:0707.2340 v1, posted **16 July 2007**; *Journal of the American Mathematical Society* **22** (2009), 521–567, DOI [10.1090/S0894-0347-08-00618-8](https://doi.org/10.1090/S0894-0347-08-00618-8). OpenAlex lists the online publication date as 19 September 2008; the journal volume is from 2009. The [original v1 PDF](https://arxiv.org/pdf/0707.2340v1#page=26), p. 26, was verified visually. The statement is present as Question 4.1 in both that original and the [journal proof](https://www.ams.org/journals/jams/2009-22-02/S0894-0347-08-00618-8/S0894-0347-08-00618-8.pdf#page=27). Definition 4.1 and Theorem 4.11 in the same paper identify a single proper-position relation as sufficient for the authors' order. No extra positivity, gauge alignment, or distinctness hypothesis appears in the statement.
+
+[OpenAlex W2008095352](https://openalex.org/W2008095352) had **336** citations on December 4, 2026. Both the [journal DOI API lookup](https://api.openalex.org/works/https://doi.org/10.1090/S0894-0347-08-00618-8?select=id,doi,display_name,publication_year,publication_date,cited_by_count) and the arXiv DOI lookup returned that same work ID and count; the count is taken once. See [citation receipt](citation-receipt.json). The Semantic Scholar DOI/identifier query was rate-limited and was not used.
+
+## Prior-art screen
+
+Searched on December 4 for the original title plus “Question 4.1”, the phrasing “converse to Proposition 4.15”, and variants of Loewner/Löwner order, determinant, strongly Rayleigh/proper position, diagonal signs/conjugation, erratum and counterexample. Searched arXiv, web-indexed mathematical discussion, public problem registries and citing literature. An OpenAlex citing-work title lookup returned 40 matches for “determinantal” and none for “Loewner” or “proper position”; this title filter was used to identify relevant citing work, not as a complete full-text search.
+
+- [Lyons, *Determinantal Probability: Basic Properties and Conjectures*](https://arxiv.org/abs/1406.2707), §2.3, discusses the forward implication for ordinary stochastic domination and cites Borcea–Brändén–Liggett. That is weaker than the proper-position hypothesis of Question 4.1, so neither that forward result nor a failure of its converse settles Question 4.1 by itself.
+- [Brunel, *Learning Signed Determinantal Point Processes through the Principal Minor Assignment Problem*](https://arxiv.org/abs/1811.00465), discusses nonuniqueness of a kernel realizing the same process. Sign/gauge ambiguity is established prior background, and is not claimed as new. In Question 4.1 one may already suspect the obstruction from gauge invariance. The exhibited strict example gives an explicit proper-position step between **different** processes using the original order, rather than inferring anything from ordinary stochastic comparison or only using identical kernels' laws.
+- Looked at the other closely titled current approximation work and source-linked reports; no earlier answer to the exact stronger proper-position converse was located. This is a bounded negative search, not proof of world priority.
+
+The \(2\times2\) matrices and direct one-step calculation were developed by hand in this native chat before Lean verification. No Cairn result or third-party witness is used.
